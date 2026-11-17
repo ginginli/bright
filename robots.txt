@@ -130,6 +130,8 @@ Allow: https://bridgerwestern.cc/stands/tusk-acts/
 Allow: https://bridgerwestern.cc/stands/twau/
 Allow: https://bridgerwestern.cc/stands/value-tier-list/
 Allow: https://bridgerwestern.cc/stands/whitesnake/
+Allow: https://bridgerwestern.cc/tools/dps-calculator/
+Allow: https://bridgerwestern.cc/tools/farming-calculator/
 Allow: https://bridgerwestern.cc/weapons/faq/
 Allow: https://bridgerwestern.cc/weapons/
 Allow: https://bridgerwestern.cc/weapons/mares-leg/
