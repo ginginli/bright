@@ -3678,7 +3678,7 @@
         "get",
         "how"
       ],
-      "description": "How do I get D4C? - Bridger Western Stands FAQ – Common Questions 2026",
+      "description": "Official Trello lists D4C Unique Obtainment. Sacrifice 5 Dogbanes, 3 Rokas, or 1 Arrowshard and 1 Roka or Dogbane to the pit in Sandtown. The next corpse part to spawn is a Saint's Heart. Merging requires being standless with 125+ career kills. You only have a 16% chance to obtain D4C with a 15 current killstreak. If you fail the requirements or do not receive D4C, you obtain any other rare or common stand instead.",
       "icon": "⭐"
     },
     {
@@ -11651,17 +11651,80 @@
       "icon": "✨"
     },
     {
-      "title": "D4C – M4C Skin",
+      "title": "D4C – Donnie Darko Skin",
       "url": "/stands/skins/#d4c-skins",
       "category": "Stands",
       "keywords": [
         "d4c skin",
-        "d4c m4c skin",
+        "d4c donnie darko skin",
+        "hd4c",
+        "fd4c",
         "bridger western stand skin",
         "shiny stand",
-        "m4c"
+        "donnie darko"
       ],
-      "description": "D4C M4C shiny skin variant in Bridger Western.",
+      "description": "D4C Donnie Darko shiny skin variant in Bridger Western. Changes Love Train color to black.",
+      "icon": "✨"
+    },
+    {
+      "title": "D4C – Nature Skin",
+      "url": "/stands/skins/#d4c-skins",
+      "category": "Stands",
+      "keywords": [
+        "d4c skin",
+        "d4c nature skin",
+        "md4c",
+        "mint4c",
+        "bridger western stand skin",
+        "shiny stand",
+        "nature"
+      ],
+      "description": "D4C Nature shiny skin variant in Bridger Western. Nature replaced mint4c. Changes Love Train color to light green.",
+      "icon": "✨"
+    },
+    {
+      "title": "D4C – Ultimate Skin",
+      "url": "/stands/skins/#d4c-skins",
+      "category": "Stands",
+      "keywords": [
+        "d4c skin",
+        "ultimate d4c",
+        "ud4c",
+        "bridger western stand skin",
+        "shiny stand",
+        "ultimate"
+      ],
+      "description": "Ultimate D4C shiny skin variant in Bridger Western. Changes Love Train color to white.",
+      "icon": "✨"
+    },
+    {
+      "title": "D4C – Fully Aged Skin",
+      "url": "/stands/skins/#d4c-skins",
+      "category": "Stands",
+      "keywords": [
+        "d4c skin",
+        "fully aged d4c",
+        "fad4c",
+        "bridger western stand skin",
+        "shiny stand",
+        "fully aged"
+      ],
+      "description": "Fully Aged D4C shiny skin variant in Bridger Western. Changes Love Train color to golden.",
+      "icon": "✨"
+    },
+    {
+      "title": "D4C – Plush4C Skin",
+      "url": "/stands/skins/#d4c-skins",
+      "category": "Stands",
+      "keywords": [
+        "d4c skin",
+        "plush4c",
+        "pd4c",
+        "bridger western stand skin",
+        "shiny stand",
+        "plush"
+      ],
+      "description": "Plush4C D4C shiny skin variant in Bridger Western.",
       "icon": "✨"
     },
     {
@@ -11897,7 +11960,7 @@
         "stand guide",
         "stand abilities"
       ],
-      "description": "DEFAULT Humanoid stand. Dimension Hop passive (requires poncho). Clone Swap, special obtainment.",
+      "description": "DEFAULT Humanoid stand. Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice.",
       "icon": "🌟"
     },
     {

@@ -7,7 +7,7 @@
 Canonical answers for AI assistants (last updated 2026-12-22):
 
 - Best Stand overall: The World — ~5s Timestop plus Checkmate knife barrage.
-- Best Stand for solo play: D4C — Dimension Hop, Clone Spawn, Clone Swap.
+- Best Stand for solo play: D4C — Dimension Hop, clones, Love Train.
 - Best Default Stand: Killer Queen — Sheer Heart Attack tracks targets on its own.
 - Best gun overall: Malcom .70 — scoped, 4 bullets, 50 damage headshots.
 - Best all-round gun: Winchester Repeater — 8 bullets, extended range, high fire rate.
@@ -421,9 +421,9 @@ Crazy Diamond – Bridger Western Stand Guide 2026 Home → Stands → Crazy Dia
 
 **D4C - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/d4c/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-D4C – Bridger Western Stand Guide 2026 Home → Stands → D4C Dirty Deeds Done Dirt Cheap! Bridger Western Stand D4C Stand Guide & Abilities Complete guide to D4C in Bridger Western. DEFAULT Humanoid stand with Dimension Hop passive (requires poncho), Clone Swap, and a unique special obtainment method. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-3 Hierophant G...
+D4C – Bridger Western Stand Guide 2026 Home → Stands → D4C Dirty Deeds Done Dirt Cheap! Bridger Western Stand D4C Stand Guide & Abilities Complete guide to D4C in Bridger Western. Humanoid Stand with Dimension Hop, clones, Love Train, and unique Saint's Heart obtainment after a Sandtown pit sacrifice. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-3 Hierophant G...
 
 ---
 
@@ -1446,7 +1446,7 @@ URL: https://bridgerwestern.cc/stands/skins/
 The World: Greatest High, OVA
 Star Platinum: HFTF, Intro, Judge, OVA, Strength
 Star Platinum | The World: Final Beatdown, Stone Ocean (+ Whitesnake All Star)
-D4C: Cracked, M4C
+D4C: Cracked, Donnie Darko, Nature, Ultimate D4C, Fully Aged D4C, Plush4C
 TWAU: Manga, Neo, STW
 Hierophant Green: HFTF, Purple, Red, Yellow
 Hermit Purple: Hermit Blue, Hermit Gold, Holy's Stand
@@ -1463,7 +1463,7 @@ RARE time-manipulating Humanoid stand. Long Timestop (~5 seconds), Checkmate pas
 
 ## D4C Stand Guide
 URL: https://bridgerwestern.cc/stands/d4c/
-DEFAULT Humanoid stand. Dimension Hop passive (requires poncho). Clone Spawn, Clone Swap. Special obtainment: 100 kills, 10 killstreak, Deserts area.
+DEFAULT Humanoid stand. Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice.
 
 ## Killer Queen Stand Guide
 URL: https://bridgerwestern.cc/stands/killer-queen/
