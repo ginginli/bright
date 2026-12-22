@@ -1189,7 +1189,7 @@ Content: Complete fishing guide with drop rates, mechanics, and Moola farming st
 
 **Arrow Shard:**
 - Function: Guarantees a random Stand when used
-- Drop rate: 0.1% (approximately 1 in 2000 fishing attempts)
+- Drop rate: 0.1% (expected 1,000 fishing attempts; 50% chance ~693; 90% chance ~2,302)
 - Restrictions:
   - Cannot be banked or stored
   - Cannot be dropped or traded
@@ -1221,7 +1221,7 @@ Content: Complete fishing guide with drop rates, mechanics, and Moola farming st
 URL: https://bridgerwestern.cc/fishing/faq/
 
 **Key Q&A:**
-- Arrow Shard drop rate: 0.1% (Legendary), approximately 1 in 2000 attempts
+- Arrow Shard drop rate: 0.1% (Legendary). Expected attempts: 1,000. 50% chance: approximately 693. 90% chance: approximately 2,302.
 - Golden Bass value: 15,000 Moola
 - Fishing gear location: Tackle Bait shop (follow train tracks)
 - Fishing Rod cost: 150 Moola
@@ -1229,7 +1229,7 @@ URL: https://bridgerwestern.cc/fishing/faq/
 - Arrow Shard restrictions: Cannot be stored, traded, or used if you have a Stand
 - Best fishing spot: All water sources have same drop rates
 - Moola per fish: Cod $35, Snapper $25, Bass $45, Golden Bass $15,000
-- Average time for Arrow Shard: Many hours (~2000 fishing attempts)
+- Average time for Arrow Shard: Many hours (expected 1,000 fishing attempts; 50% chance ~693; 90% chance ~2,302)
 - Fish cooking: Place in campfire for buffs and healing effects
 
 ---
