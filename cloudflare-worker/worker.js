@@ -62,6 +62,7 @@ Tubular Bells: Balloon Command, Dog/Snail/Swan balloons, TUBULAR BELLS!!! Utilit
 20th Century Boy: Absolute Defense (reflects attacks), Dynamite Strap. Utility. DEFAULT.
 Hey Ya: Encouragement passive (random buffs: dodge, damage, healing, speed, accuracy). Utility. DEFAULT.
 Mandom: Time Rewind (G) — rewinds 6 seconds for everyone nearby. RARE Utility.
+Kraftwerk: Common Humanoid. Kinetic Locking freezes projectiles for 30% less damage. Relocate, Gravel Kick, Affix Strike. DEFAULT.
 Gold Experience: Life Giver passive, 7 Page Muda, Life Giver Punch, Self/Other Heal. DEFAULT.
 Crazy Diamond: Restore Mode (damage→healing), Tracking Barrage, Facial Reconstruction. DEFAULT.
 Magicians Red: Flaming Roundhouse Kick, Red Bind, Crossfire Hurricane Special, Stand Pilot. DEFAULT.
@@ -155,7 +156,7 @@ Horse Stables (various locations): Replace horse, press M for stats. Pricing 150
 
 Flint the Blacksmith (Main Town, bridge near train stop): Can Questline, Mares Leg repair 1500 Moola.
 
-Gyro NPC: Spin for 25,000 Moola.
+Gyro NPC: Spin for 25,000 Moola after Road to Spin. One per server, 1/100 spawn every 90 seconds, 5 minute despawn. Guide: /locations/gyro/.
 
 Spawn Point NPCs (various): Change spawn for 150 Moola. 30% chance to auto-change spawn if you die at your own spawn.
 
@@ -186,6 +187,8 @@ Reply in the same language the user writes in.
 
 Available pages:
 - /stands/ — Stands guide & tier list
+- /stands/kraftwerk/ — Kraftwerk kinetic locking Stand
+- /stands/six-pistols/ — Six Pistols gun-assist Stand
 - /stands/stand-abilities/ — Stand abilities
 - /stands/skins/ — Stand skins
 - /weapons/ — Weapons guide
@@ -201,6 +204,7 @@ Available pages:
 - /locations/map/ — World map
 - /locations/horses/ — Horse Stables guide
 - /locations/npcs/ — NPCs guide
+- /locations/gyro/ — Gyro NPC and Road to Spin quest
 - /locations/spawn-locations/ — Spawn locations
 - /locations/red-corner-fight-club/ — Red Corner Fight Club
 - /guides/beginner-guide/ — Beginner guide

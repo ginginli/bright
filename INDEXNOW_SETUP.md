@@ -102,47 +102,20 @@ curl -X POST "https://api.indexnow.org/indexnow" \
 
 ---
 
-### 步骤 3：设置 GitHub Actions 自动化 ⏳
+### 步骤 3：设置 GitHub Actions 自动化
 **目标：** 每次部署后自动提交到 IndexNow
 
-**创建文件：** `.github/workflows/indexnow.yml`
+`.github/workflows/indexnow.yml` 在 `main` 推送后运行 `python3 scripts/submit-indexnow.py --wait`：
 
-```yaml
-name: IndexNow Submission
+1. 等待密钥文件上线
+2. 等待线上 `sitemap.xml` 包含本次仓库里的 URL
+3. 把返回 HTTP 200 的 sitemap URL（含首页）提交到 IndexNow
 
-on:
-  push:
-    branches:
-      - main
-  workflow_dispatch:
+新页面只要写入 `sitemap.xml`，部署后就会被自动提交，不必再改工作流里的 URL 清单。本地可运行：
 
-jobs:
-  submit:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
-      
-      - name: Wait for Vercel deployment
-        run: sleep 60
-      
-      - name: Submit to IndexNow
-        run: |
-          curl -X POST "https://api.indexnow.org/indexnow" \
-            -H "Content-Type: application/json" \
-            -d '{
-              "host": "bridgerwestern.cc",
-              "key": "a1fcb8ea0d9d467cb3a148652769f105",
-              "keyLocation": "https://bridgerwestern.cc/a1fcb8ea0d9d467cb3a148652769f105.txt",
-              "urlList": [
-                "https://bridgerwestern.cc/",
-                "https://bridgerwestern.cc/stands/",
-                "https://bridgerwestern.cc/weapons/",
-                "https://bridgerwestern.cc/cards/",
-                "https://bridgerwestern.cc/fishing/",
-                "https://bridgerwestern.cc/locations/"
-              ]
-            }'
+```bash
+./indexnow-submit.sh --dry-run
+./indexnow-submit.sh
 ```
 
 ---

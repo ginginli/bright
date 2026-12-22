@@ -121,11 +121,11 @@ Bridger Western Beginner Guide – Start Here 2026 Home → Guides → Beginner 
 
 ---
 
-**Bridger Western Controls & Keybinds Guide 2026**
+**Bridger Western Controls & How to Climb Guide 2026**
 URL: https://bridgerwestern.cc/guides/controls/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-Bridger Western Controls & Keybinds Guide 2026 Home → Guides → Controls Guide Master every keybind and mechanic... Bridger Western Controls Guide Controls & Keybinds Complete Input Reference All controls for Bridger Western — movement, combat, horse riding, and special abilities. Quick reference table and detailed explanations. On This Page ▾ On This Page ⌨️ All Controls — Quick Reference 🏃 Movement W/A/S/D — Move Double-tap W — Sprint Q — Roll/dodge Sprint — Auto-vaults obstacles ⚔️ Combat M1 ...
+How to climb in Bridger Western: pull out your fists with C and use G while pressed against a surface. If you get hit, complete the QTE or you fall. Official Trello lists three climbing types: Regular, Spin, and Hamon. The same page covers movement, combat, horse riding, and special ability keybinds.
 
 ---
 
@@ -235,11 +235,25 @@ Bridger Western map 2026: world map and locations in Ridge B Valley, including N
 
 ---
 
+**Gyro Bridger Western 2026 - Spin NPC Spawn & Quest**
+URL: https://bridgerwestern.cc/locations/gyro/
+Last Updated: 2026-12-22
+
+Gyro is a spawning NPC in Bridger Western. Official Trello lists one Gyro per server, a 1/100 spawn chance every 90 seconds with a server-wide message, a rising chance that becomes guaranteed every hour, and a 5 minute despawn with alternating spots. After Road to Spin he sells Spin for 25,000 Moola. Requirements: actively sparking Spin miracle, age 40 or under, Battle Hardened (125 kills, Tier 3, highest killstreak 15+), Tusk Acts 1/2/3 or at least 16 Fight Club wins, and the Duelist's Mark.
+
+---
+
 **NPCs Guide - Bridger Western All Characters 2026**
 URL: https://bridgerwestern.cc/locations/npcs/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-NPCs Guide – Bridger Western All Characters 2026 Home → Locations → NPCs The folks of Ridge B Valley... Bridger Western Locations Guide NPCs Guide All Characters & Locations Every NPC in Ridge B Valley — where to find them, what they do, and what quests they offer. On This Page ▾ On This Page ⚒️ Flint | Blacksmith 📍 Location Found in front of Ridge B. County , specifically in front of the bridge near the train stop. 🔧 Services • Gives you the Can Questline • Repairs a rusted Mares Leg for 1,50...
+NPCs Guide – Bridger Western All Characters 2026. Flint, Gyro, Wekapipo, Priest, and Priest 2. Wekapipo is the Winter-only Wrecking Ball quest NPC.
+
+**Wekapipo NPC & Wrecking Ball – Bridger Western 2026**
+URL: https://bridgerwestern.cc/locations/wekapipo/
+Last Updated: 2026-12-22
+
+Wekapipo is a Winter-only spawning NPC. Only one per server. 1/100 chance every 90 seconds with an orange server-wide message, getting more common as it counts down. Despawns in 5 minutes and alternates spots. Wrecking Ball Quest: eliminate 6 spin users, then buy Wrecking Ball for 2000 Moola and FAUX: Wrecking Ball for 3000 Moola.
 
 ---
 
@@ -509,6 +523,14 @@ Magicians Red – Bridger Western Stand Guide 2026 Home → Stands → Magicians
 
 ---
 
+**Oyecomova Bridger Western 2026 – Pin Bomb Stand Guide**
+URL: https://bridgerwestern.cc/stands/oyecomova/
+Last Updated: 2026-12-22
+
+Oyecomova is a Humanoid pin-bomb Stand in Bridger Western. Official Trello lists Clock Toss, Clock Slash, Crow Assault, Glide, Delay Bombs, and Second Skin. Explosions leave thick smoke. Showcase does not list rarity. Value List: A+, OYE, 7.3/10, STABLE.
+
+---
+
 **Mandom - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/mandom/
 Last Updated: 2026-11-02
@@ -522,6 +544,14 @@ URL: https://bridgerwestern.cc/stands/practical-acquisition/
 Last Updated: 2026-11-02
 
 Bridger Western Stand Acquisition: Practical Video Guide – Step-by-Step Demonstrations Real gameplay demonstrations from YouTube guides... Bridger Western Stands Guide Practical Stand Acquisition Video Demonstration Guide Step-by-step Stand acquisition based on actual gameplay videos. Real fishing demonstrations, Corpse Part chases, horse water techniques, and survival tactics. 📚 Complete Theory Guide 📹 Video Demonstrations On This Page ▾ On This Page Bridger Western Practical Stand Acquisitio...
+
+---
+
+**Green Day Mold Stand Guide – Bridger Western Wiki 2026**
+URL: https://bridgerwestern.cc/stands/green-day/
+Last Updated: 2026-12-22
+
+Green Day is a Humanoid mold Stand in Bridger Western. Official showcase label Rare. Mold Gauge, mold siphon 1:0.25, anti-heal 0-100% by coverage, Mold Scalpel, Mold Bubble, Surgeon Mode limb kit. Plague Day skin lists custom voicelines. Showcase cards do not list obtainment. Value List: 8.3/10, S-, GREENDAY / GD.
 
 ---
 
@@ -1324,7 +1354,7 @@ Content: All spawn locations for Inlaw and Outlaw factions. Inlaw spawns: Ridge 
 ### NPCs Guide
 URL: https://bridgerwestern.cc/locations/npcs/
 
-Content: All NPCs in Bridger Western. Flint the Blacksmith is located in front of Ridge B. County at the bridge near the train stop. He gives the Can Questline and repairs rusted Mares Leg weapons for 1,500 Moola. Gyro NPC data to be added.
+Content: All NPCs in Bridger Western. Flint the Blacksmith is located in front of Ridge B. County at the bridge near the train stop. He gives the Can Questline and repairs rusted Mares Leg weapons for 1,500 Moola. Gyro sells Spin for 25,000 Moola after Road to Spin. Full spawn rules and quest steps are on /locations/gyro/. Wekapipo spawns only during Winter and unlocks Wrecking Ball after the six-spin-user quest. Full guide: /locations/wekapipo/.
 
 **Horse Stats:**
 - Press M to view your horse's stats
@@ -1404,7 +1434,7 @@ Content: Comprehensive beginner tutorial covering character creation, starting m
 
 **Controls & Keybinds Guide**
 URL: https://bridgerwestern.cc/guides/controls/
-Content: Complete game controls reference with all keybinds, movement mechanics, combat controls, and advanced input techniques
+Content: Complete game controls reference with all keybinds, movement mechanics, climbing with C and G, combat controls, and advanced input techniques
 
 **Related Database Guides:**
 - Cards Database: https://bridgerwestern.cc/cards/
@@ -1531,6 +1561,26 @@ DEFAULT Non-Humanoid Utility stand. No stamina cost. Absolute Defense (G, reflec
 URL: https://bridgerwestern.cc/stands/mandom/
 RARE time-manipulating Non-Humanoid Utility stand. No stamina cost. Time Rewind (G) returns you and everyone around you 6 seconds back in time including states and health.
 
+## Green Day Stand Guide
+URL: https://bridgerwestern.cc/stands/green-day/
+Humanoid mold Stand. Showcase label Rare. Mold Gauge, Mold Scalpel, Mold Bubble, Surgeon Toggle, Enstrangle, Scalpel, Stalk, Brainrattler. Plague Day skin with custom voicelines. Obtainment not listed on the showcase cards.
+
+## Kraftwerk Stand Guide
+URL: https://bridgerwestern.cc/stands/kraftwerk/
+Common / DEFAULT Humanoid Stand added November 26, 2026. Kinetic Locking: projectiles that hit you freeze and deal 30% less damage, including while blocking. Kinetic Accumulation launches charged projectiles after unsummon. Moves: Tack Barrage (E), Relocate (R), Gravel Kick (T), Kraft Counter (G), Affix Strike (V) and Heart variant below 30% HP or undead (35 damage, auto-execute). Value List: S-, KW, 7.9/10, HYPED/STABLE. Official Trello lists no special obtainment.
+
+## Six Pistols Stand Guide
+URL: https://bridgerwestern.cc/stands/six-pistols/
+Utility Stand. Summoning and retaining takes no stamina. E cycles Normal, Ricochet, Boost, Rodeo, and Controlled. R summons a Numbah (six uses). T stations a Numbah toward the cursor. After a firing variant, used or currently summoned Numbahs go on a 25 second cooldown. G feeds cooked fish while Numbahs are on cooldown. V quick-reloads after feeding. Controlled: camera goes into the bullet; each M1 has summoned Pistols kick toward camera direction. Official Trello lists no rarity and no unique obtainment. Skins: Silver Six Pistols, Purple Six Pistols. Value List: SIX PISTOLS 5.5/10 A, SILVER 7.2/10 A, PURPLE 5.8/10 A.
+
+## Oyecomova Stand Guide
+URL: https://bridgerwestern.cc/stands/oyecomova/
+Humanoid pin-bomb Stand. Passives: explosions leave thick smoke; Second Skin shots and projectiles leave exploding pins. Moves: Clock Toss (E, 32 total), Clock Slash (E2, 10), Crow Assault (R, 60 possible), Glide (G, 12 + explosions, 60 possible), Delay Bombs (T, +4 seconds, amplified damage and radius), Second Skin (V, 16 bombs, 32 total). Official Trello showcase does not list rarity or unique obtainment. Value List: A+, OYE, 7.3/10, STABLE.
+
+## White Album Stand Guide
+URL: https://bridgerwestern.cc/stands/white-album/
+Utility Stand. Summoning and retaining takes no stamina. Unique obtainment: about 8% when merging with any Corpse Part during Winter. Suit Off: Ice Spikes, Ice Punch, Ice Breath, Ice Wall, Suit Toggle. Suit On: Glacier, Tendon Severance, Ice Age, Gently Weeps. Skins: Iron Album, The Quickster.
+
 ---
 
 ## Upcoming / Dev Q&A
@@ -1583,6 +1633,10 @@ Sancta Irae is a Bridger Western card. Printed card text: every third Stake stab
 ## About This Wiki
 URL: https://bridgerwestern.cc/about/
 bridgerwestern.cc is an independent, community-run wiki for the Roblox game Bridger Western, covering 65+ pages across Stands, weapons, cards, items, fishing, horses and locations, with a public interactive map and video-verified acquisition walkthroughs. Data labelled "Confirmed" is reproducible in-game (drop rates, item properties, bullet counts); fields that cannot be reproduced solo (KOTH success rates, clan behaviour, spawn timings) are labelled as community reports. Every guide carries a visible last-updated date. Not affiliated with BRIDGER INC. or Roblox Corporation. Contact via Discord, YouTube or X.
+
+## Wekapipo NPC Guide
+URL: https://bridgerwestern.cc/locations/wekapipo/
+Wekapipo is a Winter-only spawning NPC in Bridger Western. Completing his request to eliminate 6 spin users unlocks purchases of Wrecking Ball (2000 Moola) and FAUX: Wrecking Ball (3000 Moola). Only one Wekapipo per server; 5 minute despawn; alternating spots.
 
 ## Wiki Sites Compared
 URL: https://bridgerwestern.cc/bridger-western-wiki/

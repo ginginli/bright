@@ -131,7 +131,9 @@ class ContentIndexer {
         let urlPath = filePath.replace(/\\/g, '/');
         
         // Handle index.html
-        if (urlPath.endsWith('/index.html')) {
+        if (urlPath === 'index.html') {
+            urlPath = '/';
+        } else if (urlPath.endsWith('/index.html')) {
             urlPath = urlPath.replace('/index.html', '/');
         } else if (urlPath.endsWith('.html')) {
             urlPath = urlPath.replace('.html', '/');
@@ -433,7 +435,7 @@ class ContentIndexer {
      * Get priority for sitemap based on URL
      */
     getPriority(url) {
-        if (url === '/') return '1.0';
+        if (url === '/' || url === `${this.siteUrl}/`) return '1.0';
         if (url.includes('/stands/')) return '0.9';
         if (url.includes('/weapons/')) return '0.8';
         if (url.includes('/guides/')) return '0.8';

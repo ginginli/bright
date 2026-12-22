@@ -5070,6 +5070,8 @@
         "bridger western npcs",
         "bridger western flint blacksmith",
         "bridger western gyro",
+        "bridger western wekapipo",
+        "wrecking ball quest",
         "bridger western npc locations",
         "bridger western can questline",
         "bridger western mares leg repair",
@@ -10723,10 +10725,30 @@
         "game controls",
         "movement controls",
         "combat controls",
-        "horse controls"
+        "horse controls",
+        "how to climb",
+        "climbing"
       ],
-      "description": "Complete Controls & Keybinds Guide - Master all game controls, keybinds, and movement mechanics",
+      "description": "Complete Controls & Keybinds Guide - Master all game controls, keybinds, climbing, and movement mechanics",
       "icon": "⌨️"
+    },
+    {
+      "title": "How to Climb",
+      "url": "/guides/controls/#climbing",
+      "category": "Guides",
+      "keywords": [
+        "how to climb in bridger western",
+        "climbing",
+        "climb",
+        "c fists",
+        "g climb",
+        "qte",
+        "regular climbing",
+        "spin climbing",
+        "hamon climbing"
+      ],
+      "description": "How to climb in Bridger Western - Press C for fists, use G on a surface, and complete the hit QTE or fall. Regular, Spin, and Hamon climbing.",
+      "icon": "🧗"
     },
     {
       "title": "Movement Controls",
@@ -10738,9 +10760,10 @@
         "sprint",
         "roll",
         "vault",
-        "double-tap w"
+        "double-tap w",
+        "climb"
       ],
-      "description": "Movement Controls - Basic movement, sprinting, rolling, and vaulting mechanics",
+      "description": "Movement Controls - Basic movement, sprinting, rolling, vaulting, and climbing mechanics",
       "icon": "🏃"
     },
     {
@@ -12243,6 +12266,7 @@
         "outlaw or inlaw",
         "where to spawn",
         "how to sprint",
+        "how to climb",
         "starting moola",
         "wipe strategy",
         "horse water",
@@ -12378,6 +12402,236 @@
       "section": "Guides",
       "type": "guide",
       "keywords": "dev qna june 7, bubble hamon, cleric, c-moon, sticky fingers"
+    },
+    {
+      "title": "Kraftwerk – Bridger Western Stand",
+      "url": "/stands/kraftwerk/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Common Humanoid Stand. Kinetic Locking freezes projectiles for 30% less damage. Affix Strike, Relocate, Gravel Kick.",
+      "keywords": "kraftwerk bridger western, kraftwerk stand, how to get kraftwerk, kinetic locking, affix strike, tack barrage, gravel kick, relocate kraftwerk, kw stand",
+      "icon": "🌟"
+    },
+    {
+      "title": "Kraftwerk Abilities",
+      "url": "/stands/kraftwerk/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Kraftwerk moveset: Tack Barrage, Relocate, Gravel Kick, Kraft Counter, Affix Strike Heart.",
+      "keywords": "kraftwerk moveset, kraftwerk abilities, affix strike heart, kraft counter",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to Get Kraftwerk",
+      "url": "/stands/kraftwerk/#obtainment",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Kraftwerk obtainment: no special Trello method; Arrow Shard and Corpse Part rolls.",
+      "keywords": "how to get kraftwerk bridger western, kraftwerk obtainment",
+      "icon": "🌟"
+    },
+    {
+      "title": "Green Day Mold Stand Guide",
+      "url": "/stands/green-day/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Humanoid mold Stand with Mold Gauge, Mold Scalpel, Mold Bubble, Surgeon Mode, and Plague Day skin.",
+      "keywords": "green day bridger western, green day stand, green day mold, surgeon mode, plague day, greenday",
+      "icon": "🌟"
+    },
+    {
+      "title": "Green Day Abilities",
+      "url": "/stands/green-day/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Green Day base kit: Barrage, Mold Scalpel, Mold Bubble, Surgeon Toggle.",
+      "keywords": "green day abilities, mold scalpel, mold bubble, surgeon toggle",
+      "icon": "🌟"
+    },
+    {
+      "title": "Green Day Surgeon Mode",
+      "url": "/stands/green-day/#surgeon",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Surgeon Mode: Enstrangle, Limb Climb, Scalpel, Leg Grab, Stalk, Brainrattler.",
+      "keywords": "green day surgeon mode, enstrangle, brainrattler, stalk, scalpel",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to Get Green Day",
+      "url": "/stands/green-day/#obtainment",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Green Day showcase cards do not list a unique obtainment method.",
+      "keywords": "how to get green day bridger western, green day obtainment",
+      "icon": "🌟"
+    },
+    {
+      "title": "Oyecomova Bridger Western – Pin Bomb Stand Guide",
+      "url": "/stands/oyecomova/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Humanoid pin-bomb Stand. Clock Toss, Crow Assault, Glide, Delay Bombs, and Second Skin.",
+      "keywords": "oyecomova bridger western, oyecomova stand, how to get oyecomova, clock toss, crow assault, second skin, delay bombs, oye stand",
+      "icon": "🌟"
+    },
+    {
+      "title": "Oyecomova Abilities",
+      "url": "/stands/oyecomova/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Oyecomova moveset: Clock Toss, Clock Slash, Crow Assault, Glide, Delay Bombs, Second Skin.",
+      "keywords": "oyecomova moveset, oyecomova abilities, clock slash, skin guard",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to Get Oyecomova",
+      "url": "/stands/oyecomova/#obtainment",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Oyecomova Trello showcase does not list rarity or unique obtainment.",
+      "keywords": "how to get oyecomova bridger western, oyecomova obtainment",
+      "icon": "🌟"
+    },
+    {
+      "title": "Six Pistols – Bridger Western Stand",
+      "url": "/stands/six-pistols/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Utility Stand. Cycle Normal, Ricochet, Boost, Rodeo, and Controlled. Summon and station Numbahs, feed cooked fish, quick reload.",
+      "keywords": "six pistols bridger western, how to use six pistols in bridger western, six pistols stand, sex pistols, 6 pistols, numbah, ricochet, boost, rodeo, controlled",
+      "icon": "🌟"
+    },
+    {
+      "title": "Six Pistols Abilities",
+      "url": "/stands/six-pistols/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Six Pistols keys: Cycle, Summon Numbah, Direct, Feed Pistol, Quick Reload.",
+      "keywords": "six pistols abilities, six pistols cycle, summon numbah, direct pistols, feed pistol, quick reload",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to Use Six Pistols",
+      "url": "/stands/six-pistols/#how-to-use",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "How to use Six Pistols in Bridger Western: summon Numbahs, cycle firing variants, station with T, feed cooked fish.",
+      "keywords": "how to use six pistols in bridger western, six pistols guide",
+      "icon": "🌟"
+    },
+    {
+      "title": "White Album – Bridger Western Stand Guide 2026",
+      "url": "/stands/white-album/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Utility Stand. Unique Winter Corpse Part obtainment about 8%. Suit Off and Suit On moves, Ice Age, Gently Weeps.",
+      "keywords": "white album bridger western, how to get white album, white album winter corpse part, gently weeps, ice age, iron album, the quickster",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to obtain White Album",
+      "url": "/stands/white-album/#obtainment",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "About 8% chance when merging with any Corpse Part during the Winter season.",
+      "keywords": "how to get white album bridger western, white album 8 percent, winter corpse part merge",
+      "icon": "🌟"
+    },
+    {
+      "title": "White Album Abilities and stats",
+      "url": "/stands/white-album/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Suit Off: Ice Spikes, Ice Punch, Ice Breath, Ice Wall, Suit Toggle. Suit On: Glacier, Tendon Severance, Ice Age, Gently Weeps.",
+      "keywords": "white album moves, ice spikes, ice punch, ice breath, ice wall, suit toggle, glacier, tendon severance, ice age, gently weeps",
+      "icon": "🌟"
+    },
+    {
+      "title": "White Album Skins",
+      "url": "/stands/white-album/#skins",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Official Trello skins: Iron Album and The Quickster.",
+      "keywords": "iron album, iron mk1 white album, the quickster, quickster white album",
+      "icon": "🌟"
+    },
+    {
+      "title": "Wekapipo NPC & Wrecking Ball",
+      "url": "/locations/wekapipo/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Winter-only spawning NPC. Wrecking Ball quest: eliminate 6 spin users, then buy Wrecking Ball and FAUX: Wrecking Ball.",
+      "keywords": "wekapipo bridger western, wrecking ball quest, how to get wrecking ball, faux wrecking ball, wekapipo winter spawn",
+      "icon": "🟠"
+    },
+    {
+      "title": "Wekapipo Winter spawn rules",
+      "url": "/locations/wekapipo/#spawn",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "One Wekapipo per server, 1/100 every 90 seconds during Winter, 5 minute despawn, alternating spots.",
+      "keywords": "wekapipo spawn, wekapipo winter, orange server message",
+      "icon": "🟠"
+    },
+    {
+      "title": "Wrecking Ball Quest",
+      "url": "/locations/wekapipo/#quest",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Speak to Wekapipo and eliminate 6 spin users, then buy Wrecking Ball for 2000 Moola and FAUX for 3000 Moola.",
+      "keywords": "wrecking ball quest, how to get wrecking ball bridger western, faux wrecking ball",
+      "icon": "🟠"
+    },
+    {
+      "title": "Gyro Bridger Western – Spin NPC Spawn & Quest",
+      "url": "/locations/gyro/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Gyro sells Spin for 25,000 Moola after Road to Spin. One Gyro per server, 1/100 spawn every 90 seconds, 5 minute despawn.",
+      "keywords": "gyro bridger western, how to find gyro, gyro spawn, how to get spin bridger western, road to spin, gyro npc",
+      "icon": "🌀"
+    },
+    {
+      "title": "Gyro spawn rules",
+      "url": "/locations/gyro/#spawn",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "One Gyro per server, 1/100 every 90 seconds, guaranteed every hour, 5 minute despawn, alternating spots.",
+      "keywords": "gyro spawn bridger western, gyro 90 seconds, gyro despawn 5 minutes",
+      "icon": "🌀"
+    },
+    {
+      "title": "Road to Spin requirements",
+      "url": "/locations/gyro/#road-to-spin",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Sparking Spin miracle, age 40 or under, Battle Hardened, Tusk or 16 Fight Club wins, Duelist's Mark, then 25,000 Moola.",
+      "keywords": "road to spin bridger western, battle hardened gyro, duelists mark, 16 fight club wins",
+      "icon": "🌀"
     }
   ]
 }
