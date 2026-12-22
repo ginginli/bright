@@ -238,28 +238,15 @@ URL: https://bridgerwestern.cc/[path]/
 
 ### IndexNow — immediate submission (REQUIRED)
 
-**Step A — Submit the new URL right now** by running this curl command (replace `[path]` with the actual path):
+**Step A — Add the new URL to `sitemap.xml`.** After the page is live, IndexNow reads the live sitemap automatically. Do not edit `.github/workflows/indexnow.yml` for new pages.
+
+**Step B — After deploy, submit immediately** if you do not want to wait for the next `main` push:
 
 ```bash
-curl -s -w "\nHTTP_CODE:%{http_code}" -X POST "https://api.indexnow.org/indexnow" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "host": "bridgerwestern.cc",
-    "key": "a1fcb8ea0d9d467cb3a148652769f105",
-    "keyLocation": "https://bridgerwestern.cc/a1fcb8ea0d9d467cb3a148652769f105.txt",
-    "urlList": [
-      "https://bridgerwestern.cc/[path]/"
-    ]
-  }'
+./indexnow-submit.sh
 ```
 
-Expected response: `HTTP_CODE:200`. If you get 422, the URL is not yet live — wait for deployment and retry.
-
-**Step B — Also add the URL to `.github/workflows/indexnow.yml`** in the appropriate `urlList` array so it gets re-submitted on every future push:
-
-```yaml
-"https://bridgerwestern.cc/[path]/"
-```
+The GitHub Action waits until the deployed sitemap contains the repo sitemap URLs, then submits every live sitemap URL that returns HTTP 200.
 
 ---
 
@@ -436,8 +423,8 @@ After the page is created and internal links are in place, perform a full SEO au
 - [ ] `llms.txt` updated
 - [ ] `llms-full.txt` updated
 - [ ] `search-index.json` updated with H1–H6 headings
-- [ ] IndexNow API called immediately (curl, HTTP 200 confirmed)
-- [ ] `.github/workflows/indexnow.yml` updated with new page URL
+- [ ] New page URL added to `sitemap.xml`
+- [ ] After deploy, IndexNow submitted via `./indexnow-submit.sh` or the `main` workflow
 - [ ] `components/nav.html` updated (REQUIRED — add to correct dropdown)
 - [ ] Inbound links added from at least 3 related existing pages
 - [ ] Clickable cards use `<a class="sketch-card article-card">` pattern
