@@ -64,6 +64,7 @@ class ContentIndexer {
      */
     findHtmlFiles() {
         const htmlFiles = [];
+        const basePath = this.basePath;
         
         function walk(dir) {
             const files = fs.readdirSync(dir);
@@ -74,12 +75,23 @@ class ContentIndexer {
                 
                 if (stat.isDirectory()) {
                     // Skip certain directories
-                    if (!file.startsWith('.') && file !== 'node_modules' && file !== 'scripts') {
+                    if (!file.startsWith('.') && file !== 'node_modules' && file !== 'scripts' && file !== 'components' && file !== 'templates') {
                         walk(filePath);
                     }
                 } else if (file.endsWith('.html')) {
                     // Skip certain files
-                    if (!file.includes('test-') && !file.includes('backup')) {
+                    const relativePath = path.relative(basePath, filePath).replace(/\\/g, '/');
+                    const skipFiles = new Set([
+                        '404.html',
+                        'popup-test.html',
+                        'exitlag-preview.html'
+                    ]);
+                    if (
+                        !file.includes('test-') &&
+                        !file.includes('backup') &&
+                        !skipFiles.has(relativePath) &&
+                        !/^yandex_.*\.html$/.test(file)
+                    ) {
                         htmlFiles.push(filePath);
                     }
                 }

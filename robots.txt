@@ -97,17 +97,9 @@ Allow: https://bridgerwestern.cc/locations/crucible/
 Allow: https://bridgerwestern.cc/locations/red-corner-fight-club/
 Allow: https://bridgerwestern.cc/locations/spawn-locations/
 Allow: https://bridgerwestern.cc/ru/locations/map/
-Allow: https://bridgerwestern.cc/404/
 Allow: https://bridgerwestern.cc/about/
 Allow: https://bridgerwestern.cc/bridger-western-wiki/
-Allow: https://bridgerwestern.cc/components/footer/
-Allow: https://bridgerwestern.cc/components/nav/
-Allow: https://bridgerwestern.cc/exitlag-preview/
-Allow: https://bridgerwestern.cc/index/
-Allow: https://bridgerwestern.cc/popup-test/
 Allow: https://bridgerwestern.cc/ru/
-Allow: https://bridgerwestern.cc/templates/page-template/
-Allow: https://bridgerwestern.cc/yandex_96e3ecf3668e813b/
 Allow: https://bridgerwestern.cc/ru/stands/stand-abilities/
 Allow: https://bridgerwestern.cc/stands/20th-century-boy/
 Allow: https://bridgerwestern.cc/stands/arrow-shard/

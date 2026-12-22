@@ -28,11 +28,11 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 
 ## Quick Answer Pages
 
-- [How to Get Every Stand in Bridger Western](https://bridgerwestern.cc/how-to-get-every-stand/): Random Arrow Shard and Corpse Part rolls plus unique routes for every documented Stand. 2026 Alpha, updated December 22, 2026.
+- [How to Get Every Stand in Bridger Western](https://bridgerwestern.cc/how-to-get-every-stand/): Canonical Yes/No obtainment list. Arrow Shard rolls exclude unique-method Stands. Legendary fishing is labelled by source: Trello 0.2% / 0.4% with bait, community sample 0.1%. 2026 Alpha, updated December 22, 2026.
 - [Bridger Western Best Stand Tier List](https://bridgerwestern.cc/best-stand-tier-list/): Combat ranking: The World, D4C, Killer Queen. Not trade values. Unranked new Stands listed as pending.
 - [Bridger Western Best Guns & DPS Guide](https://bridgerwestern.cc/best-guns/): Malcom .70, Winchester Repeater, Tommy Gun, Mares Leg, with calculator DPS and Stand penalty notes.
 - [Bridger Western Farming Guide](https://bridgerwestern.cc/farming-guide/): Solo Moola from fishing, Golden Bass, hunting, logging, mining, and Dogbane trades.
-- [Bridger Western Drop Rates Database](https://bridgerwestern.cc/drop-rates/): Fishing sample rates, Corpse Part rates, unique Stand chances, and source labels.
+- [Bridger Western Drop Rates Database](https://bridgerwestern.cc/drop-rates/): Legendary fishing labelled by source (Trello 0.2% / 0.4%, sample 0.1%), Corpse Part rates, unique Stand chances, and source labels.
 
 ## Interactive Tools
 
@@ -112,17 +112,10 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [Red Corner Fight Club - Bridger Western PvP Arena Guide 2026](https://bridgerwestern.cc/locations/red-corner-fight-club/): Red Corner Fight Club guide: how to enter, fight rules, mat system, arena mechanics, and the 300 Moola loss penalty. Complete PvP fist fighting guide 2026.
 - [Spawn Locations Guide - Bridger Western 2026](https://bridgerwestern.cc/locations/spawn-locations/): All Bridger Western spawn locations for Inlaw and Outlaw factions. Ridge B. County, Digsite, Campsite, Outlaw Hideout, Outlaw Hills, Red Corner, Sandtown. Updated 2026.
 - [Карта мира Bridger Western - Полный гайд по локациям 2026](https://bridgerwestern.cc/ru/locations/map/): Полная карта мира Bridger Western: все локации, NPC, магазины и точки интереса в Ridge B Valley. Интерактивный гайд 2026.
-- [Page Not Found - Bridger Western Wiki & Trello](https://bridgerwestern.cc/404/): This page is currently under development. The Bridger Western Wiki & Trello is actively being updated with new content. Check back soon for more guides and information.
 - [About Bridger Western Wiki - Sources, Verification &amp; Update Policy](https://bridgerwestern.cc/about/): Who runs bridgerwestern.cc, where the Bridger Western data comes from, how we separate confirmed drops from community reports, and how often pages are updated.
 - [Bridger Western Wiki Sites Compared (2026) - Trello, Bridgerpedia, Fandom and Guide Sites](https://bridgerwestern.cc/bridger-western-wiki/): Dated public-page comparison checked 22 December 2026. Covers Trello, Bridgerpedia, Fandom, bridgerwestern.cc, bridgerwestern.com, bridgerwestern.wiki and Pro Game Guides, with stated sources, last-updated dates, published fishing rates, and task-based use cases.
-- [Footer](https://bridgerwestern.cc/components/footer/): Bridger Western wiki page about Footer
-- [Nav](https://bridgerwestern.cc/components/nav/): Bridger Western wiki page about Nav
-- [ExitLag Banner Preview](https://bridgerwestern.cc/exitlag-preview/): Bridger Western wiki page about Exitlag Preview
 - [Bridger Western Wiki 2026 - Stands, Guns, Value List & Map](https://bridgerwestern.cc/): Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1%). Updated Dec 2026.
-- [弹窗预览测试](https://bridgerwestern.cc/popup-test/): Bridger Western wiki page about Popup Test
 - [Bridger Western Вики - Стенды, Оружие и Полный Гайд 2026](https://bridgerwestern.cc/ru/): Полная вики Bridger Western для Roblox. Стенды (The World, D4C), оружие, Corpse Parts, рыбалка Arrow Shard (0.1%) и стратегии выживания. Обновлено 2026.
-- [Page Title - Bridger Western Wiki & Trello](https://bridgerwestern.cc/templates/page-template/): Page description...
-- [Yandex_96e3ecf3668e813b](https://bridgerwestern.cc/yandex_96e3ecf3668e813b/): Bridger Western wiki page about Yandex_96e3ecf3668e813b
 - [Bridger Western Stand Abilities - Полный гайд по способностям 2026](https://bridgerwestern.cc/ru/stands/stand-abilities/): Полный гайд по способностям Stand в Bridger Western. Keybinds, movesets, пассивные способности и механики для всех Stand. Обновлено 2026.
 - [20th Century Boy - Bridger Western Stand Guide 2026](https://bridgerwestern.cc/stands/20th-century-boy/): 20th Century Boy stand guide for Bridger Western: DEFAULT Non-Humanoid Utility stand. Absolute Defense reflects all attacks. Dynamite Strap explosive.
 - [How to Get an Arrow Shard in Bridger Western (2026)](https://bridgerwestern.cc/stands/arrow-shard/): Official Trello lists Arrow Shard as a Legendary fishing pull at 0.1–0.2%. Fishing Rod card: Legendary 0.2% without bait, 0.4% with bait. Using it standless guarantees a standard-pool Stand. Can be banked; cannot be dropped or used with an existing Stand.

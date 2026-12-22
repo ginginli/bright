@@ -364,14 +364,6 @@ Last Updated: 2026-11-02
 
 ### Other Section
 
-**Page Not Found - Bridger Western Wiki & Trello**
-URL: https://bridgerwestern.cc/404/
-Last Updated: 2026-11-02
-
-Page Not Found - Bridger Western Wiki & Trello Hold your horses, partner... 🚧 Under Construction 📝 Content Coming Soon This page is currently being developed as part of our comprehensive Bridger Western Wiki & Trello expansion. We're working hard to bring you the most accurate and up-to-date information about the frontier. 🕒 Expected Update: April 2026 📊 Wiki Progress: 41+ pages completed, more coming weekly 🎯 Available Content 🎭 Stands Database Complete tier list & guides 🎣 Stand Acquisi...
-
----
-
 **About Bridger Western Wiki - Sources, Verification &amp; Update Policy**
 URL: https://bridgerwestern.cc/about/
 Last Updated: 2026-11-02
@@ -388,43 +380,11 @@ Public-page comparison checked 22 December 2026. Sites covered: Bridger: Western
 
 ---
 
-**Footer**
-URL: https://bridgerwestern.cc/components/footer/
-Last Updated: 2026-11-02
-
-Quick Links Home Search Guides Stands Weapons Items Cards Fishing Locations About Partners [Fantasy Team Analyzer] [seewhatnewAI] [Peerlist] [Telegraph Guide] [Rentry Guide] [Velog 공략 가이드] [Wallhaven] [Gravatar] [GitHub] © 2026 Bridger Western Wiki & Trello. An unofficial Bridger Western community resource. Not affiliated with BRIDGER INC. or Roblox Corporation. Bridger Western guides updated for 2026 Alpha.
-
----
-
-**Nav**
-URL: https://bridgerwestern.cc/components/nav/
-Last Updated: 2026-11-02
-
-Skip to main content ⚡ Reduce lag in Bridger Western — Play smoother with ExitLag Try Free → ✕ 🤠 Bridger Wiki Guides ▾ Guides Overview Beginner Guide Controls Guide Guides FAQ Stands ▾ Stands Overview Acquisition How to Get a Stand Arrow Shard Guide Corpse Part Guide Corpse Part Locations Discord Coordination Practical Video Guide Database Stand Tier List Stand Keybinds Stand Skins Value Tier List Help Stands FAQ Items ▾ Items Database Silver Dagger Dogbane Herb Rokakaka Fruit Items FAQ Weapons...
-
----
-
-**ExitLag Banner Preview**
-URL: https://bridgerwestern.cc/exitlag-preview/
-Last Updated: 2026-11-02
-
-ExitLag Banner Preview ▼ 方案一：顶部通知栏（全站，在导航上方） ⚡ Reduce lag in Bridger Western — Play smoother with ExitLag Try Free → ✕ 🤠 Bridger Wiki Guides Stands Weapons Cards Bridger Western Wiki 这里是页面正文内容...（用户会先看到上方的 ExitLag 横幅） ▼ 方案二：内容区卡片（相关页面内嵌） Discord Coordination Guide Coordinate with your clan during KOTH events to maximize your chances... ⚡ High ping gets you killed in KOTH events Reduce lag and improve your reaction time in Bridger Western with ExitLag. Try ExitLag Free → More guide content conti...
-
----
-
 **Bridger Western Wiki 2026 - Stands, Guns, Value List & Map**
 URL: https://bridgerwestern.cc/
 Last Updated: 2026-12-22
 
 Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1%). Updated Dec 2026. Card rolls cost 150 Moola at the Mud Witch. Dogbane Herb is a 4% chest drop.
-
----
-
-**弹窗预览测试**
-URL: https://bridgerwestern.cc/popup-test/
-Last Updated: 2026-11-02
-
-弹窗预览测试 点击按钮预览挽留弹窗效果 👁 预览弹窗
 
 ---
 
@@ -435,23 +395,6 @@ Last Updated: 2026-11-02
 Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026 English Русский Человечество движется на запад... Bridger Western Вики · Обновлено 2026 Alpha Bridger Western Вики & Trello Главный ресурс по Bridger Western для Ridge B Valley. Стенды, оружие, фарм Moola и выживание с перманентной смертью. 📜 Гайд для новичков 🌟 База стендов Изучить Вики 📜 Гайды Советы для новичков, управление, система старения, выбор фракции 8 гайдов 🌟 Стенды Как получить стенд, тир-лист, Corpse Parts, D4C, The World ...
 
 ---
-
-**Page Title - Bridger Western Wiki & Trello**
-URL: https://bridgerwestern.cc/templates/page-template/
-Last Updated: 2026-11-02
-
-Page Title - Bridger Western Wiki & Trello Home > Page Title Page Title Your content goes here...
-
----
-
-**Yandex_96e3ecf3668e813b**
-URL: https://bridgerwestern.cc/yandex_96e3ecf3668e813b/
-Last Updated: 2026-11-02
-
-
-
-
-### Stands Section
 
 **Bridger Western Stand Abilities - Полный гайд по способностям 2026**
 URL: https://bridgerwestern.cc/ru/stands/stand-abilities/
@@ -1822,7 +1765,7 @@ Spin, Shabōn Hamon, and Wrecking Ball controls and obtainment.
 
 ## How to Get Every Stand in Bridger Western
 URL: https://bridgerwestern.cc/how-to-get-every-stand/
-Canonical obtainment list for every documented Stand: Arrow Shard Yes/No, Corpse Part Yes/No, and Special Method. 2026 Alpha, updated December 22, 2026.
+Canonical obtainment list for every documented Stand: Arrow Shard Yes/No, Corpse Part Yes/No, and Special Method. Legendary fishing rates are labelled by source: Trello 0.2% without bait and 0.4% with bait; community sample 0.1%. Arrow Shard rolls exclude unique-method Stands. 2026 Alpha, updated December 22, 2026.
 
 ## Bridger Western Best Stand Tier List
 URL: https://bridgerwestern.cc/best-stand-tier-list/
@@ -1838,4 +1781,4 @@ Solo Moola from fishing, Golden Bass, hunting, logging, mining, and Dogbane trad
 
 ## Bridger Western Drop Rates Database
 URL: https://bridgerwestern.cc/drop-rates/
-Fishing sample rates, Corpse Part rates, unique Stand chances, and source labels.
+Legendary fishing labelled by source: Trello 0.2% / 0.4% with bait, Arrow Shards card 0.1–0.2%, community sample 0.1%. Also Corpse Part rates, unique Stand chances, and source labels.

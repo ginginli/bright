@@ -87,6 +87,8 @@
                 node.innerHTML = exclusionListHtml(data.arrowShardExcluded);
             } else if (mode === 'special-methods') {
                 node.innerHTML = specialListHtml(data.specialMethods);
+            } else if (mode === 'corpse-special-methods') {
+                node.innerHTML = specialListHtml(data.corpseSpecialMethods);
             } else if (mode === 'current') {
                 const item = data.byId[node.getAttribute('data-stand-id') || currentStandId()];
                 if (item) node.innerHTML = currentStandHtml(item);

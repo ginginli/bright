@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Print canonical Stand obtainment HTML snippets from js/stand-obtainment-data.js
- * Usage: node scripts/render-stand-obtainment.js [table|arrow-exclusions|special-methods]
+ * Usage: node scripts/render-stand-obtainment.js [table|arrow-exclusions|special-methods|corpse-special-methods]
  */
 const data = require('../js/stand-obtainment-data.js');
 
@@ -52,6 +52,8 @@ if (mode === 'arrow-exclusions') {
     process.stdout.write(listHtml(data.arrowShardExcluded));
 } else if (mode === 'special-methods') {
     process.stdout.write(listHtml(data.specialMethods));
+} else if (mode === 'corpse-special-methods') {
+    process.stdout.write(listHtml(data.corpseSpecialMethods));
 } else {
     process.stdout.write(tableHtml(data.stands));
 }

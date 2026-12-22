@@ -151,7 +151,8 @@
         stands,
         byId: Object.fromEntries(stands.map((item) => [item.id, item])),
         arrowShardExcluded: stands.filter((item) => !item.arrowShard),
-        specialMethods: stands.filter((item) => item.specialMethod !== STANDARD && !item.specialMethod.startsWith('Standard random roll'))
+        specialMethods: stands.filter((item) => item.specialMethod !== STANDARD && !item.specialMethod.startsWith('Standard random roll')),
+        corpseSpecialMethods: stands.filter((item) => item.corpsePart && item.specialMethod !== STANDARD && !item.specialMethod.startsWith('Standard random roll'))
     };
 
     root.STAND_OBTAINMENT = data;

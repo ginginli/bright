@@ -128,7 +128,9 @@ class ComponentLoader {
     }
 
     loadStandObtainment() {
-        if (!window.location.pathname.includes('/stands')) return;
+        const path = window.location.pathname;
+        const hasPlaceholder = Boolean(document.querySelector('[data-stand-obtainment]'));
+        if (!path.includes('/stands') && !hasPlaceholder) return;
         this.loadScriptOnce('/js/stand-obtainment-data.js')
             .then(() => this.loadScriptOnce('/js/stand-obtainment.js'))
             .catch((error) => console.error('Stand obtainment data could not be loaded:', error));
