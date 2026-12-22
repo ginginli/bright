@@ -239,6 +239,11 @@
             <a href="/stands/hey-ya/">Hey Ya</a>
             <a href="/stands/20th-century-boy/">20th Century Boy</a>
             <a href="/stands/mandom/">Mandom</a>
+            <a href="/stands/kraftwerk/">Kraftwerk</a>
+            <a href="/stands/oyecomova/">Oyecomova</a>
+            <a href="/stands/white-album/">White Album</a>
+            <a href="/stands/green-day/">Green Day</a>
+            <a href="/stands/six-pistols/">Six Pistols</a>
             </div>
         </div>
         <div style="flex:1;">
@@ -282,6 +287,11 @@
                 <a href="/stands/hey-ya/">Hey Ya</a>
                 <a href="/stands/20th-century-boy/">20th Century Boy</a>
                 <a href="/stands/mandom/">Mandom</a>
+            <a href="/stands/kraftwerk/">Kraftwerk</a>
+            <a href="/stands/oyecomova/">Oyecomova</a>
+            <a href="/stands/white-album/">White Album</a>
+            <a href="/stands/green-day/">Green Day</a>
+            <a href="/stands/six-pistols/">Six Pistols</a>
             </div>
         </aside>
         <aside class="page-sidebar-toc">
@@ -512,7 +522,7 @@
                 <a href="/stands/tusk-acts/" class="sketch-card article-card">
                     <span class="article-tag">Stand</span>
                     <h3>Tusk Acts 1-3</h3>
-                    <p>Another stand with special obtainment requirements.</p>
+                    <p>Tusk is obtainable through a 6% chance when fusing with a Saint's Left Arm.</p>
                     <span class="read-more">View →</span>
                 </a>
                 <a href="/stands/skins/#d4c-skins" class="sketch-card article-card">
@@ -556,10 +566,11 @@
             </div>
             <div class="footer-col">
                 <h4>Other Stands</h4>
+                <a href="/stands/white-album/">White Album</a>
+                <a href="/stands/six-pistols/">Six Pistols</a>
+                <a href="/stands/tusk-acts/">Tusk Acts 1-3</a>
                 <a href="/stands/killer-queen/">Killer Queen</a>
-                <a href="/stands/gold-experience/">Gold Experience</a>
-                <a href="/stands/crazy-diamond/">Crazy Diamond</a>
-                <a href="/stands/stone-free/">Stone Free</a>
+                <a href="/stands/the-world/">The World</a>
             </div>
             <div class="footer-col">
                 <h4>Bridger Western Wiki</h4>
@@ -583,5 +594,15 @@
     <script src="/js/ads-config.js" defer></script>
     <script src="/js/ads-manager.js" defer></script>
     <script src="/js/components.js" defer></script>
+    <script>
+    document.querySelectorAll('.faq-item h3').forEach(function(item){
+        item.addEventListener('click',function(){
+            var faqItem=this.parentElement;
+            var answer=faqItem.querySelector('.faq-answer');
+            faqItem.classList.toggle('active');
+            answer.style.maxHeight=faqItem.classList.contains('active')?answer.scrollHeight+'px':'0';
+        });
+    });
+    </script>
 </body>
 </html>

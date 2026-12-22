@@ -767,6 +767,8 @@ const HighlightNavigation = {
 // FAQ Accordion with ARIA support
 // =========================================
 function initFAQAccordion() {
+    if (initFAQAccordion.initialized) return;
+    initFAQAccordion.initialized = true;
     document.querySelectorAll('.faq-item h3').forEach((trigger, i) => {
         const item = trigger.parentElement;
         const answer = item.querySelector('.faq-answer');

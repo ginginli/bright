@@ -3366,6 +3366,7 @@ a, button, .btn, .nav-link, .category-card, .stand-card,
         padding: 0 20px;
     }
     .page-sidebar { display: none; }
+    .page-sidebar-toc { display: none; }
     .sidebar-mobile-bar { display: flex; }
 }
 

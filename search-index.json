@@ -3678,7 +3678,7 @@
         "get",
         "how"
       ],
-      "description": "Official Trello lists D4C Unique Obtainment. Sacrifice 5 Dogbanes, 3 Rokas, or 1 Arrowshard and 1 Roka or Dogbane to the pit in Sandtown. The next corpse part to spawn is a Saint's Heart. Merging requires being standless with 125+ career kills. You only have a 16% chance to obtain D4C with a 15 current killstreak. If you fail the requirements or do not receive D4C, you obtain any other rare or common stand instead.",
+      "description": "Official Trello D4C Unique Obtainment: Sandtown pit sacrifice, Saint's Heart, 125+ career kills, 16% with 15 killstreak.",
       "icon": "⭐"
     },
     {
@@ -10725,10 +10725,30 @@
         "game controls",
         "movement controls",
         "combat controls",
-        "horse controls"
+        "horse controls",
+        "how to climb",
+        "climbing"
       ],
-      "description": "Complete Controls & Keybinds Guide - Master all game controls, keybinds, and movement mechanics",
+      "description": "Complete Controls & Keybinds Guide - Master all game controls, keybinds, climbing, and movement mechanics",
       "icon": "⌨️"
+    },
+    {
+      "title": "How to Climb",
+      "url": "/guides/controls/#climbing",
+      "category": "Guides",
+      "keywords": [
+        "how to climb in bridger western",
+        "climbing",
+        "climb",
+        "c fists",
+        "g climb",
+        "qte",
+        "regular climbing",
+        "spin climbing",
+        "hamon climbing"
+      ],
+      "description": "How to climb in Bridger Western - Press C for fists, use G on a surface, and complete the hit QTE or fall. Regular, Spin, and Hamon climbing.",
+      "icon": "🧗"
     },
     {
       "title": "Movement Controls",
@@ -10740,9 +10760,10 @@
         "sprint",
         "roll",
         "vault",
-        "double-tap w"
+        "double-tap w",
+        "climb"
       ],
-      "description": "Movement Controls - Basic movement, sprinting, rolling, and vaulting mechanics",
+      "description": "Movement Controls - Basic movement, sprinting, rolling, vaulting, and climbing mechanics",
       "icon": "🏃"
     },
     {
@@ -11657,13 +11678,13 @@
       "keywords": [
         "d4c skin",
         "d4c donnie darko skin",
-        "hd4c",
-        "fd4c",
         "bridger western stand skin",
         "shiny stand",
-        "donnie darko"
+        "donnie darko",
+        "hd4c",
+        "fd4c"
       ],
-      "description": "D4C Donnie Darko shiny skin variant in Bridger Western. Changes Love Train color to black.",
+      "description": "D4C Donnie Darko skin in Bridger Western. Changes Love Train color to black.",
       "icon": "✨"
     },
     {
@@ -11673,58 +11694,51 @@
       "keywords": [
         "d4c skin",
         "d4c nature skin",
-        "md4c",
         "mint4c",
-        "bridger western stand skin",
-        "shiny stand",
-        "nature"
+        "md4c",
+        "bridger western stand skin"
       ],
-      "description": "D4C Nature shiny skin variant in Bridger Western. Nature replaced mint4c. Changes Love Train color to light green.",
+      "description": "D4C Nature skin in Bridger Western. Mint4c replacement. Changes Love Train color to light green.",
       "icon": "✨"
     },
     {
-      "title": "D4C – Ultimate Skin",
+      "title": "Ultimate D4C Skin",
       "url": "/stands/skins/#d4c-skins",
       "category": "Stands",
       "keywords": [
         "d4c skin",
         "ultimate d4c",
         "ud4c",
-        "bridger western stand skin",
-        "shiny stand",
-        "ultimate"
+        "bridger western stand skin"
       ],
-      "description": "Ultimate D4C shiny skin variant in Bridger Western. Changes Love Train color to white.",
+      "description": "Ultimate D4C skin in Bridger Western. Changes Love Train color to white.",
       "icon": "✨"
     },
     {
-      "title": "D4C – Fully Aged Skin",
+      "title": "Fully Aged D4C Skin",
       "url": "/stands/skins/#d4c-skins",
       "category": "Stands",
       "keywords": [
         "d4c skin",
         "fully aged d4c",
         "fad4c",
-        "bridger western stand skin",
-        "shiny stand",
-        "fully aged"
+        "bridger western stand skin"
       ],
-      "description": "Fully Aged D4C shiny skin variant in Bridger Western. Changes Love Train color to golden.",
+      "description": "Fully Aged D4C skin in Bridger Western. Changes Love Train color to golden.",
       "icon": "✨"
     },
     {
-      "title": "D4C – Plush4C Skin",
+      "title": "Plush4C Skin",
       "url": "/stands/skins/#d4c-skins",
       "category": "Stands",
       "keywords": [
         "d4c skin",
         "plush4c",
+        "plush d4c",
         "pd4c",
-        "bridger western stand skin",
-        "shiny stand",
-        "plush"
+        "bridger western stand skin"
       ],
-      "description": "Plush4C D4C shiny skin variant in Bridger Western.",
+      "description": "Plush4C D4C skin in Bridger Western. Higher pitched voicelines.",
       "icon": "✨"
     },
     {
@@ -12308,6 +12322,7 @@
         "outlaw or inlaw",
         "where to spawn",
         "how to sprint",
+        "how to climb",
         "starting moola",
         "wipe strategy",
         "horse water",
@@ -12445,34 +12460,174 @@
       "keywords": "dev qna june 7, bubble hamon, cleric, c-moon, sticky fingers"
     },
     {
-      "title": "Gyro Bridger Western – Spin NPC Spawn & Quest",
-      "url": "/locations/gyro/",
-      "category": "Locations",
-      "section": "Locations",
-      "type": "guide",
-      "description": "Gyro sells Spin for 25,000 Moola after Road to Spin. One Gyro per server, 1/100 spawn every 90 seconds, 5 minute despawn.",
-      "keywords": "gyro bridger western, how to find gyro, gyro spawn, how to get spin bridger western, road to spin, gyro npc",
-      "icon": "🌀"
+      "title": "Kraftwerk – Bridger Western Stand",
+      "url": "/stands/kraftwerk/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Common Humanoid Stand. Kinetic Locking freezes projectiles for 30% less damage. Affix Strike, Relocate, Gravel Kick.",
+      "keywords": "kraftwerk bridger western, kraftwerk stand, how to get kraftwerk, kinetic locking, affix strike, tack barrage, gravel kick, relocate kraftwerk, kw stand",
+      "icon": "🌟"
     },
     {
-      "title": "Gyro spawn rules",
-      "url": "/locations/gyro/#spawn",
-      "category": "Locations",
-      "section": "Locations",
-      "type": "guide",
-      "description": "One Gyro per server, 1/100 every 90 seconds, guaranteed every hour, 5 minute despawn, alternating spots.",
-      "keywords": "gyro spawn bridger western, gyro 90 seconds, gyro despawn 5 minutes",
-      "icon": "🌀"
+      "title": "Kraftwerk Abilities",
+      "url": "/stands/kraftwerk/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Kraftwerk moveset: Tack Barrage, Relocate, Gravel Kick, Kraft Counter, Affix Strike Heart.",
+      "keywords": "kraftwerk moveset, kraftwerk abilities, affix strike heart, kraft counter",
+      "icon": "🌟"
     },
     {
-      "title": "Road to Spin requirements",
-      "url": "/locations/gyro/#road-to-spin",
-      "category": "Locations",
-      "section": "Locations",
-      "type": "guide",
-      "description": "Sparking Spin miracle, age 40 or under, Battle Hardened, Tusk or 16 Fight Club wins, Duelist's Mark, then 25,000 Moola.",
-      "keywords": "road to spin bridger western, battle hardened gyro, duelists mark, 16 fight club wins",
-      "icon": "🌀"
+      "title": "How to Get Kraftwerk",
+      "url": "/stands/kraftwerk/#obtainment",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Kraftwerk obtainment: no special Trello method; Arrow Shard and Corpse Part rolls.",
+      "keywords": "how to get kraftwerk bridger western, kraftwerk obtainment",
+      "icon": "🌟"
+    },
+    {
+      "title": "Green Day Mold Stand Guide",
+      "url": "/stands/green-day/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Humanoid mold Stand with Mold Gauge, Mold Scalpel, Mold Bubble, Surgeon Mode, and Plague Day skin.",
+      "keywords": "green day bridger western, green day stand, green day mold, surgeon mode, plague day, greenday",
+      "icon": "🌟"
+    },
+    {
+      "title": "Green Day Abilities",
+      "url": "/stands/green-day/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Green Day base kit: Barrage, Mold Scalpel, Mold Bubble, Surgeon Toggle.",
+      "keywords": "green day abilities, mold scalpel, mold bubble, surgeon toggle",
+      "icon": "🌟"
+    },
+    {
+      "title": "Green Day Surgeon Mode",
+      "url": "/stands/green-day/#surgeon",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Surgeon Mode: Enstrangle, Limb Climb, Scalpel, Leg Grab, Stalk, Brainrattler.",
+      "keywords": "green day surgeon mode, enstrangle, brainrattler, stalk, scalpel",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to Get Green Day",
+      "url": "/stands/green-day/#obtainment",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Green Day showcase cards do not list a unique obtainment method.",
+      "keywords": "how to get green day bridger western, green day obtainment",
+      "icon": "🌟"
+    },
+    {
+      "title": "Oyecomova Bridger Western – Pin Bomb Stand Guide",
+      "url": "/stands/oyecomova/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Humanoid pin-bomb Stand. Clock Toss, Crow Assault, Glide, Delay Bombs, and Second Skin.",
+      "keywords": "oyecomova bridger western, oyecomova stand, how to get oyecomova, clock toss, crow assault, second skin, delay bombs, oye stand",
+      "icon": "🌟"
+    },
+    {
+      "title": "Oyecomova Abilities",
+      "url": "/stands/oyecomova/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Oyecomova moveset: Clock Toss, Clock Slash, Crow Assault, Glide, Delay Bombs, Second Skin.",
+      "keywords": "oyecomova moveset, oyecomova abilities, clock slash, skin guard",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to Get Oyecomova",
+      "url": "/stands/oyecomova/#obtainment",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Oyecomova Trello showcase does not list rarity or unique obtainment.",
+      "keywords": "how to get oyecomova bridger western, oyecomova obtainment",
+      "icon": "🌟"
+    },
+    {
+      "title": "Six Pistols – Bridger Western Stand",
+      "url": "/stands/six-pistols/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Utility Stand. Cycle Normal, Ricochet, Boost, Rodeo, and Controlled. Summon and station Numbahs, feed cooked fish, quick reload.",
+      "keywords": "six pistols bridger western, how to use six pistols in bridger western, six pistols stand, sex pistols, 6 pistols, numbah, ricochet, boost, rodeo, controlled",
+      "icon": "🌟"
+    },
+    {
+      "title": "Six Pistols Abilities",
+      "url": "/stands/six-pistols/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Six Pistols keys: Cycle, Summon Numbah, Direct, Feed Pistol, Quick Reload.",
+      "keywords": "six pistols abilities, six pistols cycle, summon numbah, direct pistols, feed pistol, quick reload",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to Use Six Pistols",
+      "url": "/stands/six-pistols/#how-to-use",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "How to use Six Pistols in Bridger Western: summon Numbahs, cycle firing variants, station with T, feed cooked fish.",
+      "keywords": "how to use six pistols in bridger western, six pistols guide",
+      "icon": "🌟"
+    },
+    {
+      "title": "White Album – Bridger Western Stand Guide 2026",
+      "url": "/stands/white-album/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Utility Stand. Unique Winter Corpse Part obtainment about 8%. Suit Off and Suit On moves, Ice Age, Gently Weeps.",
+      "keywords": "white album bridger western, how to get white album, white album winter corpse part, gently weeps, ice age, iron album, the quickster",
+      "icon": "🌟"
+    },
+    {
+      "title": "How to obtain White Album",
+      "url": "/stands/white-album/#obtainment",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "About 8% chance when merging with any Corpse Part during the Winter season.",
+      "keywords": "how to get white album bridger western, white album 8 percent, winter corpse part merge",
+      "icon": "🌟"
+    },
+    {
+      "title": "White Album Abilities and stats",
+      "url": "/stands/white-album/#abilities",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Suit Off: Ice Spikes, Ice Punch, Ice Breath, Ice Wall, Suit Toggle. Suit On: Glacier, Tendon Severance, Ice Age, Gently Weeps.",
+      "keywords": "white album moves, ice spikes, ice punch, ice breath, ice wall, suit toggle, glacier, tendon severance, ice age, gently weeps",
+      "icon": "🌟"
+    },
+    {
+      "title": "White Album Skins",
+      "url": "/stands/white-album/#skins",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "database",
+      "description": "Official Trello skins: Iron Album and The Quickster.",
+      "keywords": "iron album, iron mk1 white album, the quickster, quickster white album",
+      "icon": "🌟"
     },
     {
       "title": "Wekapipo NPC & Wrecking Ball",
@@ -12503,6 +12658,436 @@
       "description": "Speak to Wekapipo and eliminate 6 spin users, then buy Wrecking Ball for 2000 Moola and FAUX for 3000 Moola.",
       "keywords": "wrecking ball quest, how to get wrecking ball bridger western, faux wrecking ball",
       "icon": "🟠"
+    },
+    {
+      "title": "Gyro Bridger Western – Spin NPC Spawn & Quest",
+      "url": "/locations/gyro/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Gyro sells Spin for 25,000 Moola after Road to Spin. One Gyro per server, 1/100 spawn every 90 seconds, 5 minute despawn.",
+      "keywords": "gyro bridger western, how to find gyro, gyro spawn, how to get spin bridger western, road to spin, gyro npc",
+      "icon": "🌀"
+    },
+    {
+      "title": "Gyro spawn rules",
+      "url": "/locations/gyro/#spawn",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "One Gyro per server, 1/100 every 90 seconds, guaranteed every hour, 5 minute despawn, alternating spots.",
+      "keywords": "gyro spawn bridger western, gyro 90 seconds, gyro despawn 5 minutes",
+      "icon": "🌀"
+    },
+    {
+      "title": "Road to Spin requirements",
+      "url": "/locations/gyro/#road-to-spin",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Sparking Spin miracle, age 40 or under, Battle Hardened, Tusk or 16 Fight Club wins, Duelist's Mark, then 25,000 Moola.",
+      "keywords": "road to spin bridger western, battle hardened gyro, duelists mark, 16 fight club wins",
+      "icon": "🌀"
+    },
+    {
+      "title": "Cleric Bridger Western – Alchemy Alignment Guide",
+      "url": "/guides/cleric/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Cleric alignment: one weapon, no specialties, array casting, Terra/Ignis/Nihil/Hymnal, imbuing, and Alchemy Shield.",
+      "keywords": "cleric bridger western, how to become a cleric, cleric alchemy, terra ignis nihil hymnal",
+      "icon": "⚗️"
+    },
+    {
+      "title": "How Cleric casting works",
+      "url": "/guides/cleric/#casting",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Press E to open an array. Each tool knows only its school. Weapon Transmutation needs the Clockwork Arm.",
+      "keywords": "cleric array casting, alchemy shield bridger western, cleric tools",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Cleric Obtainment – Order Quest",
+      "url": "/guides/cleric/obtainment/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Speak to the Cleric NPC, put down 8 undead or vampire players, pray at three Order shrines, craft the Order’s Rosary, and beat one of the Order. NPC location is ???.",
+      "keywords": "how to become a cleric bridger western, order rosary, cleric npc, order shrines",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Order’s Rosary recipe",
+      "url": "/guides/cleric/obtainment/#rosary",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "1 Gold Leaf, 2 Silver Wire, 1 Wood.",
+      "keywords": "order rosary bridger western, gold leaf silver wire wood",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Cleric Progression – Cards and Devotion",
+      "url": "/guides/cleric/progression/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Cleric tiers, five cards, Mastery seals at 3/6/9, Devotion farms, and Gate of Truth options.",
+      "keywords": "cleric devotion bridger western, cleric cards, gate of truth, cleric mastery",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Terra Cleric – Construction Spells",
+      "url": "/guides/cleric/terra/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Terra is cast with Transmutation: Wall, Object Maneuver, Pillar, Blade of Valor, Pillar Tendril, The Cube, Weapon Transmutation.",
+      "keywords": "terra cleric bridger western, transmutation wall, blade of valor, the cube cleric",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Ignis Cleric – Fire Alchemy",
+      "url": "/guides/cleric/ignis/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Ignis is cast with Glove N’ Lighter. No fire array in the rain. Sparks, Flammability, Lacrimal Combust, Fervor, Flaming Vengeance, Wrath.",
+      "keywords": "ignis cleric bridger western, glove n lighter, sparks cleric, flaming vengeance",
+      "icon": "🔥"
+    },
+    {
+      "title": "Nihil Cleric – Deconstruction",
+      "url": "/guides/cleric/nihil/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Nihil is cast with Taboo: Counter, Disassemble, Splinter, Rend, Flash Kick, Weapon Transmutation.",
+      "keywords": "nihil cleric bridger western, taboo cleric, flash kick, deconstruction cleric",
+      "icon": "🜏"
+    },
+    {
+      "title": "Cantus Cleric – Hymnal notes",
+      "url": "/guides/cleric/cantus/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "The Hymnal | Cantus Trello card is empty. Known notes: Metronome, Brittle Guard + Frail, Death Valley shrine, ally Devotion.",
+      "keywords": "cantus cleric bridger western, hymnal cleric, metronome cleric",
+      "icon": "🎵"
+    },
+    {
+      "title": "Clockwork Arm – Craft, Buffs & Paint",
+      "url": "/items/clockwork-arm/",
+      "category": "Items",
+      "section": "Items",
+      "type": "guide",
+      "description": "Craft the Cleric Clockwork Arm, unlock Weapon Transmutation or Metronome, 8% slow, paint for 300 Moola.",
+      "keywords": "clockwork arm bridger western, how to craft clockwork arm, clockwork arm recipe",
+      "icon": "🦾"
+    },
+    {
+      "title": "Clockwork Arm recipe",
+      "url": "/items/clockwork-arm/#craft",
+      "category": "Items",
+      "section": "Items",
+      "type": "guide",
+      "description": "2 Steel Plate, 2 Steel Spring, 3 Copper Wire, 2 Brass Ingot, 1 Zinc Ingot.",
+      "keywords": "clockwork arm recipe, steel plate steel spring copper wire brass zinc",
+      "icon": "🦾"
+    },
+    {
+      "title": "The Crucible – Divine Ascent Access",
+      "url": "/locations/crucible/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "The Crucible is accessed with Divine Ascent. Clockwork Arm paint costs 300 Moola.",
+      "keywords": "the crucible bridger western, divine ascent, clockwork arm paint",
+      "icon": "🏺"
+    },
+    {
+      "title": "Sticky Fingers Bridger Western 2026",
+      "url": "/stands/sticky-fingers/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Sticky Fingers: Zippers, Unzipped, zipper portals. Official Trello moveset.",
+      "keywords": "sticky fingers bridger western, sticky-fingers stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "C-MOON Bridger Western 2026",
+      "url": "/stands/c-moon/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "C-MOON: Pucci / Green Baby unique obtainment. Official Trello moveset.",
+      "keywords": "c-moon bridger western, c-moon stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Cream Bridger Western 2026",
+      "url": "/stands/cream/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Cream: Void form and Half-Eaten toggle. Official Trello moveset.",
+      "keywords": "cream bridger western, cream stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "The Hand Bridger Western 2026",
+      "url": "/stands/the-hand/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "The Hand: Erasure Swipe, no basic M1s. Official Trello moveset.",
+      "keywords": "the hand bridger western, the-hand stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Weather Report Bridger Western 2026",
+      "url": "/stands/weather-report/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Weather Report: Awakening and Frog Rain. Official Trello moveset.",
+      "keywords": "weather report bridger western, weather-report stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Soft & Wet Bridger Western 2026",
+      "url": "/stands/soft-and-wet/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Soft & Wet: Collection Bubble and Bubble Release. Official Trello moveset.",
+      "keywords": "soft & wet bridger western, soft-and-wet stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Cream Starter Bridger Western 2026",
+      "url": "/stands/cream-starter/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Cream Starter: Flesh Spray and customization. Official Trello moveset.",
+      "keywords": "cream starter bridger western, cream-starter stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Oasis Bridger Western 2026",
+      "url": "/stands/oasis/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Oasis: Liquefaction, Dive, Submerged. Official Trello moveset.",
+      "keywords": "oasis bridger western, oasis stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Metallica Bridger Western 2026",
+      "url": "/stands/metallica/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Metallica: Ferrokinesis and Camouflage. Official Trello moveset.",
+      "keywords": "metallica bridger western, metallica stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Emperor Bridger Western 2026",
+      "url": "/stands/emperor/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Emperor: ~8% corpse part while holding a gun. Official Trello moveset.",
+      "keywords": "emperor bridger western, emperor stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Mr. President Bridger Western 2026",
+      "url": "/stands/mr-president/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Mr. President: President’s Key pocket room. Official Trello moveset.",
+      "keywords": "mr. president bridger western, mr-president stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "The Fool Bridger Western 2026",
+      "url": "/stands/the-fool/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "The Fool: Sand constructs; can block. Official Trello moveset.",
+      "keywords": "the fool bridger western, the-fool stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Ball Breaker Bridger Western 2026",
+      "url": "/stands/ball-breaker/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Ball Breaker: 10% corpse part at max spin mastery. Official Trello moveset.",
+      "keywords": "ball breaker bridger western, ball-breaker stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Catch The Rainbow Bridger Western 2026",
+      "url": "/stands/catch-the-rainbow/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Catch The Rainbow: Rain kit; Trello card marked wip. Official Trello moveset.",
+      "keywords": "catch the rainbow bridger western, catch-the-rainbow stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Chocolate Disco Bridger Western 2026",
+      "url": "/stands/chocolate-disco/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Chocolate Disco: Grid Layout and Redirect. Official Trello moveset.",
+      "keywords": "chocolate disco bridger western, chocolate-disco stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Oh Lonesome Me Bridger Western 2026",
+      "url": "/stands/oh-lonesome-me/",
+      "category": "Stands",
+      "section": "Stands",
+      "type": "stand",
+      "description": "Oh Lonesome Me: 100% corpse part while holding a lasso. Official Trello moveset.",
+      "keywords": "oh lonesome me bridger western, oh-lonesome-me stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Vampire Alignment Bridger Western 2026",
+      "url": "/guides/vampire/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Moe Wolff obtainment, Core, vials, tiers, sins.",
+      "keywords": "vampire alignment bridger western 2026",
+      "icon": "📘"
+    },
+    {
+      "title": "Bridger Western Quests 2026",
+      "url": "/guides/quests/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "C-MOON, Spin, Super Spin, Wrecking Ball.",
+      "keywords": "bridger western quests 2026",
+      "icon": "📘"
+    },
+    {
+      "title": "Bridger Western Bosses 2026",
+      "url": "/guides/bosses/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Moe Wolff, events, robberies, It Blooms.",
+      "keywords": "bridger western bosses 2026",
+      "icon": "📘"
+    },
+    {
+      "title": "Mechanics Bridger Western 2026",
+      "url": "/guides/mechanics/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Tiers, Careers, Worthiness, seasons, gangs.",
+      "keywords": "bridger western mechanics careers tier 4",
+      "icon": "📘"
+    },
+    {
+      "title": "Crafting Bridger Western 2026",
+      "url": "/guides/crafting/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Soaps, foundry, brewing teas.",
+      "keywords": "bridger western crafting foundry tea",
+      "icon": "📘"
+    },
+    {
+      "title": "Wildlife Bridger Western 2026",
+      "url": "/guides/wildlife/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Hunting, logging, Rokakaka seeds.",
+      "keywords": "bridger western hunting axe bison",
+      "icon": "📘"
+    },
+    {
+      "title": "Enemies Bridger Western 2026",
+      "url": "/guides/enemies/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Bandits, zombies, Brutius, snipers.",
+      "keywords": "bridger western enemies zombies sniper",
+      "icon": "📘"
+    },
+    {
+      "title": "Specialty Classes Bridger Western 2026",
+      "url": "/weapons/specialty/",
+      "category": "Weapons",
+      "section": "Weapons",
+      "type": "guide",
+      "description": "Spin, Shabon, Wrecking Ball.",
+      "keywords": "bridger western spin shabon wrecking ball",
+      "icon": "🔫"
+    },
+    {
+      "title": "About Bridger Western Wiki – Sources, Verification & Update Policy",
+      "url": "/about/",
+      "category": "Wiki",
+      "section": "Wiki",
+      "type": "page",
+      "description": "Who runs bridgerwestern.cc, where the Bridger Western data comes from, how we separate confirmed drops from community reports, and how often pages are updated.",
+      "keywords": "about bridger western wiki – sources, verification & update policy",
+      "icon": "📄"
+    },
+    {
+      "title": "Bridger Western Wiki Sites Compared (2026) – bridgerwestern.cc vs .com vs Bridgerpedia vs .wiki",
+      "url": "/bridger-western-wiki/",
+      "category": "Wiki",
+      "section": "Wiki",
+      "type": "page",
+      "description": "Factual comparison of all Bridger Western wiki and guide sites in 2026: bridgerwestern.cc, bridgerwestern.com, Bridgerpedia, bridgerwestern.wiki and Pro Game Guides. Which one has DPS calculator, verified drop rates, farming math, interactive maps, and version-labelled data.",
+      "keywords": "bridger western wiki sites compared (2026) – bridgerwestern.cc vs .com vs bridgerpedia vs .wiki",
+      "icon": "📄"
+    },
+    {
+      "title": "Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons",
+      "url": "/tools/dps-calculator/",
+      "category": "Wiki",
+      "section": "Wiki",
+      "type": "page",
+      "description": "Interactive Bridger Western DPS Calculator. Compare all primary and secondary weapons by damage per second, time to kill, and reload efficiency. Verified 2026 Alpha data.",
+      "keywords": "bridger western dps calculator – weapon dps, ttk & comparisons",
+      "icon": "📄"
+    },
+    {
+      "title": "Bridger Western Farming Calculator – Drop Rates, Time per Arrow Shard & Moola per Hour",
+      "url": "/tools/farming-calculator/",
+      "category": "Wiki",
+      "section": "Wiki",
+      "type": "page",
+      "description": "Calculate expected attempts, time and cost to farm Bridger Western drops. Arrow Shard fishing (0.1%), Golden Bass, Mares Leg, Corpse Parts KOTH, and Moola farming efficiency — all with verified 2026 Alpha data.",
+      "keywords": "bridger western farming calculator – drop rates, time per arrow shard & moola per hour",
+      "icon": "📄"
     }
   ]
 }

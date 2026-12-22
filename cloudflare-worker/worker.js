@@ -62,6 +62,7 @@ Tubular Bells: Balloon Command, Dog/Snail/Swan balloons, TUBULAR BELLS!!! Utilit
 20th Century Boy: Absolute Defense (reflects attacks), Dynamite Strap. Utility. DEFAULT.
 Hey Ya: Encouragement passive (random buffs: dodge, damage, healing, speed, accuracy). Utility. DEFAULT.
 Mandom: Time Rewind (G) — rewinds 6 seconds for everyone nearby. RARE Utility.
+Kraftwerk: Common Humanoid. Kinetic Locking freezes projectiles for 30% less damage. Relocate, Gravel Kick, Affix Strike. DEFAULT.
 Gold Experience: Life Giver passive, 7 Page Muda, Life Giver Punch, Self/Other Heal. DEFAULT.
 Crazy Diamond: Restore Mode (damage→healing), Tracking Barrage, Facial Reconstruction. DEFAULT.
 Magicians Red: Flaming Roundhouse Kick, Red Bind, Crossfire Hurricane Special, Stand Pilot. DEFAULT.
@@ -186,6 +187,8 @@ Reply in the same language the user writes in.
 
 Available pages:
 - /stands/ — Stands guide & tier list
+- /stands/kraftwerk/ — Kraftwerk kinetic locking Stand
+- /stands/six-pistols/ — Six Pistols gun-assist Stand
 - /stands/stand-abilities/ — Stand abilities
 - /stands/skins/ — Stand skins
 - /weapons/ — Weapons guide
