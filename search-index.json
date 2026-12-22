@@ -3678,7 +3678,7 @@
         "get",
         "how"
       ],
-      "description": "How do I get D4C? - Bridger Western Stands FAQ – Common Questions 2026",
+      "description": "Official Trello D4C Unique Obtainment: Sandtown pit sacrifice, Saint's Heart, 125+ career kills, 16% with 15 killstreak.",
       "icon": "⭐"
     },
     {
@@ -11672,17 +11672,73 @@
       "icon": "✨"
     },
     {
-      "title": "D4C – M4C Skin",
+      "title": "D4C – Donnie Darko Skin",
       "url": "/stands/skins/#d4c-skins",
       "category": "Stands",
       "keywords": [
         "d4c skin",
-        "d4c m4c skin",
+        "d4c donnie darko skin",
         "bridger western stand skin",
         "shiny stand",
-        "m4c"
+        "donnie darko",
+        "hd4c",
+        "fd4c"
       ],
-      "description": "D4C M4C shiny skin variant in Bridger Western.",
+      "description": "D4C Donnie Darko skin in Bridger Western. Changes Love Train color to black.",
+      "icon": "✨"
+    },
+    {
+      "title": "D4C – Nature Skin",
+      "url": "/stands/skins/#d4c-skins",
+      "category": "Stands",
+      "keywords": [
+        "d4c skin",
+        "d4c nature skin",
+        "mint4c",
+        "md4c",
+        "bridger western stand skin"
+      ],
+      "description": "D4C Nature skin in Bridger Western. Mint4c replacement. Changes Love Train color to light green.",
+      "icon": "✨"
+    },
+    {
+      "title": "Ultimate D4C Skin",
+      "url": "/stands/skins/#d4c-skins",
+      "category": "Stands",
+      "keywords": [
+        "d4c skin",
+        "ultimate d4c",
+        "ud4c",
+        "bridger western stand skin"
+      ],
+      "description": "Ultimate D4C skin in Bridger Western. Changes Love Train color to white.",
+      "icon": "✨"
+    },
+    {
+      "title": "Fully Aged D4C Skin",
+      "url": "/stands/skins/#d4c-skins",
+      "category": "Stands",
+      "keywords": [
+        "d4c skin",
+        "fully aged d4c",
+        "fad4c",
+        "bridger western stand skin"
+      ],
+      "description": "Fully Aged D4C skin in Bridger Western. Changes Love Train color to golden.",
+      "icon": "✨"
+    },
+    {
+      "title": "Plush4C Skin",
+      "url": "/stands/skins/#d4c-skins",
+      "category": "Stands",
+      "keywords": [
+        "d4c skin",
+        "plush4c",
+        "plush d4c",
+        "pd4c",
+        "bridger western stand skin"
+      ],
+      "description": "Plush4C D4C skin in Bridger Western. Higher pitched voicelines.",
       "icon": "✨"
     },
     {
@@ -11918,7 +11974,7 @@
         "stand guide",
         "stand abilities"
       ],
-      "description": "DEFAULT Humanoid stand. Dimension Hop passive (requires poncho). Clone Swap, special obtainment.",
+      "description": "DEFAULT Humanoid stand. Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice.",
       "icon": "🌟"
     },
     {
@@ -12632,6 +12688,126 @@
       "description": "Sparking Spin miracle, age 40 or under, Battle Hardened, Tusk or 16 Fight Club wins, Duelist's Mark, then 25,000 Moola.",
       "keywords": "road to spin bridger western, battle hardened gyro, duelists mark, 16 fight club wins",
       "icon": "🌀"
+    },
+    {
+      "title": "Cleric Bridger Western – Alchemy Alignment Guide",
+      "url": "/guides/cleric/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Cleric alignment: one weapon, no specialties, array casting, Terra/Ignis/Nihil/Hymnal, imbuing, and Alchemy Shield.",
+      "keywords": "cleric bridger western, how to become a cleric, cleric alchemy, terra ignis nihil hymnal",
+      "icon": "⚗️"
+    },
+    {
+      "title": "How Cleric casting works",
+      "url": "/guides/cleric/#casting",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Press E to open an array. Each tool knows only its school. Weapon Transmutation needs the Clockwork Arm.",
+      "keywords": "cleric array casting, alchemy shield bridger western, cleric tools",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Cleric Obtainment – Order Quest",
+      "url": "/guides/cleric/obtainment/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Speak to the Cleric NPC, put down 8 undead or vampire players, pray at three Order shrines, craft the Order’s Rosary, and beat one of the Order. NPC location is ???.",
+      "keywords": "how to become a cleric bridger western, order rosary, cleric npc, order shrines",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Order’s Rosary recipe",
+      "url": "/guides/cleric/obtainment/#rosary",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "1 Gold Leaf, 2 Silver Wire, 1 Wood.",
+      "keywords": "order rosary bridger western, gold leaf silver wire wood",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Cleric Progression – Cards and Devotion",
+      "url": "/guides/cleric/progression/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Cleric tiers, five cards, Mastery seals at 3/6/9, Devotion farms, and Gate of Truth options.",
+      "keywords": "cleric devotion bridger western, cleric cards, gate of truth, cleric mastery",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Terra Cleric – Construction Spells",
+      "url": "/guides/cleric/terra/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Terra is cast with Transmutation: Wall, Object Maneuver, Pillar, Blade of Valor, Pillar Tendril, The Cube, Weapon Transmutation.",
+      "keywords": "terra cleric bridger western, transmutation wall, blade of valor, the cube cleric",
+      "icon": "⚗️"
+    },
+    {
+      "title": "Ignis Cleric – Fire Alchemy",
+      "url": "/guides/cleric/ignis/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Ignis is cast with Glove N’ Lighter. No fire array in the rain. Sparks, Flammability, Lacrimal Combust, Fervor, Flaming Vengeance, Wrath.",
+      "keywords": "ignis cleric bridger western, glove n lighter, sparks cleric, flaming vengeance",
+      "icon": "🔥"
+    },
+    {
+      "title": "Nihil Cleric – Deconstruction",
+      "url": "/guides/cleric/nihil/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Nihil is cast with Taboo: Counter, Disassemble, Splinter, Rend, Flash Kick, Weapon Transmutation.",
+      "keywords": "nihil cleric bridger western, taboo cleric, flash kick, deconstruction cleric",
+      "icon": "🜏"
+    },
+    {
+      "title": "Cantus Cleric – Hymnal notes",
+      "url": "/guides/cleric/cantus/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "The Hymnal | Cantus Trello card is empty. Known notes: Metronome, Brittle Guard + Frail, Death Valley shrine, ally Devotion.",
+      "keywords": "cantus cleric bridger western, hymnal cleric, metronome cleric",
+      "icon": "🎵"
+    },
+    {
+      "title": "Clockwork Arm – Craft, Buffs & Paint",
+      "url": "/items/clockwork-arm/",
+      "category": "Items",
+      "section": "Items",
+      "type": "guide",
+      "description": "Craft the Cleric Clockwork Arm, unlock Weapon Transmutation or Metronome, 8% slow, paint for 300 Moola.",
+      "keywords": "clockwork arm bridger western, how to craft clockwork arm, clockwork arm recipe",
+      "icon": "🦾"
+    },
+    {
+      "title": "Clockwork Arm recipe",
+      "url": "/items/clockwork-arm/#craft",
+      "category": "Items",
+      "section": "Items",
+      "type": "guide",
+      "description": "2 Steel Plate, 2 Steel Spring, 3 Copper Wire, 2 Brass Ingot, 1 Zinc Ingot.",
+      "keywords": "clockwork arm recipe, steel plate steel spring copper wire brass zinc",
+      "icon": "🦾"
+    },
+    {
+      "title": "The Crucible – Divine Ascent Access",
+      "url": "/locations/crucible/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "The Crucible is accessed with Divine Ascent. Clockwork Arm paint costs 300 Moola.",
+      "keywords": "the crucible bridger western, divine ascent, clockwork arm paint",
+      "icon": "🏺"
     }
   ]
 }

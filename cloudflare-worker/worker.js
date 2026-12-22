@@ -49,7 +49,7 @@ Stand Tiers: S-Tier: The World, D4C, Killer Queen. A-Tier: Star Platinum, TWAU, 
 How to get a Stand: (1) Arrow Shard fishing — 0.1% drop rate, guarantees a Stand. (2) Corpse Part KOTH — requires 3+ players, yellow beam in sky, hold to absorb (15-20% cap). Left Arm gives Tusk (10% chance). Stands are permanent. Stand penalty: reduces gun damage.
 
 The World: Long Timestop ~5s, Shinei autolock punch, Knife Toss, Kick Barrage. RARE.
-D4C: Dimension Hop (poncho required), Clone Spawn, Clone Swap. Special: 100 kills + 10 killstreak in Deserts area. DEFAULT.
+D4C: Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice. DEFAULT.
 Killer Queen: Plant Bomb/Detonate, Sheer Heart Attack, Stray Cat air bubble. DEFAULT.
 Star Platinum: Skull Breaker, Star Finger, Timestop Movement. 1% chance to evolve to SPTW. RARE.
 Star Platinum The World: Heavy Punch, Triple Bearing Shots, 2s Time Stop, Grab Beatdown. DEFAULT.
@@ -75,7 +75,7 @@ Stand Skins: 5% chance on any obtainment roll. Purely cosmetic.
 The World skins: Greatest High, OVA.
 Star Platinum skins: HFTF, Intro, Judge, OVA, Strength.
 Star Platinum The World skins: Final Beatdown, Stone Ocean.
-D4C skins: Cracked, M4C.
+D4C skins: Cracked, Donnie Darko, Nature, Ultimate D4C, Fully Aged D4C, Plush4C.
 TWAU skins: Manga, Neo, STW.
 Hierophant Green skins: HFTF, Purple, Red, Yellow.
 Hermit Purple skins: Hermit Blue, Hermit Gold, Holy's Stand.

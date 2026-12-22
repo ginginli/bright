@@ -72,7 +72,15 @@ Allow: https://bridgerwestern.cc/guides/beginner-guide/
 Allow: https://bridgerwestern.cc/guides/controls/
 Allow: https://bridgerwestern.cc/guides/faq/
 Allow: https://bridgerwestern.cc/guides/upcoming/
+Allow: https://bridgerwestern.cc/guides/cleric/
+Allow: https://bridgerwestern.cc/guides/cleric/obtainment/
+Allow: https://bridgerwestern.cc/guides/cleric/progression/
+Allow: https://bridgerwestern.cc/guides/cleric/terra/
+Allow: https://bridgerwestern.cc/guides/cleric/ignis/
+Allow: https://bridgerwestern.cc/guides/cleric/nihil/
+Allow: https://bridgerwestern.cc/guides/cleric/cantus/
 Allow: https://bridgerwestern.cc/guides/
+Allow: https://bridgerwestern.cc/items/clockwork-arm/
 Allow: https://bridgerwestern.cc/items/dogbane-herb/
 Allow: https://bridgerwestern.cc/items/faq/
 Allow: https://bridgerwestern.cc/items/
@@ -85,6 +93,7 @@ Allow: https://bridgerwestern.cc/locations/map/
 Allow: https://bridgerwestern.cc/locations/gyro/
 Allow: https://bridgerwestern.cc/locations/npcs/
 Allow: https://bridgerwestern.cc/locations/wekapipo/
+Allow: https://bridgerwestern.cc/locations/crucible/
 Allow: https://bridgerwestern.cc/locations/red-corner-fight-club/
 Allow: https://bridgerwestern.cc/locations/spawn-locations/
 Allow: https://bridgerwestern.cc/ru/locations/map/

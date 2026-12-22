@@ -102,6 +102,99 @@
     <link rel="stylesheet" href="/style.css">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-FQ74EMR38G"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FQ74EMR38G');</script>
+    <style>
+        .skin-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+        .skin-card {
+            position: relative;
+            background: rgba(255,255,255,0.6);
+            border: 2px solid rgba(43,28,17,0.15);
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .skin-value {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            z-index: 2;
+            background: rgba(26,15,10,0.88);
+            color: #ffe08a;
+            border: 1px solid rgba(255,215,0,0.5);
+            border-radius: 4px;
+            padding: 2px 7px;
+            font-family: var(--font-body);
+            font-size: 0.66rem;
+            font-weight: bold;
+            letter-spacing: 0.4px;
+            pointer-events: none;
+        }
+        .skin-value strong {
+            color: #fff;
+            margin-right: 3px;
+        }
+        .skin-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(43,28,17,0.2);
+        }
+        .skin-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            display: block;
+        }
+        .skin-card-name {
+            padding: 8px 10px;
+            font-size: 0.82rem;
+            font-weight: bold;
+            color: var(--text-ink);
+            text-align: center;
+            border-top: 1px solid rgba(43,28,17,0.1);
+        }
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.85);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .lightbox.active { display: flex; }
+        .lightbox img {
+            max-width: 90vw;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+        .lightbox-caption {
+            color: white;
+            margin-top: 12px;
+            font-size: 1rem;
+            font-family: var(--font-body);
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 24px;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+            line-height: 1;
+        }
+        @media (max-width: 768px) {
+            .skin-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+            .skin-card img { height: 120px; }
+        }
+    </style>
 </head>
 <body>
     <div id="nav-container"></div>
@@ -298,7 +391,7 @@
         <section id="obtainment" style="margin-top:32px;">
             <h2 class="section-title">🎯 How to Obtain</h2>
             <div class="sketch-card" style="margin-bottom:16px;">
-                <p style="margin:0;">Official Trello labels White Album as <strong>Unique Obtainment</strong>. The listed method is about an <strong>8% chance when merging with any Corpse Part during the Winter season</strong>. Trello does not list Arrow Shard fishing as a White Album obtainment path.</p>
+                <p style="margin:0;">Official Trello labels White Album as <strong>Unique Obtainment</strong>. The listed method is about an <strong>8% chance when merging with any Corpse Part during the Winter season</strong>.</p>
             </div>
             <div class="data-table-wrapper">
                 <table class="data-table">
@@ -456,15 +549,5 @@
     <script src="/js/ads-config.js" defer></script>
     <script src="/js/ads-manager.js" defer></script>
     <script src="/js/components.js" defer></script>
-    <script>
-    document.querySelectorAll('.faq-item h3').forEach(function(item){
-        item.addEventListener('click',function(){
-            var faqItem=this.parentElement;
-            var answer=faqItem.querySelector('.faq-answer');
-            faqItem.classList.toggle('active');
-            answer.style.maxHeight=faqItem.classList.contains('active')?answer.scrollHeight+'px':'0';
-        });
-    });
-    </script>
 </body>
 </html>
