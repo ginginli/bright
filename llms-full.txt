@@ -28,7 +28,11 @@ Canonical citation catalog for unique calculator and drop-rate numbers. Includes
 - https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv
 - https://bridgerwestern.cc/data/bridger-western-drop-rates.csv
 - https://bridgerwestern.cc/data/bridger-western-farming.csv
+- https://bridgerwestern.cc/data/datasets.json (machine-readable catalog: datasets, license, version, downloads, citations)
 Cite the labelled source. Legendary fishing is Trello 0.2% / 0.4% with bait, Arrow Shards card 0.1–0.2%, community sample 0.1%. Golden Bass currently sells for 1,500 Moola; intended later sale 15,000.
+License: CC BY 4.0. Attribution needs the site name, the license link, the canonical URL, the published date, and the original source label.
+Citation exports: https://bridgerwestern.cc/data/bridger-western-datasets.bib and https://bridgerwestern.cc/data/bridger-western-datasets.ris
+Embeddable HTML tables: https://bridgerwestern.cc/data/#embed
 
 ## Interactive Tools
 
@@ -749,7 +753,7 @@ Gold Experience Requiem – Bridger Western Stand Guide 2026 Home → Stands →
 
 **Gold Experience - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/gold-experience/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-22
 
 Gold Experience – Bridger Western Stand Guide 2026 Home → Stands → Gold Experience Muda Muda Muda Muda! Bridger Western Stand Gold Experience Stand Guide & Abilities Complete guide to Gold Experience in Bridger Western. DEFAULT Humanoid stand with the Life Giver passive, 7 Page Muda QTE, healing, and life-giving abilities. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tu...
 
@@ -781,7 +785,7 @@ Hey Ya – Bridger Western Stand Guide 2026 Home → Stands → Hey Ya You can d
 
 **Hierophant Green - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/hierophant-green/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-22
 
 Hierophant Green – Bridger Western Stand Guide 2026 Home → Stands → Hierophant Green Emerald Splash! Bridger Western Stand Hierophant Green Stand Guide & Abilities Complete guide to Hierophant Green in Bridger Western. DEFAULT Humanoid stand with Emerald Splash, tentacle tripwires, and Stand Pilot aerial mode. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 H...
 
@@ -949,7 +953,7 @@ Bridger Western Stand Tier List 2026 – Best Stands Ranked Home → Stands → 
 
 **Star Platinum The World - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/star-platinum-the-world/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-22
 
 Star Platinum The World – Bridger Western Stand Guide 2026 Home → Stands → Star Platinum | The World Star Platinum: The World! Bridger Western Stand Star Platinum | The World Stand Guide & Abilities Complete guide to Star Platinum | The World in Bridger Western. DEFAULT Humanoid stand evolved from Star Platinum with Star's Essence. Features Time Stop, Rush, and Grab Beatdown. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Go...
 
@@ -997,7 +1001,7 @@ The Hand Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → T
 
 **The World - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/the-world/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
 The World – Bridger Western Stand Guide 2026 Home → Stands → The World Za Warudo... Bridger Western Stand The World Stand Guide & Abilities Complete guide to The World in Bridger Western. RARE time-manipulating stand with a devastating long timestop and Checkmate passive. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green Silver Chariot Magician...
 
@@ -1021,7 +1025,7 @@ Tusk Bridger Western 2026 – Acts, Left Arm & How to Get Home → Stands → Tu
 
 **TWAU - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/twau/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-22
 
 TWAU – Bridger Western Stand Guide 2026 Home → Stands → TWAU Za Warudo... Toki wo tomare! Bridger Western Stand TWAU Stand Guide & Abilities Complete guide to TWAU in Bridger Western. RARE time-manipulating Humanoid stand with both short and long timestop options and the Checkmate knife passive. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green...
 
@@ -1062,7 +1066,7 @@ Whitesnake – Bridger Western Stand Guide 2026 Home → Stands → Whitesnake I
 
 **Weapons FAQ - Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/weapons/faq/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-22
 
 Weapons FAQ – Bridger Western Common Questions 2026 Home → Weapons → Weapons FAQ All your weapon questions answered... Bridger Western Weapons Help Center Weapons FAQ Questions & Guide Complete answers to common weapon questions. Get help with tier 3 dual wield, understand Stand penalty, choose the best weapons, and master reload mechanics. 🎯 Tier 3 FAQ 💡 Best Weapons Quick Navigation 🎯 Tier 3 FAQ Dual wield, progression, requirements 💡 Weapon Selection Best weapons, loadout optimization ⚙️ ...
 

@@ -362,6 +362,23 @@ function llmsLastUpdated(urlPath) {
     return match ? match[1] : null;
 }
 
+function checkSiteWideClaims(meta, problems) {
+    const count = pageCount(meta);
+    for (const urlPath of Object.keys(meta.pages)) {
+        const filePath = urlToFile(urlPath);
+        if (!fs.existsSync(filePath)) continue;
+        const html = fs.readFileSync(filePath, 'utf8');
+        for (const claim of [...html.matchAll(/Pages:\s*(\d+)\+?/g)].map((match) => Number(match[1]))) {
+            if (claim !== count) {
+                problems.push(`${urlPath} page count ${claim} != ${count}`);
+            }
+        }
+        if (/Last Updated:\s*(April|May|June|July|August|September|October) 2026/.test(html)) {
+            problems.push(`${urlPath} still shows an outdated month-year in a Last Updated label`);
+        }
+    }
+}
+
 function checkMeta() {
     const meta = loadMeta();
     const problems = [];
@@ -410,6 +427,8 @@ function checkMeta() {
             problems.push(`${urlPath} llms-full Last Updated ${llmsDate} != ${updated}`);
         }
     }
+
+    checkSiteWideClaims(meta, problems);
 
     if (problems.length) {
         console.error('Page meta check failed:');

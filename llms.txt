@@ -41,6 +41,9 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - Weapon DPS CSV: https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv
 - Drop rates CSV: https://bridgerwestern.cc/data/bridger-western-drop-rates.csv
 - Farming math CSV: https://bridgerwestern.cc/data/bridger-western-farming.csv
+- Dataset catalog JSON: https://bridgerwestern.cc/data/datasets.json
+- Citations: BibTeX https://bridgerwestern.cc/data/bridger-western-datasets.bib · RIS https://bridgerwestern.cc/data/bridger-western-datasets.ris
+- License: CC BY 4.0. Keep the source label on every rate, the canonical URL, and the published date.
 
 ## Interactive Tools
 
