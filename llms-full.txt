@@ -1713,3 +1713,99 @@ Wekapipo is a Winter-only spawning NPC in Bridger Western. Completing his reques
 ## Wiki Sites Compared
 URL: https://bridgerwestern.cc/bridger-western-wiki/
 Factual comparison of the main Bridger Western reference sites. bridgerwestern.cc: independent wiki, interactive world map, video acquisition demos, drop-rate tables, Stand and value tier lists, English with partial Russian. bridgerwestern.wiki: guide-style wiki mirrored in English, Spanish and Portuguese; no map or video. Pro Game Guides: editorial games media publishing Stand and weapon tier lists with pros/cons, patch version in titles; no map. Recommendation: this site for maps, drop rates and databases; bridgerwestern.wiki for Spanish/Portuguese guides; Pro Game Guides for a second editorial opinion on tier lists.
+
+## Sticky Fingers
+URL: https://bridgerwestern.cc/stands/sticky-fingers/
+Sticky Fingers in Bridger Western. Zippers, Unzipped, zipper portals. Moves, damage, and cooldowns from official Trello.
+
+## C-MOON
+URL: https://bridgerwestern.cc/stands/c-moon/
+C-MOON in Bridger Western. Pucci / Green Baby unique obtainment. Moves, damage, and cooldowns from official Trello.
+
+## Cream
+URL: https://bridgerwestern.cc/stands/cream/
+Cream in Bridger Western. Void form and Half-Eaten toggle. Moves, damage, and cooldowns from official Trello.
+
+## The Hand
+URL: https://bridgerwestern.cc/stands/the-hand/
+The Hand in Bridger Western. Erasure Swipe, no basic M1s. Moves, damage, and cooldowns from official Trello.
+
+## Weather Report
+URL: https://bridgerwestern.cc/stands/weather-report/
+Weather Report in Bridger Western. Awakening and Frog Rain. Moves, damage, and cooldowns from official Trello.
+
+## Soft & Wet
+URL: https://bridgerwestern.cc/stands/soft-and-wet/
+Soft & Wet in Bridger Western. Collection Bubble and Bubble Release. Moves, damage, and cooldowns from official Trello.
+
+## Cream Starter
+URL: https://bridgerwestern.cc/stands/cream-starter/
+Cream Starter in Bridger Western. Flesh Spray and customization. Moves, damage, and cooldowns from official Trello.
+
+## Oasis
+URL: https://bridgerwestern.cc/stands/oasis/
+Oasis in Bridger Western. Liquefaction, Dive, Submerged. Moves, damage, and cooldowns from official Trello.
+
+## Metallica
+URL: https://bridgerwestern.cc/stands/metallica/
+Metallica in Bridger Western. Ferrokinesis and Camouflage. Moves, damage, and cooldowns from official Trello.
+
+## Emperor
+URL: https://bridgerwestern.cc/stands/emperor/
+Emperor in Bridger Western. ~8% corpse part while holding a gun. Moves, damage, and cooldowns from official Trello.
+
+## Mr. President
+URL: https://bridgerwestern.cc/stands/mr-president/
+Mr. President in Bridger Western. President’s Key pocket room. Moves, damage, and cooldowns from official Trello.
+
+## The Fool
+URL: https://bridgerwestern.cc/stands/the-fool/
+The Fool in Bridger Western. Sand constructs; can block. Moves, damage, and cooldowns from official Trello.
+
+## Ball Breaker
+URL: https://bridgerwestern.cc/stands/ball-breaker/
+Ball Breaker in Bridger Western. 10% corpse part at max spin mastery. Moves, damage, and cooldowns from official Trello.
+
+## Catch The Rainbow
+URL: https://bridgerwestern.cc/stands/catch-the-rainbow/
+Catch The Rainbow in Bridger Western. Rain kit; Trello card marked wip. Moves, damage, and cooldowns from official Trello.
+
+## Chocolate Disco
+URL: https://bridgerwestern.cc/stands/chocolate-disco/
+Chocolate Disco in Bridger Western. Grid Layout and Redirect. Moves, damage, and cooldowns from official Trello.
+
+## Oh Lonesome Me
+URL: https://bridgerwestern.cc/stands/oh-lonesome-me/
+Oh Lonesome Me in Bridger Western. 100% corpse part while holding a lasso. Moves, damage, and cooldowns from official Trello.
+
+## Vampire Alignment
+URL: https://bridgerwestern.cc/guides/vampire/
+Vampire obtainment through Moe Wolff, Core progression, vials, tiers, sins, cloak, and Day Walker Tonic.
+
+## Quests
+URL: https://bridgerwestern.cc/guides/quests/
+Can Questline, C-MOON, Road to Spin, Super Spin, Wrecking Ball, Salt, Sniper, and mail quests.
+
+## Bosses and Events
+URL: https://bridgerwestern.cc/guides/bosses/
+Moe Wolff, Brulaques, Thriller Night, Train Robbery, It Blooms, True Man, and Bank Robberies.
+
+## Mechanics
+URL: https://bridgerwestern.cc/guides/mechanics/
+Alignments, Tier 4-6, nine Careers, Worthiness, Ocular Prowess, aging, seasons, gangs, and vessels.
+
+## Crafting
+URL: https://bridgerwestern.cc/guides/crafting/
+Crafting stations, specialized soaps, Series 1 guns, foundry recipes, and tea brewing.
+
+## Wildlife
+URL: https://bridgerwestern.cc/guides/wildlife/
+Hunter trades, bison, crocodiles, axe logging, and Rokakaka seeds.
+
+## Enemies
+URL: https://bridgerwestern.cc/guides/enemies/
+Vampire Brawler, bandits, zombies, Brutius, John Rod, and snipers.
+
+## Specialty Classes
+URL: https://bridgerwestern.cc/weapons/specialty/
+Spin, Shabōn Hamon, and Wrecking Ball controls and obtainment.

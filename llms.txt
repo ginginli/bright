@@ -131,6 +131,31 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [Weapon Mechanics - Bridger Western Complete System Guide](https://bridgerwestern.cc/weapons/weapon-mechanics/): Master weapon mechanics: tier 3 dual wield, Stand penalty, revolver reloads, and combat systems. Complete guide to Bridger Western weapons 2026.
 
 
+- [Sticky Fingers Bridger Western 2026](https://bridgerwestern.cc/stands/sticky-fingers/): Sticky Fingers in Bridger Western. Zippers, Unzipped, zipper portals. Official Trello moveset.
+- [C-MOON Bridger Western 2026](https://bridgerwestern.cc/stands/c-moon/): C-MOON in Bridger Western. Pucci / Green Baby unique obtainment. Official Trello moveset.
+- [Cream Bridger Western 2026](https://bridgerwestern.cc/stands/cream/): Cream in Bridger Western. Void form and Half-Eaten toggle. Official Trello moveset.
+- [The Hand Bridger Western 2026](https://bridgerwestern.cc/stands/the-hand/): The Hand in Bridger Western. Erasure Swipe, no basic M1s. Official Trello moveset.
+- [Weather Report Bridger Western 2026](https://bridgerwestern.cc/stands/weather-report/): Weather Report in Bridger Western. Awakening and Frog Rain. Official Trello moveset.
+- [Soft & Wet Bridger Western 2026](https://bridgerwestern.cc/stands/soft-and-wet/): Soft & Wet in Bridger Western. Collection Bubble and Bubble Release. Official Trello moveset.
+- [Cream Starter Bridger Western 2026](https://bridgerwestern.cc/stands/cream-starter/): Cream Starter in Bridger Western. Flesh Spray and customization. Official Trello moveset.
+- [Oasis Bridger Western 2026](https://bridgerwestern.cc/stands/oasis/): Oasis in Bridger Western. Liquefaction, Dive, Submerged. Official Trello moveset.
+- [Metallica Bridger Western 2026](https://bridgerwestern.cc/stands/metallica/): Metallica in Bridger Western. Ferrokinesis and Camouflage. Official Trello moveset.
+- [Emperor Bridger Western 2026](https://bridgerwestern.cc/stands/emperor/): Emperor in Bridger Western. ~8% corpse part while holding a gun. Official Trello moveset.
+- [Mr. President Bridger Western 2026](https://bridgerwestern.cc/stands/mr-president/): Mr. President in Bridger Western. President’s Key pocket room. Official Trello moveset.
+- [The Fool Bridger Western 2026](https://bridgerwestern.cc/stands/the-fool/): The Fool in Bridger Western. Sand constructs; can block. Official Trello moveset.
+- [Ball Breaker Bridger Western 2026](https://bridgerwestern.cc/stands/ball-breaker/): Ball Breaker in Bridger Western. 10% corpse part at max spin mastery. Official Trello moveset.
+- [Catch The Rainbow Bridger Western 2026](https://bridgerwestern.cc/stands/catch-the-rainbow/): Catch The Rainbow in Bridger Western. Rain kit; Trello card marked wip. Official Trello moveset.
+- [Chocolate Disco Bridger Western 2026](https://bridgerwestern.cc/stands/chocolate-disco/): Chocolate Disco in Bridger Western. Grid Layout and Redirect. Official Trello moveset.
+- [Oh Lonesome Me Bridger Western 2026](https://bridgerwestern.cc/stands/oh-lonesome-me/): Oh Lonesome Me in Bridger Western. 100% corpse part while holding a lasso. Official Trello moveset.
+- [Vampire Alignment Bridger Western 2026](https://bridgerwestern.cc/guides/vampire/): Moe Wolff obtainment, Core tiers, blood vials, and Seven Sins.
+- [Bridger Western Quests 2026](https://bridgerwestern.cc/guides/quests/): C-MOON, Spin, Super Spin, Wrecking Ball, and NPC quests.
+- [Bridger Western Bosses 2026](https://bridgerwestern.cc/guides/bosses/): Moe Wolff, Brulaques, Thriller Night, robberies, and It Blooms.
+- [Mechanics Bridger Western 2026 – Tiers & Careers](https://bridgerwestern.cc/guides/mechanics/): Bridger Western mechanics from official Trello: alignments, Tier 4-6, Careers, Worthiness, Ocular Prowess, aging, seasons, gangs, and vessels.
+- [Crafting Bridger Western 2026 – Soaps, Mining & Tea](https://bridgerwestern.cc/guides/crafting/): Crafting in Bridger Western: stations, specialized soaps, Series 1 guns, foundry ingots, brewing teas, and horse saddles from official Trello.
+- [Wildlife Bridger Western 2026 – Hunting & Logging](https://bridgerwestern.cc/guides/wildlife/): Hunting and logging in Bridger Western: Hunter NPC, bison, crocodiles, poaching QTE, meat cooking, axe, wood sales, and Rokakaka seeds.
+- [Enemies Bridger Western 2026 – Bandits & Zombies](https://bridgerwestern.cc/guides/enemies/): Enemies in Bridger Western from official Trello: Vampire Brawler, Knifer, Clobber, Gunner, Shotgunner, zombies, Brutius, John Rod, and Sniper.
+- [Specialty Bridger Western 2026 – Spin & Shabon](https://bridgerwestern.cc/weapons/specialty/): Specialty classes in Bridger Western from official Trello: Spin from Gyro, Shabōn Hamon from Will Zeppeli, and Wrecking Ball from Wekapipo.
+
 ## Key Game Mechanics
 
 - **Stand Acquisition**: Arrow Shard fishing (0.1%) or Corpse Part KOTH events (15-20% with holding)
