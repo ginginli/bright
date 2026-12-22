@@ -82,6 +82,7 @@ Allow: https://bridgerwestern.cc/locations/faq/
 Allow: https://bridgerwestern.cc/locations/horses/
 Allow: https://bridgerwestern.cc/locations/
 Allow: https://bridgerwestern.cc/locations/map/
+Allow: https://bridgerwestern.cc/locations/gyro/
 Allow: https://bridgerwestern.cc/locations/npcs/
 Allow: https://bridgerwestern.cc/locations/red-corner-fight-club/
 Allow: https://bridgerwestern.cc/locations/spawn-locations/

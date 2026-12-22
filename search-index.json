@@ -12378,6 +12378,36 @@
       "section": "Guides",
       "type": "guide",
       "keywords": "dev qna june 7, bubble hamon, cleric, c-moon, sticky fingers"
+    },
+    {
+      "title": "Gyro Bridger Western – Spin NPC Spawn & Quest",
+      "url": "/locations/gyro/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Gyro sells Spin for 25,000 Moola after Road to Spin. One Gyro per server, 1/100 spawn every 90 seconds, 5 minute despawn.",
+      "keywords": "gyro bridger western, how to find gyro, gyro spawn, how to get spin bridger western, road to spin, gyro npc",
+      "icon": "🌀"
+    },
+    {
+      "title": "Gyro spawn rules",
+      "url": "/locations/gyro/#spawn",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "One Gyro per server, 1/100 every 90 seconds, guaranteed every hour, 5 minute despawn, alternating spots.",
+      "keywords": "gyro spawn bridger western, gyro 90 seconds, gyro despawn 5 minutes",
+      "icon": "🌀"
+    },
+    {
+      "title": "Road to Spin requirements",
+      "url": "/locations/gyro/#road-to-spin",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Sparking Spin miracle, age 40 or under, Battle Hardened, Tusk or 16 Fight Club wins, Duelist's Mark, then 25,000 Moola.",
+      "keywords": "road to spin bridger western, battle hardened gyro, duelists mark, 16 fight club wins",
+      "icon": "🌀"
     }
   ]
 }

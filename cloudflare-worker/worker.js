@@ -155,7 +155,7 @@ Horse Stables (various locations): Replace horse, press M for stats. Pricing 150
 
 Flint the Blacksmith (Main Town, bridge near train stop): Can Questline, Mares Leg repair 1500 Moola.
 
-Gyro NPC: Spin for 25,000 Moola.
+Gyro NPC: Spin for 25,000 Moola after Road to Spin. One per server, 1/100 spawn every 90 seconds, 5 minute despawn. Guide: /locations/gyro/.
 
 Spawn Point NPCs (various): Change spawn for 150 Moola. 30% chance to auto-change spawn if you die at your own spawn.
 
@@ -201,6 +201,7 @@ Available pages:
 - /locations/map/ — World map
 - /locations/horses/ — Horse Stables guide
 - /locations/npcs/ — NPCs guide
+- /locations/gyro/ — Gyro NPC and Road to Spin quest
 - /locations/spawn-locations/ — Spawn locations
 - /locations/red-corner-fight-club/ — Red Corner Fight Club
 - /guides/beginner-guide/ — Beginner guide

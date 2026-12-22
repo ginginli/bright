@@ -235,6 +235,14 @@ Bridger Western map 2026: world map and locations in Ridge B Valley, including N
 
 ---
 
+**Gyro Bridger Western 2026 - Spin NPC Spawn & Quest**
+URL: https://bridgerwestern.cc/locations/gyro/
+Last Updated: 2026-12-22
+
+Gyro is a spawning NPC in Bridger Western. Official Trello lists one Gyro per server, a 1/100 spawn chance every 90 seconds with a server-wide message, a rising chance that becomes guaranteed every hour, and a 5 minute despawn with alternating spots. After Road to Spin he sells Spin for 25,000 Moola. Requirements: actively sparking Spin miracle, age 40 or under, Battle Hardened (125 kills, Tier 3, highest killstreak 15+), Tusk Acts 1/2/3 or at least 16 Fight Club wins, and the Duelist's Mark.
+
+---
+
 **NPCs Guide - Bridger Western All Characters 2026**
 URL: https://bridgerwestern.cc/locations/npcs/
 Last Updated: 2026-11-02
@@ -1324,7 +1332,7 @@ Content: All spawn locations for Inlaw and Outlaw factions. Inlaw spawns: Ridge 
 ### NPCs Guide
 URL: https://bridgerwestern.cc/locations/npcs/
 
-Content: All NPCs in Bridger Western. Flint the Blacksmith is located in front of Ridge B. County at the bridge near the train stop. He gives the Can Questline and repairs rusted Mares Leg weapons for 1,500 Moola. Gyro NPC data to be added.
+Content: All NPCs in Bridger Western. Flint the Blacksmith is located in front of Ridge B. County at the bridge near the train stop. He gives the Can Questline and repairs rusted Mares Leg weapons for 1,500 Moola. Gyro sells Spin for 25,000 Moola after Road to Spin. Full spawn rules and quest steps are on /locations/gyro/.
 
 **Horse Stats:**
 - Press M to view your horse's stats
