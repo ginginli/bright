@@ -82,6 +82,17 @@
         ]
     }
     </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "url": "https://bridgerwestern.cc/weapons/",
+        "mainEntityOfPage": "https://bridgerwestern.cc/weapons/",
+        "dateModified": "2026-12-22",
+        "author": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
+        "publisher": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" }
+    }
+    </script>
 </head>
 <body>
     <!-- Header / Nav -->
@@ -98,7 +109,7 @@
     <section class="hero">
         <div class="container">
             <span class="handwritten handwritten-note">Guns, bows, and blades...</span>
-            <p class="hero-label" data-updated="December 2026">Bridger Western Guns</p>
+            <p class="hero-label" data-updated="December 22, 2026">Bridger Western Guns</p>
             <h1>Bridger Western Guns<br><span class="hero-sub">Complete Gun List &amp; Stats</span></h1>
             <p class="subtitle">Complete Bridger Western gun list: primary weapons, secondary weapons, stats, and combat mechanics.</p>
             <div class="hero-cta">
@@ -129,7 +140,7 @@
     <section class="container" style="margin-top:24px;">
         <div class="answer-box">
             <span class="answer-label">Quick Answer</span>
-            <p><strong>Bridger Western Weapons</strong> — the full weapon guide covering primary guns, secondary sidearms, melee tools, and the weapon mechanics that govern firing, recoil, and repairs. Start with <a href="/weapons/primary-weapons/">Primary Weapons</a> for damage and drop-rate comparisons.</p>
+            <p><strong>Bridger Western Weapons</strong> — reference hub for all guns and melee weapons. Find full stat tables in <a href="/weapons/primary-weapons/">Primary Weapons</a> (9 guns) and <a href="/weapons/secondary-weapons/">Secondary Weapons</a> (6 weapons). Mechanics — Tier 3 dual-wield, Stand penalty, revolver reloads — are covered in <a href="/weapons/weapon-mechanics/">Weapon Mechanics</a>. For role-based rankings and calculator DPS, see the <a href="/best-guns/">Best Guns &amp; DPS Guide</a>.</p>
         </div>
     </section>
     <section id="core-mechanics">
@@ -181,165 +192,15 @@
         </div>
     </section>
 
-    <!-- Best Guns Ranked (merged from best-guns page) -->
-    <section id="best-guns-ranked">
+    <!-- Best Guns CTA -->
+    <section id="best-guns-cta">
         <div class="container">
-            <h2 class="section-title">🏆 Best Guns Ranked</h2>
-            <div style="background:linear-gradient(135deg,rgba(255,215,0,0.15),rgba(255,237,78,0.05));border:2px solid #ffd700;border-radius:8px;padding:16px 20px;margin-bottom:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+            <div class="sketch-card" style="border-left:4px solid #ffd700;background:rgba(255,215,0,0.07);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
                 <div>
-                    <strong style="display:block;margin-bottom:4px;font-size:1rem;">🔫 New: Interactive DPS Calculator</strong>
-                    <span style="color:#8a7360;font-size:0.9rem;">Compare every weapon by ideal DPS, realistic DPS, reload efficiency, and TTK — with optional Stand penalty toggle.</span>
+                    <strong style="display:block;margin-bottom:4px;font-size:1rem;">🏆 Which gun should you use?</strong>
+                    <span style="color:#8a7360;font-size:0.9rem;">Role-based ranking (Malcom .70, Winchester Repeater, Tommy Gun, Mares Leg), calculator DPS with realistic reload numbers, and Stand penalty notes.</span>
                 </div>
-                <a href="/tools/dps-calculator/" style="background:#2b1c11;color:#e8dfd5;text-decoration:none;padding:10px 24px;border-radius:4px;font-family:'Rye',cursive;font-size:0.9rem;letter-spacing:1px;white-space:nowrap;">Try DPS Calculator →</a>
-            </div>
-            <div class="answer-box" style="margin-bottom: 28px;">
-                <span class="answer-label">Direct Answer</span>
-                <p><strong>The best gun in Bridger Western is the Malcom .70 for long range</strong> — a scoped 4-bullet rifle with 50 damage headshots. The <strong>Winchester Repeater</strong> is the best all-round weapon (8 bullets, longer range, high fire rate), the <strong>Tommy Gun</strong> is the best close-range secondary once you reach Tier 3, and the <strong>Mares Leg</strong> is the best value pickup at a 2% fishing drop. Calculator DPS and loadout steps are on the <a href="/best-guns/">Best Guns &amp; DPS Guide</a>.</p>
-            </div>
-            <div class="data-table-wrapper">
-                <table class="data-table">
-                    <thead>
-                        <tr>
-                            <th>Weapon</th>
-                            <th>Type</th>
-                            <th>Best for</th>
-                            <th>Key stat</th>
-                            <th>How to get</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Malcom .70</strong></td>
-                            <td>Sniper rifle (primary)</td>
-                            <td>Long range / holding angles</td>
-                            <td>4 bullets, scoped, 50 damage on headshots</td>
-                            <td>Gun Store</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Winchester Repeater</strong></td>
-                            <td>Rifle (primary)</td>
-                            <td>All-round / mid range</td>
-                            <td>8 bullets, extended range, high fire rate</td>
-                            <td>Gun Store</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Mares Leg</strong></td>
-                            <td>Rifle (secondary)</td>
-                            <td>Best value / fast follow-up</td>
-                            <td>7 bullets, faster Winchester with lower damage</td>
-                            <td>Fishing (2%) or Blacksmith repair (1,500 Moola)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Tommy Gun</strong></td>
-                            <td>SMG (secondary)</td>
-                            <td>Close range / room clearing</td>
-                            <td>25 bullets, heavy spread, very high fire rate</td>
-                            <td>Tier 3 required</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Colt Ocelot</strong></td>
-                            <td>Revolver (secondary)</td>
-                            <td>Damage with ricochets</td>
-                            <td>Higher damage, bullets ricochet 3 times</td>
-                            <td>Tier 3 required</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Maverick 88</strong></td>
-                            <td>Shotgun (secondary)</td>
-                            <td>Close range consistency</td>
-                            <td>Low spread pump action, 9 pellets, 4 chambered</td>
-                            <td>Tier 3 required</td>
-                        </tr>
-                        <tr>
-                            <td><strong>DB Shotgun</strong></td>
-                            <td>Shotgun (secondary)</td>
-                            <td>Point-blank burst</td>
-                            <td>Two shots, very wide spread</td>
-                            <td>Tier 3 required</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Whitney Dragoon</strong></td>
-                            <td>Revolver (primary)</td>
-                            <td>High single-shot damage</td>
-                            <td>High damage, slow reload</td>
-                            <td>Gun Store</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Taurus .357</strong></td>
-                            <td>Starting pistol</td>
-                            <td>Early game</td>
-                            <td>Mid range across most stats</td>
-                            <td>Default weapon</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Sabre</strong></td>
-                            <td>Melee (secondary)</td>
-                            <td>Anti-vampire / parry</td>
-                            <td>Parries other sabres and vampire attacks</td>
-                            <td>Gun Store $299</td>
-                        </tr>
-                        <tr>
-                            <td><strong><a href="specialty/">Spin / Shabōn / Wrecking Ball</a></strong></td>
-                            <td>Specialty</td>
-                            <td>Replaces or restricts firearms</td>
-                            <td>Spin 25000 Moola from Gyro after Road to Spin</td>
-                            <td>Gyro, Zeppeli, Wekapipo</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Colt Navy</strong></td>
-                            <td>Starting pistol (Inlaw)</td>
-                            <td>Early game</td>
-                            <td>Torso 21, headshot 29</td>
-                            <td>Free for new Inlaws, $129 repurchase</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Snubnose</strong></td>
-                            <td>Revolver</td>
-                            <td>Mobile shooting</td>
-                            <td>Can shoot while running with less accuracy</td>
-                            <td>Fishing Epic, Flint 1500 Moola</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Martini Henry</strong></td>
-                            <td>Sniper (secondary)</td>
-                            <td>Long range</td>
-                            <td>Max range headshot 75</td>
-                            <td>Sniper quest, $1800</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Akimbo 1857's</strong></td>
-                            <td>Tertiary</td>
-                            <td>Dual-wield pistols</td>
-                            <td>Uses primary and secondary slots</td>
-                            <td>Wesley, $2500</td>
-                        </tr>
-                        <tr>
-                            <td><strong><a href="specialty/">Spin / Shabōn / Wrecking Ball</a></strong></td>
-                            <td>Specialty</td>
-                            <td>Replaces or restricts firearms</td>
-                            <td>Spin 25000 Moola from Gyro after Road to Spin</td>
-                            <td>Gyro, Zeppeli, Wekapipo</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <section id="gun-decisions">
-        <div class="container">
-            <h2 class="section-title">⚖️ The Two Decisions That Matter</h2>
-            <div class="grid-2">
-                <div class="sketch-card" style="border-left: 4px solid #9b59b6;">
-                    <h3>Malcom .70 vs Winchester Repeater</h3>
-                    <p><strong>Pick the Malcom .70</strong> if you fight at distance and can land headshots — 50 damage per headshot ends fights fast, but you only get 4 bullets.</p>
-                    <p><strong>Pick the Winchester Repeater</strong> if you take messy mid-range fights. Eight bullets and a high fire rate forgive missed shots in a way the sniper cannot.</p>
-                </div>
-                <div class="sketch-card" style="border-left: 4px solid #e67e22;">
-                    <h3>Guns or Stand?</h3>
-                    <p>Having a Stand applies a <strong>damage penalty to base gun damage</strong>. If your build is gun-first, a Stand actively costs you output. Decide early whether you are building around firearms or Stand abilities.</p>
-                    <p>Until <strong>Tier 3</strong> you cannot equip a primary and a secondary at the same time, so most early loadouts are one gun plus mobility.</p>
-                </div>
+                <a href="/best-guns/" style="background:#2b1c11;color:#e8dfd5;text-decoration:none;padding:10px 24px;border-radius:4px;font-family:'Rye',cursive;font-size:0.9rem;letter-spacing:1px;white-space:nowrap;">Best Guns &amp; DPS Guide →</a>
             </div>
         </div>
     </section>
@@ -447,12 +308,21 @@
         </div><!-- end page-toc-main -->
     </div><!-- end page-toc-layout -->
 
-    <!-- Footer -->
+        <section id="page-update-meta" class="section" data-page-meta>
+        <div class="container">
+            <h2 class="section-title">📌 Version &amp; Last Updated</h2>
+            <div class="sketch-card">
+                <p style="margin:0;"><strong>Wiki version:</strong> <span data-site-version>2026.12.22</span>. <strong>Game version:</strong> <span data-game-version>2026 Alpha</span>. <strong>Page last updated:</strong> <time datetime="2026-12-22" data-page-updated>December 22, 2026</time>. <strong>Site last updated:</strong> <time datetime="2026-12-22" data-site-updated>December 22, 2026</time>. Stand drop rates, item mechanics, and guide content are confirmed through in-game testing and cross-checked with community reports — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Footer -->
     
     <section id="sources" style="margin-top:40px;">
         <h2 class="section-title">📌 Sources &amp; Last Verified</h2>
         <div class="sketch-card">
-            <p style="margin:0;">Last verified: <strong>November 3, 2026</strong>. Stand drop rates, item mechanics, and guide content confirmed through in-game testing and cross-checked with community reports — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>
+            <p style="margin:0;">Last verified: <strong>December 22, 2026</strong>. Stand drop rates, item mechanics, and guide content confirmed through in-game testing and cross-checked with community reports — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>
         </div>
     </section>
 
@@ -487,6 +357,7 @@
         <div class="footer-bottom">
             <p>© 2026 Bridger Western Wiki & Trello. An unofficial Bridger Western community resource.</p>
             <p>Not affiliated with BRIDGER INC. or Roblox Corporation. Bridger Western guides updated for 2026 Alpha.</p>
+            <p data-footer-meta>Wiki version <span data-site-version>2026.12.22</span> · Site last updated <time datetime="2026-12-22" data-site-updated>December 22, 2026</time> · Game version <span data-game-version>2026 Alpha</span>.</p>
         </div>
     </footer>
     
