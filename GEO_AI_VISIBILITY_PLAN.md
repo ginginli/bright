@@ -3,6 +3,7 @@
 > 依据：ILIAS ISM 推文「Want ChatGPT to recommend your SaaS?」。
 > 对本站而言，"产品"就是站点本身 → 目标是**被 AI 推荐为 Bridger Western 的首选攻略站**。
 > 基线检查日期：2026-11-02
+> 文档-站点一致性复检：2026-12-22（结果见文末「一致性核验」；下文 §二/§三 保留原始基线，未回填）
 
 ## 一、目标修正
 
@@ -19,9 +20,9 @@
 
 | 条件 | 现状 | 差距 |
 |---|---|---|
-| **1. 实体清晰**（你是谁、和同名站什么关系） | WebSite + Organization schema 已有，但 `sameAs` 缺失，`dateModified` 停在 2026-04-02 | 中 |
-| **2. 第三方反复提到这个名字** | 零 | **最大** |
-| **3. 站内有可被引用的证据页** | 65 页 + FAQ schema，做得不错 | 小 |
+| **1. 实体清晰**（你是谁、和同名站什么关系） | ~~`sameAs` 缺失，`dateModified` 停在 2026-04-02~~ → 已补 `sameAs`（X / YouTube / Discord），`dateModified` 为 2026-12-22（2026-12-22 复检） | 低 |
+| **2. 第三方反复提到这个名字** | 零（2026-12-22 复检：站外仍无第三方提及） | **最大** |
+| **3. 站内有可被引用的证据页** | 基线记 65 页；2026-12-22 实为 131 页（本地）/126 页（线上 sitemap） | 小 |
 
 结论：**条件 2 是唯一真正的瓶颈，而且它只能靠站外解决**。自己写一页"我们是最全的 Bridger Western wiki"对 AI 无效——AI 采信的是别人说的话。
 
@@ -32,7 +33,14 @@
 | best Bridger Western wiki / guide | `bridgerwestern.wiki`（EN/ES/PT 多版本）、`bridgerwestern.com` |
 | Bridger Western best stand | `bridgerwestern.wiki`、progameguides.com |
 | Bridger Western best gun | `bridgerwestern.wiki` |
-| bridgerwestern.cc | 仅 `/guides/faq/` 单页被收录 |
+| bridgerwestern.cc | ~~仅 `/guides/faq/` 单页被收录~~ → 2026-12-22 复检已多页收录，见文末 |
+
+**2026-12-22 复检（实测搜索结果）**：
+
+- `Bridger Western wiki`：前 8 名仍无本站；出现 `bridgerpedia.com`、**`bridgerwestern.site`**（新同名站，基线未记录）、`bridgerwestern.wiki`、Roblox 官方页。
+- `best stand in Bridger Western`：`progameguides.com` 与 `bridgerwestern.wiki` 占位，本站不在前列。
+- `site:bridgerwestern.cc`：`/stands/value-tier-list/`、`/locations/`、`/locations/npcs/`、`/weapons/`、`/items/` 均已被检索到——"仅一页被收录"的判断已失效。
+- 同名域名现至少 6 个：`bridgerwestern.cc`（本站）、`bridgerwestern.wiki`、`bridger-western.wiki`、`bridgerwestern.com`、`bridgerwestern.site`、`bridgerpedia.com`。
 
 存在三个高度同名域名：`bridgerwestern.cc`（本站）、`bridgerwestern.wiki`、`bridger-western.wiki`、`bridgerwestern.com`。AI 无法区分，而 `.wiki` 已经用程序化页面把 `western bridger wiki`、`wiki bridge western`、`roblox bridger western wiki` 这类**品牌变体词**全部占满。
 
@@ -291,13 +299,15 @@ AI 判断一个站能不能被引用，会看"谁在做、数据哪来的、多�
 |---|---|---|
 | P0-1 | `index.html` | `publisher` 补 `sameAs`（X / YouTube / Discord，取自站点已有链接）；`dateModified` → 2026-11-02 |
 | P0-3 | `about/index.html`（新建） | 定位一句话、数据来源（Confirmed / Community-Reported）、更新政策、独立性声明、联系方式；`AboutPage` + `Organization` schema |
-| P0-4 | `bridger-western-wiki/index.html`（新建） | 三站对比表（本站 / bridgerwestern.wiki / Pro Game Guides），只陈述可验证事实 |
-| P1-1 | `stands/stand-tier-list/index.html` | 原 `/stands/best-stands/` 内容已并入此页：按场景推荐表 + Top 3 拆解 + Tusk 避坑；原独立页已删除 |
-| P1-2 | `weapons/index.html` | 原 `/weapons/best-guns/` 内容已并入此页：10 把枪排名表 + 两个关键决策；原独立页已删除 |
-| P1-3 | `stands/stand-tier-list/index.html` | 标题改为 `Best Stands Ranked`；H1 副标题与首屏结论块；`Article` 补 `dateModified` / `author` |
-| 同步 | `llms.txt` / `llms-full.txt` / `sitemap.xml` / `robots.txt` / `components/nav.html` / `components/footer.html` / `style.css` | Quick Answers 区块、删除页引用清理、导航入口、`.answer-box` 样式 |
+| P0-4 | `bridger-western-wiki/index.html`（新建） | 三站对比表（本站 / bridgerwestern.wiki / Pro Game Guides），只陈述可验证事实。**2026-12-22 复检**：页面已扩为 7 个对象（Trello / Bridgerpedia / Fandom / 本站 / .com / .wiki / Pro Game Guides），本行描述过时 |
+| P1-1 | `stands/stand-tier-list/index.html` | 原 `/stands/best-stands/` 内容已并入此页：按场景推荐表 + Top 3 拆解 + Tusk 避坑；**`/stands/best-stands/` 线上 404，合并成立** |
+| P1-2 | `weapons/index.html` | 原 `/weapons/best-guns/` 内容已并入此页：10 把枪排名表 + 两个关键决策；**但 `/best-guns/`、`/best-stand-tier-list/` 两个独立页并未删除**，见文末不一致项 D1 |
+| P1-3 | `stands/stand-tier-list/index.html` | 标题改为 `Best Stands Ranked`；H1 副标题与首屏结论块；`Article` 补 `dateModified` / `author`（线上已核对一致） |
+| 同步 | `llms.txt` / `llms-full.txt` / `sitemap.xml` / `robots.txt` / `components/nav.html` / `components/footer.html` / `style.css` | Quick Answers 区块、删除页引用清理、导航入口、`.answer-box` 样式。**2026-12-22 复检**：`llms.txt`、`nav.html`、`sitemap.xml` 仍含 `/best-guns/`、`/best-stand-tier-list/`，"删除页引用清理"未落实 |
 
 **合并决策**：为避免与 tier list 内容重复、降低维护成本，best-stands 与 best-guns 不保留为独立页，结论段与排名表已合并进 `stand-tier-list` 和 `weapons` 主页。
+
+**该决策与现状不符（2026-12-22）**：`/best-guns/`（22.9 KB）与 `/best-stand-tier-list/`（24.0 KB）仍在源码、导航、sitemap、llms.txt 中，且线上均返回 200、canonical 指向自身。二者与 `/weapons/`、`/stands/stand-tier-list/` 的正文词重叠率分别为 40% / 28%（Jaccard），即文档要避免的重复内容仍然存在。
 
 **待人工确认**：`llms.txt` 里的 `Last Updated` 与各页 `dateModified` 目前统一写 2026-11-02；后续每次真实改动需要同步更新，不要回填旧日期。
 
@@ -322,3 +332,25 @@ AI 判断一个站能不能被引用，会看"谁在做、数据哪来的、多�
 | 题库 | Q01–Q40 冻结；原 8 题映射为 Q01、Q02、Q05、Q06、Q11、Q12、Q13、Q16 |
 | 命中规则 | 同题 3 次，≥2 次出现本站 URL |
 | 到站 | GA4 Session source；本站无注册，行为看参与会话和已有事件 |
+
+---
+
+## 一致性核验（2026-12-22）
+
+对照口径：本地源码（工作区 HEAD + 未提交改动）→ 线上 `https://bridgerwestern.cc`（curl 实抓）→ 实际搜索结果（2026-12-22 实测）。只记录可复现的差异。
+
+| ID | 文档说的 | 实际 | 证据 | 状态 |
+|---|---|---|---|---|
+| D1 | best-guns / best-stand-tier-list 已合并删除 | 两页仍在：`/best-guns/`、`/best-stand-tier-list/` 线上 200，canonical 指向自身，且在 `components/nav.html`、`sitemap.xml`、`llms.txt` 中 | 源码目录 + 线上 HEAD 200 | 待决策 |
+| D2 | 线上已删除 `/stands/best-stands/`、`/weapons/best-guns/` | 成立 | 线上 404 | 通过 |
+| D3 | 65 页 | 本地 131 页 / 线上 sitemap 126 页 | `sitemap.xml` 计数 | 文档已过时（已在本页 §二 更正） |
+| D4 | `bridgerwestern.cc` 仅 `/guides/faq/` 被收录 | 已多页被检索到（value-tier-list、locations、npcs、weapons、items） | `site:` 实测 | 文档已过时（已在本页 §三 更正） |
+| D5 | 竞品为 `.wiki` / `.com` / Pro Game Guides | 另有 `bridgerpedia.com`、`bridgerwestern.site`（新同名站） | 搜索实测 | 文档已过时（已在本页 §三 补） |
+| D6 | 对比页为三站对比 | 现为 7 对象对比（Trello / Bridgerpedia / Fandom / 本站 / .com / .wiki / PGG） | `bridger-western-wiki/index.html` | 文档已过时（已在 §已执行 标注） |
+| D7 | 未提交改动未部署 | 本地 sitemap 有 5 个线上仍 404 的 URL：`/data/`、`/guides/appearance/`、`/guides/gamepasses/`、`/guides/trivia/`、`/locations/loot/`（均为未跟踪文件） | 本地 vs 线上 sitemap 差集 | **阻塞项** |
+| D8 | `llms.txt` 是全站事实清单 | 本地 `llms.txt` / `llms-full.txt` 含 8 个线上 404 链接：4 个未部署页面 + `/data/` + 3 个 CSV；另有 3 个 `.html` 链接走 308 跳转 | 链接 HEAD 批量检测 | **阻塞项** |
+| D9 | `sameAs` 取自站点已有链接 | X / Discord 返回 200，但无法从 HTTP 状态确认账号真实存在（X 对任意 handle 也返回 200）；YouTube handle（本环境超时未验证） | curl | 待人工确认 |
+
+D7、D8 的成因相同：`data/`、`guides/appearance/`、`guides/gamepasses/`、`guides/trivia/`、`locations/loot/` 五个目录仍是未跟踪文件（`git status` 显示 `??`），索引文件已先行生成。**在提交并部署前，sitemap 与 llms.txt 会向爬虫推送 404**，这比文档写错更直接伤害 GEO。
+
+D9 的处理原则：`sameAs` 必须是真实存在且可访问的账号；若 YouTube / X 账号尚未创建，应从 schema 中移除，而不是留着死链——AI 做实体消歧时会核对 `sameAs` 目标。

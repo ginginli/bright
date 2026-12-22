@@ -138,8 +138,11 @@ class PageCreator {
             
             // 2. Create HTML file from template
             this.createHtmlFile(pageData);
+
+            // 3. Register the page in the unified version/date registry
+            this.registerPageMeta(pageData);
             
-            // 3. Run content indexer to update all files
+            // 4. Run content indexer to update all files
             this.runContentIndexer();
             
             console.log('\n✅ Page created successfully!');
@@ -260,6 +263,21 @@ class PageCreator {
     /**
      * Run content indexer to update all files
      */
+    registerPageMeta(pageData) {
+        const urlPath = pageData.url.replace(this.siteUrl, '') || '/';
+        const metaScript = path.join(this.basePath, 'scripts', 'page-meta.js');
+        if (!fs.existsSync(metaScript)) {
+            console.warn('⚠️  Page meta script not found, skipping version/date registration');
+            return;
+        }
+        try {
+            const { execSync } = require('child_process');
+            execSync(`node ${metaScript} touch ${urlPath}`, { stdio: 'inherit' });
+        } catch (error) {
+            console.warn('⚠️  Could not register page meta:', error.message);
+        }
+    }
+
     runContentIndexer() {
         const indexerPath = path.join(this.basePath, 'scripts', 'content-indexer.js');
         

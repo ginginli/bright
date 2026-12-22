@@ -1,0 +1,36 @@
+TY  - DATA
+AU  - Bridger Western Wiki & Trello
+TI  - Bridger Western Weapon DPS, TTK and Stand Comparison Dataset
+PY  - 2026
+DA  - 2026/12/22
+UR  - https://bridgerwestern.cc/data/#weapon-dps
+L2  - https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv
+LA  - en
+C1  - 2026 Alpha, dataset version 2026.12.22
+C2  - CC BY 4.0
+ER  -
+
+TY  - DATA
+AU  - Bridger Western Wiki & Trello
+TI  - Bridger Western Drop Rates Dataset
+PY  - 2026
+DA  - 2026/12/22
+UR  - https://bridgerwestern.cc/data/#drop-rates
+L2  - https://bridgerwestern.cc/data/bridger-western-drop-rates.csv
+LA  - en
+C1  - 2026 Alpha, dataset version 2026.12.22
+C2  - CC BY 4.0
+N1  - Official Trello and community-sample rates are separate measurements
+ER  -
+
+TY  - DATA
+AU  - Bridger Western Wiki & Trello
+TI  - Bridger Western Farming Drop Rates, Time and Yield Dataset
+PY  - 2026
+DA  - 2026/12/22
+UR  - https://bridgerwestern.cc/data/#farming
+L2  - https://bridgerwestern.cc/data/bridger-western-farming.csv
+LA  - en
+C1  - 2026 Alpha, dataset version 2026.12.22
+C2  - CC BY 4.0
+ER  -

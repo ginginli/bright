@@ -5,8 +5,12 @@
   "scripts": {
     "new-page": "node scripts/create-page.js",
     "index-content": "node scripts/content-indexer.js",
-    "sync-all": "node scripts/content-indexer.js",
-    "test": "echo \"Testing scripts...\" && node scripts/content-indexer.js",
+    "sync-all": "node scripts/page-meta.js sync && node scripts/content-indexer.js",
+    "init-meta": "node scripts/page-meta.js init",
+    "sync-meta": "node scripts/page-meta.js sync",
+    "check-meta": "node scripts/page-meta.js check",
+    "touch-page": "node scripts/page-meta.js touch",
+    "test": "echo \"Testing scripts...\" && node scripts/page-meta.js check && node scripts/content-indexer.js",
     "pre-commit": "node scripts/pre-commit-hook.js"
   },
   "keywords": ["wiki", "bridger", "western", "roblox"],

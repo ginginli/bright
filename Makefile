@@ -1,6 +1,6 @@
 # Makefile for Bridger Western Wiki
 
-.PHONY: help new-page index-content sync-all test clean enable-dynamic-ads
+.PHONY: help new-page index-content sync-all sync-meta check-meta test clean enable-dynamic-ads
 
 # Default target
 help:
@@ -8,7 +8,9 @@ help:
 	@echo ""
 	@echo "  make new-page         Create a new page interactively"
 	@echo "  make index-content    Index all content and update documentation"
-	@echo "  make sync-all         Sync all content (index + update files)"
+	@echo "  make sync-meta        Sync wiki version and last-updated dates"
+	@echo "  make check-meta       Check homepage/FAQ version and date consistency"
+	@echo "  make sync-all         Sync page dates, then index all content"
 	@echo "  make enable-dynamic-ads Enable dynamic ads for existing pages"
 	@echo "  make test             Test the scripts"
 	@echo "  make clean            Remove temporary files"
@@ -24,8 +26,17 @@ index-content:
 	@echo "🔍 Indexing all content..."
 	@node scripts/content-indexer.js
 
+# Sync version/dates, then index everything
+sync-meta:
+	@echo "🗓️  Syncing wiki version and page dates..."
+	@node scripts/page-meta.js sync
+
+check-meta:
+	@echo "🔎 Checking version and update-date consistency..."
+	@node scripts/page-meta.js check
+
 # Sync everything (run all sync tasks)
-sync-all: index-content
+sync-all: sync-meta index-content
 	@echo "✅ All content synchronized!"
 
 # Enable dynamic ads for existing pages

@@ -29,6 +29,8 @@ class PreCommitHook {
             if (newHtmlFiles.length > 0) {
                 this.showReminder(newHtmlFiles);
             }
+
+            this.checkPageMeta();
             
         } catch (error) {
             console.warn('⚠️  Could not check for new pages:', error.message);
@@ -83,6 +85,13 @@ class PreCommitHook {
         
         console.log('💡 You can continue with the commit, but remember to sync content later.');
         console.log('   To skip this check in the future, remove or disable this hook.\n');
+    }
+
+    checkPageMeta() {
+        const scriptPath = path.join(this.basePath, 'scripts', 'page-meta.js');
+        if (!fs.existsSync(scriptPath)) return;
+        console.log('🗓️  Checking wiki version and update dates...');
+        execSync('node scripts/page-meta.js check', { stdio: 'inherit' });
     }
 }
 

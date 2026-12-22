@@ -1,0 +1,25 @@
+item_or_event,rate,label,source,what_it_measures,expected_attempts,source_page,published,notes
+Legendary fishing pull,0.2%,Official Trello,"Fishing Rod card, no bait",Legendary pull,About 500,https://bridgerwestern.cc/drop-rates/,2026-12-22,Legendary pull can be Arrow Shard or Golden Bass
+Legendary fishing pull,0.4%,Official Trello,"Fishing Rod card, bait in inventory",Legendary pull,About 250,https://bridgerwestern.cc/drop-rates/,2026-12-22,Bait listed at 10 Moola
+Legendary fishing,0.1–0.2%,Official Trello,Arrow Shards card,Legendary fishing,"About 1,000–500",https://bridgerwestern.cc/stands/arrow-shard/,2026-12-22,"Range, not a single exact rate"
+Legendary pool,0.1%,Community sample,"Alpha v0.4, 20,000+ pulls",Legendary pool,"About 1,000",https://bridgerwestern.cc/fishing/,2026-12-22,Older sample still published; Trello rates currently differ
+Common fish pool,81.7%,Community sample,Alpha v0.4 sample,Fishing pull,—,https://bridgerwestern.cc/fishing/,2026-12-22,"Cod 35, Snapper 25, Bass 45 Moola"
+Chest pool,16.25%,Community sample,Alpha v0.4 sample,Fishing pull,—,https://bridgerwestern.cc/fishing/,2026-12-22,Random loot; Dogbane can appear from chests at 4%
+Epic fishing pool,Sample 2%; Trello 4%,Sources labelled,Community sample and Fishing Rod Trello,Fishing pull,Sample Mares Leg about 50,https://bridgerwestern.cc/fishing/,2026-12-22,"Trello Epic items: Snubnose, Mares Leg, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile"
+Mares Leg,2%,Community sample,Alpha v0.4 sample,Epic fishing drop previously listed as Mares Leg only,50 pulls,https://bridgerwestern.cc/tools/farming-calculator/mares-leg/,2026-12-22,"Repair 1,500 Moola. Current Trello Epic pool is 4% and includes more items"
+Golden Bass sale,"currently 1,500 Moola",Official Trello,Fishing Rod card,Current sale value,—,https://bridgerwestern.cc/tools/farming-calculator/golden-bass/,2026-12-22,"Intended later sale 15,000. Fishing Rod card says currently bugged"
+Corpse Part hold success,~15–20% after a long hold; ~5% instant,Community-reported,How to Get a Stand,Stand obtainment,About 7 solo attempts at modeled 15%,https://bridgerwestern.cc/stands/how-to-get-stand/,2026-12-22,
+Corpse Part Stand rarity,5% Rare / 95% Common,Official Trello,Stand Info,Stand roll after Corpse Part,—,https://bridgerwestern.cc/stands/weather-report/,2026-12-22,
+Shiny skin on a Stand roll,5%,Wiki Stand pages,Stand skins,Any obtainment,—,https://bridgerwestern.cc/stands/skins/,2026-12-22,
+Tusk from Saint’s Left Arm,6%,Official Trello,Current Tusk page,Unique obtainment,—,https://bridgerwestern.cc/stands/tusk-acts/,2026-12-22,Older wiki copy said 2%
+D4C after Saint’s Heart,16% with 15 killstreak,Official Trello,D4C page,Unique obtainment,—,https://bridgerwestern.cc/stands/d4c/,2026-12-22,Also kill and standless requirements
+White Album in Winter,~8% any Corpse Part merge,Official Trello,White Album page,Unique obtainment,—,https://bridgerwestern.cc/stands/white-album/,2026-12-22,
+Emperor while holding a gun,~8% Corpse Part fuse,Official Trello,Emperor page,Unique obtainment,—,https://bridgerwestern.cc/stands/emperor/,2026-12-22,
+Ball Breaker at max spin,10% Corpse Part fuse,Official Trello,Ball Breaker page,Unique obtainment,—,https://bridgerwestern.cc/stands/ball-breaker/,2026-12-22,
+Oh Lonesome Me with lasso,100% Corpse Part fuse,Official Trello,Oh Lonesome Me page,Unique obtainment,—,https://bridgerwestern.cc/stands/oh-lonesome-me/,2026-12-22,
+Dogbane Herb from chests,4%,Item page,Dogbane Herb,Chest loot,"25 chests expected, before chest drop rate",https://bridgerwestern.cc/items/dogbane-herb/,2026-12-22,
+Dogbane from swamp trees,5%,Official Trello,Wildlife,Tree harvest,—,https://bridgerwestern.cc/guides/wildlife/,2026-12-22,
+Rokakaka Seeds from trees,2% swamp and normal trees,Official Trello,Wildlife,Tree harvest,—,https://bridgerwestern.cc/guides/wildlife/,2026-12-22,
+Wooden Stake from trees,5%,Official Trello,Wildlife,Tree harvest,—,https://bridgerwestern.cc/guides/wildlife/,2026-12-22,
+Gyro spawn,1/100 every 90 seconds,Gyro page,Locations,NPC spawn,—,https://bridgerwestern.cc/locations/gyro/,2026-12-22,One Gyro per server
+Hunter trade Arrow Shard / Rokakaka / Dogbane,No published percent,Official Trello,Wildlife,Hunter trade,Not calculated,https://bridgerwestern.cc/guides/wildlife/,2026-12-22,This dataset does not invent a percentage

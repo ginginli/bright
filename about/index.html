@@ -172,8 +172,16 @@
         <section id="updates">
             <h2 class="section-title">🗓️ Update Policy</h2>
             <div class="sketch-card">
-                <p>Pages are reviewed against the current <strong>2026 Alpha</strong> build. Each guide carries a visible "last updated" date, and the structured data on every page carries a matching <code>dateModified</code> value.</p>
-                <p>When a patch changes drop rates, ability behaviour or weapon stats, the affected pages are revised first — tier lists and acquisition guides take priority over cosmetic pages.</p>
+                <p>Pages are reviewed against the current <strong>2026 Alpha</strong> build. The wiki uses one shared version and site update date, stored in <code>data/site-meta.json</code>. Each guide carries a visible "last updated" date, and the structured data on every page carries a matching <code>dateModified</code> value.</p>
+                <p>When a page is revised, that page date is updated first. If the change is newer than the current site date, the wiki version and homepage date move with it. Sitemap, <code>llms-full.txt</code>, and the shared footer are then synced from the same registry. When a patch changes drop rates, ability behaviour or weapon stats, the affected pages are revised first — tier lists and acquisition guides take priority over cosmetic pages.</p>
+            </div>
+        </section>
+
+        <section id="cite-data">
+            <h2 class="section-title">📑 Citing This Wiki</h2>
+            <div class="sketch-card">
+                <p>Unique calculator and drop-rate numbers are published as public materials on <a href="/data/">Public Data</a>. That catalog includes copy-paste citations, reuse terms, and CSV/JSON downloads for weapon DPS, labelled drop rates, and farming math.</p>
+                <p>When you quote a number, keep the source label, link the canonical page, and include the published date. Community-sample rates and Official Trello rates are different measurements.</p>
             </div>
         </section>
 

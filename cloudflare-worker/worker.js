@@ -48,11 +48,11 @@ Stand Tiers: S-Tier: The World, D4C, Killer Queen. A-Tier: Star Platinum, TWAU, 
 
 How to get a Stand: (1) Arrow Shard fishing — 0.1% drop rate, guarantees a Stand. (2) Corpse Part KOTH — requires 3+ players, yellow beam in sky, hold to absorb (15-20% cap). Left Arm gives Tusk (official Trello 6% chance). Stands are permanent. Stand penalty: reduces gun damage.
 
-The World: Long Timestop ~5s, Shinei autolock punch, Knife Toss, Kick Barrage. RARE.
+The World: Time Stop 1-5s, Teleport, Knife Throw, Kick Barrage. RARE.
 D4C: Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice. DEFAULT.
 Killer Queen: Plant Bomb/Detonate, Sheer Heart Attack, Stray Cat air bubble. DEFAULT.
 Star Platinum: Skull Breaker, Star Finger, Timestop Movement. Star's Essence is guaranteed from using timestop movement; use Star's Essence to evolve to SPTW. RARE.
-Star Platinum The World: Heavy Punch, Triple Bearing Shots, 2s Time Stop, Grab Beatdown. DEFAULT.
+Star Platinum The World: Barrage, Ora Punch, Bearing Shot, Time Stop 1-3s, Beatdown. DEFAULT.
 King Crimson: Epitaph auto-dodge, Time Erasure (iframes+speed), Donut impale. RARE.
 Tusk Acts 1-4: Cripple passive (cannot walk or use guns). Left Arm only (official Trello 6%). Nail Bullets, Nail Glide, Golden Rotation Bullet.
 Hermit Purple: Grapple, Chop/Dropkick. Utility. DEFAULT.
@@ -90,7 +90,7 @@ Arrow Shard: 0.1% fishing drop. Guarantees random Stand. Cannot be stored/traded
 
 Primary weapons (9): Taurus .357 (starter revolver), Schofield 6 (revolver), Whitney Dragoon (high dmg revolver), Dual Derringers (fast pistol), Mauser (low recoil pistol), Winchester Repeater (8-bullet rifle), Bow (Silver/Dynamite arrows), Malcom .70 (sniper, headshots 50dmg), Bolt Action Rifle (unobtainable).
 
-Secondary weapons (6, requires Tier 3): Mares Leg (7 bullets, faster Winchester), Sabre (melee, parries sabres/vampires), Colt Ocelot (ricochet revolver), DB Shotgun (double barrel), Tommy Gun (25 bullets SMG), Maverick 88 (pump shotgun, 6 pellets).
+Secondary weapons (6, requires Tier 3): Mares Leg (7 bullets, faster Winchester), Sabre (melee, parries sabres/vampires), Colt Ocelot (ricochet revolver), DB Shotgun (double barrel), Tommy Gun (25 bullets SMG), Maverick 88 (pump shotgun, 9 pellets, 4 chambered).
 
 Mares Leg: Fish it (2% Epic drop), drops rusted. Repair at Flint the Blacksmith for 1,500 Moola. Tier 3 required to equip with primary.
 
@@ -143,7 +143,7 @@ Rokakaka Fruit: Two Tier 3 Stand users split it together. Equalizes ages, swaps 
 ## Fishing
 
 Fishing rod: 150 Moola. Bait: 10 Moola (2x faster). Location: Tackle Bait shop (follow train tracks).
-Drop rates: Common 81.7% (Cod $35, Snapper $25, Bass $45), Rare 16.25% (Chests), Epic 2% (Mares Leg), Legendary 0.1% (Golden Bass 15,000 Moola, Arrow Shard).
+Drop rates: Common 81.7% (Cod $35, Snapper $25, Bass $45), Rare 16.25% (Chests), Epic sample 2% / Trello 4% (Snubnose, Mares Leg, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile), Legendary sample 0.1% / Trello 0.2% (Golden Bass currently 1,500 Moola, intended 15,000 later; Arrow Shard).
 All water sources have same drop rates. Fishing is safest Moola farming method.
 
 ## Locations

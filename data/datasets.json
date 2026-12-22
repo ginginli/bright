@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DataCatalog",
+  "name": "Bridger Western Public Data Catalog",
+  "description": "Machine-readable index of the three public Bridger Western datasets published on bridgerwestern.cc: weapon DPS and TTK, source-labelled drop rates, and farming time and yield. Each entry lists its canonical page, CSV and JSON downloads, license, version, and a ready-to-paste citation.",
+  "url": "https://bridgerwestern.cc/data/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Bridger Western Wiki & Trello",
+    "url": "https://bridgerwestern.cc/"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseName": "Creative Commons Attribution 4.0 International",
+  "version": "2026.12.22",
+  "gameVersion": "2026 Alpha",
+  "dateModified": "2026-12-22",
+  "inLanguage": "en-US",
+  "isAccessibleForFree": true,
+  "citation": "Bridger Western Wiki & Trello. Bridger Western Public Data Catalog. 22 December 2026. https://bridgerwestern.cc/data/",
+  "datasets": [
+    {
+      "id": "weapon-dps",
+      "name": "Bridger Western Weapon DPS, TTK and Stand Comparison Dataset",
+      "description": "Published weapon stats, ideal DPS, realistic DPS, time to kill, and 20% Stand penalty comparisons for 15 primary, secondary, and specialty weapons.",
+      "page": "https://bridgerwestern.cc/data/#weapon-dps",
+      "sourcePage": "https://bridgerwestern.cc/tools/dps-calculator/",
+      "rows": 15,
+      "variables": [
+        "magazine size",
+        "damage per shot",
+        "fire rate",
+        "reload time",
+        "ideal DPS",
+        "realistic DPS",
+        "body TTK",
+        "headshot TTK",
+        "Stand penalty DPS"
+      ],
+      "distributions": [
+        { "format": "text/csv", "url": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv" },
+        { "format": "application/json", "url": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.json" }
+      ],
+      "dateModified": "2026-12-22",
+      "version": "2026 Alpha",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Bridger Western Wiki & Trello. Bridger Western Weapon DPS, TTK and Stand Comparison Dataset. 22 December 2026. https://bridgerwestern.cc/data/#weapon-dps",
+      "bibtexKey": "bridgerwestern2026dps"
+    },
+    {
+      "id": "drop-rates",
+      "name": "Bridger Western Drop Rates Dataset",
+      "description": "Source-labelled drop rates for fishing, Stand obtainment, gathering, and unique routes, keeping Official Trello text separate from the Alpha v0.4 community fishing sample.",
+      "page": "https://bridgerwestern.cc/data/#drop-rates",
+      "sourcePage": "https://bridgerwestern.cc/drop-rates/",
+      "rows": 24,
+      "variables": [
+        "item or event",
+        "rate",
+        "source label",
+        "what it measures",
+        "expected attempts"
+      ],
+      "distributions": [
+        { "format": "text/csv", "url": "https://bridgerwestern.cc/data/bridger-western-drop-rates.csv" },
+        { "format": "application/json", "url": "https://bridgerwestern.cc/data/bridger-western-drop-rates.json" }
+      ],
+      "dateModified": "2026-12-22",
+      "version": "2026 Alpha",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Bridger Western Wiki & Trello. Bridger Western Drop Rates Dataset. 22 December 2026. https://bridgerwestern.cc/data/#drop-rates",
+      "bibtexKey": "bridgerwestern2026drops",
+      "notes": "Official Trello figures and community-sample figures are different measurements. Do not merge them into one Legendary number."
+    },
+    {
+      "id": "farming",
+      "name": "Bridger Western Farming Drop Rates, Time and Yield Dataset",
+      "description": "Published farming math for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, Moola per hour, and Tarot Card rolls, including expected attempts, time, cost, yield, and 50/75/90/99% confidence ranges.",
+      "page": "https://bridgerwestern.cc/data/#farming",
+      "sourcePage": "https://bridgerwestern.cc/tools/farming-calculator/",
+      "rows": 8,
+      "variables": [
+        "target",
+        "published rate",
+        "rate source",
+        "expected attempts",
+        "expected time",
+        "cost",
+        "yield",
+        "confidence attempts"
+      ],
+      "distributions": [
+        { "format": "text/csv", "url": "https://bridgerwestern.cc/data/bridger-western-farming.csv" },
+        { "format": "application/json", "url": "https://bridgerwestern.cc/data/bridger-western-farming.json" }
+      ],
+      "dateModified": "2026-12-22",
+      "version": "2026 Alpha",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Bridger Western Wiki & Trello. Bridger Western Farming Drop Rates, Time and Yield Dataset. 22 December 2026. https://bridgerwestern.cc/data/#farming",
+      "bibtexKey": "bridgerwestern2026farming"
+    }
+  ]
+}

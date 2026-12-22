@@ -1,0 +1,411 @@
+{
+  "wikiVersion": "2026.12.22",
+  "gameVersion": "2026 Alpha",
+  "siteUpdated": "2026-12-22",
+  "pageCount": 131,
+  "priorityPages": [
+    "/",
+    "/fishing/faq/",
+    "/guides/faq/",
+    "/stands/faq/",
+    "/items/faq/",
+    "/cards/faq/",
+    "/locations/faq/",
+    "/weapons/faq/"
+  ],
+  "pages": {
+    "/about/": {
+      "updated": "2026-11-02"
+    },
+    "/best-guns/": {
+      "updated": "2026-12-22"
+    },
+    "/best-stand-tier-list/": {
+      "updated": "2026-12-22"
+    },
+    "/bridger-western-wiki/": {
+      "updated": "2026-12-22"
+    },
+    "/cards/all-cards/": {
+      "updated": "2026-12-22"
+    },
+    "/cards/card-builds/": {
+      "updated": "2026-11-03"
+    },
+    "/cards/faq/": {
+      "updated": "2026-12-22"
+    },
+    "/cards/high-noon/": {
+      "updated": "2026-11-03"
+    },
+    "/cards/how-to-get-cards/": {
+      "updated": "2026-11-03"
+    },
+    "/cards/": {
+      "updated": "2026-12-22"
+    },
+    "/cards/sancta-irae/": {
+      "updated": "2026-12-22"
+    },
+    "/data/": {
+      "updated": "2026-12-22"
+    },
+    "/drop-rates/": {
+      "updated": "2026-12-22"
+    },
+    "/farming-guide/": {
+      "updated": "2026-12-22"
+    },
+    "/fishing/faq/": {
+      "updated": "2026-12-22"
+    },
+    "/fishing/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/appearance/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/beginner-guide/": {
+      "updated": "2026-11-03"
+    },
+    "/guides/bosses/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/cleric/cantus/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/cleric/ignis/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/cleric/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/cleric/nihil/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/cleric/obtainment/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/cleric/progression/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/cleric/terra/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/controls/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/crafting/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/enemies/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/faq/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/gamepasses/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/": {
+      "updated": "2026-11-03"
+    },
+    "/guides/mechanics/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/quests/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/trivia/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/upcoming/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/vampire/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/wildlife/": {
+      "updated": "2026-12-22"
+    },
+    "/how-to-get-every-stand/": {
+      "updated": "2026-12-22"
+    },
+    "/": {
+      "updated": "2026-12-22"
+    },
+    "/items/clockwork-arm/": {
+      "updated": "2026-12-22"
+    },
+    "/items/dogbane-herb/": {
+      "updated": "2026-11-03"
+    },
+    "/items/faq/": {
+      "updated": "2026-12-22"
+    },
+    "/items/": {
+      "updated": "2026-12-22"
+    },
+    "/items/pickaxe/": {
+      "updated": "2026-11-03"
+    },
+    "/items/rokakaka-fruit/": {
+      "updated": "2026-11-03"
+    },
+    "/items/silver-dagger/": {
+      "updated": "2026-11-03"
+    },
+    "/locations/crucible/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/faq/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/gyro/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/horses/": {
+      "updated": "2026-11-03"
+    },
+    "/locations/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/loot/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/map/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/red-corner-fight-club/": {
+      "updated": "2026-11-03"
+    },
+    "/locations/spawn-locations/": {
+      "updated": "2026-11-03"
+    },
+    "/locations/wekapipo/": {
+      "updated": "2026-12-22"
+    },
+    "/ru/": {
+      "updated": "2026-12-22"
+    },
+    "/ru/locations/map/": {
+      "updated": "2026-12-22"
+    },
+    "/ru/stands/stand-abilities/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/20th-century-boy/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/arrow-shard/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/ball-breaker/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/c-moon/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/catch-the-rainbow/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/chocolate-disco/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/corpse-part-guide/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/corpse-part-locations/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/crazy-diamond/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/cream-starter/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/cream/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/d4c/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/discord-coordination/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/emperor/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/faq/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/gold-experience-requiem/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/gold-experience/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/green-day/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/hermit-purple/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/hey-ya/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/hierophant-green/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/how-to-get-stand/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/killer-queen/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/king-crimson/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/kraftwerk/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/magicians-red/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/mandom/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/metallica/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/mr-president/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/oasis/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/oh-lonesome-me/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/oyecomova/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/practical-acquisition/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/purple-haze/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/silver-chariot/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/six-pistols/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/skins/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/soft-and-wet/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/stand-abilities/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/stand-tier-list/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/star-platinum-the-world/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/star-platinum/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/sticky-fingers/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/stone-free/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/the-fool/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/the-hand/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/the-world/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/tubular-bells/": {
+      "updated": "2026-11-03"
+    },
+    "/stands/tusk-acts/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/twau/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/value-tier-list/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/weather-report/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/white-album/": {
+      "updated": "2026-12-22"
+    },
+    "/stands/whitesnake/": {
+      "updated": "2026-11-03"
+    },
+    "/tools/dps-calculator/": {
+      "updated": "2026-12-22"
+    },
+    "/tools/farming-calculator/arrow-shard/": {
+      "updated": "2026-12-22"
+    },
+    "/tools/farming-calculator/card-roll/": {
+      "updated": "2026-12-22"
+    },
+    "/tools/farming-calculator/corpse-part/": {
+      "updated": "2026-12-22"
+    },
+    "/tools/farming-calculator/golden-bass/": {
+      "updated": "2026-12-22"
+    },
+    "/tools/farming-calculator/": {
+      "updated": "2026-12-22"
+    },
+    "/tools/farming-calculator/mares-leg/": {
+      "updated": "2026-12-22"
+    },
+    "/tools/farming-calculator/moola-per-hour/": {
+      "updated": "2026-12-22"
+    },
+    "/weapons/faq/": {
+      "updated": "2026-11-03"
+    },
+    "/weapons/": {
+      "updated": "2026-12-22"
+    },
+    "/weapons/mares-leg/": {
+      "updated": "2026-11-03"
+    },
+    "/weapons/primary-weapons/": {
+      "updated": "2026-11-03"
+    },
+    "/weapons/secondary-weapons/": {
+      "updated": "2026-11-03"
+    },
+    "/weapons/specialty/": {
+      "updated": "2026-12-22"
+    },
+    "/weapons/weapon-mechanics/": {
+      "updated": "2026-11-03"
+    }
+  }
+}

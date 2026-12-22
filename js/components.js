@@ -109,6 +109,13 @@ class ComponentLoader {
         }
 
         this.loadStandObtainment();
+        this.loadPageMeta();
+    }
+
+    loadPageMeta() {
+        this.loadScriptOnce('/js/page-meta.js')
+            .then(() => window.PageMeta && window.PageMeta.apply())
+            .catch((error) => console.error('Page meta could not be loaded:', error));
     }
 
     loadScriptOnce(src) {

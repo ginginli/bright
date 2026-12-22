@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bridger Western Public Data – Cite DPS, Drops &amp; Farms</title>
+    <meta name="description" content="Cite Bridger Western DPS, drop rates, and farming math. Public HTML tables plus CSV and JSON downloads, dated 22 December 2026, with source labels.">
+    <meta name="keywords" content="Bridger Western data, Bridger Western DPS dataset, Bridger Western drop rates CSV, Bridger Western farming data, cite Bridger Western wiki">
+    <link rel="canonical" href="https://bridgerwestern.cc/data/">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow">
+    <meta name="ai-content-declaration" content="ai-assisted">
+    <link rel="alternate" type="text/plain" href="https://bridgerwestern.cc/llms.txt">
+    <link rel="alternate" type="text/plain" href="https://bridgerwestern.cc/llms-full.txt">
+    <link rel="alternate" type="text/csv" href="https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv" title="Weapon DPS CSV">
+    <link rel="alternate" type="text/csv" href="https://bridgerwestern.cc/data/bridger-western-drop-rates.csv" title="Drop rates CSV">
+    <link rel="alternate" type="text/csv" href="https://bridgerwestern.cc/data/bridger-western-farming.csv" title="Farming CSV">
+    <link rel="alternate" type="application/json" href="https://bridgerwestern.cc/data/datasets.json" title="Dataset catalog JSON">
+    <link rel="alternate" type="text/x-bibtex" href="https://bridgerwestern.cc/data/bridger-western-datasets.bib" title="BibTeX citations">
+    <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://bridgerwestern.cc/data/">
+    <meta property="og:title" content="Bridger Western Public Data – Cite DPS, Drops &amp; Farms">
+    <meta property="og:description" content="Public datasets for weapon DPS, labelled drop rates, and farming math. CSV, JSON, and copy-paste citations.">
+    <meta property="og:image" content="https://bridgerwestern.cc/background.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bridger Western Public Data and Citation Kit">
+    <meta property="og:site_name" content="Bridger Western Wiki &amp; Trello">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@bridgerwestern">
+    <meta name="twitter:creator" content="@bridgerwestern">
+    <meta name="twitter:title" content="Bridger Western Public Data – Cite DPS, Drops &amp; Farms">
+    <meta name="twitter:description" content="Public datasets for weapon DPS, labelled drop rates, and farming math. CSV, JSON, and copy-paste citations.">
+    <meta name="twitter:image" content="https://bridgerwestern.cc/background.png">
+    <meta name="twitter:image:alt" content="Bridger Western Public Data and Citation Kit">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Bridger Western Public Data and Citation Kit",
+        "description": "Canonical public datasets for Bridger Western weapon DPS, labelled drop rates, and farming math, with CSV and JSON downloads and reuse terms.",
+        "url": "https://bridgerwestern.cc/data/",
+        "datePublished": "2026-12-22",
+        "dateModified": "2026-12-22",
+        "inLanguage": "en-US",
+        "isPartOf": { "@type": "WebSite", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
+        "publisher": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Bridger Western Weapon DPS, TTK and Stand Comparison Dataset",
+        "description": "Published Bridger Western weapon stats, ideal DPS, realistic DPS, time to kill, and 20% Stand penalty comparisons for 15 primary and secondary weapons.",
+        "@id": "https://bridgerwestern.cc/data/#weapon-dps",
+        "url": "https://bridgerwestern.cc/data/#weapon-dps",
+        "identifier": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv",
+        "creator": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
+        "publisher": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creditText": "Bridger Western Wiki & Trello",
+        "isAccessibleForFree": true,
+        "version": "2026.12.22",
+        "inLanguage": "en-US",
+        "citation": "Bridger Western Wiki & Trello. Bridger Western Weapon DPS, TTK and Stand Comparison Dataset. 22 December 2026. https://bridgerwestern.cc/data/#weapon-dps",
+        "dateModified": "2026-12-22",
+        "temporalCoverage": "2026",
+        "variableMeasured": ["magazine size", "damage per shot", "fire rate", "reload time", "ideal DPS", "realistic DPS", "TTK", "Stand penalty DPS"],
+        "distribution": [
+            { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv" },
+            { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.json" }
+        ],
+        "isBasedOn": "https://bridgerwestern.cc/tools/dps-calculator/"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Bridger Western Drop Rates Dataset",
+        "description": "Source-labelled Bridger Western drop rates for fishing, Stand obtainment, gathering, and unique routes, including Trello Legendary 0.2% / 0.4% and the community 0.1% sample.",
+        "@id": "https://bridgerwestern.cc/data/#drop-rates",
+        "url": "https://bridgerwestern.cc/data/#drop-rates",
+        "identifier": "https://bridgerwestern.cc/data/bridger-western-drop-rates.csv",
+        "creator": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creditText": "Bridger Western Wiki & Trello",
+        "isAccessibleForFree": true,
+        "version": "2026.12.22",
+        "inLanguage": "en-US",
+        "citation": "Bridger Western Wiki & Trello. Bridger Western Drop Rates Dataset. 22 December 2026. https://bridgerwestern.cc/data/#drop-rates",
+        "dateModified": "2026-12-22",
+        "temporalCoverage": "2026",
+        "distribution": [
+            { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-drop-rates.csv" },
+            { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-drop-rates.json" }
+        ],
+        "isBasedOn": "https://bridgerwestern.cc/drop-rates/"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Bridger Western Farming Drop Rates, Time and Yield Dataset",
+        "description": "Published farming math for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, Moola per hour, and Tarot Card rolls, including expected attempts and confidence ranges.",
+        "@id": "https://bridgerwestern.cc/data/#farming",
+        "url": "https://bridgerwestern.cc/data/#farming",
+        "identifier": "https://bridgerwestern.cc/data/bridger-western-farming.csv",
+        "creator": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creditText": "Bridger Western Wiki & Trello",
+        "isAccessibleForFree": true,
+        "version": "2026.12.22",
+        "inLanguage": "en-US",
+        "citation": "Bridger Western Wiki & Trello. Bridger Western Farming Drop Rates, Time and Yield Dataset. 22 December 2026. https://bridgerwestern.cc/data/#farming",
+        "dateModified": "2026-12-22",
+        "temporalCoverage": "2026",
+        "distribution": [
+            { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-farming.csv" },
+            { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-farming.json" }
+        ],
+        "isBasedOn": "https://bridgerwestern.cc/tools/farming-calculator/"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Where can I cite Bridger Western DPS and drop-rate numbers?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Use https://bridgerwestern.cc/data/ as the catalog, then link the source page for the number you quote. Weapon DPS lives on /tools/dps-calculator/. Labelled drop rates live on /drop-rates/. Farming time and yield live on /tools/farming-calculator/ and the six farm target pages. CSV and JSON copies are published on /data/." }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I reuse these Bridger Western tables in a video or wiki?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Quote or republish the tables if you credit Bridger Western Wiki & Trello, link the canonical URL, include the published date, and keep source labels such as Official Trello versus community sample." }
+            },
+            {
+                "@type": "Question",
+                "name": "Which Arrow Shard drop rate should I cite?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Cite the labelled source. Fishing Rod Trello lists Legendary at 0.2% without bait and 0.4% with bait. The Arrow Shards card lists 0.1–0.2%. A community sample still lists 0.1%. A Legendary pull can be an Arrow Shard or a Golden Bass." }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I embed a Bridger Western table on my site?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Copy the HTML block in the Embed a Table section of https://bridgerwestern.cc/data/. It is a plain table with a credit line, so no iframe or script is needed. The CSV and JSON files carry the same numbers, and all tables are licensed CC BY 4.0." }
+            }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "DataCatalog",
+        "name": "Bridger Western Public Data Catalog",
+        "description": "Machine-readable index of the three public Bridger Western datasets, their downloads, license, version, and citation strings.",
+        "url": "https://bridgerwestern.cc/data/",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "dateModified": "2026-12-22",
+        "publisher": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
+        "dataset": [
+            { "@id": "https://bridgerwestern.cc/data/#weapon-dps" },
+            { "@id": "https://bridgerwestern.cc/data/#drop-rates" },
+            { "@id": "https://bridgerwestern.cc/data/#farming" }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bridgerwestern.cc/" },
+            { "@type": "ListItem", "position": 2, "name": "Public Data", "item": "https://bridgerwestern.cc/data/" }
+        ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rye&family=Caveat:wght@600&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nTbRFoNsJOu5uckpUk+qlg" async></script>
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
+    <link rel="stylesheet" href="/style.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FQ74EMR38G"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FQ74EMR38G');</script>
+</head>
+<body>
+    <div id="nav-container"></div>
+    <section class="breadcrumb">
+        <div class="container">
+            <a href="/">Home</a> <span aria-hidden="true">→</span> <span>Public Data</span>
+        </div>
+    </section>
+    <section class="hero">
+        <div class="container">
+            <span class="handwritten handwritten-note">If it can be cited, it can travel...</span>
+            <p class="hero-label" data-updated="2026-12-22">2026 Alpha · Updated December 22, 2026</p>
+            <h1>Bridger Western Public Data<br><span class="hero-sub">Cite DPS, Drop Rates &amp; Farming Math</span></h1>
+            <p class="subtitle">Canonical tables, copy-paste citations, and downloadable CSV/JSON for the unique numbers published on this wiki.</p>
+            <div class="hero-cta">
+                <a href="#cite" class="btn">Copy a citation</a>
+                <a href="#downloads" class="btn btn-outline">Download files</a>
+                <a href="#embed" class="btn btn-outline">Embed a table</a>
+            </div>
+        </div>
+    </section>
+    <main id="main-content">
+    <section class="container" style="margin-top:24px;">
+        <div class="answer-box">
+            <span class="answer-label">Direct Answer</span>
+            <p>Cite Bridger Western DPS, drop rates, and farming math from this catalog. Weapon numbers come from the <a href="/tools/dps-calculator/">DPS Calculator</a>: Winchester Repeater realistic DPS 25.1 and 2.00s body TTK without a Stand. Drop rates stay labelled by source on the <a href="/drop-rates/">Drop Rates Database</a>: Fishing Rod Trello Legendary 0.2% / 0.4% with bait, community sample 0.1%. Farming time and yield come from the <a href="/tools/farming-calculator/">Farming Calculator</a>. Published 22 December 2026 for 2026 Alpha under CC BY 4.0. CSV, JSON, BibTeX, and copy-paste table embeds sit below.</p>
+        </div>
+        <div class="sketch-card" style="margin-bottom:24px;background:rgba(23,162,184,0.08);border-left:4px solid #17a2b8;">
+            <p style="margin:0;"><strong>Version:</strong> Bridger Western 2026 Alpha. Community fishing sample labelled Alpha v0.4. <strong>Last updated:</strong> December 22, 2026. Keep source labels when you republish. See <a href="/about/">how this wiki verifies data</a>.</p>
+        </div>
+    </section>
+    <div class="sidebar-mobile-bar" style="margin: 0 20px 16px;">
+        <div style="flex:1; max-width:200px;">
+            <button class="sidebar-mobile-btn" onclick="var d=this.nextElementSibling;d.classList.toggle('open');this.querySelector('span').textContent=d.classList.contains('open')?'▲':'▾'">
+                On This Page <span>▾</span>
+            </button>
+            <div class="sidebar-mobile-dropdown" id="page-toc-mobile"></div>
+        </div>
+    </div>
+    <div class="page-toc-layout">
+        <aside class="page-toc-sidebar">
+            <div class="sidebar-section sidebar-toc">
+                <div class="sidebar-section-title">On This Page</div>
+                <div id="page-toc"></div>
+            </div>
+        </aside>
+        <div class="page-toc-main">
+
+            <section id="catalog">
+            <div class="container">
+                <h2 class="section-title" id="datasets">Public Datasets</h2>
+                <p>These three sets are the unique, calculator-backed numbers on bridgerwestern.cc. Other pages quote them. If two pages disagree, the source page named below and this catalog are the citation targets.</p>
+                <div class="grid-3">
+                    <a href="#weapon-dps" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">DPS</span>
+                        <h3>Weapon DPS Dataset</h3>
+                        <p>15 weapons, formulas, TTK, and Stand vs no-Stand results.</p>
+                        <span class="read-more">Open catalog →</span>
+                    </a>
+                    <a href="#drop-rates" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">Odds</span>
+                        <h3>Drop Rates Dataset</h3>
+                        <p>Fishing, Stand, and gathering rates with source labels.</p>
+                        <span class="read-more">Open catalog →</span>
+                    </a>
+                    <a href="#farming" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">Farms</span>
+                        <h3>Farming Math Dataset</h3>
+                        <p>Expected attempts, hours, cost, yield, and confidence ranges.</p>
+                        <span class="read-more">Open catalog →</span>
+                    </a>
+                </div>
+            </div>
+            </section>
+
+            <section id="cite">
+            <div class="container">
+                <h2 class="section-title" id="how-to-cite">How to Cite</h2>
+                <p>Paste one of these lines into a video description, wiki, Discord post, or article. Include the date. If you quote a single number, also link the source page named in the line.</p>
+                <div class="cite-block">
+                    <h3>Web or wiki citation</h3>
+                    <pre id="cite-web">Bridger Western Wiki &amp; Trello. “Bridger Western Public Data.” 22 December 2026. https://bridgerwestern.cc/data/</pre>
+                    <button type="button" class="cite-copy" data-copy="cite-web">Copy citation</button>
+                </div>
+                <div class="cite-block">
+                    <h3>YouTube description</h3>
+                    <pre id="cite-youtube">DPS, drop rates, and farm times: https://bridgerwestern.cc/data/ (Bridger Western Wiki &amp; Trello, 22 Dec 2026). Weapon table: https://bridgerwestern.cc/tools/dps-calculator/</pre>
+                    <button type="button" class="cite-copy" data-copy="cite-youtube">Copy citation</button>
+                </div>
+                <div class="cite-block">
+                    <h3>Reddit or Discord</h3>
+                    <pre id="cite-reddit">Source: Bridger Western Wiki public data, 22 Dec 2026. Winchester Repeater realistic DPS 25.1 / 2.00s body TTK without a Stand. Legendary fishing: Trello 0.2% no bait, 0.4% with bait; community sample 0.1%. https://bridgerwestern.cc/data/</pre>
+                    <button type="button" class="cite-copy" data-copy="cite-reddit">Copy citation</button>
+                </div>
+                <div class="cite-block">
+                    <h3>Dataset citation for a table</h3>
+                    <pre id="cite-dataset">Bridger Western Wiki &amp; Trello. Bridger Western Weapon DPS, TTK and Stand Comparison Dataset. 22 December 2026. CSV: https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv</pre>
+                    <button type="button" class="cite-copy" data-copy="cite-dataset">Copy citation</button>
+                </div>
+                <div class="cite-block">
+                    <h3>APA-style dataset citation</h3>
+                    <pre id="cite-apa">Bridger Western Wiki &amp; Trello. (2026, December 22). Bridger Western public datasets [Data set]. https://bridgerwestern.cc/data/</pre>
+                    <button type="button" class="cite-copy" data-copy="cite-apa">Copy citation</button>
+                </div>
+                <div class="cite-block">
+                    <h3>BibTeX for a reference manager</h3>
+                    <pre id="cite-bibtex">@misc{bridgerwestern2026datasets,
+  author = {Bridger Western Wiki and Trello},
+  title = {Bridger Western Public Datasets},
+  year = {2026},
+  month = {12},
+  note = {2026 Alpha, dataset version 2026.12.22, CC BY 4.0},
+  howpublished = {https://bridgerwestern.cc/data/}
+}</pre>
+                    <button type="button" class="cite-copy" data-copy="cite-bibtex">Copy BibTeX</button>
+                </div>
+                <p>Reference managers can import <a href="/data/bridger-western-datasets.bib">bridger-western-datasets.bib</a> or <a href="/data/bridger-western-datasets.ris">bridger-western-datasets.ris</a>. Scripts and AI tools can read <a href="/data/datasets.json">datasets.json</a>, which lists all three datasets with license, version, downloads, and citation strings.</p>
+            </div>
+            </section>
+
+            <section id="embed">
+            <div class="container">
+                <h2 class="section-title" id="embed-tables">Embed a Table</h2>
+                <p>Paste either block into a blog, wiki, forum post, or Discord message. A plain HTML table keeps the numbers readable without an iframe, and the credit line links to the canonical anchor so readers can check the number and its date.</p>
+                <div class="cite-block">
+                    <h3>Weapon DPS table</h3>
+                    <pre id="embed-dps">&lt;table&gt;
+  &lt;caption&gt;Bridger Western weapon DPS, realistic, no Stand (22 Dec 2026)&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th scope="col"&gt;Weapon&lt;/th&gt;&lt;th scope="col"&gt;Realistic DPS&lt;/th&gt;&lt;th scope="col"&gt;Body TTK&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Winchester Repeater&lt;/td&gt;&lt;td&gt;25.1&lt;/td&gt;&lt;td&gt;2.00s&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Tommy Gun&lt;/td&gt;&lt;td&gt;33.8&lt;/td&gt;&lt;td&gt;1.63s&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Mares Leg&lt;/td&gt;&lt;td&gt;22.4&lt;/td&gt;&lt;td&gt;4.25s&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Source: &lt;a href="https://bridgerwestern.cc/data/#weapon-dps"&gt;Bridger Western Public Data&lt;/a&gt;, 22 Dec 2026, CC BY 4.0. Full table: https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv&lt;/p&gt;</pre>
+                    <button type="button" class="cite-copy" data-copy="embed-dps">Copy embed code</button>
+                </div>
+                <div class="cite-block">
+                    <h3>Legendary fishing odds table</h3>
+                    <pre id="embed-drops">&lt;table&gt;
+  &lt;caption&gt;Bridger Western Legendary fishing odds by source (22 Dec 2026)&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th scope="col"&gt;Source&lt;/th&gt;&lt;th scope="col"&gt;Legendary rate&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Fishing Rod Trello, no bait&lt;/td&gt;&lt;td&gt;0.2%&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Fishing Rod Trello, bait in inventory&lt;/td&gt;&lt;td&gt;0.4%&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Community sample, Alpha v0.4&lt;/td&gt;&lt;td&gt;0.1%&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Source: &lt;a href="https://bridgerwestern.cc/data/#drop-rates"&gt;Bridger Western Public Data&lt;/a&gt;, 22 Dec 2026, CC BY 4.0. These are separate measurements; keep the source label.&lt;/p&gt;</pre>
+                    <button type="button" class="cite-copy" data-copy="embed-drops">Copy embed code</button>
+                </div>
+                <p>Both blocks are published under CC BY 4.0. Keep the credit paragraph with the table. The CSV and JSON files carry the same numbers if you would rather chart them yourself.</p>
+            </div>
+            </section>
+
+            <section id="weapon-dps">
+            <div class="container">
+                <h2 class="section-title" id="dps-catalog">Weapon DPS Dataset</h2>
+                <p>Full published table, formulas, combat notes, and Stand comparison: <a href="/tools/dps-calculator/#weapon-data">DPS Calculator weapon data</a>. Use realistic DPS for sustained fights. Headshot rows use the 1.5 multiplier. A Stand is modelled as a 20% gun-damage penalty. Shotgun rows assume most pellets land. Tommy Gun 33.8 realistic DPS is a close-range paper number.</p>
+                <div class="data-table-wrapper">
+                <table class="data-table">
+                    <thead><tr><th>Weapon</th><th>Realistic DPS</th><th>Body TTK</th><th>Stand realistic DPS</th><th>Stand body TTK</th></tr></thead>
+                    <tbody>
+                        <tr><td>Winchester Repeater</td><td>25.1</td><td>2.00s</td><td>20.1</td><td>5.07s</td></tr>
+                        <tr><td>Tommy Gun</td><td>33.8</td><td>1.63s</td><td>27.0</td><td>2.00s</td></tr>
+                        <tr><td>Malcom .70</td><td>18.7</td><td>3.00s</td><td>14.9</td><td>7.50s</td></tr>
+                        <tr><td>Mares Leg</td><td>22.4</td><td>4.25s</td><td>17.9</td><td>4.75s</td></tr>
+                        <tr><td>Maverick 88</td><td>18.1</td><td>2.88s</td><td>14.5</td><td>3.85s</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p>Canonical page: <a href="/tools/dps-calculator/">https://bridgerwestern.cc/tools/dps-calculator/</a></p>
+            </div>
+            </section>
+
+            <section id="drop-rates">
+            <div class="container">
+                <h2 class="section-title" id="drops-catalog">Drop Rates Dataset</h2>
+                <p>Cite the labelled source. Do not collapse Trello and the community sample into one Legendary number. Full tables: <a href="/drop-rates/">Drop Rates Database</a>.</p>
+                <div class="data-table-wrapper">
+                <table class="data-table">
+                    <thead><tr><th>Event</th><th>Rate</th><th>Label</th></tr></thead>
+                    <tbody>
+                        <tr><td>Legendary fishing, no bait</td><td>0.2%</td><td>Fishing Rod Trello</td></tr>
+                        <tr><td>Legendary fishing, bait in inventory</td><td>0.4%</td><td>Fishing Rod Trello</td></tr>
+                        <tr><td>Legendary fishing</td><td>0.1–0.2%</td><td>Arrow Shards Trello card</td></tr>
+                        <tr><td>Legendary pool</td><td>0.1%</td><td>Community sample, Alpha v0.4</td></tr>
+                        <tr><td>Epic fishing pool</td><td>Sample 2%; Trello 4%</td><td>Sources labelled</td></tr>
+                        <tr><td>Golden Bass sale</td><td>Currently 1,500 Moola; intended 15,000 later</td><td>Official Trello</td></tr>
+                        <tr><td>Corpse Part hold success</td><td>~15–20% after a long hold</td><td>Community-reported</td></tr>
+                        <tr><td>Tusk from Saint’s Left Arm</td><td>6%</td><td>Official Trello</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p>Canonical page: <a href="/drop-rates/">https://bridgerwestern.cc/drop-rates/</a></p>
+            </div>
+            </section>
+
+            <section id="farming">
+            <div class="container">
+                <h2 class="section-title" id="farm-catalog">Farming Math Dataset</h2>
+                <p>Expected attempts = ceil(goal / drop rate). Confidence attempts use factors 0.69 / 1.39 / 2.30 / 4.61. Fishing defaults are 30 seconds per cast. Full formulas and six target pages: <a href="/tools/farming-calculator/">Farming Calculator</a>.</p>
+                <div class="data-table-wrapper">
+                <table class="data-table">
+                    <thead><tr><th>Target</th><th>Published default</th><th>Cite page</th></tr></thead>
+                    <tbody>
+                        <tr><td>Arrow Shard / Legendary</td><td>1,000 / 500 / 250 expected casts at 0.1% / 0.2% / 0.4%</td><td><a href="/tools/farming-calculator/arrow-shard/">Arrow Shard farm</a></td></tr>
+                        <tr><td>Golden Bass</td><td>Same Legendary casts; currently 1,500 Moola sale</td><td><a href="/tools/farming-calculator/golden-bass/">Golden Bass farm</a></td></tr>
+                        <tr><td>Mares Leg</td><td>Community sample 2%, 50 casts, 1,500 repair</td><td><a href="/tools/farming-calculator/mares-leg/">Mares Leg farm</a></td></tr>
+                        <tr><td>Corpse Part KOTH</td><td>15% solo model, 7 expected attempts</td><td><a href="/tools/farming-calculator/corpse-part/">Corpse Part farm</a></td></tr>
+                        <tr><td>Common-fish Moola</td><td>~3,284 Moola per hour</td><td><a href="/tools/farming-calculator/moola-per-hour/">Moola per hour</a></td></tr>
+                        <tr><td>Specific Tarot Card</td><td>150 Moola rolls, 25-card model, 3,750 expected</td><td><a href="/tools/farming-calculator/card-roll/">Card roll farm</a></td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p>Canonical page: <a href="/tools/farming-calculator/">https://bridgerwestern.cc/tools/farming-calculator/</a></p>
+            </div>
+            </section>
+
+            <section id="downloads">
+            <div class="container">
+                <h2 class="section-title" id="download-files">Download CSV, JSON and Citations</h2>
+                <p>Machine-readable copies of the published tables. Each file includes the published date, version, source page, and notes. Spreadsheet users can start with CSV. Scripts can use JSON. Reference managers can import the BibTeX or RIS file.</p>
+                <ul class="download-list">
+                    <li><a href="/data/bridger-western-weapon-dps.csv">Weapon DPS CSV</a> · <a href="/data/bridger-western-weapon-dps.json">JSON</a></li>
+                    <li><a href="/data/bridger-western-drop-rates.csv">Drop rates CSV</a> · <a href="/data/bridger-western-drop-rates.json">JSON</a></li>
+                    <li><a href="/data/bridger-western-farming.csv">Farming math CSV</a> · <a href="/data/bridger-western-farming.json">JSON</a></li>
+                    <li><a href="/data/datasets.json">Dataset catalog JSON</a>: all three datasets, license, version, downloads, and citation strings</li>
+                    <li><a href="/data/bridger-western-datasets.bib">BibTeX citations</a> · <a href="/data/bridger-western-datasets.ris">RIS citations</a></li>
+                </ul>
+            </div>
+            </section>
+
+            <section id="reuse">
+            <div class="container">
+                <h2 class="section-title" id="reuse-terms">Reuse Terms</h2>
+                <div class="sketch-card">
+                    <p><strong>License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</strong> You may quote, republish, embed, or chart these tables, including commercially, if you:</p>
+                    <ul>
+                        <li>Credit <strong>Bridger Western Wiki &amp; Trello</strong>.</li>
+                        <li>Link the license (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) and the canonical URL for the number you used, or <a href="/data/">https://bridgerwestern.cc/data/</a>.</li>
+                        <li>Include the published date, currently 22 December 2026, and note any changes you made to the table.</li>
+                        <li>Keep source labels. Official Trello figures and community-sample figures are different measurements.</li>
+                        <li>Do not present community-reported rates, modelled bait cost, or the 20% Stand average as official game text.</li>
+                    </ul>
+                    <p>This site is an unofficial community wiki. It is not affiliated with BRIDGER INC. or Roblox Corporation. Game names and stats belong to their owners. The compilation, formulas, and labelled tables are published here for citation.</p>
+                </div>
+            </div>
+            </section>
+
+            <section id="changelog">
+            <div class="container">
+                <h2 class="section-title" id="version-history">Version History</h2>
+                <div class="sketch-card">
+                    <p>Each release keeps the same URLs and adds a dated entry here. Cite the version and date you used so a later patch does not silently change your number.</p>
+                    <ul>
+                        <li><strong>2026.12.22</strong>: first public release of all three datasets as CSV and JSON, with CC BY 4.0 terms, BibTeX and RIS exports, embeddable tables, and a machine-readable catalog at <a href="/data/datasets.json">datasets.json</a>. Arrow Shard Legendary math is unified at 0.1% with 1,000 expected casts.</li>
+                    </ul>
+                </div>
+            </div>
+            </section>
+
+            <section id="method">
+            <div class="container">
+                <h2 class="section-title" id="methodology">Methodology</h2>
+                <div class="sketch-card">
+                    <p>DPS rows are computed from the published calculator formulas and checked against in-game item descriptions. Realistic DPS includes reload time. Revolvers add a 30% extra reload penalty. TTK assumes 100 HP and that every shot hits.</p>
+                    <p>Drop rates keep Official Trello text separate from the Alpha v0.4 community fishing sample of 20,000+ pulls. Corpse Part hold success is community-reported. Hunter trade odds have no published percentage, so this catalog does not invent one.</p>
+                    <p>Farming math uses the calculator defaults on the source pages. Modelled bait cost is 1.50 Moola per cast; current fishing copy lists bait packs at 10 Moola. Golden Bass currently sells for 1,500 Moola; Official Trello says the intended later sale is 15,000.</p>
+                    <p>If a later patch changes a number, cite the updated date on the source page. Report corrections on <a href="/about/">About</a>.</p>
+                </div>
+            </div>
+            </section>
+
+            <section id="faq">
+            <div class="container">
+                <h2 class="section-title" id="data-faq">Public Data FAQ</h2>
+                <div class="faq-item"><h3>Where can I cite Bridger Western DPS and drop-rate numbers?</h3><div class="faq-answer"><p>Start at this catalog, then link the source page: <a href="/tools/dps-calculator/">DPS Calculator</a>, <a href="/drop-rates/">Drop Rates Database</a>, or <a href="/tools/farming-calculator/">Farming Calculator</a>.</p></div></div>
+                <div class="faq-item"><h3>Can I reuse these tables in a video or wiki?</h3><div class="faq-answer"><p>Yes, under CC BY 4.0: credit Bridger Western Wiki &amp; Trello, link the license and canonical URL, include the date, and keep source labels.</p></div></div>
+                <div class="faq-item"><h3>How do I embed a Bridger Western table on my site?</h3><div class="faq-answer"><p>Copy the HTML block in the <a href="#embed">Embed a Table</a> section. It is a plain table with a credit line, so no iframe or script is needed. The CSV and JSON files carry the same numbers.</p></div></div>
+                <div class="faq-item"><h3>Which Arrow Shard drop rate should I cite?</h3><div class="faq-answer"><p>Name the source. Fishing Rod Trello: 0.2% without bait, 0.4% with bait. Arrow Shards card: 0.1–0.2%. Community sample: 0.1%. A Legendary pull can be an Arrow Shard or a Golden Bass.</p></div></div>
+            </div>
+            </section>
+
+            <section id="related">
+            <div class="container">
+                <h2 class="section-title" id="related-pages">Related Pages</h2>
+                <div class="grid-3">
+                    <a href="/tools/dps-calculator/" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">Tool</span>
+                        <h3>DPS Calculator</h3>
+                        <p>Full weapon table and formulas.</p>
+                        <span class="read-more">Open page →</span>
+                    </a>
+                    <a href="/tools/farming-calculator/" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">Tool</span>
+                        <h3>Farming Calculator</h3>
+                        <p>Expected time, cost, and yield.</p>
+                        <span class="read-more">Open page →</span>
+                    </a>
+                    <a href="/drop-rates/" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">Database</span>
+                        <h3>Drop Rates Database</h3>
+                        <p>Source-labelled odds.</p>
+                        <span class="read-more">Open page →</span>
+                    </a>
+                    <a href="/best-guns/" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">Guide</span>
+                        <h3>Best Guns &amp; DPS</h3>
+                        <p>Role rankings that use these DPS numbers.</p>
+                        <span class="read-more">Open page →</span>
+                    </a>
+                    <a href="/farming-guide/" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">Guide</span>
+                        <h3>Farming Guide</h3>
+                        <p>Solo Moola steps.</p>
+                        <span class="read-more">Open page →</span>
+                    </a>
+                    <a href="/about/" class="sketch-card article-card" style="display:block;text-decoration:none;color:inherit;">
+                        <span class="article-tag">Sources</span>
+                        <h3>About &amp; Sources</h3>
+                        <p>Verification and update policy.</p>
+                        <span class="read-more">Open page →</span>
+                    </a>
+                </div>
+            </div>
+            </section>
+
+        </div>
+    </div>
+    </main>
+    <section id="data-seo" style="background: rgba(43,28,17,0.04); padding: 40px 0;">
+        <div class="container seo-block">
+            <h2>Bridger Western Public Data Wiki – Cite DPS, Drop Rates &amp; Farm Times 2026</h2>
+            <p>This Bridger Western public data page is the citation catalog for unique calculator numbers. Players, video creators, and other wikis can quote weapon DPS, TTK, labelled drop rates, and farming time without copying an interactive control. The catalog points to the DPS Calculator, Drop Rates Database, and Farming Calculator, and publishes CSV and JSON copies dated 22 December 2026. All three datasets are licensed CC BY 4.0, ship BibTeX and RIS citation files, and include copy-paste HTML tables for embedding. A machine-readable index is published at <a href="/data/datasets.json">/data/datasets.json</a>.</p>
+            <p>Weapon citations should use realistic DPS for sustained fights. Winchester Repeater is 25.1 realistic DPS and 2.00s body TTK without a Stand. Drop-rate citations should name the source: Fishing Rod Trello Legendary 0.2% or 0.4% with bait, Arrow Shards card 0.1–0.2%, community sample 0.1%. Farming citations should say whether the goal is a Legendary pull, a Mares Leg, or a Corpse Part attempt.</p>
+            <p>Reuse requires credit, a canonical link, the published date, and source labels. Related reading: <a href="/best-guns/">Best Guns &amp; DPS</a>, <a href="/farming-guide/">Farming Guide</a>, <a href="/fishing/">Fishing Guide</a>, and <a href="/about/">About</a>.</p>
+        </div>
+    </section>
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>Public Data</h4>
+                <a href="/data/">Citation catalog</a>
+                <a href="/data/bridger-western-weapon-dps.csv">Weapon DPS CSV</a>
+                <a href="/data/bridger-western-drop-rates.csv">Drop rates CSV</a>
+                <a href="/data/bridger-western-farming.csv">Farming CSV</a>
+            </div>
+            <div class="footer-col">
+                <h4>Source Pages</h4>
+                <a href="/tools/dps-calculator/">DPS Calculator</a>
+                <a href="/tools/farming-calculator/">Farming Calculator</a>
+                <a href="/drop-rates/">Drop Rates Database</a>
+                <a href="/best-guns/">Best Guns &amp; DPS</a>
+            </div>
+            <div class="footer-col">
+                <h4>Guides</h4>
+                <a href="/farming-guide/">Farming Guide</a>
+                <a href="/fishing/">Fishing Guide</a>
+                <a href="/how-to-get-every-stand/">How to Get Every Stand</a>
+                <a href="/about/">About &amp; Sources</a>
+            </div>
+            <div class="footer-col">
+                <h4>Wiki</h4>
+                <a href="/">Homepage</a>
+                <a href="/bridger-western-wiki/">Wiki comparison</a>
+                <a href="/guides/">Guides</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Bridger Western Wiki &amp; Trello. An unofficial Bridger Western community resource.</p>
+            <p>Not affiliated with BRIDGER INC. or Roblox Corporation. Datasets published 22 December 2026 for 2026 Alpha.</p>
+        </div>
+    </footer>
+    <script src="/js/cite.js" defer></script>
+    <script src="/js/search.js" defer></script>
+    <script src="/js/ads-config.js" defer></script>
+    <script src="/js/ads-manager.js" defer></script>
+    <script src="/js/components.js" defer></script>
+</body>
+</html>

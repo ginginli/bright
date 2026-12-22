@@ -19,7 +19,19 @@ class ContentIndexer {
     constructor() {
         this.basePath = process.cwd();
         this.siteUrl = 'https://bridgerwestern.cc';
-        this.currentDate = new Date().toISOString().split('T')[0];
+        this.siteMeta = this.loadSiteMeta();
+        this.currentDate = (this.siteMeta && this.siteMeta.siteUpdated) || new Date().toISOString().split('T')[0];
+    }
+
+    loadSiteMeta() {
+        const metaPath = path.join(this.basePath, 'data', 'site-meta.json');
+        if (!fs.existsSync(metaPath)) return null;
+        try {
+            return JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+        } catch (error) {
+            console.warn('⚠️  Could not read data/site-meta.json:', error.message);
+            return null;
+        }
     }
     
     /**
@@ -122,7 +134,7 @@ class ContentIndexer {
                     url: `${this.siteUrl}${urlPath}`,
                     title: metadata.title,
                     description: metadata.description,
-                    lastModified: this.getFileModTime(filePath),
+                    lastModified: this.getCanonicalLastModified(urlPath, filePath, content),
                     content: this.extractContentSummary(content),
                     category: this.getCategory(relativePath)
                 });
@@ -221,6 +233,17 @@ class ContentIndexer {
     getFileModTime(filePath) {
         const stat = fs.statSync(filePath);
         return stat.mtime.toISOString().split('T')[0];
+    }
+
+    /**
+     * Prefer the unified page registry, then schema dateModified, then file mtime.
+     */
+    getCanonicalLastModified(urlPath, filePath, html) {
+        const registered = this.siteMeta && this.siteMeta.pages && this.siteMeta.pages[urlPath];
+        if (registered && registered.updated) return registered.updated;
+        const match = html && html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"/);
+        if (match) return match[1];
+        return this.getFileModTime(filePath);
     }
     
     /**

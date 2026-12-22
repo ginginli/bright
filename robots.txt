@@ -183,3 +183,10 @@ Allow: https://bridgerwestern.cc/best-stand-tier-list/
 Allow: https://bridgerwestern.cc/best-guns/
 Allow: https://bridgerwestern.cc/farming-guide/
 Allow: https://bridgerwestern.cc/drop-rates/
+Allow: https://bridgerwestern.cc/data/
+Allow: https://bridgerwestern.cc/guides/appearance/
+Allow: https://bridgerwestern.cc/guides/gamepasses/
+Allow: https://bridgerwestern.cc/guides/trivia/
+Allow: https://bridgerwestern.cc/items/pickaxe/
+Allow: https://bridgerwestern.cc/locations/loot/
+Allow: https://bridgerwestern.cc/

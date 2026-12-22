@@ -27,10 +27,16 @@
         "name": "Bridger Western Weapon DPS, TTK and Stand Comparison Dataset",
         "description": "Community-measured Bridger Western weapon stats with ideal DPS, realistic DPS, time to kill, and 20% Stand penalty comparisons for 15 primary and secondary weapons.",
         "url": "https://bridgerwestern.cc/tools/dps-calculator/",
+        "identifier": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv",
         "creator": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
-        "license": "https://bridgerwestern.cc/about/",
+        "license": "https://bridgerwestern.cc/data/#reuse",
+        "dateModified": "2026-12-22",
         "temporalCoverage": "2026",
-        "variableMeasured": ["magazine size", "damage per shot", "fire rate", "reload time", "ideal DPS", "realistic DPS", "TTK", "Stand penalty DPS"]
+        "variableMeasured": ["magazine size", "damage per shot", "fire rate", "reload time", "ideal DPS", "realistic DPS", "TTK", "Stand penalty DPS"],
+        "distribution": [
+            { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv" },
+            { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.json" }
+        ]
     }
     </script>
     <script type="application/ld+json">
@@ -270,13 +276,13 @@
                         <tr><td><strong>Mares Leg</strong></td><td>Secondary · Rifle</td><td class="num">7</td><td class="num">12</td><td class="num">4.0</td><td class="num">2.0s</td><td class="num">48.0</td><td class="num">22.4</td><td class="num">33.6</td><td>Fishing 2% / Blacksmith 1,500 Moola</td></tr>
                         <tr><td><strong>Colt Ocelot</strong></td><td>Secondary · Revolver</td><td class="num">6</td><td class="num">20</td><td class="num">2.2</td><td class="num">2.8s</td><td class="num">44.0</td><td class="num">18.8</td><td class="num">28.3</td><td>Gun Store · Tier 3 · Ricochet 3×</td></tr>
                         <tr><td><strong>DB Shotgun</strong></td><td>Secondary · Shotgun</td><td class="num">2</td><td class="num">18</td><td class="num">2.0</td><td class="num">1.8s</td><td class="num">36.0</td><td class="num">12.9</td><td class="num">19.3</td><td>Gun Store · Tier 3</td></tr>
-                        <tr><td><strong>Maverick 88</strong></td><td>Secondary · Shotgun</td><td class="num">6</td><td class="num">16</td><td class="num">1.5</td><td class="num">2.8s</td><td class="num">24.0</td><td class="num">14.1</td><td class="num">21.2</td><td>Gun Store · Tier 3 · 6 pellets</td></tr>
+                        <tr><td><strong>Maverick 88</strong></td><td>Secondary · Shotgun</td><td class="num">4</td><td class="num">36</td><td class="num">1.04</td><td class="num">4.1s</td><td class="num">37.4</td><td class="num">18.1</td><td class="num">27.2</td><td>Gun Store · Tier 3 · 9 pellets · Trello torso 36, head 42</td></tr>
                         <tr><td><strong>Tommy Gun</strong></td><td>Secondary · SMG</td><td class="num">25</td><td class="num">8</td><td class="num">8.0</td><td class="num">2.8s</td><td class="num">64.0</td><td class="num">33.8</td><td class="num">50.6</td><td>Gun Store · Tier 3 · Heavy spread</td></tr>
                         <tr><td><strong>Sabre</strong></td><td>Secondary · Melee</td><td class="num">1</td><td class="num">28</td><td class="num">1.5</td><td class="num">0.5s</td><td class="num">42.0</td><td class="num">24.0</td><td class="num">36.0</td><td>Gun Store · Tier 3 · Parries</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p class="footnote">Data collected from community gameplay tests and checked against in-game item descriptions. Last published 22 December 2026 (Alpha v0.4).</p>
+            <p class="footnote">Data collected from community gameplay tests and checked against in-game item descriptions. Last published 22 December 2026 (Alpha v0.4). Download: <a href="/data/bridger-western-weapon-dps.csv">CSV</a> · <a href="/data/bridger-western-weapon-dps.json">JSON</a>.</p>
         </div>
 
         <div class="calc-card">
@@ -334,7 +340,7 @@ stand_multiplier = 0.80 with a Stand, otherwise 1.00</div>
                         <tr><td>Mares Leg</td><td>7</td><td>12</td><td>4.0</td><td>2.0</td><td>48.0</td><td>22.4</td><td>33.6</td><td>4.25s</td><td>1.50s</td><td>9</td><td>6</td></tr>
                         <tr><td>Colt Ocelot</td><td>6</td><td>20</td><td>2.2</td><td>2.8</td><td>44.0</td><td>18.8</td><td>28.3</td><td>2.27s</td><td>1.82s</td><td>5</td><td>4</td></tr>
                         <tr><td>DB Shotgun</td><td>2</td><td>18</td><td>2.0</td><td>1.8</td><td>36.0</td><td>12.9</td><td>19.3</td><td>8.40s</td><td>5.60s</td><td>6</td><td>4</td></tr>
-                        <tr><td>Maverick 88</td><td>6</td><td>16</td><td>1.5</td><td>2.8</td><td>24.0</td><td>14.1</td><td>21.2</td><td>7.47s</td><td>3.33s</td><td>7</td><td>5</td></tr>
+                        <tr><td>Maverick 88</td><td>4</td><td>36</td><td>1.04</td><td>4.1</td><td>37.4</td><td>18.1</td><td>27.2</td><td>2.88s</td><td>1.92s</td><td>3</td><td>3</td></tr>
                         <tr><td>Tommy Gun</td><td>25</td><td>8</td><td>8.0</td><td>2.8</td><td>64.0</td><td>33.8</td><td>50.6</td><td>1.63s</td><td>1.13s</td><td>13</td><td>9</td></tr>
                         <tr><td>Sabre</td><td>1</td><td>28</td><td>1.5</td><td>0.5</td><td>42.0</td><td>24.0</td><td>36.0</td><td>4.67s</td><td>3.50s</td><td>4</td><td>3</td></tr>
                     </tbody>
@@ -374,7 +380,7 @@ stand_multiplier = 0.80 with a Stand, otherwise 1.00</div>
                         <tr><td>Mares Leg</td><td>12</td><td>9.6</td><td>22.4</td><td>17.9</td><td>−4.5</td><td>4.25s</td><td>4.75s</td><td>1.50s</td><td>3.75s</td></tr>
                         <tr><td>Colt Ocelot</td><td>20</td><td>16.0</td><td>18.8</td><td>15.1</td><td>−3.8</td><td>2.27s</td><td>5.98s</td><td>1.82s</td><td>2.27s</td></tr>
                         <tr><td>DB Shotgun</td><td>18</td><td>14.4</td><td>12.9</td><td>10.3</td><td>−2.6</td><td>8.40s</td><td>8.90s</td><td>5.60s</td><td>6.10s</td></tr>
-                        <tr><td>Maverick 88</td><td>16</td><td>12.8</td><td>14.1</td><td>11.3</td><td>−2.8</td><td>7.47s</td><td>8.13s</td><td>3.33s</td><td>6.80s</td></tr>
+                        <tr><td>Maverick 88</td><td>36</td><td>28.8</td><td>18.1</td><td>14.5</td><td>−3.6</td><td>2.88s</td><td>3.85s</td><td>1.92s</td><td>2.88s</td></tr>
                         <tr><td>Tommy Gun</td><td>8</td><td>6.4</td><td>33.8</td><td>27.0</td><td>−6.8</td><td>1.63s</td><td>2.00s</td><td>1.13s</td><td>1.38s</td></tr>
                         <tr><td>Sabre</td><td>28</td><td>22.4</td><td>24.0</td><td>19.2</td><td>−4.8</td><td>4.67s</td><td>5.83s</td><td>3.50s</td><td>3.50s</td></tr>
                     </tbody>
@@ -437,7 +443,7 @@ stand_multiplier = 0.80 with a Stand, otherwise 1.00</div>
             </div>
             <div class="weapon-note">
                 <h3>Maverick 88</h3>
-                <p>Pump shotgun, 6-round tube, 6 pellets, low spread. Calculator damage is 16 per trigger pull, fire rate 1.5. Realistic DPS 14.1. Body TTK 7.47s assumes every pellet group counts as that 16 damage. Stronger in hallways than in open desert.</p>
+                <p>Pump shotgun, 4 chambered, 9 pellets, low spread. Official Trello lists torso 36, head 42, fire rate 1.04, reload 4.1s, and DPS 43.7. This calculator uses torso 36. Realistic body DPS is 18.1. Body TTK is 2.88s if all three needed shots land. Stronger in hallways than in open desert.</p>
             </div>
             <div class="weapon-note">
                 <h3>Tommy Gun</h3>
@@ -458,7 +464,13 @@ stand_multiplier = 0.80 with a Stand, otherwise 1.00</div>
                 <li><strong>Mares Leg:</strong> 2% fishing drop, or 1,500 Moola repair from the Blacksmith after the fishing drop. Fast firing, low reload penalty.</li>
                 <li><strong>Cite these numbers:</strong> Use the published tables on this page for DPS, TTK, and Stand comparisons. The interactive controls apply the same formulas.</li>
             </ul>
-            <p>Related: <a href="/weapons/">Weapons Database</a>, <a href="/weapons/primary-weapons/">Primary Weapons</a>, <a href="/weapons/secondary-weapons/">Secondary Weapons</a>, <a href="/tools/farming-calculator/">Farming Calculator</a>.</p>
+            <div class="cite-block" id="cite">
+                <h3>Copy a citation</h3>
+                <pre id="cite-dps">Bridger Western Wiki &amp; Trello. Bridger Western Weapon DPS, TTK and Stand Comparison Dataset. 22 December 2026. https://bridgerwestern.cc/tools/dps-calculator/</pre>
+                <button type="button" class="cite-copy" data-copy="cite-dps">Copy citation</button>
+                <p class="footnote">CSV: <a href="/data/bridger-western-weapon-dps.csv">bridger-western-weapon-dps.csv</a>. Catalog and reuse terms: <a href="/data/">Public Data</a>.</p>
+            </div>
+            <p>Related: <a href="/weapons/">Weapons Database</a>, <a href="/weapons/primary-weapons/">Primary Weapons</a>, <a href="/weapons/secondary-weapons/">Secondary Weapons</a>, <a href="/tools/farming-calculator/">Farming Calculator</a>, <a href="/data/">Public Data</a>.</p>
         </div>
     </main>
 
@@ -507,7 +519,7 @@ stand_multiplier = 0.80 with a Stand, otherwise 1.00</div>
         { name: 'Mares Leg',         type: 'Secondary · Rifle',   mag: 7,  dmg: 12, fr: 4.0, reload: 2.0, revolverReload: false, obtain: 'Fishing 2% / Blacksmith 1,500 Moola' },
         { name: 'Colt Ocelot',       type: 'Secondary · Revolver', mag: 6,  dmg: 20, fr: 2.2, reload: 2.8, revolverReload: true,  obtain: 'Gun Store · Tier 3 · Ricochet 3×' },
         { name: 'DB Shotgun',        type: 'Secondary · Shotgun', mag: 2,  dmg: 18, fr: 2.0, reload: 1.8, revolverReload: false, obtain: 'Gun Store · Tier 3' },
-        { name: 'Maverick 88',       type: 'Secondary · Shotgun', mag: 6,  dmg: 16, fr: 1.5, reload: 2.8, revolverReload: false, obtain: 'Gun Store · Tier 3 · 6 pellets' },
+        { name: 'Maverick 88',       type: 'Secondary · Shotgun', mag: 4,  dmg: 36, fr: 1.04, reload: 4.1, revolverReload: false, obtain: 'Gun Store · Tier 3 · 9 pellets' },
         { name: 'Tommy Gun',         type: 'Secondary · SMG',     mag: 25, dmg: 8,  fr: 8.0, reload: 2.8, revolverReload: false, obtain: 'Gun Store · Tier 3 · Heavy spread' },
         { name: 'Sabre',             type: 'Secondary · Melee',   mag: 1,  dmg: 28, fr: 1.5, reload: 0.5, revolverReload: false, obtain: 'Gun Store · Tier 3 · Parries' },
     ];
@@ -633,6 +645,7 @@ stand_multiplier = 0.80 with a Stand, otherwise 1.00</div>
 
     buildCompareTable();
     </script>
+    <script src="/js/cite.js" defer></script>
     <script src="/js/search.js" defer></script>
     <script src="/js/ads-config.js" defer></script>
     <script src="/js/ads-manager.js" defer></script>

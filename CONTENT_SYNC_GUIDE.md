@@ -51,11 +51,30 @@ make new-page
 # Index all content
 make index-content
 
+# Sync wiki version and last-updated dates
+make sync-meta
+make check-meta
+
 # Sync everything
 make sync-all
 
 # Test the system
 make test
+```
+
+### Version and update dates
+
+`data/site-meta.json` is the source of truth for wiki version, site last-updated date, and each page's last-updated date. Homepage, FAQ pages, schema `dateModified`, sitemap `lastmod`, `llms-full.txt`, the shared footer, and the static FAQ footers are synced from that file. FAQ pages are discovered automatically, so a newly added `*/faq/` page is covered by both `sync` and `check` without editing `priorityPages`.
+
+```bash
+# After editing a page, stamp that page and, if needed, the site date
+node scripts/page-meta.js touch /stands/faq/
+
+# Write the registry back onto homepage and FAQ pages
+node scripts/page-meta.js sync
+
+# Fail if homepage and FAQ dates drift apart
+node scripts/page-meta.js check
 ```
 
 ## How It Works
