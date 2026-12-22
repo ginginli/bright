@@ -242,5 +242,18 @@
     <script src="../../js/ads-config.js" defer></script>
     <script src="../../js/ads-manager.js" defer></script>
     <script src="../../js/components.js" defer></script>
+
+    <script>
+    document.querySelectorAll('.faq-item h3').forEach(function(item){
+        item.addEventListener('click',function(){
+            var faqItem=this.parentElement;
+            var answer=faqItem.querySelector('.faq-answer');
+            if(!answer) return;
+            faqItem.classList.toggle('active');
+            answer.style.maxHeight=faqItem.classList.contains('active')?answer.scrollHeight+'px':'0';
+        });
+    });
+    </script>
+
 </body>
 </html>

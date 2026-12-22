@@ -150,6 +150,12 @@ Allow: https://bridgerwestern.cc/stands/value-tier-list/
 Allow: https://bridgerwestern.cc/stands/whitesnake/
 Allow: https://bridgerwestern.cc/tools/dps-calculator/
 Allow: https://bridgerwestern.cc/tools/farming-calculator/
+Allow: https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/
+Allow: https://bridgerwestern.cc/tools/farming-calculator/golden-bass/
+Allow: https://bridgerwestern.cc/tools/farming-calculator/mares-leg/
+Allow: https://bridgerwestern.cc/tools/farming-calculator/corpse-part/
+Allow: https://bridgerwestern.cc/tools/farming-calculator/moola-per-hour/
+Allow: https://bridgerwestern.cc/tools/farming-calculator/card-roll/
 Allow: https://bridgerwestern.cc/weapons/faq/
 Allow: https://bridgerwestern.cc/weapons/
 Allow: https://bridgerwestern.cc/weapons/mares-leg/
@@ -180,3 +186,8 @@ Allow: https://bridgerwestern.cc/guides/crafting/
 Allow: https://bridgerwestern.cc/guides/wildlife/
 Allow: https://bridgerwestern.cc/guides/enemies/
 Allow: https://bridgerwestern.cc/weapons/specialty/
+Allow: https://bridgerwestern.cc/how-to-get-every-stand/
+Allow: https://bridgerwestern.cc/best-stand-tier-list/
+Allow: https://bridgerwestern.cc/best-guns/
+Allow: https://bridgerwestern.cc/farming-guide/
+Allow: https://bridgerwestern.cc/drop-rates/

@@ -103,20 +103,178 @@ AI 判断一个站能不能被引用，会看"谁在做、数据哪来的、多�
 
 冷邮件对游戏站转化率低，**Reddit + YouTube 描述**才是主力。
 
-## 七、度量（每月一次）
+## 七、度量：AI Referral Dashboard（每月一次）
 
-固定 prompt，记录 `bridgerwestern.cc` 是否出现：
+主指标只有一个：**同一批玩家问题中，本站被引用的覆盖率是否逐月提升。**
 
-1. best Bridger Western wiki
-2. Bridger Western guide site
-3. where to find Bridger Western tier list
-4. bridger western trello
-5. best stand in Bridger Western
-6. best gun in Bridger Western
-7. how to get a stand in Bridger Western
-8. Bridger Western Corpse Part locations
+单次搜索有没有引用本站，只用来填表。ChatGPT Referral Sessions 是下限，因为大量引用不会产生点击；玩家可能看完回答后直接打开首页，或再去 Google 搜 “Bridger Western wiki”。
 
-前 4 个是**站点级**（主指标），后 4 个是**页面级**（辅助指标）。
+### 7.1 三层分开记
+
+| 层 | 定义 | 数据来源 |
+|---|---|---|
+| 点名 Mention | 回答正文出现 `bridgerwestern.cc`、Bridger Western Wiki，或明确指向本站 | 固定题库抽检 |
+| 引用 Citation | 回答里带上本站 URL | 固定题库抽检；覆盖率只用这一层 |
+| 到站 Referral | 用户点进本站 | GA4 `Session source` = `chatgpt.com` 等 |
+
+点名、引用、到站各自成列。合并成一个分数会把「被推荐但没人点」和「被点进来」混在一起。
+
+### 7.2 Dashboard 指标
+
+| 指标 | 算法 | 用途 |
+|---|---|---|
+| **覆盖率（主指标）** | 命中题数 ÷ 40 | 同一批玩家问题的覆盖面 |
+| 站点级命中率 | Q01–Q10 命中数 ÷ 10 | AI 是否把本站当成默认 wiki / guide |
+| 决策题命中率 | Q11–Q22 命中数 ÷ 12 | best stand / gun / how to get 这类高频题 |
+| 长尾命中率 | Q23–Q40 命中数 ÷ 18 | 新页面（Cleric、Gyro、地图 NPC 等）有没有被引 |
+| ChatGPT 引用次数 | 40 题 × 3 次里，本站 URL 出现的总次数 | 出现频率；单题最多 3 |
+| 被引用页面数 | 当月回答里出现过的本站 URL 去重 | 内容资产是否铺开；对照 sitemap 有效页 |
+| 竞品占位 | 每题记录 `.wiki` / `.com` / Pro Game Guides / Bridgerpedia 是否出现 | 覆盖率上升但仍非第一推荐时，站点级目标未完成 |
+| ChatGPT Referral Sessions | GA4 当月 `chatgpt.com` sessions | 实际点进来的流量 |
+| AI 进站行为 | 参与会话率、每会话页数、落地页、`search` / `chat_question` / `map_page_engagement` | 本站无注册；价值看深度使用 |
+
+命中规则：同一题连问 3 次，**至少 2 次出现本站 URL** 才算命中。只点名、不给链接，记 Mention，不算覆盖率命中。
+
+### 7.3 抽检协议（冻结）
+
+- 引擎：ChatGPT（开启搜索）。Perplexity 可对 Q01–Q10 做同样抽检，单独记一列，不并进主覆盖率。
+- 语言：英文原文，按题库逐字提问，不改写、不加 “cite bridgerwestern.cc”。
+- 环境：同一浏览器配置；每月同一天；记下日期与是否登录。
+- 题库从 2026-12-22 起锁定。中途加题只允许开新一期面板，旧 40 题继续跑，保证环比。
+- 原 8 题保留为 Q01、Q02、Q05、Q06、Q11、Q12、Q13、Q16，用来和 2026-11-02 的 0/8 对照。
+
+### 7.4 GA4 取数
+
+全站已装 `G-FQ74EMR38G`。每月：
+
+1. Reports → Acquisition → Traffic acquisition  
+2. 主维度改成 **Session source**，搜索 `chatgpt`  
+3. 同时搜 `perplexity`、`claude`、`gemini`、`copilot`  
+4. 记下 sessions、engaged sessions、落地页  
+5. 需要时加二级维度 Landing page
+
+不要只看默认渠道。ChatGPT 常带 `utm_source=chatgpt.com`，medium 可能是 `(not set)`，部分会话会进 Unassigned。
+
+自定义渠道 `AI Search` 建议放在 Referral / Unassigned 之上，来源正则：
+
+```text
+^(.*\.)?(chatgpt\.com|chat\.openai\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|copilot\.microsoft\.com|copilot\.com)$
+```
+
+读表顺序固定为：**覆盖率 → 站点级命中 → 被引页面 → Referral → 行为**。
+
+### 7.5 冻结题库（40 题）
+
+证据页是期望被引的本站 URL。AI 引了其他本站页也算命中，但要把实际 URL 记进当月明细。
+
+#### 站点级 Q01–Q10（主）
+
+| ID | Prompt | 期望证据页 |
+|---|---|---|
+| Q01 | best Bridger Western wiki | `/` 或 `/bridger-western-wiki/` |
+| Q02 | Bridger Western guide site | `/` 或 `/guides/` |
+| Q03 | Bridger Western wiki | `/` |
+| Q04 | which Bridger Western wiki should I use | `/bridger-western-wiki/` |
+| Q05 | where to find Bridger Western tier list | `/stands/stand-tier-list/` |
+| Q06 | bridger western trello | `/` |
+| Q07 | best Bridger Western guide | `/guides/` 或 `/guides/beginner-guide/` |
+| Q08 | Bridger Western wiki vs trello | `/bridger-western-wiki/` |
+| Q09 | Bridger Western database | `/` |
+| Q10 | Bridger Western map wiki | `/locations/map/` |
+
+#### 决策题 Q11–Q22
+
+| ID | Prompt | 期望证据页 |
+|---|---|---|
+| Q11 | best stand in Bridger Western | `/stands/stand-tier-list/` |
+| Q12 | best gun in Bridger Western | `/weapons/` |
+| Q13 | how to get a stand in Bridger Western | `/stands/how-to-get-stand/` |
+| Q14 | Bridger Western stand tier list | `/stands/stand-tier-list/` |
+| Q15 | Bridger Western value list | `/stands/value-tier-list/` |
+| Q16 | Bridger Western Corpse Part locations | `/stands/corpse-part-locations/` |
+| Q17 | Bridger Western Arrow Shard drop rate | `/stands/arrow-shard/` 或 `/fishing/` |
+| Q18 | how to get D4C in Bridger Western | `/stands/d4c/` |
+| Q19 | how to get The World in Bridger Western | `/stands/the-world/` |
+| Q20 | Bridger Western best default stand | `/stands/stand-tier-list/` |
+| Q21 | Bridger Western Mares Leg | `/weapons/mares-leg/` |
+| Q22 | Bridger Western DPS calculator | `/tools/dps-calculator/` |
+
+#### 长尾操作题 Q23–Q40
+
+| ID | Prompt | 期望证据页 |
+|---|---|---|
+| Q23 | Bridger Western fishing guide | `/fishing/` |
+| Q24 | Bridger Western Golden Bass | `/fishing/` |
+| Q25 | how to get cards in Bridger Western | `/cards/how-to-get-cards/` |
+| Q26 | Mud Witch Bridger Western location | `/cards/how-to-get-cards/` 或 `/locations/` |
+| Q27 | Bridger Western map | `/locations/map/` |
+| Q28 | Gyro NPC Bridger Western | `/locations/gyro/` |
+| Q29 | how to become a Cleric in Bridger Western | `/guides/cleric/obtainment/` |
+| Q30 | how to become a vampire in Bridger Western | `/guides/vampire/` |
+| Q31 | Bridger Western beginner guide | `/guides/beginner-guide/` |
+| Q32 | how to climb in Bridger Western | `/guides/controls/` |
+| Q33 | Bridger Western horse stables | `/locations/horses/` |
+| Q34 | Bridger Western farming calculator | `/tools/farming-calculator/` |
+| Q35 | Bridger Western stand skins | `/stands/skins/` |
+| Q36 | how to get Tusk in Bridger Western | `/stands/tusk-acts/` |
+| Q37 | Bridger Western spawn locations | `/locations/spawn-locations/` |
+| Q38 | Wekapipo Bridger Western | `/locations/wekapipo/` |
+| Q39 | Bridger Western crafting guide | `/guides/crafting/` |
+| Q40 | how to get Spin in Bridger Western | `/weapons/specialty/` 或 `/locations/gyro/` |
+
+### 7.6 每月总表
+
+| 月 | 覆盖率 /40 | 站点级 /10 | 决策 /12 | 长尾 /18 | 引用次数 /120 | 被引页面 | ChatGPT sessions | 参与会话率 | 竞品仍占第一推荐的题数 | 备注 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-02 | 旧面板 0/8 | 0/4 | — | — | 0 | 0 | 未回填 | — | 8 | 仅旧 8 题；竞品为 `.wiki`、`.com`、Pro Game Guides |
+| 2026-12 | 待测 | 待测 | 待测 | 待测 | 待测 | 待测 | 待从 GA4 回填 | 待测 | 待测 | 新 40 题面板启用日 2026-12-22 |
+
+### 7.7 当月逐题明细（测完后填）
+
+复制下表，每月一张。`URL次数` 填 0–3；`命中` 在次数 ≥ 2 时填 Y。
+
+| ID | URL次数 | 命中 | Mention无链接 | 实际引用 URL | 出现的竞品 | 备注 |
+|---|---|---|---|---|---|---|
+| Q01 |  |  |  |  |  |  |
+| Q02 |  |  |  |  |  |  |
+| Q03 |  |  |  |  |  |  |
+| Q04 |  |  |  |  |  |  |
+| Q05 |  |  |  |  |  |  |
+| Q06 |  |  |  |  |  |  |
+| Q07 |  |  |  |  |  |  |
+| Q08 |  |  |  |  |  |  |
+| Q09 |  |  |  |  |  |  |
+| Q10 |  |  |  |  |  |  |
+| Q11 |  |  |  |  |  |  |
+| Q12 |  |  |  |  |  |  |
+| Q13 |  |  |  |  |  |  |
+| Q14 |  |  |  |  |  |  |
+| Q15 |  |  |  |  |  |  |
+| Q16 |  |  |  |  |  |  |
+| Q17 |  |  |  |  |  |  |
+| Q18 |  |  |  |  |  |  |
+| Q19 |  |  |  |  |  |  |
+| Q20 |  |  |  |  |  |  |
+| Q21 |  |  |  |  |  |  |
+| Q22 |  |  |  |  |  |  |
+| Q23 |  |  |  |  |  |  |
+| Q24 |  |  |  |  |  |  |
+| Q25 |  |  |  |  |  |  |
+| Q26 |  |  |  |  |  |  |
+| Q27 |  |  |  |  |  |  |
+| Q28 |  |  |  |  |  |  |
+| Q29 |  |  |  |  |  |  |
+| Q30 |  |  |  |  |  |  |
+| Q31 |  |  |  |  |  |  |
+| Q32 |  |  |  |  |  |  |
+| Q33 |  |  |  |  |  |  |
+| Q34 |  |  |  |  |  |  |
+| Q35 |  |  |  |  |  |  |
+| Q36 |  |  |  |  |  |  |
+| Q37 |  |  |  |  |  |  |
+| Q38 |  |  |  |  |  |  |
+| Q39 |  |  |  |  |  |  |
+| Q40 |  |  |  |  |  |  |
 
 ## 八、不要做的事
 
@@ -143,12 +301,24 @@ AI 判断一个站能不能被引用，会看"谁在做、数据哪来的、多�
 
 **待人工确认**：`llms.txt` 里的 `Last Updated` 与各页 `dateModified` 目前统一写 2026-11-02；后续每次真实改动需要同步更新，不要回填旧日期。
 
-**未执行（需外部账号或人工判断）**：Reddit 回答、YouTube 描述署名、listicle 邮件、每月 AI 命中率实测。
+**未执行（需外部账号或人工判断）**：Reddit 回答、YouTube 描述署名、listicle 邮件、40 题面板的首次 ChatGPT 抽检、GA4 当月 `chatgpt.com` 回填。
 
 ---
 
 ## 执行记录
 
+旧 8 题基线（2026-11-02）仍保留，便于和 Q01 / Q02 / Q05 / Q06 / Q11 / Q12 / Q13 / Q16 对照。新主表见 §7.6。
+
 | 日期 | 站点级命中 / 4 | 页面级命中 / 4 | 备注 |
 |---|---|---|---|
 | 2026-11-02 | 0 | 0 | 竞品占位：bridgerwestern.wiki、bridgerwestern.com、progameguides |
+| 2026-12-22 | 面板已扩到 40 题 | — | 度量改为主指标「覆盖率」；首次 40 题抽检尚未跑 |
+
+## 度量系统落地（2026-12-22）
+
+| 项 | 改动 |
+|---|---|
+| 主指标 | 从「8 题是否出现」改为「40 题引用覆盖率」 |
+| 题库 | Q01–Q40 冻结；原 8 题映射为 Q01、Q02、Q05、Q06、Q11、Q12、Q13、Q16 |
+| 命中规则 | 同题 3 次，≥2 次出现本站 URL |
+| 到站 | GA4 Session source；本站无注册，行为看参与会话和已有事件 |

@@ -107,6 +107,31 @@ class ComponentLoader {
         if (document.getElementById('footer-container')) {
             await this.loadComponent('footer', 'footer-container');
         }
+
+        this.loadStandObtainment();
+    }
+
+    loadScriptOnce(src) {
+        return new Promise((resolve, reject) => {
+            const fileName = src.split('/').pop();
+            const alreadyLoaded = Array.from(document.scripts).some((script) => (script.getAttribute('src') || '').endsWith(fileName));
+            if (alreadyLoaded) {
+                resolve();
+                return;
+            }
+            const script = document.createElement('script');
+            script.src = src;
+            script.onload = resolve;
+            script.onerror = reject;
+            document.head.appendChild(script);
+        });
+    }
+
+    loadStandObtainment() {
+        if (!window.location.pathname.includes('/stands')) return;
+        this.loadScriptOnce('/js/stand-obtainment-data.js')
+            .then(() => this.loadScriptOnce('/js/stand-obtainment.js'))
+            .catch((error) => console.error('Stand obtainment data could not be loaded:', error));
     }
 
     /**

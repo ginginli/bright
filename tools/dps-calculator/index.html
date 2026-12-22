@@ -3,15 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons</title>
-    <meta name="description" content="Interactive Bridger Western DPS Calculator. Compare all primary and secondary weapons by damage per second, time to kill, and reload efficiency. Verified 2026 Alpha data.">
-    <meta name="keywords" content="Bridger Western DPS calculator, Bridger Western weapon DPS, Bridger Western gun damage, Bridger Western time to kill, Bridger Western weapon comparison">
+    <title>Bridger Western DPS Calculator – Weapon DPS, TTK &amp; Comparisons</title>
+    <meta name="description" content="Bridger Western DPS calculator with published weapon stats, DPS formulas, TTK tables, Stand penalty comparisons, and combat notes for all 15 guns.">
+    <meta name="keywords" content="Bridger Western DPS calculator, Bridger Western weapon DPS, Bridger Western gun damage, Bridger Western time to kill, Bridger Western weapon comparison, Bridger Western Stand penalty">
     <link rel="canonical" href="https://bridgerwestern.cc/tools/dps-calculator/">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <link rel="alternate" type="text/plain" href="https://bridgerwestern.cc/llms-full.txt">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="🔫 Bridger Western DPS Calculator – Interactive Weapon Comparison">
-    <meta property="og:description" content="Calculate DPS, TTK, and reload efficiency for every Bridger Western weapon. Verified Alpha v0.4 data.">
+    <meta property="og:url" content="https://bridgerwestern.cc/tools/dps-calculator/">
+    <meta property="og:title" content="🔫 Bridger Western DPS Calculator – Weapon DPS, TTK &amp; Comparisons">
+    <meta property="og:description" content="🔫 15 weapons | 📊 Ideal + realistic DPS | ⏱️ TTK | 🌟 Stand vs no-Stand tables">
     <meta property="og:image" content="https://bridgerwestern.cc/background.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Bridger Western Wiki &amp; Trello">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Bridger Western Weapon DPS, TTK and Stand Comparison Dataset",
+        "description": "Community-measured Bridger Western weapon stats with ideal DPS, realistic DPS, time to kill, and 20% Stand penalty comparisons for 15 primary and secondary weapons.",
+        "url": "https://bridgerwestern.cc/tools/dps-calculator/",
+        "creator": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
+        "license": "https://bridgerwestern.cc/about/",
+        "temporalCoverage": "2026",
+        "variableMeasured": ["magazine size", "damage per shot", "fire rate", "reload time", "ideal DPS", "realistic DPS", "TTK", "Stand penalty DPS"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bridgerwestern.cc/" },
+            { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://bridgerwestern.cc/tools/dps-calculator/" },
+            { "@type": "ListItem", "position": 3, "name": "DPS Calculator", "item": "https://bridgerwestern.cc/tools/dps-calculator/" }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How is Bridger Western realistic DPS calculated?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Realistic DPS equals magazine damage divided by the time to empty the magazine plus reload time. Revolvers add a 30% extra reload penalty because of wasteful cylinder reloads. Formula: (mag_size × damage_per_shot) / ((mag_size / fire_rate) + reload_time + revolver_penalty)." }
+            },
+            {
+                "@type": "Question",
+                "name": "How much does a Stand reduce gun damage in Bridger Western?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Having any Stand applies about a 20% penalty to base gun damage. This calculator multiplies damage by 0.80 when the Stand toggle is on. Exact percentages can vary by Stand; 20% is the community-verified average used on this page." }
+            },
+            {
+                "@type": "Question",
+                "name": "Which Bridger Western weapon has the highest realistic DPS?",
+                "acceptedAnswer": { "@type": "Answer", "text": "On body shots with no Stand, the Tommy Gun has the highest realistic DPS at 33.8 because of its 25-round magazine and 8.0 fire rate. Heavy spread still cuts real hit rate past close range. The Winchester Repeater is the best all-round primary at 25.1 realistic DPS." }
+            }
+        ]
+    }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,11 +76,7 @@
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="nTbRFoNsJOu5uckpUk+qlg" async></script>
     <link rel="stylesheet" href="/style.css">
     <style>
-        .calc-container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
+        .calc-container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
         .calc-card {
             background: rgba(255,255,255,0.85);
             border: 2px solid #2b1c11;
@@ -62,28 +113,13 @@
             outline: 3px solid #ffd700;
             outline-offset: -1px;
         }
-        .calc-switch {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            cursor: pointer;
-        }
+        .calc-switch { display: flex; align-items: center; gap: 12px; cursor: pointer; }
         .calc-switch input { display: none; }
         .switch-slider {
-            width: 48px; height: 26px;
-            background: #ccc;
-            border-radius: 13px;
-            position: relative;
-            transition: background 0.2s;
+            width: 48px; height: 26px; background: #ccc; border-radius: 13px; position: relative; transition: background 0.2s;
         }
         .switch-slider::after {
-            content: '';
-            position: absolute;
-            top: 3px; left: 3px;
-            width: 20px; height: 20px;
-            background: white;
-            border-radius: 50%;
-            transition: transform 0.2s;
+            content: ''; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; background: white; border-radius: 50%; transition: transform 0.2s;
         }
         .calc-switch input:checked + .switch-slider { background: #28a745; }
         .calc-switch input:checked + .switch-slider::after { transform: translateX(22px); }
@@ -100,84 +136,71 @@
             padding: 16px;
             text-align: center;
         }
-        .result-box .label {
-            font-family: 'Rye', cursive;
-            font-size: 0.8rem;
-            color: #8a7360;
-            letter-spacing: 1px;
-            margin-bottom: 4px;
-        }
-        .result-box .value {
-            font-family: 'Rye', cursive;
-            font-size: 2rem;
-            color: #2b1c11;
-        }
+        .result-box .label { font-family: 'Rye', cursive; font-size: 0.8rem; color: #8a7360; letter-spacing: 1px; margin-bottom: 4px; }
+        .result-box .value { font-family: 'Rye', cursive; font-size: 2rem; color: #2b1c11; }
         .result-box .value.highlight { color: #c0392b; }
         .result-box .value.good { color: #28a745; }
-        .compare-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 16px;
-            font-size: 0.9rem;
+        .compare-table, .data-table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 0.9rem; }
+        .compare-table th, .data-table th {
+            background: #2b1c11; color: #e8dfd5; padding: 10px 12px; text-align: left;
+            font-family: 'Rye', cursive; font-size: 0.8rem; letter-spacing: 1px;
         }
-        .compare-table th {
-            background: #2b1c11;
-            color: #e8dfd5;
-            padding: 10px 12px;
-            text-align: left;
-            font-family: 'Rye', cursive;
-            font-size: 0.8rem;
-            letter-spacing: 1px;
-            cursor: pointer;
-            user-select: none;
-        }
+        .compare-table th.sortable { cursor: pointer; user-select: none; }
         .compare-table th.sortable:hover { text-decoration: underline; }
-        .compare-table td {
-            padding: 8px 12px;
-            border-bottom: 1px solid rgba(43,28,17,0.15);
-        }
-        .compare-table tr:hover { background: rgba(255,215,0,0.1); }
+        .compare-table td, .data-table td { padding: 8px 12px; border-bottom: 1px solid rgba(43,28,17,0.15); }
+        .compare-table tr:hover, .data-table tr:hover { background: rgba(255,215,0,0.1); }
         .compare-table tr.selected { background: rgba(255,215,0,0.25); font-weight: bold; }
-        .compare-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+        .compare-table .num, .data-table .num { text-align: right; font-variant-numeric: tabular-nums; }
         .section-title { margin-top: 36px; }
-        .footnote {
-            font-size: 0.8rem;
-            color: #8a7360;
-            margin-top: 12px;
-            line-height: 1.6;
+        .footnote { font-size: 0.8rem; color: #8a7360; margin-top: 12px; line-height: 1.6; }
+        .formula-box {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            background: rgba(43,28,17,0.06);
+            border-left: 4px solid #2b1c11;
+            padding: 12px 16px;
+            margin: 12px 0 20px;
+            overflow-x: auto;
+            font-size: 0.92rem;
         }
+        .weapon-note { margin-bottom: 18px; }
+        .table-scroll { overflow-x: auto; }
     </style>
 </head>
 <body>
     <div id="nav-container"></div>
 
-    <section class="breadcrumb">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
         <div class="container">
-            <a href="/">Home</a> <span>→</span> <span>Tools</span> <span>→</span> <span>DPS Calculator</span>
+            <a href="/">Home</a> <span aria-hidden="true">→</span> <span>Tools</span> <span aria-hidden="true">→</span> <span>DPS Calculator</span>
         </div>
-    </section>
+    </nav>
 
     <section class="hero">
         <div class="container">
             <span class="handwritten handwritten-note">Numbers don't lie, partner...</span>
-            <p class="hero-label" data-updated="2026-11-02">Bridger Western Tool · Alpha v0.4</p>
-            <h1>DPS Calculator<br><span class="hero-sub">Weapon Comparison &amp; TTK</span></h1>
-            <p class="subtitle">Every primary and secondary weapon broken down into actual damage per second. Compare reload efficiency, headshot TTK, and see how Stand penalty changes the math.</p>
+            <p class="hero-label" data-updated="2026-12-22">Bridger Western Tool · Alpha v0.4</p>
+            <h1>DPS Calculator<br><span class="hero-sub">Weapon DPS, TTK &amp; Comparisons</span></h1>
+            <p class="subtitle">Every primary and secondary weapon broken down into published stats, DPS formulas, time to kill, combat notes, and Stand versus no-Stand comparison results.</p>
         </div>
     </section>
 
     <div class="calc-container">
-
-        <!-- Calculator Inputs -->
         <div class="calc-card">
-            <h2 class="section-title" style="margin-top:0;">⚙️ Configure Your Loadout</h2>
+            <div class="answer-box">
+                <span class="answer-label">Quick Answer</span>
+                <p>On body shots with no Stand, the <strong>Tommy Gun</strong> leads realistic DPS at <strong>33.8</strong> but only at close range. The <strong>Winchester Repeater</strong> is the best all-round primary at <strong>25.1</strong> realistic DPS and <strong>2.00s</strong> body TTK. A Stand applies a modeled <strong>20%</strong> gun-damage penalty, which drops Winchester realistic DPS to <strong>20.1</strong> and stretches body TTK to <strong>5.07s</strong>.</p>
+            </div>
+        </div>
+
+        <div class="calc-card">
+            <h2 class="section-title" id="configure" style="margin-top:0;">Configure Your Loadout</h2>
             <div class="calc-grid">
                 <div>
-                    <label class="calc-label">Weapon</label>
+                    <label class="calc-label" for="weapon">Weapon</label>
                     <select id="weapon" class="calc-select"></select>
                 </div>
                 <div>
-                    <label class="calc-label">Damage Multiplier (body = 1.0, head = 1.5)</label>
+                    <label class="calc-label" for="bodyPart">Damage Multiplier (body = 1.0, head = 1.5)</label>
                     <select id="bodyPart" class="calc-select">
                         <option value="1.0">Body shots (×1.0)</option>
                         <option value="1.5">Headshots (×1.5)</option>
@@ -195,44 +218,30 @@
             </div>
         </div>
 
-        <!-- Results -->
         <div class="calc-card" id="resultsCard" style="background: linear-gradient(135deg, rgba(255,215,0,0.12), rgba(255,237,78,0.04));">
-            <h2 class="section-title" style="margin-top:0;color:#c0392b;">📊 Results</h2>
-            <p id="weaponName" style="font-family:'Rye',cursive;font-size:1.3rem;margin-bottom:8px;"></p>
+            <h2 class="section-title" id="results" style="margin-top:0;color:#c0392b;">Interactive Results</h2>
+            <p id="weaponName" style="font-family:'Rye',cursive;font-size:1.3rem;margin-bottom:8px;">Taurus .357 — Primary · Revolver</p>
             <div class="result-grid">
-                <div class="result-box">
-                    <div class="label">Magazine</div>
-                    <div class="value" id="resMag"></div>
-                </div>
-                <div class="result-box">
-                    <div class="label">Damage / Shot</div>
-                    <div class="value" id="resDmg"></div>
-                </div>
-                <div class="result-box">
-                    <div class="label">Fire Rate (shots/sec)</div>
-                    <div class="value" id="resFR"></div>
-                </div>
-                <div class="result-box">
-                    <div class="label"><strong>Ideal DPS</strong> (no reload)</div>
-                    <div class="value" id="resIdealDPS"></div>
-                </div>
+                <div class="result-box"><div class="label">Magazine</div><div class="value" id="resMag">6</div></div>
+                <div class="result-box"><div class="label">Damage / Shot</div><div class="value" id="resDmg">14.0</div></div>
+                <div class="result-box"><div class="label">Fire Rate (shots/sec)</div><div class="value" id="resFR">2.2</div></div>
+                <div class="result-box"><div class="label"><strong>Ideal DPS</strong> (no reload)</div><div class="value" id="resIdealDPS">30.8</div></div>
                 <div class="result-box" style="border-color:#c0392b;background:linear-gradient(135deg,rgba(192,57,43,0.12),rgba(192,57,43,0.04));">
                     <div class="label"><strong>Realistic DPS</strong> (with reload)</div>
-                    <div class="value highlight" id="resRealDPS"></div>
+                    <div class="value highlight" id="resRealDPS">13.2</div>
                 </div>
                 <div class="result-box" style="border-color:#28a745;background:linear-gradient(135deg,rgba(40,167,69,0.12),rgba(40,167,69,0.04));">
                     <div class="label">TTK to 100 HP body</div>
-                    <div class="value good" id="resTTK"></div>
+                    <div class="value good" id="resTTK">6.44s</div>
                 </div>
             </div>
-            <p class="footnote">💡 Realistic DPS is calculated as: (mag_size × dmg_per_shot) / ((mag_size / fire_rate) + reload_time). TTK assumes 100 HP target. These are community-measured values — actual in-game numbers may vary slightly with patch updates.</p>
+            <p class="footnote">Interactive results update from the same formulas published below. The static tables stay in HTML so search engines and players can cite the numbers without using the controls.</p>
         </div>
 
-        <!-- Comparison Table -->
         <div class="calc-card">
-            <h2 class="section-title" style="margin-top:0;">🔄 All Weapons Compared</h2>
-            <p style="color:#8a7360;font-size:0.9rem;margin-bottom:8px;">Click any column header to sort. Green cells = highest in that category.</p>
-            <div style="overflow-x:auto;">
+            <h2 class="section-title" id="all-weapons" style="margin-top:0;">All Weapons Compared</h2>
+            <p style="color:#8a7360;font-size:0.9rem;margin-bottom:8px;">Body-shot comparison with no Stand. Click a column header to sort. Green cells mark the highest values in selected columns.</p>
+            <div class="table-scroll">
                 <table class="compare-table" id="compareTable">
                     <thead>
                         <tr>
@@ -248,22 +257,209 @@
                             <th>How to get</th>
                         </tr>
                     </thead>
-                    <tbody id="compareBody"></tbody>
+                    <tbody id="compareBody">
+                        <tr class="selected"><td><strong>Taurus .357</strong></td><td>Primary · Revolver</td><td class="num">6</td><td class="num">14</td><td class="num">2.2</td><td class="num">2.8s</td><td class="num">30.8</td><td class="num">13.2</td><td class="num">19.8</td><td>Default start</td></tr>
+                        <tr><td><strong>Schofield 6</strong></td><td>Primary · Revolver</td><td class="num">6</td><td class="num">16</td><td class="num">2.2</td><td class="num">2.8s</td><td class="num">35.2</td><td class="num">15.1</td><td class="num">22.6</td><td>Gun Store</td></tr>
+                        <tr><td><strong>Whitney Dragoon</strong></td><td>Primary · Revolver</td><td class="num">6</td><td class="num">22</td><td class="num">1.8</td><td class="num">3.0s</td><td class="num">39.6</td><td class="num">18.2</td><td class="num">27.4</td><td>Gun Store</td></tr>
+                        <tr><td><strong>Winchester Repeater</strong></td><td>Primary · Rifle</td><td class="num">8</td><td class="num">15</td><td class="num">3.5</td><td class="num">2.5s</td><td class="num">52.5</td><td class="num">25.1</td><td class="num">37.6</td><td>Gun Store</td></tr>
+                        <tr><td><strong>Mauser</strong></td><td>Primary · Pistol</td><td class="num">10</td><td class="num">13</td><td class="num">3.0</td><td class="num">2.2s</td><td class="num">39.0</td><td class="num">23.5</td><td class="num">35.2</td><td>Gun Store</td></tr>
+                        <tr><td><strong>Dual Derringers</strong></td><td>Primary · Pistol</td><td class="num">4</td><td class="num">20</td><td class="num">4.0</td><td class="num">2.5s</td><td class="num">80.0</td><td class="num">22.9</td><td class="num">34.3</td><td>Gun Store</td></tr>
+                        <tr><td><strong>Malcom .70</strong></td><td>Primary · Sniper</td><td class="num">4</td><td class="num">35</td><td class="num">1.0</td><td class="num">3.5s</td><td class="num">35.0</td><td class="num">18.7</td><td class="num">28.0</td><td>Gun Store (scoped)</td></tr>
+                        <tr><td><strong>Bolt Action Rifle</strong></td><td>Primary · Sniper</td><td class="num">5</td><td class="num">30</td><td class="num">1.2</td><td class="num">3.2s</td><td class="num">36.0</td><td class="num">20.4</td><td class="num">30.5</td><td>Currently unobtainable</td></tr>
+                        <tr><td><strong>Bow</strong></td><td>Primary · Ranged</td><td class="num">1</td><td class="num">25</td><td class="num">1.0</td><td class="num">0.8s</td><td class="num">25.0</td><td class="num">13.9</td><td class="num">20.8</td><td>Gun Store</td></tr>
+                        <tr><td><strong>Mares Leg</strong></td><td>Secondary · Rifle</td><td class="num">7</td><td class="num">12</td><td class="num">4.0</td><td class="num">2.0s</td><td class="num">48.0</td><td class="num">22.4</td><td class="num">33.6</td><td>Fishing 2% / Blacksmith 1,500 Moola</td></tr>
+                        <tr><td><strong>Colt Ocelot</strong></td><td>Secondary · Revolver</td><td class="num">6</td><td class="num">20</td><td class="num">2.2</td><td class="num">2.8s</td><td class="num">44.0</td><td class="num">18.8</td><td class="num">28.3</td><td>Gun Store · Tier 3 · Ricochet 3×</td></tr>
+                        <tr><td><strong>DB Shotgun</strong></td><td>Secondary · Shotgun</td><td class="num">2</td><td class="num">18</td><td class="num">2.0</td><td class="num">1.8s</td><td class="num">36.0</td><td class="num">12.9</td><td class="num">19.3</td><td>Gun Store · Tier 3</td></tr>
+                        <tr><td><strong>Maverick 88</strong></td><td>Secondary · Shotgun</td><td class="num">6</td><td class="num">16</td><td class="num">1.5</td><td class="num">2.8s</td><td class="num">24.0</td><td class="num">14.1</td><td class="num">21.2</td><td>Gun Store · Tier 3 · 6 pellets</td></tr>
+                        <tr><td><strong>Tommy Gun</strong></td><td>Secondary · SMG</td><td class="num">25</td><td class="num">8</td><td class="num">8.0</td><td class="num">2.8s</td><td class="num">64.0</td><td class="num">33.8</td><td class="num">50.6</td><td>Gun Store · Tier 3 · Heavy spread</td></tr>
+                        <tr><td><strong>Sabre</strong></td><td>Secondary · Melee</td><td class="num">1</td><td class="num">28</td><td class="num">1.5</td><td class="num">0.5s</td><td class="num">42.0</td><td class="num">24.0</td><td class="num">36.0</td><td>Gun Store · Tier 3 · Parries</td></tr>
+                    </tbody>
                 </table>
             </div>
-            <p class="footnote">📝 Data collected from community gameplay tests and verified against in-game item descriptions. Last updated 2026-11-02 (Alpha v0.4). If you find numbers that don't match your gameplay experience, let us know on Discord — we update this regularly.</p>
+            <p class="footnote">Data collected from community gameplay tests and checked against in-game item descriptions. Last published 22 December 2026 (Alpha v0.4).</p>
+        </div>
+
+        <div class="calc-card">
+            <h2 class="section-title" id="formulas" style="margin-top:0;">DPS, TTK, and Stand Formulas</h2>
+            <p>These are the exact formulas used by the interactive calculator and by every static table on this page.</p>
+            <h3>Ideal DPS</h3>
+            <div class="formula-box">ideal_DPS = damage_per_shot × hit_multiplier × fire_rate</div>
+            <p>Hit multiplier is 1.0 for body shots and 1.5 for headshots. Ideal DPS ignores reloads, so Dual Derringers look extreme at 80.0 even though the 4-round magazine forces frequent reloads.</p>
+            <h3>Realistic DPS</h3>
+            <div class="formula-box">realistic_DPS = (mag_size × damage_per_shot × hit_multiplier) / ((mag_size / fire_rate) + reload_time + revolver_penalty)
+revolver_penalty = reload_time × 0.30 for Taurus .357, Schofield 6, Whitney Dragoon, and Colt Ocelot
+revolver_penalty = 0 for every other weapon</div>
+            <p>Realistic DPS is the number to cite for sustained fights. Winchester Repeater example, body shots, no Stand: magazine damage = 8 × 15 = 120. Time to empty = 8 / 3.5 = 2.286s. Cycle time = 2.286 + 2.5 = 4.786s. Realistic DPS = 120 / 4.786 = 25.1.</p>
+            <h3>Time to Kill</h3>
+            <div class="formula-box">shots_needed = ceil(100 / (damage_per_shot × hit_multiplier × stand_multiplier))
+TTK = shots_needed / fire_rate + floor(shots_needed / mag_size) × reload_time
+stand_multiplier = 0.80 with a Stand, otherwise 1.00</div>
+            <p>TTK assumes a 100 HP target and that every shot hits. Reloads are inserted only after a magazine is emptied. Headshot TTK uses the 1.5 multiplier.</p>
+            <h3>Stand Penalty</h3>
+            <div class="formula-box">stand_damage = base_damage × 0.80</div>
+            <p>The wiki records that having a Stand decreases base gun damage. This tool uses 20% as the published average. See <a href="/weapons/weapon-mechanics/">weapon mechanics</a> for the in-game trade-off between Stand abilities and gun output.</p>
+        </div>
+
+        <div class="calc-card">
+            <h2 class="section-title" id="weapon-data" style="margin-top:0;">Published Weapon Data Table</h2>
+            <p>No-Stand body and headshot results for every weapon in the calculator. Shots-to-kill assume 100 HP.</p>
+            <div class="table-scroll">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Weapon</th>
+                            <th>Mag</th>
+                            <th>Dmg</th>
+                            <th>Fire rate</th>
+                            <th>Reload (s)</th>
+                            <th>Ideal DPS</th>
+                            <th>Realistic DPS</th>
+                            <th>Headshot realistic DPS</th>
+                            <th>Body TTK</th>
+                            <th>Head TTK</th>
+                            <th>Body shots</th>
+                            <th>Head shots</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Taurus .357</td><td>6</td><td>14</td><td>2.2</td><td>2.8</td><td>30.8</td><td>13.2</td><td>19.8</td><td>6.44s</td><td>2.27s</td><td>8</td><td>5</td></tr>
+                        <tr><td>Schofield 6</td><td>6</td><td>16</td><td>2.2</td><td>2.8</td><td>35.2</td><td>15.1</td><td>22.6</td><td>5.98s</td><td>2.27s</td><td>7</td><td>5</td></tr>
+                        <tr><td>Whitney Dragoon</td><td>6</td><td>22</td><td>1.8</td><td>3.0</td><td>39.6</td><td>18.2</td><td>27.4</td><td>2.78s</td><td>2.22s</td><td>5</td><td>4</td></tr>
+                        <tr><td>Winchester Repeater</td><td>8</td><td>15</td><td>3.5</td><td>2.5</td><td>52.5</td><td>25.1</td><td>37.6</td><td>2.00s</td><td>1.43s</td><td>7</td><td>5</td></tr>
+                        <tr><td>Mauser</td><td>10</td><td>13</td><td>3.0</td><td>2.2</td><td>39.0</td><td>23.5</td><td>35.2</td><td>2.67s</td><td>2.00s</td><td>8</td><td>6</td></tr>
+                        <tr><td>Dual Derringers</td><td>4</td><td>20</td><td>4.0</td><td>2.5</td><td>80.0</td><td>22.9</td><td>34.3</td><td>3.75s</td><td>3.50s</td><td>5</td><td>4</td></tr>
+                        <tr><td>Malcom .70</td><td>4</td><td>35</td><td>1.0</td><td>3.5</td><td>35.0</td><td>18.7</td><td>28.0</td><td>3.00s</td><td>2.00s</td><td>3</td><td>2</td></tr>
+                        <tr><td>Bolt Action Rifle</td><td>5</td><td>30</td><td>1.2</td><td>3.2</td><td>36.0</td><td>20.4</td><td>30.5</td><td>3.33s</td><td>2.50s</td><td>4</td><td>3</td></tr>
+                        <tr><td>Bow</td><td>1</td><td>25</td><td>1.0</td><td>0.8</td><td>25.0</td><td>13.9</td><td>20.8</td><td>7.20s</td><td>5.40s</td><td>4</td><td>3</td></tr>
+                        <tr><td>Mares Leg</td><td>7</td><td>12</td><td>4.0</td><td>2.0</td><td>48.0</td><td>22.4</td><td>33.6</td><td>4.25s</td><td>1.50s</td><td>9</td><td>6</td></tr>
+                        <tr><td>Colt Ocelot</td><td>6</td><td>20</td><td>2.2</td><td>2.8</td><td>44.0</td><td>18.8</td><td>28.3</td><td>2.27s</td><td>1.82s</td><td>5</td><td>4</td></tr>
+                        <tr><td>DB Shotgun</td><td>2</td><td>18</td><td>2.0</td><td>1.8</td><td>36.0</td><td>12.9</td><td>19.3</td><td>8.40s</td><td>5.60s</td><td>6</td><td>4</td></tr>
+                        <tr><td>Maverick 88</td><td>6</td><td>16</td><td>1.5</td><td>2.8</td><td>24.0</td><td>14.1</td><td>21.2</td><td>7.47s</td><td>3.33s</td><td>7</td><td>5</td></tr>
+                        <tr><td>Tommy Gun</td><td>25</td><td>8</td><td>8.0</td><td>2.8</td><td>64.0</td><td>33.8</td><td>50.6</td><td>1.63s</td><td>1.13s</td><td>13</td><td>9</td></tr>
+                        <tr><td>Sabre</td><td>1</td><td>28</td><td>1.5</td><td>0.5</td><td>42.0</td><td>24.0</td><td>36.0</td><td>4.67s</td><td>3.50s</td><td>4</td><td>3</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="calc-card">
+            <h2 class="section-title" id="stand-comparison" style="margin-top:0;">Stand vs No-Stand Comparison</h2>
+            <p>Every row uses the same 20% damage cut. Realistic DPS uses body shots. TTK still assumes 100 HP and perfect hits.</p>
+            <div class="table-scroll">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Weapon</th>
+                            <th>No-Stand dmg</th>
+                            <th>Stand dmg</th>
+                            <th>No-Stand realistic DPS</th>
+                            <th>Stand realistic DPS</th>
+                            <th>DPS change</th>
+                            <th>No-Stand body TTK</th>
+                            <th>Stand body TTK</th>
+                            <th>No-Stand head TTK</th>
+                            <th>Stand head TTK</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Taurus .357</td><td>14</td><td>11.2</td><td>13.2</td><td>10.6</td><td>−2.6</td><td>6.44s</td><td>6.89s</td><td>2.27s</td><td>5.53s</td></tr>
+                        <tr><td>Schofield 6</td><td>16</td><td>12.8</td><td>15.1</td><td>12.1</td><td>−3.0</td><td>5.98s</td><td>6.44s</td><td>2.27s</td><td>5.53s</td></tr>
+                        <tr><td>Whitney Dragoon</td><td>22</td><td>17.6</td><td>18.2</td><td>14.6</td><td>−3.6</td><td>2.78s</td><td>6.33s</td><td>2.22s</td><td>2.22s</td></tr>
+                        <tr><td>Winchester Repeater</td><td>15</td><td>12.0</td><td>25.1</td><td>20.1</td><td>−5.0</td><td>2.00s</td><td>5.07s</td><td>1.43s</td><td>1.71s</td></tr>
+                        <tr><td>Mauser</td><td>13</td><td>10.4</td><td>23.5</td><td>18.8</td><td>−4.7</td><td>2.67s</td><td>5.53s</td><td>2.00s</td><td>2.33s</td></tr>
+                        <tr><td>Dual Derringers</td><td>20</td><td>16.0</td><td>22.9</td><td>18.3</td><td>−4.6</td><td>3.75s</td><td>4.25s</td><td>3.50s</td><td>3.75s</td></tr>
+                        <tr><td>Malcom .70</td><td>35</td><td>28.0</td><td>18.7</td><td>14.9</td><td>−3.7</td><td>3.00s</td><td>7.50s</td><td>2.00s</td><td>3.00s</td></tr>
+                        <tr><td>Bolt Action Rifle</td><td>30</td><td>24.0</td><td>20.4</td><td>16.3</td><td>−4.1</td><td>3.33s</td><td>7.37s</td><td>2.50s</td><td>2.50s</td></tr>
+                        <tr><td>Bow</td><td>25</td><td>20.0</td><td>13.9</td><td>11.1</td><td>−2.8</td><td>7.20s</td><td>9.00s</td><td>5.40s</td><td>7.20s</td></tr>
+                        <tr><td>Mares Leg</td><td>12</td><td>9.6</td><td>22.4</td><td>17.9</td><td>−4.5</td><td>4.25s</td><td>4.75s</td><td>1.50s</td><td>3.75s</td></tr>
+                        <tr><td>Colt Ocelot</td><td>20</td><td>16.0</td><td>18.8</td><td>15.1</td><td>−3.8</td><td>2.27s</td><td>5.98s</td><td>1.82s</td><td>2.27s</td></tr>
+                        <tr><td>DB Shotgun</td><td>18</td><td>14.4</td><td>12.9</td><td>10.3</td><td>−2.6</td><td>8.40s</td><td>8.90s</td><td>5.60s</td><td>6.10s</td></tr>
+                        <tr><td>Maverick 88</td><td>16</td><td>12.8</td><td>14.1</td><td>11.3</td><td>−2.8</td><td>7.47s</td><td>8.13s</td><td>3.33s</td><td>6.80s</td></tr>
+                        <tr><td>Tommy Gun</td><td>8</td><td>6.4</td><td>33.8</td><td>27.0</td><td>−6.8</td><td>1.63s</td><td>2.00s</td><td>1.13s</td><td>1.38s</td></tr>
+                        <tr><td>Sabre</td><td>28</td><td>22.4</td><td>24.0</td><td>19.2</td><td>−4.8</td><td>4.67s</td><td>5.83s</td><td>3.50s</td><td>3.50s</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="footnote">Stand penalty changes breakpoints, not just raw DPS. Whitney Dragoon body TTK jumps from 2.78s to 6.33s because 17.6 damage needs 6 body shots instead of 5, which forces a reload. Malcom .70 body TTK jumps from 3.00s to 7.50s because 28.0 damage needs 4 shots instead of 3. Winchester Repeater body TTK jumps from 2.00s to 5.07s because 12.0 damage needs 9 shots instead of 7, which empties the 8-round magazine.</p>
+        </div>
+
+        <div class="calc-card">
+            <h2 class="section-title" id="combat-notes" style="margin-top:0;">Weapon Combat Notes</h2>
+            <p>Raw DPS assumes every shot hits. These notes explain where each weapon’s published numbers hold up in actual fights.</p>
+
+            <div class="weapon-note">
+                <h3>Taurus .357</h3>
+                <p>Default starting revolver. 6 rounds, 14 damage, 2.2 fire rate. Wasteful cylinder reload puts realistic DPS at 13.2, the lowest primary on the table. Use it until you can buy a Winchester, Mauser, or Schofield. With a Stand, body TTK is 6.89s.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Schofield 6</h3>
+                <p>Gun Store revolver with 16 damage and the same 6-round, 2.2 fire-rate frame as the Taurus. Realistic DPS 15.1 is only a small upgrade. Headshots still need 5 hits for 100 HP, same as the starter gun.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Whitney Dragoon</h3>
+                <p>High-damage, slower revolver: 22 damage, 1.8 fire rate, 3.0s reload. Body TTK of 2.78s is strong without a Stand because 5 shots finish 100 HP before a reload. After the 20% Stand penalty, damage falls to 17.6 and body TTK stretches to 6.33s.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Winchester Repeater</h3>
+                <p>Best all-round primary. 8 rounds, 15 damage, 3.5 fire rate, longer range than the revolvers. Realistic DPS 25.1 and 2.00s body TTK. With a Stand, 9 body shots are needed, so the fight includes one reload and TTK becomes 5.07s. Still the safest Gun Store rifle for most players.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Mauser</h3>
+                <p>10-round pistol with low recoil, 13 damage, and 3.0 fire rate. Realistic DPS 23.5 is close to Winchester. Body TTK 2.67s. The large magazine keeps more of the magazine damage inside one cycle, so reload tax is smaller than on Dual Derringers.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Dual Derringers</h3>
+                <p>4 shots, 20 damage, 4.0 fire rate. Ideal DPS 80.0 is the highest on the page, but realistic DPS drops to 22.9 because the magazine empties in 1.0s and then a 2.5s reload follows. Strong burst, weak sustained fire. Body TTK 3.75s includes one reload.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Malcom .70</h3>
+                <p>Scoped 4-round sniper, 35 body damage, 1.0 fire rate. Item text lists 50 headshot damage; this calculator uses the 1.5 headshot multiplier, which produces 52.5. Body TTK 3.00s, headshot TTK 2.00s without a Stand. Best long-range gun, weak if you miss the first shots. Stand body TTK becomes 7.50s because 4 hits are required instead of 3.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Bolt Action Rifle</h3>
+                <p>Currently unobtainable. Published model: 5 rounds, 30 damage, 1.2 fire rate. Realistic DPS 20.4 sits between Malcom .70 and Winchester. Keep the row for comparison until the remodeled version returns.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Bow</h3>
+                <p>Magazine of 1, 25 damage, 1.0 fire rate, 0.8s nock/reload. Realistic DPS 13.9 and body TTK 7.20s assume a draw every shot. Archer’s Child card changes bow draw speed and fire rate, so bow card builds should not be judged only by this uncarded table. Right click switches Silver Arrows and Dynamite Arrows.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Mares Leg</h3>
+                <p>Secondary rifle, 7 rounds, 12 damage, 4.0 fire rate, 2.0s reload. Realistic DPS 22.4. Obtained as a 2% fishing drop, then repaired at the Blacksmith for 1,500 Moola. Fast firing with a light reload tax. Headshot TTK 1.50s without a Stand is among the best on the page; with a Stand it becomes 3.75s. See the <a href="/tools/farming-calculator/mares-leg/">Mares Leg farming page</a>.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Colt Ocelot</h3>
+                <p>Tier 3 secondary revolver, 20 damage, bullets ricochet 3 times. Same wasteful reload family as the primaries. Realistic DPS 18.8. Ricochets can add hits the table does not count, so close-quarters geometry can beat the raw number.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>DB Shotgun</h3>
+                <p>Double-barrel, 2 shots, wide spread. The calculator treats 18 as damage per trigger pull. Realistic DPS 12.9 and body TTK 8.40s look weak if both barrels miss, and much stronger if both hit at point-blank. Reload after two shots is 1.8s.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Maverick 88</h3>
+                <p>Pump shotgun, 6-round tube, 6 pellets, low spread. Calculator damage is 16 per trigger pull, fire rate 1.5. Realistic DPS 14.1. Body TTK 7.47s assumes every pellet group counts as that 16 damage. Stronger in hallways than in open desert.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Tommy Gun</h3>
+                <p>Highest realistic DPS on paper: 33.8 body, 50.6 headshot, 25-round magazine, 8.0 fire rate. Heavy spread means mid-range hit rate falls well below the table. Use it as a close-range Tier 3 secondary, not as a desert rifle. Stand realistic DPS is still 27.0 if most shots connect.</p>
+            </div>
+            <div class="weapon-note">
+                <h3>Sabre</h3>
+                <p>Tier 3 melee, 28 damage, 1.5 swings per second, 0.5s recovery modeled as reload. Realistic DPS 24.0. Can parry other sabres and vampires. The calculator applies the same 20% Stand model to Sabre for comparison; melee card bonuses such as Boy With Fists are not included.</p>
+            </div>
         </div>
 
         <div class="calc-card" style="background: rgba(43,28,17,0.04);border-style:dashed;">
-            <h3>📖 How to Use This Calculator</h3>
+            <h2 class="section-title" id="how-to-use" style="margin-top:0;">How to Use This Calculator</h2>
             <ul style="line-height:1.9;">
-                <li><strong>Stand Penalty:</strong> Having any Stand applies approximately a 20% penalty to base gun damage. The exact percentage varies by Stand, but 20% is the community-verified average.</li>
-                <li><strong>Revolver Reloads:</strong> Revolver-type weapons (Taurus, Schofield, Whitney, Colt Ocelot) have inefficient individual reload — but once the cylinder is fully reloaded the speed is the same. We account for the wasteful reload in our realistic DPS figure.</li>
-                <li><strong>Tommy Gun Spread:</strong> The high fire rate comes with heavy bullet spread — at mid range you'll land fewer shots than the raw DPS suggests. Actual effectiveness drops significantly past close range.</li>
-                <li><strong>Mares Leg:</strong> 2% fishing drop, or 1,500 Moola repair from the Blacksmith (requires the fishing drop first). Fast firing, low reload penalty — excellent value.</li>
+                <li><strong>Stand Penalty:</strong> Having any Stand applies approximately a 20% penalty to base gun damage. The exact percentage varies by Stand, but 20% is the community-verified average used in the tables above.</li>
+                <li><strong>Revolver Reloads:</strong> Taurus, Schofield, Whitney, and Colt Ocelot take a 30% extra reload penalty in the realistic DPS formula.</li>
+                <li><strong>Tommy Gun Spread:</strong> High fire rate comes with heavy bullet spread. Past close range, landed DPS is lower than 33.8.</li>
+                <li><strong>Mares Leg:</strong> 2% fishing drop, or 1,500 Moola repair from the Blacksmith after the fishing drop. Fast firing, low reload penalty.</li>
+                <li><strong>Cite these numbers:</strong> Use the published tables on this page for DPS, TTK, and Stand comparisons. The interactive controls apply the same formulas.</li>
             </ul>
+            <p>Related: <a href="/weapons/">Weapons Database</a>, <a href="/weapons/primary-weapons/">Primary Weapons</a>, <a href="/weapons/secondary-weapons/">Secondary Weapons</a>, <a href="/tools/farming-calculator/">Farming Calculator</a>.</p>
         </div>
-
     </div>
 
     <footer>
@@ -276,6 +472,7 @@
             <div class="footer-col">
                 <h4>Related</h4>
                 <a href="/weapons/">Weapons Database</a>
+                <a href="/weapons/weapon-mechanics/">Weapon Mechanics</a>
                 <a href="/fishing/">Fishing Guide</a>
                 <a href="/stands/how-to-get-stand/">How to Get Stands</a>
             </div>
@@ -291,86 +488,66 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2026 Bridger Western Wiki & Trello. An unofficial Bridger Western community resource.</p>
-            <p>Not affiliated with BRIDGER INC. or Roblox Corporation. DPS data updated Nov 2026, Alpha v0.4.</p>
+            <p>© 2026 Bridger Western Wiki &amp; Trello. An unofficial Bridger Western community resource.</p>
+            <p>Not affiliated with BRIDGER INC. or Roblox Corporation. DPS data updated December 2026, Alpha v0.4.</p>
         </div>
     </footer>
 
     <script>
-    // =========================================
-    // Weapon Database (verified community data)
-    // =========================================
     const weapons = [
-        // Primary Weapons
-        { name: 'Taurus .357',       type: 'Primary · Revolver',   mag: 6,  dmg: 14, fr: 2.2, reload: 2.8, revolverReload: true,  tier3: false, obtain: 'Default start' },
-        { name: 'Schofield 6',       type: 'Primary · Revolver',   mag: 6,  dmg: 16, fr: 2.2, reload: 2.8, revolverReload: true,  tier3: false, obtain: 'Gun Store' },
-        { name: 'Whitney Dragoon',   type: 'Primary · Revolver',   mag: 6,  dmg: 22, fr: 1.8, reload: 3.0, revolverReload: true,  tier3: false, obtain: 'Gun Store' },
-        { name: 'Winchester Repeater', type: 'Primary · Rifle',    mag: 8,  dmg: 15, fr: 3.5, reload: 2.5, revolverReload: false, tier3: false, obtain: 'Gun Store' },
-        { name: 'Mauser',            type: 'Primary · Pistol',     mag: 10, dmg: 13, fr: 3.0, reload: 2.2, revolverReload: false, tier3: false, obtain: 'Gun Store' },
-        { name: 'Dual Derringers',   type: 'Primary · Pistol',     mag: 4,  dmg: 20, fr: 4.0, reload: 2.5, revolverReload: false, tier3: false, obtain: 'Gun Store' },
-        { name: 'Malcom .70',        type: 'Primary · Sniper',     mag: 4,  dmg: 35, fr: 1.0, reload: 3.5, revolverReload: false, tier3: false, obtain: 'Gun Store (scoped)' },
-        { name: 'Bolt Action Rifle', type: 'Primary · Sniper',     mag: 5,  dmg: 30, fr: 1.2, reload: 3.2, revolverReload: false, tier3: false, obtain: 'Currently unobtainable' },
-        { name: 'Bow',               type: 'Primary · Ranged',     mag: 1,  dmg: 25, fr: 1.0, reload: 0.8, revolverReload: false, tier3: false, obtain: 'Gun Store' },
-
-        // Secondary Weapons (Tier 3 required unless noted)
-        { name: 'Mares Leg',         type: 'Secondary · Rifle',   mag: 7,  dmg: 12, fr: 4.0, reload: 2.0, revolverReload: false, tier3: false, obtain: 'Fishing 2% drop / Blacksmith 1,500 Moola repair' },
-        { name: 'Colt Ocelot',       type: 'Secondary · Revolver', mag: 6,  dmg: 20, fr: 2.2, reload: 2.8, revolverReload: true,  tier3: true,  obtain: 'Gun Store · Tier 3 · Ricochets 3×' },
-        { name: 'DB Shotgun',        type: 'Secondary · Shotgun', mag: 2,  dmg: 18, fr: 2.0, reload: 1.8, revolverReload: false, tier3: true,  obtain: 'Gun Store · Tier 3' },
-        { name: 'Maverick 88',       type: 'Secondary · Shotgun', mag: 6,  dmg: 16, fr: 1.5, reload: 2.8, revolverReload: false, tier3: true,  obtain: 'Gun Store · Tier 3 · 6 pellets' },
-        { name: 'Tommy Gun',         type: 'Secondary · SMG',     mag: 25, dmg: 8,  fr: 8.0, reload: 2.8, revolverReload: false, tier3: true,  obtain: 'Gun Store · Tier 3 · Heavy spread' },
-        { name: 'Sabre',             type: 'Secondary · Melee',   mag: 1,  dmg: 28, fr: 1.5, reload: 0.5, revolverReload: false, tier3: true,  obtain: 'Gun Store · Tier 3 · Parries' },
+        { name: 'Taurus .357',       type: 'Primary · Revolver',   mag: 6,  dmg: 14, fr: 2.2, reload: 2.8, revolverReload: true,  obtain: 'Default start' },
+        { name: 'Schofield 6',       type: 'Primary · Revolver',   mag: 6,  dmg: 16, fr: 2.2, reload: 2.8, revolverReload: true,  obtain: 'Gun Store' },
+        { name: 'Whitney Dragoon',   type: 'Primary · Revolver',   mag: 6,  dmg: 22, fr: 1.8, reload: 3.0, revolverReload: true,  obtain: 'Gun Store' },
+        { name: 'Winchester Repeater', type: 'Primary · Rifle',    mag: 8,  dmg: 15, fr: 3.5, reload: 2.5, revolverReload: false, obtain: 'Gun Store' },
+        { name: 'Mauser',            type: 'Primary · Pistol',     mag: 10, dmg: 13, fr: 3.0, reload: 2.2, revolverReload: false, obtain: 'Gun Store' },
+        { name: 'Dual Derringers',   type: 'Primary · Pistol',     mag: 4,  dmg: 20, fr: 4.0, reload: 2.5, revolverReload: false, obtain: 'Gun Store' },
+        { name: 'Malcom .70',        type: 'Primary · Sniper',     mag: 4,  dmg: 35, fr: 1.0, reload: 3.5, revolverReload: false, obtain: 'Gun Store (scoped)' },
+        { name: 'Bolt Action Rifle', type: 'Primary · Sniper',     mag: 5,  dmg: 30, fr: 1.2, reload: 3.2, revolverReload: false, obtain: 'Currently unobtainable' },
+        { name: 'Bow',               type: 'Primary · Ranged',     mag: 1,  dmg: 25, fr: 1.0, reload: 0.8, revolverReload: false, obtain: 'Gun Store' },
+        { name: 'Mares Leg',         type: 'Secondary · Rifle',   mag: 7,  dmg: 12, fr: 4.0, reload: 2.0, revolverReload: false, obtain: 'Fishing 2% / Blacksmith 1,500 Moola' },
+        { name: 'Colt Ocelot',       type: 'Secondary · Revolver', mag: 6,  dmg: 20, fr: 2.2, reload: 2.8, revolverReload: true,  obtain: 'Gun Store · Tier 3 · Ricochet 3×' },
+        { name: 'DB Shotgun',        type: 'Secondary · Shotgun', mag: 2,  dmg: 18, fr: 2.0, reload: 1.8, revolverReload: false, obtain: 'Gun Store · Tier 3' },
+        { name: 'Maverick 88',       type: 'Secondary · Shotgun', mag: 6,  dmg: 16, fr: 1.5, reload: 2.8, revolverReload: false, obtain: 'Gun Store · Tier 3 · 6 pellets' },
+        { name: 'Tommy Gun',         type: 'Secondary · SMG',     mag: 25, dmg: 8,  fr: 8.0, reload: 2.8, revolverReload: false, obtain: 'Gun Store · Tier 3 · Heavy spread' },
+        { name: 'Sabre',             type: 'Secondary · Melee',   mag: 1,  dmg: 28, fr: 1.5, reload: 0.5, revolverReload: false, obtain: 'Gun Store · Tier 3 · Parries' },
     ];
 
-    const STAND_PENALTY = 0.80; // 20% damage reduction
+    const STAND_PENALTY = 0.80;
 
     function calcIdealDPS(w, mult) { return (w.dmg * mult) * w.fr; }
-
     function calcRealDPS(w, mult) {
-        // Base calculation: total magazine damage / time to empty + reload
         const totalDmg = w.mag * (w.dmg * mult);
         const timeToFire = w.mag / w.fr;
-        // Revolvers have wasteful reload — add penalty
         const reloadPenalty = w.revolverReload ? (w.reload * 0.3) : 0;
         return totalDmg / (timeToFire + w.reload + reloadPenalty);
     }
-
     function calcTTK(w, mult, targetHP = 100) {
-        // How many shot groups to down target
         const shotsNeeded = Math.ceil(targetHP / (w.dmg * mult));
         const time = shotsNeeded / w.fr + (Math.floor(shotsNeeded / w.mag) * w.reload);
         return time.toFixed(2) + 's';
     }
-
     function applyStandPenalty(dmg, hasStand) {
         return hasStand ? dmg * STAND_PENALTY : dmg;
     }
 
-    // =========================================
-    // Populate Select
-    // =========================================
     const weaponSelect = document.getElementById('weapon');
-    weapons.forEach(w => {
+    weapons.forEach((w, i) => {
         const opt = document.createElement('option');
-        opt.value = weapons.indexOf(w);
+        opt.value = i;
         opt.textContent = w.name + ' (' + w.type.split(' · ')[0] + ')';
         weaponSelect.appendChild(opt);
     });
 
-    // =========================================
-    // Update Results
-    // =========================================
     function updateResults() {
-        const idx = parseInt(weaponSelect.value);
+        const idx = parseInt(weaponSelect.value, 10);
         const w = weapons[idx];
         const mult = parseFloat(document.getElementById('bodyPart').value);
         const hasStand = document.getElementById('hasStand').checked;
-
         const baseDmg = applyStandPenalty(w.dmg, hasStand);
         const ideal = calcIdealDPS({...w, dmg: baseDmg}, mult);
         const real = calcRealDPS({...w, dmg: baseDmg}, mult);
         const ttk = calcTTK({...w, dmg: baseDmg}, mult);
-
-        document.getElementById('weaponName').textContent = w.name + ' — ' + w.type;
+        document.getElementById('weaponName').textContent = w.name + ' — ' + w.type + (hasStand ? ' · Stand penalty on' : '');
         document.getElementById('resMag').textContent = w.mag;
         document.getElementById('resDmg').textContent = baseDmg.toFixed(1);
         document.getElementById('resFR').textContent = w.fr.toFixed(1);
@@ -384,24 +561,19 @@
     document.getElementById('hasStand').addEventListener('change', updateResults);
     updateResults();
 
-    // =========================================
-    // Build Comparison Table
-    // =========================================
     function buildCompareTable() {
         const tbody = document.getElementById('compareBody');
         tbody.innerHTML = '';
-        const mult = 1.0; // always body shots for comparison
-        const idx = parseInt(weaponSelect.value);
-
+        const mult = 1.0;
+        const idx = parseInt(weaponSelect.value, 10);
         weapons.forEach((w, i) => {
             const ideal = calcIdealDPS(w, mult);
             const real = calcRealDPS(w, mult);
             const head = calcRealDPS(w, 1.5);
-
             const tr = document.createElement('tr');
             if (i === idx) tr.classList.add('selected');
             tr.innerHTML = `
-                <td><a href="#" style="color:#2b1c11;text-decoration:none;font-weight:bold;" onclick="selectWeapon(${i});return false;">${w.name}</a></td>
+                <td><a href="#weapon-data" style="color:#2b1c11;text-decoration:none;font-weight:bold;" onclick="selectWeapon(${i});return false;">${w.name}</a></td>
                 <td>${w.type}</td>
                 <td class="num">${w.mag}</td>
                 <td class="num">${w.dmg.toFixed(0)}</td>
@@ -434,13 +606,11 @@
     window.selectWeapon = function(i) {
         weaponSelect.value = i;
         updateResults();
-        // update selected row
         document.querySelectorAll('#compareBody tr').forEach((tr, j) => {
             tr.classList.toggle('selected', j === i);
         });
     };
 
-    // Sorting
     let sortCol = null, sortAsc = true;
     document.querySelectorAll('#compareTable th.sortable').forEach(th => {
         th.addEventListener('click', () => {
@@ -455,20 +625,17 @@
                 const vb = b.children[colIdx].textContent;
                 const na = parseFloat(va), nb = parseFloat(vb);
                 const isNum = !isNaN(na) && !isNaN(nb);
-                return isNum
-                    ? (sortAsc ? na - nb : nb - na)
-                    : (sortAsc ? va.localeCompare(vb) : vb.localeCompare(va));
+                return isNum ? (sortAsc ? na - nb : nb - na) : (sortAsc ? va.localeCompare(vb) : vb.localeCompare(va));
             });
             rows.forEach(r => tbody.appendChild(r));
         });
     });
 
     buildCompareTable();
-
-    // Search
-    document.getElementById('weapon').addEventListener('input', updateResults);
     </script>
     <script src="/js/search.js" defer></script>
+    <script src="/js/ads-config.js" defer></script>
+    <script src="/js/ads-manager.js" defer></script>
     <script src="/js/components.js" defer></script>
 </body>
 </html>

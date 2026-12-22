@@ -44,17 +44,17 @@ Bridger Western is a Roblox survival game set in Ridge B Valley. 2026 Alpha.
 
 ## Stands
 
-Stand Tiers: S-Tier: The World, D4C, Killer Queen. A-Tier: Star Platinum, TWAU, King Crimson, Star Platinum The World. B-Tier: Tubular Bells, 20th Century Boy, Hierophant Green, Silver Chariot, Hermit Purple, Tusk Acts 1-3. Tier Pending: Purple Haze, Mandom, Hey Ya.
+Stand Tiers: S-Tier: The World, D4C, Killer Queen. A-Tier: Star Platinum, TWAU, King Crimson, Star Platinum The World. B-Tier: Tubular Bells, 20th Century Boy, Hierophant Green, Silver Chariot, Hermit Purple, Tusk Acts 1-4. Tier Pending: Purple Haze, Mandom, Hey Ya.
 
-How to get a Stand: (1) Arrow Shard fishing — 0.1% drop rate, guarantees a Stand. (2) Corpse Part KOTH — requires 3+ players, yellow beam in sky, hold to absorb (15-20% cap). Left Arm gives Tusk (10% chance). Stands are permanent. Stand penalty: reduces gun damage.
+How to get a Stand: (1) Arrow Shard fishing — 0.1% drop rate, guarantees a Stand. (2) Corpse Part KOTH — requires 3+ players, yellow beam in sky, hold to absorb (15-20% cap). Left Arm gives Tusk (official Trello 6% chance). Stands are permanent. Stand penalty: reduces gun damage.
 
 The World: Long Timestop ~5s, Shinei autolock punch, Knife Toss, Kick Barrage. RARE.
 D4C: Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice. DEFAULT.
 Killer Queen: Plant Bomb/Detonate, Sheer Heart Attack, Stray Cat air bubble. DEFAULT.
-Star Platinum: Skull Breaker, Star Finger, Timestop Movement. 1% chance to evolve to SPTW. RARE.
+Star Platinum: Skull Breaker, Star Finger, Timestop Movement. Star's Essence is guaranteed from using timestop movement; use Star's Essence to evolve to SPTW. RARE.
 Star Platinum The World: Heavy Punch, Triple Bearing Shots, 2s Time Stop, Grab Beatdown. DEFAULT.
 King Crimson: Epitaph auto-dodge, Time Erasure (iframes+speed), Donut impale. RARE.
-Tusk Acts 1-3: Cripple passive (cannot walk or use guns). Left Arm only (2%). Nail Bullets, Nail Glide, Golden Rotation Bullet.
+Tusk Acts 1-4: Cripple passive (cannot walk or use guns). Left Arm only (official Trello 6%). Nail Bullets, Nail Glide, Golden Rotation Bullet.
 Hermit Purple: Grapple, Chop/Dropkick. Utility. DEFAULT.
 Silver Chariot: Rapier Uptilt, Lunge 20dmg, Whirlwind Slash, Armor Removal (speed+dmg boost). DEFAULT.
 Hierophant Green: Tentacle Wire, Emerald Splash, 20 Meter Emerald Splash, Stand Pilot. DEFAULT.
@@ -67,7 +67,7 @@ Gold Experience: Life Giver passive, 7 Page Muda, Life Giver Punch, Self/Other H
 Crazy Diamond: Restore Mode (damage→healing), Tracking Barrage, Facial Reconstruction. DEFAULT.
 Magicians Red: Flaming Roundhouse Kick, Red Bind, Crossfire Hurricane Special, Stand Pilot. DEFAULT.
 Purple Haze: Poison Bulbs passive, Bulb Smash, Poison Bulb Shoot/Trap, Stand Pilot. DEFAULT.
-Stone Free: Thread Weaving passive, Heavy Punch 25dmg, String Pull, String Patchworks (heal), Rock Swing. DEFAULT.
+Stone Free: Ora Punch, String Heal, Barrage, Kick Barrage, Tether, String Barrier, String Dropkick. DEFAULT.
 Whitesnake: Disc Grab (disables stand), Disc Throw (inverts controls), Acid Spit (sleep). RARE.
 TWAU: Checkmate passive, Short Timestop, Long Timestop ~4s, Autotracking Chop. RARE.
 
@@ -100,12 +100,12 @@ Stand penalty: having a Stand reduces gun damage.
 
 ## Cards
 
-Get cards from Mud Witch in Swamp. 150 Moola per roll, choose 1 of 3 random cards. Max 3 cards per character.
+Get cards from Mud Witch in Swamp. 150 Moola per roll, choose 1 of 3 random cards. Official Trello lists current max Cards as 6, with 2 legendary cards plus 1 common at Tier 3 or 3 common cards at Tier 6.
 
 All cards:
 - Archer's Child: 1.5x bow drawspeed, 2x bow firerate
 - Desperado: more gun damage at low HP (not bows)
-- Boy With Fists: +20% melee damage, -55% gun accuracy
+- Boy With Fists: +20% melee damage, -35% gun accuracy
 - Belmont Family Crest: +25% melee vs vampires, +25% damage from humans
 - Show Me A Good Time: 0.45s parry frames on slash/equip
 - A True Cowboy: lasso auto-aims on horseback, +17% gun damage mounted
@@ -119,7 +119,7 @@ All cards:
 - Snake Eater: name/gang tag visible to others
 - Quick Draw: quickdraw state on equipping primary
 - Evil Eye: Ocular prowess 50% longer, 50% longer cooldown
-- EXECUTIONER: headshots over 40 damage decapitate
+- EXECUTIONER: headshots that deal more than 35 damage and would knock the target decapitate
 - Coin Roller: disabled
 
 Card builds:
@@ -138,11 +138,11 @@ Combat items: Dynamite (Outlaws throw 2 at tier 2, 3 at tier 3), Molotov (fire p
 
 Equipment: Lasso, Poncho (less overall damage, more limb damage), Cowboy Hat (blocks 1 headshot), Lantern, Coin (deflects hitscan shot when shot during glimmer).
 
-Rokakaka Fruit: Two Tier 3 Stand users split it together. Equalizes ages, swaps 1-2 cards, 1% chance to trade Stands + turn Stand into shiny. Cannot be dropped, kept on death, can be banked.
+Rokakaka Fruit: Two Tier 3 Stand users split it together. Equalizes ages, swaps 1-2 cards, 3% chance to turn a base Stand into a shiny variant on trade. Cannot be dropped, kept on death, can be banked.
 
 ## Fishing
 
-Fishing rod: 150 Moola. Bait: 15 Moola (2x faster). Location: Tackle Bait shop (follow train tracks).
+Fishing rod: 150 Moola. Bait: 10 Moola (2x faster). Location: Tackle Bait shop (follow train tracks).
 Drop rates: Common 81.7% (Cod $35, Snapper $25, Bass $45), Rare 16.25% (Chests), Epic 2% (Mares Leg), Legendary 0.1% (Golden Bass 15,000 Moola, Arrow Shard).
 All water sources have same drop rates. Fishing is safest Moola farming method.
 
