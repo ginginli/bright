@@ -84,6 +84,7 @@ Allow: https://bridgerwestern.cc/locations/
 Allow: https://bridgerwestern.cc/locations/map/
 Allow: https://bridgerwestern.cc/locations/gyro/
 Allow: https://bridgerwestern.cc/locations/npcs/
+Allow: https://bridgerwestern.cc/locations/wekapipo/
 Allow: https://bridgerwestern.cc/locations/red-corner-fight-club/
 Allow: https://bridgerwestern.cc/locations/spawn-locations/
 Allow: https://bridgerwestern.cc/ru/locations/map/

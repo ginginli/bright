@@ -245,9 +245,15 @@ Gyro is a spawning NPC in Bridger Western. Official Trello lists one Gyro per se
 
 **NPCs Guide - Bridger Western All Characters 2026**
 URL: https://bridgerwestern.cc/locations/npcs/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-NPCs Guide – Bridger Western All Characters 2026 Home → Locations → NPCs The folks of Ridge B Valley... Bridger Western Locations Guide NPCs Guide All Characters & Locations Every NPC in Ridge B Valley — where to find them, what they do, and what quests they offer. On This Page ▾ On This Page ⚒️ Flint | Blacksmith 📍 Location Found in front of Ridge B. County , specifically in front of the bridge near the train stop. 🔧 Services • Gives you the Can Questline • Repairs a rusted Mares Leg for 1,50...
+NPCs Guide – Bridger Western All Characters 2026. Flint, Gyro, Wekapipo, Priest, and Priest 2. Wekapipo is the Winter-only Wrecking Ball quest NPC.
+
+**Wekapipo NPC & Wrecking Ball – Bridger Western 2026**
+URL: https://bridgerwestern.cc/locations/wekapipo/
+Last Updated: 2026-12-22
+
+Wekapipo is a Winter-only spawning NPC. Only one per server. 1/100 chance every 90 seconds with an orange server-wide message, getting more common as it counts down. Despawns in 5 minutes and alternates spots. Wrecking Ball Quest: eliminate 6 spin users, then buy Wrecking Ball for 2000 Moola and FAUX: Wrecking Ball for 3000 Moola.
 
 ---
 
@@ -1332,7 +1338,7 @@ Content: All spawn locations for Inlaw and Outlaw factions. Inlaw spawns: Ridge 
 ### NPCs Guide
 URL: https://bridgerwestern.cc/locations/npcs/
 
-Content: All NPCs in Bridger Western. Flint the Blacksmith is located in front of Ridge B. County at the bridge near the train stop. He gives the Can Questline and repairs rusted Mares Leg weapons for 1,500 Moola. Gyro sells Spin for 25,000 Moola after Road to Spin. Full spawn rules and quest steps are on /locations/gyro/.
+Content: All NPCs in Bridger Western. Flint the Blacksmith is located in front of Ridge B. County at the bridge near the train stop. He gives the Can Questline and repairs rusted Mares Leg weapons for 1,500 Moola. Gyro sells Spin for 25,000 Moola after Road to Spin. Full spawn rules and quest steps are on /locations/gyro/. Wekapipo spawns only during Winter and unlocks Wrecking Ball after the six-spin-user quest. Full guide: /locations/wekapipo/.
 
 **Horse Stats:**
 - Press M to view your horse's stats
@@ -1591,6 +1597,10 @@ Sancta Irae is a Bridger Western card. Printed card text: every third Stake stab
 ## About This Wiki
 URL: https://bridgerwestern.cc/about/
 bridgerwestern.cc is an independent, community-run wiki for the Roblox game Bridger Western, covering 65+ pages across Stands, weapons, cards, items, fishing, horses and locations, with a public interactive map and video-verified acquisition walkthroughs. Data labelled "Confirmed" is reproducible in-game (drop rates, item properties, bullet counts); fields that cannot be reproduced solo (KOTH success rates, clan behaviour, spawn timings) are labelled as community reports. Every guide carries a visible last-updated date. Not affiliated with BRIDGER INC. or Roblox Corporation. Contact via Discord, YouTube or X.
+
+## Wekapipo NPC Guide
+URL: https://bridgerwestern.cc/locations/wekapipo/
+Wekapipo is a Winter-only spawning NPC in Bridger Western. Completing his request to eliminate 6 spin users unlocks purchases of Wrecking Ball (2000 Moola) and FAUX: Wrecking Ball (3000 Moola). Only one Wekapipo per server; 5 minute despawn; alternating spots.
 
 ## Wiki Sites Compared
 URL: https://bridgerwestern.cc/bridger-western-wiki/

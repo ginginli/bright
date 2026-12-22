@@ -5070,6 +5070,8 @@
         "bridger western npcs",
         "bridger western flint blacksmith",
         "bridger western gyro",
+        "bridger western wekapipo",
+        "wrecking ball quest",
         "bridger western npc locations",
         "bridger western can questline",
         "bridger western mares leg repair",
@@ -12408,6 +12410,36 @@
       "description": "Sparking Spin miracle, age 40 or under, Battle Hardened, Tusk or 16 Fight Club wins, Duelist's Mark, then 25,000 Moola.",
       "keywords": "road to spin bridger western, battle hardened gyro, duelists mark, 16 fight club wins",
       "icon": "🌀"
+    },
+    {
+      "title": "Wekapipo NPC & Wrecking Ball",
+      "url": "/locations/wekapipo/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Winter-only spawning NPC. Wrecking Ball quest: eliminate 6 spin users, then buy Wrecking Ball and FAUX: Wrecking Ball.",
+      "keywords": "wekapipo bridger western, wrecking ball quest, how to get wrecking ball, faux wrecking ball, wekapipo winter spawn",
+      "icon": "🟠"
+    },
+    {
+      "title": "Wekapipo Winter spawn rules",
+      "url": "/locations/wekapipo/#spawn",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "One Wekapipo per server, 1/100 every 90 seconds during Winter, 5 minute despawn, alternating spots.",
+      "keywords": "wekapipo spawn, wekapipo winter, orange server message",
+      "icon": "🟠"
+    },
+    {
+      "title": "Wrecking Ball Quest",
+      "url": "/locations/wekapipo/#quest",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Speak to Wekapipo and eliminate 6 spin users, then buy Wrecking Ball for 2000 Moola and FAUX for 3000 Moola.",
+      "keywords": "wrecking ball quest, how to get wrecking ball bridger western, faux wrecking ball",
+      "icon": "🟠"
     }
   ]
 }
