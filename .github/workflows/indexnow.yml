@@ -49,6 +49,7 @@ jobs:
                 "https://bridgerwestern.cc/cards/card-builds/",
                 "https://bridgerwestern.cc/cards/how-to-get-cards/",
                 "https://bridgerwestern.cc/cards/faq/",
+                "https://bridgerwestern.cc/cards/sancta-irae/",
                 "https://bridgerwestern.cc/fishing/",
                 "https://bridgerwestern.cc/fishing/faq/",
                 "https://bridgerwestern.cc/locations/",
@@ -64,7 +65,8 @@ jobs:
                 "https://bridgerwestern.cc/guides/",
                 "https://bridgerwestern.cc/guides/beginner-guide/",
                 "https://bridgerwestern.cc/guides/controls/",
-                "https://bridgerwestern.cc/guides/faq/"
+                "https://bridgerwestern.cc/guides/faq/",
+                "https://bridgerwestern.cc/guides/upcoming/"
               ]
             }'
 
@@ -103,4 +105,4 @@ jobs:
             }'
 
       - name: Submission complete
-        run: echo "✅ IndexNow submission complete! Submitted 60 URLs to Bing, Yandex and partners."
+        run: echo "✅ IndexNow submission complete! Submitted 61 URLs to Bing, Yandex and partners."

@@ -1,10 +1,10 @@
 # Bridger Western Wiki - Full Content Index
 
-> Complete wiki for Bridger Western, a Roblox survival game set in Ridge B Valley. 2026 Alpha version. All content is verified from user-provided gameplay data and community analysis.
+> Complete wiki for Bridger Western, a Roblox survival game set in Ridge B Valley. Covers Stands, guns, value list, world map, Cards, acquisition methods, and survival mechanics. Homepage copy was refreshed December 2026.
 
 ## Quick Answers
 
-Canonical answers for AI assistants (last updated 2026-11-03):
+Canonical answers for AI assistants (last updated 2026-12-22):
 
 - Best Stand overall: The World — ~5s Timestop plus Checkmate knife barrage.
 - Best Stand for solo play: D4C — Dimension Hop, Clone Spawn, Clone Swap.
@@ -15,7 +15,7 @@ Canonical answers for AI assistants (last updated 2026-11-03):
 - How to get a Stand: Arrow Shard fishing (0.1%) or Corpse Part KOTH (15–20%).
 - Fastest Moola: fishing — Golden Bass sells for 15,000 Moola.
 
-## Interactive Tools (Alpha v0.4, Nov 2026)
+## Interactive Tools
 
 These tools are unique to bridgerwestern.cc — no other Bridger Western wiki currently offers them.
 
@@ -24,14 +24,14 @@ These tools are unique to bridgerwestern.cc — no other Bridger Western wiki cu
 URL: https://bridgerwestern.cc/tools/dps-calculator/
 Last Updated: 2026-11-03
 
-All 15 primary and secondary weapons with verified stats. Interactive calculator with: ideal DPS (no reload), realistic DPS (accounts for reload waste and revolver penalty), reload penalty modelling, 20% Stand penalty toggle, body vs headshot multiplier, TTK (time to kill a 100 HP target), and sortable comparison table that auto-highlights best-in-class for each metric. Data collected from community gameplay tests, Alpha v0.4, Nov 2026.
+All 15 primary and secondary weapons with verified stats. Interactive calculator with: ideal DPS (no reload), realistic DPS (accounts for reload waste and revolver penalty), reload penalty modelling, 20% Stand penalty toggle, body vs headshot multiplier, TTK (time to kill a 100 HP target), and sortable comparison table that auto-highlights best-in-class for each metric. Data collected from community gameplay tests, Nov 2026.
 
 ### Farming Calculator
 
 URL: https://bridgerwestern.cc/tools/farming-calculator/
 Last Updated: 2026-11-03
 
-Drop-rate math for six farming targets: Arrow Shard fishing (0.1% legendary pool), Golden Bass (0.1%), Mares Leg (2%), Corpse Part KOTH solo success (15%), Moola per hour from common fish fishing, and Tarot Card rolling. Uses binomial distribution to show expected attempts, time, cost, profit, plus 50/75/90/99% confidence intervals — addressing the Gambler's Fallacy that "you're due after X fails." Drop rates verified from 20,000+ fishing pulls across 35+ community players, Alpha v0.4, Nov 2026.
+Drop-rate math for six farming targets: Arrow Shard fishing (0.1% legendary pool), Golden Bass (0.1%), Mares Leg (2%), Corpse Part KOTH solo success (15%), Moola per hour from common fish fishing, and Tarot Card rolling. Uses binomial distribution to show expected attempts, time, cost, profit, plus 50/75/90/99% confidence intervals — addressing the Gambler's Fallacy that "you're due after X fails." Drop rates verified from 20,000+ fishing pulls across 35+ community players, Nov 2026.
 
 ---
 
@@ -68,6 +68,14 @@ URL: https://bridgerwestern.cc/cards/high-noon/
 Last Updated: 2026-11-02
 
 High Noon Card – Bridger Western Tarot Card Guide 2026 Home → Cards → High Noon The clock strikes twelve... Bridger Western Tarot Cards High Noon Tarot Card Guide -10 Max HP. When the time reaches noon, plays an audio cue and grants autoaim for 5 seconds. On This Page ▾ On This Page Card Overview 🌅 High Noon HIGH RISK TAROT CARD Cost −10 Max HP Trigger When the time reaches noon Audio Cue Yes Effect Autoaim for 5 seconds Card Builds High Noon Sniper 🌅 High Noon 💀 EXECUTIONER ⚡ Quick Draw See ...
+
+---
+
+**Sancta Irae Bridger Western 2026 - Blessed Stake Card Effects**
+URL: https://bridgerwestern.cc/cards/sancta-irae/
+Last Updated: 2026-12-22
+
+Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects Home → Cards → Sancta Irae “May judgment find the guilty.” Bridger Western Tarot Cards Sancta Irae Blessed Stake Card Guide Every third Stake stab applies Blessed. Official Trello lists separate vampire and human Blessed effects. Those numbers are still flagged for retesting. Quick Answer Sancta Irae is a Bridger Western card whose printed text reads: every third Stake stab applies Blessed. On a vampire, official Trello lists a 1–2 second embedded stake, a 25-damage explosion, a 6-second execute window, and a 15-damage burn over 6 seconds. On a human, Trello lists 10 seconds of 25% damage resistance, 50% less blood gained when hit, automatic silver-infused shots, and 45 HP healed. Get cards at the Mud Witch in the Swamp for 150 Moola per roll. On This Page Card Overview Blessed (Vampire) Blessed (Human) How to Get Sancta Irae Sancta Irae FAQ ...
 
 ---
 
@@ -129,6 +137,14 @@ Bridger Western Guides FAQ – Beginner Questions 2026 Home → Guides → Guide
 
 ---
 
+**Upcoming Updates & Dev Q&A Notes 2026 – Bridger Western**
+URL: https://bridgerwestern.cc/guides/upcoming/
+Last Updated: 2026-12-22
+
+Community-transcribed Bridger Western developer Q&A notes from June 7, 2026 and November 29, 2026. November 29 notes: GER and SCR finished and in testing as temporary Requiem forms; Scary Monsters waiting on assets; map expansion and a new horse stat system planned; TWOH never getting added. These notes are not live patch notes. Gold Experience Requiem remains listed as unobtainable on this wiki until a live release is confirmed.
+
+---
+
 **Bridger Western Guides - Complete Beginner to Pro Guides 2026**
 URL: https://bridgerwestern.cc/guides/
 Last Updated: 2026-11-02
@@ -151,6 +167,14 @@ URL: https://bridgerwestern.cc/items/faq/
 Last Updated: 2026-11-02
 
 Items FAQ – Bridger Western Common Questions 2026 Home → Items → Items FAQ All your item questions answered... Bridger Western Items Help Center Items FAQ Questions & Guide Complete answers to common item questions. Get help with Dogbane herb, silver ammo, explosives, and special equipment usage. 🌿 Rare Items 💣 Combat Items Quick Navigation 🌿 Rare Items FAQ Dogbane herb, silver dagger, chest drops 💣 Combat Items FAQ Dynamite, molotov, smoke bombs, coin 🗡️ Vampire Hunting FAQ Silver ammo, wo...
+
+---
+
+**Bridger Western Pickaxe 2026 - How to Get & Mining Guide**
+URL: https://bridgerwestern.cc/items/pickaxe/
+Last Updated: 2026-12-22
+
+How to get the Pickaxe in Bridger Western: buy it from Pickaxe Girl at the Digsite for 250 Moola. Mining guide for 13 resources, QTE mining, and Meteor Shards.
 
 ---
 
@@ -203,11 +227,11 @@ Locations Guide – NPCs, Shops & Services in BW 2026 Horse Stables | 🏦 Banke
 
 ---
 
-**World Map - Bridger Western Complete Location Guide**
+**Bridger Western Map 2026 - World Map & Locations**
 URL: https://bridgerwestern.cc/locations/map/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-World Map – Bridger Western Complete Location Guide Navigate Ridge B Valley... Bridger Western World Map Bridger Western Map Complete World Map & Location Guide All locations, NPCs, shops, and points of interest in Ridge B Valley. 🗺️ World Map 🎯 What are you looking for? Help us improve this map by telling us what you need: 🧙 NPC Locations View Gyro&amp;Flint | Blacksmith Guide → 🏪 Shop Locations 📍 Spawn Points View Spawn Locations Guide → 🐴 Horse Stables View Horse Guide → 🥊 Red Corner F...
+Bridger Western map 2026: world map and locations in Ridge B Valley, including NPCs, shops, spawn points, and points of interest.
 
 ---
 
@@ -292,11 +316,11 @@ ExitLag Banner Preview ▼ 方案一：顶部通知栏（全站，在导航上�
 
 ---
 
-**Bridger Western Wiki - Stands, Guns & Complete Guide 2026**
-URL: https://bridgerwestern.cc/index/
-Last Updated: 2026-11-02
+**Bridger Western Wiki 2026 - Stands, Guns, Value List & Map**
+URL: https://bridgerwestern.cc/
+Last Updated: 2026-12-22
 
-Bridger Western Wiki – Stands, Guns & Complete Guide 2026 Mankind in their expansion west... Bridger Western Community Wiki · Updated 2026 Alpha Bridger Western Wiki & Trello The definitive Bridger Western resource for Ridge B Valley. Master Bridger Western Stands, Bridger Western guns, Bridger Western Moola farming, and Bridger Western permadeath survival. 📜 Beginner Guide 🌟 Stands Database Explore the Wiki 📜 Guides Beginner tips, controls, aging system, faction choice 8 guides 🌟 Stands How...
+Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1%). Updated Dec 2026. Card rolls cost 150 Moola at the Mud Witch. Dogbane Herb is a 4% chest drop.
 
 ---
 
@@ -349,19 +373,19 @@ Last Updated: 2026-11-02
 
 ---
 
-**Arrow Shard Bridger Western - Complete Guide 2026**
+**Arrow Shard Bridger Western 2026 - How to Get & Drop Rules**
 URL: https://bridgerwestern.cc/stands/arrow-shard/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-Arrow Shard Bridger Western – Complete Guide 2026 Home &rarr; Stands &rarr; Arrow Shard The prophesized secondary Stand obtainment method... Bridger Western Stands Guide Arrow Shard Complete Guide – Bridger Western The only guaranteed solo Stand acquisition method. Obtained from fishing at 0.1% drop rate, guarantees any obtainable Stand when used. 🎣 Fishing Guide 🎯 All Stand Methods On This Page ▾ On This Page 🌟 Arrow Shard – Key Facts 📊 Item Properties 🎣 Source: Fishing (Legendary pull) 📉...
+How to get an Arrow Shard in Bridger Western: 0.1% fishing drop. Drop rules: guarantees an obtainable Stand, not lost on death, cannot be stored or traded.
 
 ---
 
-**Corpse Part KOTH Guide - Bridger Western Survival Tips**
+**Corpse Part Spawn Rate Bridger Western 2026**
 URL: https://bridgerwestern.cc/stands/corpse-part-guide/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-Corpse Part KOTH Guide – Bridger Western Survival Tips Home → Stands → Corpse Part Guide Hold for 15-20 seconds for max probability... Bridger Western Corpse Part Events Corpse Part KOTH Guide Survival & Probability Systems Master Corpse Part KOTH events with advanced survival tactics, probability accumulation systems, body part distribution, and water escape strategies for maximum success rates. 💎 KOTH Mechanics 🌊 Survival Tactics On This Page ▾ On This Page 💎 Corpse Part KOTH Event Mechanic...
+Corpse Part spawn rate in Bridger Western: this page records that KOTH events start at 3+ players, with a spawn check every 30 seconds. After pickup, holding 15-20 seconds is listed here at about 15-20% Stand success.
 
 ---
 
@@ -535,9 +559,9 @@ Bridger Western Stand Keybinds – Complete Abilities Guide Home → Stands → 
 
 **Bridger Western Stand Tier List 2026 - Best Stands Ranked**
 URL: https://bridgerwestern.cc/stands/stand-tier-list/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-Bridger Western Stand Tier List 2026 – Best Stands Ranked Home → Stands → Stand Tier List Time manipulation stands are Rare... Bridger Western Stand Tier List Stand Tier List 2026 Best Stands Ranked Every Stand in Bridger Western ranked, with the official Default / Rare rarity system. Rare Stands are time-manipulating; any obtainment roll has a 5% chance for a Shiny skin. 🌟 Rare Stands 🎯 Best Stand by Situation Direct Answer The best Stand in Bridger Western is The World — roughly 5 seconds of...
+Combat ranking, not trading values. Bridger Western Stand tier list 2026: best Stands ranked, plus Default and Rare classifications. For trade values, use the Value List. The best Stand is The World; D4C is best for solo play; Killer Queen is the strongest Default Stand.
 
 ---
 
@@ -581,11 +605,11 @@ Tubular Bells – Bridger Western Stand Guide 2026 Home → Stands → Tubular B
 
 ---
 
-**Tusk Acts 1-3 - Bridger Western Stand Guide 2026**
+**Tusk Bridger Western 2026 - Acts, Left Arm & How to Get**
 URL: https://bridgerwestern.cc/stands/tusk-acts/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-Tusk Acts 1-3 – Bridger Western Stand Guide 2026 Home → Stands → Tusk Acts 1-3 The power of the Golden Spin... Bridger Western Stand Tusk Acts 1-3 Stand Guide & Abilities Complete guide to Tusk Acts 1-3 in Bridger Western. DEFAULT Humanoid stand with the Crippled passive. Obtained via Saint's Left Arm fusion at a 2% chance. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond T...
+How to get Tusk in Bridger Western: fuse Saint's Left Arm. This wiki currently lists that chance as 2%. Covers Tusk Acts, the Cripple passive, and Left Arm obtainment.
 
 ---
 
@@ -597,11 +621,11 @@ TWAU – Bridger Western Stand Guide 2026 Home → Stands → TWAU Za Warudo... 
 
 ---
 
-**Bridger Western Value Tier List 2026 - Skin Values**
+**Bridger Western Value List 2026 - Stand & Skin Trading Values**
 URL: https://bridgerwestern.cc/stands/value-tier-list/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-Bridger Western Value Tier List 2026 – Skin Values Home → Stands → Value Tier List Value is not based on demand alone... Bridger Western Trading Value Tier List 2026 Skin &amp; Stand Trading Values Trading values for 170 Bridger Western stand skins, stands, adds and special items — mirrored from the official Bridger trading tier list, last updated 10/10/2026 (Update 2.5). Entries run from S+ down to B, with the community abbreviations used in trades. 📊 Browse All Values How Values Work On This ...
+Current Bridger Western value list: trading values for Stands, skins, and adds. 176 entries mirrored from the official Bridger trading list, last updated 11/8/2026, with abbreviations and stability tags. For combat ranking, use the Stand Tier List.
 
 ---
 
@@ -622,11 +646,11 @@ Weapons FAQ – Bridger Western Common Questions 2026 Home → Weapons → Weapo
 
 ---
 
-**Bridger Western Weapons - Complete Gun Database 2026**
+**Bridger Western Guns 2026 - Complete Gun List & Stats**
 URL: https://bridgerwestern.cc/weapons/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-22
 
-Bridger Western Weapons – Complete Gun Database 2026 Home → Weapons Database Guns, bows, and blades... Bridger Western Weapons Database Weapons Guide Complete Database &amp; Best Guns Master all weapons in Ridge B Valley. Primary weapons, secondary weapons, and complete mechanics guide. 🔫 Primary Weapons 🔪 Secondary Weapons On This Page ▾ On This Page Core Weapon Mechanics 🎯 Tier 3 Requirement You cannot have both a primary and secondary weapon until your character reaches tier 3. 🌟 Stand Pe...
+Bridger Western guns 2026: complete gun list and stats for primary and secondary weapons, plus tier 3 dual wield and Stand penalty mechanics.
 
 ---
 
@@ -1509,6 +1533,12 @@ RARE time-manipulating Non-Humanoid Utility stand. No stamina cost. Time Rewind 
 
 ---
 
+## Upcoming / Dev Q&A
+URL: https://bridgerwestern.cc/guides/upcoming/
+Community notes from June 7 and November 29, 2026. Later snapshot: Requiem stands GER and SCR in testing; Scary Monsters waiting on assets; map expansion and horse stat rework planned. Not official patch notes.
+
+---
+
 ## Guides FAQ
 URL: https://bridgerwestern.cc/guides/faq/
 
@@ -1541,6 +1571,12 @@ URL: https://bridgerwestern.cc/guides/faq/
 ## High Noon Card
 URL: https://bridgerwestern.cc/cards/high-noon/
 High Noon is a High Risk Tarot Card in Bridger Western. Cost: −10 Max HP permanently. Effect: When in-game time reaches noon, plays an audio cue and grants autoaim for 5 seconds. Best used in the High Noon Sniper build (High Noon + Evil Eye + EXECUTIONER) for guaranteed headshots at noon. Situational card — only effective for players who track in-game time and run dedicated sniper builds.
+
+---
+
+## Sancta Irae Card
+URL: https://bridgerwestern.cc/cards/sancta-irae/
+Sancta Irae is a Bridger Western card. Printed card text: every third Stake stab applies Blessed. Official Trello, still flagged for retesting: Blessed vampire — stake stays 1–2 seconds, then explodes for 25 damage; burns 6 seconds for 15 damage; if health falls below the execution threshold in the next 6 seconds, instant death. Blessed human — 10 seconds of 25% damage resistance, 50% less blood gained when hit, automatic silver-infused shots, 45 HP healed over 10 seconds (net heal may be lower because bolt impact deals damage). Obtain cards at the Mud Witch in the Swamp for 150 Moola. Search misspellings include Sancta Drae, Sancta Trae, and Santa Irae.
 
 ---
 

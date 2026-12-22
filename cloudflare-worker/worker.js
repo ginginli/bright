@@ -114,6 +114,7 @@ All cards:
 - Can't Lay Off the Tonic: more damage with tonics, take damage without them
 - Flesh Automaton: explode on lethal damage
 - High Noon: -10 max HP, autoaim 5s at noon
+- Sancta Irae: every third Stake stab applies Blessed; vampire explode/burn/execute and human 10s Blessed buffs are provisional on official Trello
 - Snake Eater: name/gang tag visible to others
 - Quick Draw: quickdraw state on equipping primary
 - Evil Eye: Ocular prowess 50% longer, 50% longer cooldown
@@ -193,6 +194,7 @@ Available pages:
 - /cards/all-cards/ — All cards
 - /cards/card-builds/ — Card builds
 - /cards/how-to-get-cards/ — How to get cards
+- /cards/sancta-irae/ — Sancta Irae Blessed stake card
 - /items/ — Items database
 - /fishing/ — Fishing guide
 - /locations/ — Locations guide

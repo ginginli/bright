@@ -1148,7 +1148,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Stand Tier List",
+      "title": "Bridger Western Stand Tier List 2026",
       "url": "/stands/stand-tier-list/",
       "category": "Stands",
       "keywords": [
@@ -1183,11 +1183,11 @@
         "mandom",
         "purple"
       ],
-      "description": "Complete Stand tier list: S-tier (The World, D4C, Killer Queen), A-tier, B-tier rankings. PvP and PvE meta analysis for Bridger Western 2026 Alpha.",
+      "description": "Combat ranking, not trading values. Bridger Western Stand tier list 2026: best Stands ranked, plus Default and Rare classifications. For trade values, use the Value List.",
       "icon": "🏆"
     },
     {
-      "title": "Bridger Western Value Tier List 2026",
+      "title": "Bridger Western Value List 2026",
       "url": "/stands/value-tier-list/",
       "category": "Stands",
       "keywords": [
@@ -1542,7 +1542,7 @@
         "ztw",
         "zwr"
       ],
-      "description": "Official Bridger Western trading values for 170 stand skins and stands, S+ to B, plus trading adds, unobtainable items and community abbreviations. Last updated 10/10/2026.",
+      "description": "Current Bridger Western value list: trading values for 176 Stands, skins, and adds. Official list last updated 11/8/2026, with abbreviations and stability tags.",
       "icon": "💰"
     },
     {
@@ -1575,7 +1575,7 @@
       "icon": "🏆"
     },
     {
-      "title": "Full Value List – 170 Entries",
+      "title": "Full Value List – 176 Entries",
       "url": "/stands/value-tier-list/#value-list",
       "category": "Stands",
       "keywords": [
@@ -1585,7 +1585,7 @@
         "skin abbreviations",
         "search values"
       ],
-      "description": "Searchable value table for all 170 Bridger Western entries, with abbreviation, 0-10 score and stability status.",
+      "description": "Searchable value table for all 176 Bridger Western entries, with abbreviation, 0-10 score and stability status.",
       "icon": "📋"
     },
     {
@@ -1615,7 +1615,7 @@
         "snapshot",
         "source"
       ],
-      "description": "How to read Bridger Western value tiers, when to expect adds, and why the 10/10/2026 snapshot should be confirmed on the official trading server.",
+      "description": "How to read Bridger Western value tiers, when to expect adds, and why the 11/8/2026 snapshot should be confirmed on the official trading server.",
       "icon": "✅"
     },
     {
@@ -2298,7 +2298,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Corpse Part Survival Guide",
+      "title": "Corpse Part Spawn Rate Bridger Western 2026",
       "url": "/stands/corpse-part-guide/",
       "category": "Stands",
       "keywords": [
@@ -2333,7 +2333,7 @@
         "trello",
         "implications"
       ],
-      "description": "Master Corpse Part KOTH: probability systems, water escape tactics, body part types, and survival strategies. Complete guide for Stand acquisition 2026.",
+      "description": "Corpse Part spawn rate in Bridger Western: KOTH events start at 3+ players, with a spawn check every 30 seconds. Hold-time Stand chance, water escape, and body part types.",
       "icon": "💎"
     },
     {
@@ -5428,7 +5428,7 @@
       "icon": "🗺️"
     },
     {
-      "title": "Bridger Western Map",
+      "title": "Bridger Western Map 2026",
       "url": "/locations/map/",
       "category": "Locations",
       "keywords": [
@@ -7882,7 +7882,7 @@
       "icon": "🔪"
     },
     {
-      "title": "Weapons Database",
+      "title": "Bridger Western Guns 2026",
       "url": "/weapons/",
       "category": "Weapons",
       "keywords": [
@@ -7917,7 +7917,7 @@
         "related",
         "Bridger Western guns"
       ],
-      "description": "Complete weapons database: primary and secondary guns, tier 3 dual wield, Stand penalty mechanics. All stats, prices, and acquisition methods 2026.",
+      "description": "Bridger Western guns 2026: complete gun list and stats for primary and secondary weapons, plus tier 3 dual wield and Stand penalty mechanics.",
       "icon": "🔫"
     },
     {
@@ -10949,7 +10949,7 @@
       "icon": "🔍"
     },
     {
-      "title": "⛏️ Pickaxe Guide",
+      "title": "Bridger Western Pickaxe 2026",
       "url": "/items/pickaxe/",
       "category": "Items",
       "keywords": [
@@ -10964,7 +10964,7 @@
         "smelting",
         "flint blacksmith"
       ],
-      "description": "⛏️ Pickaxe Guide - Mine 13 resource types: Rock to Zicardite to Meteor Shards. QTE mining mechanic, rarity tiers, and smelting chain.",
+      "description": "How to get the Pickaxe in Bridger Western: buy it from Pickaxe Girl at the Digsite for 250 Moola. Mining guide for 13 resources, QTE mining, and Meteor Shards.",
       "icon": "⛏️"
     },
     {
@@ -11417,7 +11417,7 @@
       "icon": "💀"
     },
     {
-      "title": "Arrow Shard – Bridger Western Complete Guide",
+      "title": "Arrow Shard Bridger Western 2026",
       "url": "/stands/arrow-shard/",
       "section": "Stands",
       "type": "guide",
@@ -11990,7 +11990,7 @@
       "icon": "🌟"
     },
     {
-      "title": "Tusk Acts 1-3 – Bridger Western Stand",
+      "title": "Tusk Bridger Western 2026",
       "url": "/stands/tusk-acts/",
       "category": "Stands",
       "keywords": [
@@ -11999,7 +11999,7 @@
         "stand guide",
         "stand abilities"
       ],
-      "description": "DEFAULT Humanoid stand. Cripple passive (cannot walk or use guns). Saint's Left Arm fusion (2%).",
+      "description": "How to get Tusk in Bridger Western: fuse Saint's Left Arm. Acts, Cripple passive, and Left Arm obtainment. This wiki currently lists the Left Arm chance as 2%.",
       "icon": "🌟"
     },
     {
@@ -12287,6 +12287,97 @@
       "section": "Cards",
       "type": "database",
       "keywords": "high noon faq, is high noon worth it bridger western, high noon how often, high noon gun compatibility"
+    },
+    {
+      "title": "Sancta Irae Bridger Western – Blessed Stake Card Guide",
+      "url": "/cards/sancta-irae/",
+      "section": "Cards",
+      "category": "Cards",
+      "type": "database",
+      "description": "Every third Stake stab applies Blessed. Official Trello lists provisional vampire and human Blessed effects.",
+      "keywords": "sancta drae, sancta trae, santa irae, sancta irae bridger western, sancta irae card, what does sancta irae do, how to get sancta irae, blessed stake card"
+    },
+    {
+      "title": "Sancta Drae / Sancta Trae / Santa Irae",
+      "url": "/cards/sancta-irae/",
+      "section": "Cards",
+      "category": "Cards",
+      "type": "database",
+      "description": "Common misspellings of Sancta Irae in Bridger Western.",
+      "keywords": "sancta drae, sancta trae, santa irae, sancta irae"
+    },
+    {
+      "title": "Sancta Irae Card Overview",
+      "url": "/cards/sancta-irae/#card-overview",
+      "section": "Cards",
+      "type": "database",
+      "keywords": "sancta irae trigger, every third stake stab, blessed effect bridger western"
+    },
+    {
+      "title": "Sancta Irae Blessed Vampire",
+      "url": "/cards/sancta-irae/#blessed-vampire",
+      "section": "Cards",
+      "type": "database",
+      "keywords": "sancta irae vampire, blessed vampire stake explode, sancta irae execute"
+    },
+    {
+      "title": "Sancta Irae Blessed Human",
+      "url": "/cards/sancta-irae/#blessed-human",
+      "section": "Cards",
+      "type": "database",
+      "keywords": "sancta irae human, blessed human damage resistance, sancta irae heal 45"
+    },
+    {
+      "title": "How to Get Sancta Irae",
+      "url": "/cards/sancta-irae/#how-to-get",
+      "section": "Cards",
+      "type": "database",
+      "keywords": "how to get sancta irae bridger western, sancta irae mud witch"
+    },
+    {
+      "title": "Sancta Irae FAQ",
+      "url": "/cards/sancta-irae/#faq",
+      "section": "Cards",
+      "type": "database",
+      "keywords": "sancta irae faq, is sancta irae rare, sancta drae bridger western"
+    },
+    {
+      "title": "Upcoming / Dev Q&A",
+      "url": "/guides/upcoming/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western upcoming",
+        "bridger western update",
+        "bridger western dev qna",
+        "ger coming",
+        "scary monsters",
+        "hamon",
+        "map expansion",
+        "requiem stands"
+      ],
+      "description": "Community Dev Q&A notes from June 7 and November 29, 2026. Planned updates, not live patch notes.",
+      "icon": "📋"
+    },
+    {
+      "title": "Latest snapshot — November 29, 2026",
+      "url": "/guides/upcoming/#latest",
+      "section": "Guides",
+      "type": "guide",
+      "keywords": "requiem stands, scary monsters, map expansion, horse stat system, ranked seasons"
+    },
+    {
+      "title": "November 29, 2026 Dev Q&A",
+      "url": "/guides/upcoming/#nov-qna",
+      "section": "Guides",
+      "type": "guide",
+      "keywords": "dev qna november 29, twoh, d4c rework, bridger royale"
+    },
+    {
+      "title": "June 7, 2026 Dev Q&A",
+      "url": "/guides/upcoming/#june-qna",
+      "section": "Guides",
+      "type": "guide",
+      "keywords": "dev qna june 7, bubble hamon, cleric, c-moon, sticky fingers"
     }
   ]
 }

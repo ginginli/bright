@@ -20,6 +20,7 @@
 | `guides/index.html` | 攻略总览索引页 | ★ |
 | `guides/beginner-guide.html` | 新手入门 | ★ |
 | `guides/controls.html` | 操作键位 | ★ |
+| `guides/upcoming/index.html` | Upcoming / Dev Q&A 社区笔记 | ★ |
 | `guides/aging-system.html` | 老化与死亡机制 | ★ |
 | `guides/outlaw-or-inlaw.html` | 阵营选择（Outlaw / Inlaw / Vampire）| |
 | `guides/gangs.html` | 帮派系统 | |

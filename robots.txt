@@ -63,6 +63,7 @@ Allow: https://bridgerwestern.cc/cards/all-cards/
 Allow: https://bridgerwestern.cc/cards/card-builds/
 Allow: https://bridgerwestern.cc/cards/faq/
 Allow: https://bridgerwestern.cc/cards/high-noon/
+Allow: https://bridgerwestern.cc/cards/sancta-irae/
 Allow: https://bridgerwestern.cc/cards/how-to-get-cards/
 Allow: https://bridgerwestern.cc/cards/
 Allow: https://bridgerwestern.cc/fishing/faq/
@@ -70,6 +71,7 @@ Allow: https://bridgerwestern.cc/fishing/
 Allow: https://bridgerwestern.cc/guides/beginner-guide/
 Allow: https://bridgerwestern.cc/guides/controls/
 Allow: https://bridgerwestern.cc/guides/faq/
+Allow: https://bridgerwestern.cc/guides/upcoming/
 Allow: https://bridgerwestern.cc/guides/
 Allow: https://bridgerwestern.cc/items/dogbane-herb/
 Allow: https://bridgerwestern.cc/items/faq/
