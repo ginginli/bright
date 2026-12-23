@@ -2155,3 +2155,135 @@ Solo Moola from fishing, Golden Bass, hunting, logging, mining, and Dogbane trad
 ## Bridger Western Drop Rates Database
 URL: https://bridgerwestern.cc/drop-rates/
 Legendary fishing labelled by source: Trello 0.2% / 0.4% with bait, Arrow Shards card 0.1–0.2%, community sample 0.1%. Also Corpse Part rates, unique Stand chances, and source labels.
+
+## C-MOON Quest
+URL: https://bridgerwestern.cc/guides/quests/c-moon-quest/
+Complete C-MOON quest guide for Bridger Western: Whitesnake required, give Pucci 7 items, get Dio's Bone, bury it, kill 3 players nearby, survive the Green Baby. Official Trello steps.
+
+## Deliver 10 Letters Quest
+URL: https://bridgerwestern.cc/guides/quests/deliver-10-letters/
+Deliver 10 Letters (Post Boy Quest) in Bridger Western: accept from the Bridger Post Girl, deliver to all ten recipients in Ridge B. County, return for 1,000 Moola and 35 EXP.
+
+## Road to Spin Quest
+URL: https://bridgerwestern.cc/guides/quests/road-to-spin/
+Complete Road to Spin quest guide for Bridger Western: 4 requirements (resonate Spin activity, Gyro quest, toughen knuckles, Duelist's Mark), pay 25,000 Moola. Official Trello steps.
+
+## Sniper Quest
+URL: https://bridgerwestern.cc/guides/quests/sniper-quest/
+Sniper Quest from The Professional in Bridger Western: bring 5 Tonics, kill 3 players from at least 350 studs, then talk to him again to unlock the Martini Henry. Failure or death restarts the quest.
+
+## Super Spin Quest
+URL: https://bridgerwestern.cc/guides/quests/super-spin/
+Super Spin quest guide for Bridger Western: requires max Spin mastery, kill 6 stand users, pay 15,000 Moola, complete race quest. Unlocks Ball Breaker and Tusk Act 4. Official Trello data.
+
+## Alignment Swapper NPC
+URL: https://bridgerwestern.cc/locations/npcs/alignment-swapper/
+Alignment Swapper NPC in Bridger Western: behind the Grand Hotel at Ridge B. County, switches Inlaw to Outlaw or Outlaw to Inlaw for 500 Moola and resets EXP and Tier.
+
+## Arms Dealer NPC
+URL: https://bridgerwestern.cc/locations/npcs/arms-dealer/
+Arms Dealer NPC in Bridger Western (Outlaw Hideout): buy Makeshift Explosives (1,000 Moola), redeem bank robbery earnings, and start train robberies. Complete bank robbery guide and mini-safe info.
+
+## Astronomer NPC
+URL: https://bridgerwestern.cc/locations/npcs/astronomer/
+Astronomer NPC in Bridger Western: only appears at night on a cliff in Outlaw Hills. Tells you about Meteor Shards and their properties. Despawns at dawn.
+
+## Bridger Post Girl NPC
+URL: https://bridgerwestern.cc/locations/npcs/bridger-post-girl/
+Bridger Post Girl NPC in Bridger Western: Deliver 10 Letters quest rewards 1,000 Moola and 35 EXP. Located in the Bridger Post building at Ridge B. County.
+
+## Conspicuous Vampire NPC
+URL: https://bridgerwestern.cc/locations/npcs/conspicuous-vampire/
+Conspicuous Vampire in the Bridger Western Nether Realm sells the Vampire Cloak for 2,000 Moola. The cloak blocks sunlight burn, breaks after 1–2 hits and has a 70 second cooldown.
+
+## Doctor NPC
+URL: https://bridgerwestern.cc/locations/npcs/doctor/
+Doctor NPC in Bridger Western (L.P. Haris Medical Help): heal ~35 HP and repair limbs for 80 Moola (no combat), learn Definitely Medicine recipe for 750 Moola (3x Tonics + Hellfire Sprout + Reservoir Root).
+
+## Flint NPC
+URL: https://bridgerwestern.cc/locations/npcs/flint/
+Flint the Blacksmith in Bridger Western: Can Questline (3/4/6 hits, +100 Moola +30 EXP), repair rusted Mares Leg and Snubnose for 1,500 Moola each. Located at the bridge in Ridge B. County.
+
+## Hat Vendor NPC
+URL: https://bridgerwestern.cc/locations/npcs/hat-vendor/
+Hat Vendor NPC in Bridger Western: found outside Coyote General Store, rolls your hat appearance for 150 Moola. Also one of the ten stops in the Deliver 10 Letters quest.
+
+## Inconspicuous Vampire NPC
+URL: https://bridgerwestern.cc/locations/npcs/inconspicuous-vampire/
+Inconspicuous Vampire in the Bridger Western Nether Realm turns your blood bar into Blood Vials. Vials use 90% of the bar and are not lost on death or leave.
+
+## Jailer (Gabriel) NPC
+URL: https://bridgerwestern.cc/locations/npcs/jailer/
+Jailer NPC in Bridger Western: Inlaw-only bounty system (Bounty Poster required, 2x reward + chest), lasso outlaws for arrest. Also grants Hunt 5 Outlaws quest leading to Wesley and Akimbo 1857s.
+
+## Jim Bridga NPC
+URL: https://bridgerwestern.cc/locations/npcs/jim-bridga/
+Jim Bridga in Bridger Western sends you to the old Bridger Western verse. He is only visible while you have the TWAU stand equipped.
+
+## Mystic NPC
+URL: https://bridgerwestern.cc/locations/npcs/mystic/
+Mystic NPC in Bridger Western: buy back any previously used card for 1,500 Moola, check Vessel worthiness. Located at N'Cantu Canyons. All 10 worthiness dialogue lines.
+
+## Pucci NPC
+URL: https://bridgerwestern.cc/locations/npcs/pucci/
+Pucci NPC in Bridger Western: trade 3 Arrow Shards for a free Stand Storage Disc (Tier 3 required), evolve Whitesnake into C-MOON, and revert Vampire to human. Located next to Moe's Guns.
+
+## Salt Sensei NPC
+URL: https://bridgerwestern.cc/locations/npcs/salt-sensei/
+Salt Sensei NPC in Bridger Western: complete the Salt Quest (avenge 10 innocent souls / kill 10 vampires) to receive A Bag of Table Salt. Located at the waterfall, top-left of the map.
+
+## Seamstress NPC
+URL: https://bridgerwestern.cc/locations/npcs/seamstress/
+Seamstress NPC in Bridger Western (Tailor Shop): roll Advanced Ponchos with Poncho Blueprints, 800 Moola for first (no blueprint needed). Legendary Ponchos at 10% chance. Stats, colors, and crafting at General Store.
+
+## The Professional NPC
+URL: https://bridgerwestern.cc/locations/npcs/the-professional/
+The Professional NPC in Bridger Western: located at a vantage point in Greenlands (right edge of map). Assigns the Sniper Quest. Complete it to earn his reward.
+
+## Vampire Insider NPC
+URL: https://bridgerwestern.cc/locations/npcs/vampire-insider/
+Vampire Insider NPC in Bridger Western: spawning NPC (Autumn only) that sells Wooden Stakes, Silver Ammo, and the Crossbow (after 4 Sunblessed Leaves). Same spawn locations as Wekapipo.
+
+## Vance NPC
+URL: https://bridgerwestern.cc/locations/npcs/vance/
+Vance NPC in Bridger Western: Outlaw-exclusive NPC at the Outlaw Hideout who allows you to create a gang for 40,000 Moola.
+
+## Wesley NPC
+URL: https://bridgerwestern.cc/locations/npcs/wesley/
+Wesley NPC in Bridger Western: complete Hunt 5 Outlaws, then do Wesley Defuse, Defense, and Recover quests to unlock Akimbo 1857's for 2,500 Moola and throwable purchases.
+
+## Will Zeppeli NPC
+URL: https://bridgerwestern.cc/locations/npcs/will-zeppeli/
+Will Zeppeli at the Oasis in Bridger Western teaches Shabōn Hamon after his questline: 1 Vampire Fang, 5 Undead Ashes, 5 Crocodile Fat, 7 herbs and a rain minigame in Outlaw Hills.
+
+## Brewing
+URL: https://bridgerwestern.cc/guides/brewing/
+Complete Bridger Western brewing guide: all 6 tea recipes, 6 tea leaf locations, kettle locations, and Portable Tea Kettle from FAUX: Tea Time card. Official Trello data 2026.
+
+## Mining & Metallurgy
+URL: https://bridgerwestern.cc/guides/mining/
+Bridger Western mining guide: Pickaxe from the Digsite (250 Moola), all ore types, ore vein locations, and Foundry for smelting ingots. Official Trello data 2026.
+
+## Tips & Info
+URL: https://bridgerwestern.cc/guides/tips/
+Bridger Western tips and info: all spawn locations for Inlaw and Outlaw, game trivia (HP, heal on kill, damage resist), mini safe locations, and tumbleweeds. Official Trello data.
+
+## Tree Chopping
+URL: https://bridgerwestern.cc/guides/tree-chopping/
+Tree chopping guide for Bridger Western: Lumberjack NPC location, Axe (250 Moola), wood drops, Rokakaka Seeds (2%), Wooden Stakes (5%), and Dogbane Herb from swamp trees (5%).
+
+## Alignments
+URL: https://bridgerwestern.cc/alignments/
+All Bridger Western alignments explained: Inlaw, Outlaw, and Vampire. Spawn locations, abilities, how to switch, and which faction to choose in 2026.
+
+## Inlaw
+URL: https://bridgerwestern.cc/alignments/inlaw/
+Bridger Western Inlaw alignment guide: spawn locations, NPC access, playstyle tips, and how Inlaw compares to Outlaw in 2026.
+
+## Outlaw
+URL: https://bridgerwestern.cc/alignments/outlaw/
+Bridger Western Outlaw alignment guide: spawn locations, Outlaw Hideout, Moola farming routes, and how Outlaw compares to Inlaw in 2026.
+
+## Alignments FAQ
+URL: https://bridgerwestern.cc/alignments/faq/
+Answers to the most common alignment questions in Bridger Western: how to switch, Inlaw vs Outlaw, Vampire obtainment, spawn locations, and more.
