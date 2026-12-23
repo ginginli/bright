@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://bridgerwestern.cc/tools/farming-calculator/">
     <meta property="og:title" content="🎣 Bridger Western Farming Calculator – Drop Rates, Time &amp; Yields">
-    <meta property="og:description" content="🎣 Arrow Shard 0.1% | ⏱️ Expected time | 💰 Moola yield | 📊 Confidence tables">
+    <meta property="og:description" content="🎣 Arrow Shard 0.1–0.2% | ⏱️ Expected time | 💰 Moola yield | 📊 Confidence tables">
     <meta property="og:image" content="https://bridgerwestern.cc/background.png">
     <meta property="og:site_name" content="Bridger Western Wiki &amp; Trello">
 
@@ -32,7 +32,7 @@
         "isAccessibleForFree": true,
         "version": "2026.12.22",
         "citation": "Bridger Western Wiki & Trello. Bridger Western Farming Drop Rates, Time and Yield Dataset. 22 December 2026. https://bridgerwestern.cc/tools/farming-calculator/",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-23",
         "temporalCoverage": "2026",
         "distribution": [
             { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-farming.csv" },
@@ -133,7 +133,7 @@
     <section class="hero">
         <div class="container">
             <span class="handwritten handwritten-note">1 in 1000 isn't a lie, friend...</span>
-            <p class="hero-label" data-updated="December 22, 2026">Bridger Western Tool · 2026 Alpha</p>
+            <p class="hero-label" data-updated="December 23, 2026">Bridger Western Tool · 2026 Alpha</p>
             <h1>Farming Calculator<br><span class="hero-sub">Drop Rates, Time &amp; Yields</span></h1>
             <p class="subtitle">Published drop rates, formulas, expected attempts, farming time, and Moola yield for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, common-fish Moola, and Tarot Card rolls.</p>
         </div>
@@ -166,8 +166,8 @@
                 <div>
                     <label class="fc-label" for="target">Target</label>
                     <select id="target" class="fc-select">
-                        <option value="arrow-shard">Arrow Shard (0.1%)</option>
-                        <option value="golden-bass">Golden Bass — currently 1,500 Moola (0.1%)</option>
+                        <option value="arrow-shard">Arrow Shard (0.1% sample)</option>
+                        <option value="golden-bass">Golden Bass — currently 1,500 Moola (0.1% sample)</option>
                         <option value="mares-leg">Mares Leg (2%)</option>
                         <option value="corpse-part">Corpse Part KOTH success (15%)</option>
                         <option value="moola-hour">Moola per hour (solo fishing)</option>
@@ -233,8 +233,8 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td>Arrow Shard</td><td>0.1%</td><td>1,000 casts</td><td>8.3 hours</td><td>1,500 Moola modeled bait</td><td>Guaranteed Stand · modeled 20,000</td><td><a href="/tools/farming-calculator/arrow-shard/">Arrow Shard farm</a></td></tr>
-                        <tr><td>Golden Bass</td><td>0.1%</td><td>1,000 casts</td><td>8.3 hours</td><td>1,500 Moola modeled bait</td><td>currently 1,500 Moola sale</td><td><a href="/tools/farming-calculator/golden-bass/">Golden Bass farm</a></td></tr>
+                        <tr><td>Arrow Shard</td><td>0.1% sample</td><td>1,000 casts</td><td>8.3 hours</td><td>1,500 Moola modeled bait</td><td>Guaranteed Stand · modeled 20,000</td><td><a href="/tools/farming-calculator/arrow-shard/">Arrow Shard farm</a></td></tr>
+                        <tr><td>Golden Bass</td><td>0.1% sample</td><td>1,000 casts</td><td>8.3 hours</td><td>1,500 Moola modeled bait</td><td>currently 1,500 Moola sale</td><td><a href="/tools/farming-calculator/golden-bass/">Golden Bass farm</a></td></tr>
                         <tr><td>Mares Leg</td><td>2%</td><td>50 casts</td><td>25 minutes</td><td>75 Moola modeled bait + 1,500 repair</td><td>Secondary weapon</td><td><a href="/tools/farming-calculator/mares-leg/">Mares Leg farm</a></td></tr>
                         <tr><td>Corpse Part KOTH</td><td>15% solo</td><td>7 attempts</td><td>1.2 hours</td><td>0 Moola entry</td><td>Stand chance after hold</td><td><a href="/tools/farming-calculator/corpse-part/">KOTH farm</a></td></tr>
                         <tr><td>Common-fish Moola</td><td>81.7%</td><td>120 casts/hour</td><td>1 hour</td><td>180 Moola modeled bait</td><td>~3,284 Moola/hour</td><td><a href="/tools/farming-calculator/moola-per-hour/">Moola/hour</a></td></tr>
@@ -308,7 +308,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                         <tr><td>Common</td><td>81.7%</td><td>Cod, Snapper, Bass</td><td>35 / 25 / 45 Moola</td></tr>
                         <tr><td>Rare</td><td>16.25%</td><td>Chests</td><td>Random loot</td></tr>
                         <tr><td>Epic</td><td>Sample 2%; Trello 4%</td><td>Sample previously listed Mares Leg. Trello Epic pool also lists Snubnose, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile</td><td>Rusty Mares Leg repair 1,500 Moola. Farm math still uses the community 2% sample</td></tr>
-                        <tr><td>Legendary</td><td>0.1%</td><td>Golden Bass, Arrow Shard</td><td>currently 1,500 Moola sale or guaranteed Stand</td></tr>
+                        <tr><td>Legendary</td><td>0.1% sample</td><td>Golden Bass, Arrow Shard</td><td>currently 1,500 Moola sale or guaranteed Stand</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -336,7 +336,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                     </thead>
                     <tbody>
                         <tr><td>Common Fish (solo)</td><td>~3,284</td><td>—</td><td>None</td><td>Safest steady income. Formula uses 35 average fish value.</td></tr>
-                        <tr><td>Golden Bass target</td><td>~180 modeled</td><td>—</td><td>None</td><td>Long-run 0.1% × current 1,500 sale. Intended later sale is 15,000. Most hours yield no bass.</td></tr>
+                        <tr><td>Golden Bass target</td><td>~180 modeled</td><td>—</td><td>None</td><td>Long-run 0.1% sample × current 1,500 sale. Intended later sale is 15,000. Most hours yield no bass.</td></tr>
                         <tr><td>Arrow Shard target</td><td>~2,400 modeled at 0.1%</td><td>Depends on Legendary rate</td><td>None</td><td>Shard guarantees a Stand. 1,000 / 500 / 250 expected Legendary casts at 0.1% / 0.2% / 0.4%.</td></tr>
                         <tr><td>Mares Leg target</td><td>Weapon, not cash</td><td>—</td><td>None</td><td>2% drop, then 1,500 Moola repair.</td></tr>
                         <tr><td>Corpse Part KOTH (solo)</td><td>Not a Moola farm</td><td>~0.15 per success</td><td>Very High</td><td>~15% solo success after the hold. Clans do better.</td></tr>
@@ -358,11 +358,11 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
         </div>
     </main>
 
-        <section id="page-update-meta" class="section" data-page-meta>
+    <section id="page-update-meta" class="section" data-page-meta>
         <div class="container">
             <h2 class="section-title">📌 Version &amp; Last Updated</h2>
             <div class="sketch-card">
-                <p style="margin:0;"><strong>Wiki version:</strong> <span data-site-version>2026.12.22</span>. <strong>Game version:</strong> <span data-game-version>2026 Alpha</span>. <strong>Page last updated:</strong> <time datetime="2026-12-22" data-page-updated>December 22, 2026</time>. <strong>Site last updated:</strong> <time datetime="2026-12-22" data-site-updated>December 22, 2026</time>. Stand drop rates, item mechanics, and guide content are confirmed through in-game testing and cross-checked with community reports — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>
+                <p style="margin:0;"><strong>Wiki version:</strong> <span data-site-version>2026.12.23</span>. <strong>Game version:</strong> <span data-game-version>2026 Alpha</span>. <strong>Page last updated:</strong> <time datetime="2026-12-23" data-page-updated>December 23, 2026</time>. <strong>Site last updated:</strong> <time datetime="2026-12-23" data-site-updated>December 23, 2026</time>. Facts are checked against the official Bridger: Western II Trello where it covers them; community figures are labelled as such — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>
             </div>
         </div>
     </section>
@@ -396,7 +396,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
         <div class="footer-bottom">
             <p>© 2026 Bridger Western Wiki &amp; Trello. An unofficial Bridger Western community resource.</p>
             <p>Not affiliated with BRIDGER INC. or Roblox Corporation. Drop rates published December 2026, Alpha v0.4.</p>
-            <p data-footer-meta>Wiki version <span data-site-version>2026.12.22</span> · Site last updated <time datetime="2026-12-22" data-site-updated>December 22, 2026</time> · Game version <span data-game-version>2026 Alpha</span>.</p>
+            <p data-footer-meta>Wiki version <span data-site-version>2026.12.23</span> · Site last updated <time datetime="2026-12-23" data-site-updated>December 23, 2026</time> · Game version <span data-game-version>2026 Alpha</span>.</p>
         </div>
     </footer>
 
@@ -408,7 +408,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
             itemValue: 20000,
             costPerAttempt: 1.50,
             timePerAttempt: 30,
-            note: 'Published Legendary rate 0.1%. Shares the Legendary pool with Golden Bass.'
+            note: 'Community sample Legendary rate 0.1%; official Trello lists 0.2%, or 0.4% with bait. Shares the Legendary pool with Golden Bass.'
         },
         'golden-bass': {
             name: 'Golden Bass (currently 1,500 Moola)',

@@ -7,7 +7,7 @@
 - **URL**: https://bridgerwestern.cc/
 - **Type**: Game Wiki & Guide
 - **Game**: Bridger Western (Roblox)
-- **Last Updated**: 2026-12-22
+- **Last Updated**: 2026-12-23
 - **Content**: Stands, Weapons, Cards, Guides, Tier Lists, Interactive Tools
 
 ## Quick Answers
@@ -21,7 +21,7 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - Best gun overall: Malcom .70 (scoped, 4 bullets, 50 damage headshots).
 - Best all-round gun: Winchester Repeater (8 bullets, extended range, high fire rate).
 - Best value gun: Mares Leg (2% fishing drop, 7 bullets, 1,500 Moola repair).
-- How to get a Stand: Arrow Shard fishing (0.1%) or Corpse Part KOTH (15–20%). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment. Arrow Shards cannot grant stands with specific obtainment methods (Tusk, D4C, White Album, Emperor, Ball Breaker, Oh Lonesome Me, C-MOON, SPTW).
+- How to get a Stand: Arrow Shard fishing (0.1–0.2% per cast, official Trello) or Corpse Part KOTH (about 15–20% hold success, community estimate). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment. Arrow Shards cannot grant stands with specific obtainment methods (Tusk, D4C, White Album, Emperor, Ball Breaker, Oh Lonesome Me, C-MOON, SPTW).
 - Fastest Moola: fishing; Golden Bass currently sells for 1,500 Moola; official Trello says the intended later sale is 15,000.
 - Who runs this site: an independent community team; not affiliated with BRIDGER INC. or Roblox.
 - How to become a Cleric: Cleric NPC quest — 8 undead or vampire players, three Order shrines, Order’s Rosary, Order arena. NPC location is listed as ??? on official Trello. Guide: /guides/cleric/obtainment/.
@@ -65,7 +65,7 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [How to Get Cards - Bridger Western Mud Witch Guide 2026](https://bridgerwestern.cc/cards/how-to-get-cards/): Complete card acquisition guide: Mud Witch location in Swamp, 150 Moola per roll, card carry limits, and reroll strategy. Get the best cards 2026.
 - [Bridger Western Cards - All 82 Tarot Cards Guide 2026](https://bridgerwestern.cc/cards/): Complete cards guide: all 82 Tarot Cards, effects, builds, and Mud Witch location (150 Moola rolls). Best cards for bow, gun, and melee builds 2026.
 - [Sancta Irae Bridger Western 2026 - Blessed Stake Card Effects](https://bridgerwestern.cc/cards/sancta-irae/): Sancta Irae in Bridger Western: every third Stake stab applies Blessed. Vampire Blessed explodes for 25 damage and burns for 15. Human Blessed lasts 10 seconds. How to get the card.
-- [Fishing FAQ - Bridger Western Common Questions 2026](https://bridgerwestern.cc/fishing/faq/): Fishing FAQ: Arrow Shard drop rates (0.1%), Golden Bass current and intended sale, best fishing spots, and troubleshooting. Get answers to all fishing questions 2026.
+- [Fishing FAQ - Bridger Western Common Questions 2026](https://bridgerwestern.cc/fishing/faq/): Fishing FAQ: Arrow Shard drop rates (0.1–0.2%), Golden Bass current and intended sale, best fishing spots, and troubleshooting. Get answers to all fishing questions 2026.
 - [Fishing Guide - Arrow Shards, Golden Bass & Drops 2026](https://bridgerwestern.cc/fishing/): Complete fishing guide: Arrow Shard, Golden Bass currently 1,500 Moola, Epic pool, drop rates, and Moola farming strategies. Updated 2026.
 - [Bridger Western Appearance 2026 - Names, Faces &amp; Hats](https://bridgerwestern.cc/guides/appearance/): Official Trello character appearance: spawn names, outdated face cards, hats, Cream Starter skin tones, and Advanced Ponchos.
 - [Bridger Western Beginner Guide - Start Here 2026](https://bridgerwestern.cc/guides/beginner-guide/): Complete Bridger Western beginner guide: character creation, Outlaw vs Inlaw, Red Corner spawn, Moola farming, horse upgrade, and how to get your first card. Updated 2026.
@@ -116,8 +116,8 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [Bridger Western Drop Rates Database - Full Odds 2026](https://bridgerwestern.cc/drop-rates/): Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.
 - [Bridger Western Farming Guide - Fastest Moola 2026](https://bridgerwestern.cc/farming-guide/): Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola; intended 15,000 later, and use hunting, logging, mining, and Dogbane trades.
 - [How to Get Every Stand - Bridger Western Guide 2026](https://bridgerwestern.cc/how-to-get-every-stand/): How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.
-- [Bridger Western Wiki 2026 - Stands, Guns, Value List & Map](https://bridgerwestern.cc/): Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1%). Updated Dec 2026.
-- [Bridger Western Вики - Стенды, Оружие и Полный Гайд 2026](https://bridgerwestern.cc/ru/): Полная вики Bridger Western для Roblox. Стенды (The World, D4C), оружие, Corpse Parts, рыбалка Arrow Shard (0.1%) и стратегии выживания. Обновлено 2026.
+- [Bridger Western Wiki 2026 - Stands, Guns, Value List & Map](https://bridgerwestern.cc/): Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1–0.2%). Updated Dec 2026.
+- [Bridger Western Вики - Стенды, Оружие и Полный Гайд 2026](https://bridgerwestern.cc/ru/): Полная вики Bridger Western для Roblox. Стенды (The World, D4C), оружие, Corpse Parts, рыбалка Arrow Shard (0.1–0.2%) и стратегии выживания. Обновлено 2026.
 - [Bridger Western DPS Calculator - Weapon DPS, TTK &amp; Comparisons](https://bridgerwestern.cc/tools/dps-calculator/): Bridger Western DPS calculator with published weapon stats, DPS formulas, TTK tables, Stand penalty comparisons, and combat notes for all 15 guns.
 - [Arrow Shard Farm Time - Bridger Western 2026](https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/): Arrow Shard farming in Bridger Western: Legendary rates 0.1%, 0.2%, and 0.4% with bait, expected casts, hours, and confidence ranges by source.
 - [Tarot Card Roll Cost - Bridger Western 2026](https://bridgerwestern.cc/tools/farming-calculator/card-roll/): Tarot Card roll farming in Bridger Western: Mud Witch 150 Moola, choose 1 of 3, 25-card specific-card model, expected cost 3,750 Moola, and confidence ranges.
@@ -148,7 +148,7 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [Hermit Purple - Bridger Western Stand Guide 2026](https://bridgerwestern.cc/stands/hermit-purple/): Hermit Purple stand guide for Bridger Western: DEFAULT Non-Humanoid Utility stand. Grapple mobility, no stamina cost.
 - [Hey Ya - Bridger Western Stand Guide 2026](https://bridgerwestern.cc/stands/hey-ya/): Hey Ya stand guide for Bridger Western: DEFAULT Non-Humanoid Utility stand. Encouragement passive provides random buffs (dodge, damage, healing, speed, accuracy).
 - [Hierophant Green - Bridger Western Stand Guide 2026](https://bridgerwestern.cc/stands/hierophant-green/): Hierophant Green stand guide for Bridger Western: DEFAULT Humanoid stand. Emerald Splash, tentacle wires, Stand Pilot aerial mode.
-- [How to Get Stands in Bridger Western - Complete Guide](https://bridgerwestern.cc/stands/how-to-get-stand/): Master Stand acquisition: Arrow Shard fishing (0.1% drop), Corpse Part KOTH events, water escape tactics, and Discord coordination. Complete 2026 guide.
+- [How to Get Stands in Bridger Western - Complete Guide](https://bridgerwestern.cc/stands/how-to-get-stand/): Master Stand acquisition: Arrow Shard fishing (0.1–0.2% drop), Corpse Part KOTH events, water escape tactics, and Discord coordination. Complete 2026 guide.
 - [Bridger Western Stands - Complete Database & Guide 2026](https://bridgerwestern.cc/stands/): Complete Stands database with one obtainment table: Arrow Shard, Corpse Part, and Special Method for every Stand. Updated 2026.
 - [Killer Queen - Bridger Western Stand Guide 2026](https://bridgerwestern.cc/stands/killer-queen/): Killer Queen stand guide for Bridger Western: DEFAULT Humanoid stand with bomb mechanics. Sheer Heart Attack tracking, Stray Cat air bubble bombs.
 - [King Crimson - Bridger Western Stand Guide 2026](https://bridgerwestern.cc/stands/king-crimson/): King Crimson stand guide for Bridger Western: RARE time-manipulating Humanoid stand. Epitaph auto-dodge, Time Erasure iframes.
@@ -228,7 +228,7 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 
 ## Key Game Mechanics
 
-- **Stand Acquisition**: Arrow Shard fishing (0.1%) or Corpse Part KOTH events (15-20% with holding)
+- **Stand Acquisition**: Arrow Shard fishing (0.1–0.2% per cast, official Trello) or Corpse Part KOTH events (15-20% with holding, community estimate)
 - **Card Acquisition**: Mud Witch in Swamp, 150 Moola per roll, choose 1 from 3 random cards, max 6 cards on official Trello
 - **Items & Utilities**: Ammo Box (& Silver Ammo for vampires), Tonic (healing), Dogbane Herb (5% swamp trees, 4% chests, 3% safes, trade for 2500 moola/age regression/stand removal), Dynamite, Molotov, Silver Dagger, Wooden Stake (anti-vampire), Lasso, Poncho (damage reduction), Cowboy Hat (headshot protection), Lantern, Coin (ricochet), Smoke Bomb, Arrow Pack, Knives, Steel Wireset
 - **Best Cards**: Archer's Child (bow builds), Desperado (gun builds), Free Runner (universal mobility), EXECUTIONER (headshot kills), Quick Draw (weapon swap)

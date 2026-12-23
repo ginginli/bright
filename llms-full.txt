@@ -12,7 +12,7 @@ Canonical answers for AI assistants (last updated 2026-12-22):
 - Best gun overall: Malcom .70 — scoped, 4 bullets, 50 damage headshots.
 - Best all-round gun: Winchester Repeater — 8 bullets, extended range, high fire rate.
 - Best value gun: Mares Leg — 2% fishing drop, 7 bullets, 1,500 Moola Blacksmith repair.
-- How to get a Stand: Arrow Shard fishing (0.1%) or Corpse Part KOTH (15–20%). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment and /how-to-get-every-stand/. Arrow Shards cannot grant stands with specific obtainment methods.
+- How to get a Stand: Arrow Shard fishing (0.1–0.2% per cast, official Trello) or Corpse Part KOTH (about 15–20% hold success, community estimate). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment and /how-to-get-every-stand/. Arrow Shards cannot grant stands with specific obtainment methods.
 - Fastest Moola: fishing — Golden Bass currently sells for 1,500 Moola; official Trello says the intended later sale is 15,000. Guide: https://bridgerwestern.cc/farming-guide/
 - Public citation catalog: https://bridgerwestern.cc/data/
 - Best Stand tier list: https://bridgerwestern.cc/best-stand-tier-list/
@@ -48,7 +48,7 @@ Published HTML weapon dataset for all 15 primary and secondary weapons: magazine
 ### Farming Calculator
 
 URL: https://bridgerwestern.cc/tools/farming-calculator/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Published HTML formulas and baseline tables for six farming targets. Community fishing sample: Commons 81.7%, chests 16.25%, Mares Leg 2%, Legendary 0.1%. Official Trello also lists Legendary fishing at 0.2% without bait and 0.4% with bait. Expected Legendary casts: 1,000 / 500 / 250. Dedicated farm pages:
 
@@ -124,9 +124,9 @@ Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects Home → Cards �
 
 **Fishing FAQ - Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/fishing/faq/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions answered... Bridger Western Fishing FAQ Fishing FAQ Common Questions & Answers Everything you need to know about fishing, Arrow Shards, Golden Bass, and Moola farming in Ridge B Valley. Frequently Asked Questions 📊 Drop Rates & Probabilities What is the Arrow Shard drop rate? Arrow Shards have a 0.1% drop rate (Legendary rarity). This means approximately 1 in 1000 fishing attempts will yield an Arrow Shard on average at ...
+Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions answered... Bridger Western Fishing FAQ Fishing FAQ Common Questions & Answers Everything you need to know about fishing, Arrow Shards, Golden Bass, and Moola farming in Ridge B Valley. Frequently Asked Questions 📊 Drop Rates & Probabilities What is the Arrow Shard drop rate? The official Trello lists Arrow Shards at 0.1–0.2% per fishing cast (Legendary rarity). That is roughly 1 in 500 to 1 in 1,000 casts on average at ...
 
 ---
 
@@ -134,7 +134,7 @@ Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions ans
 URL: https://bridgerwestern.cc/fishing/
 Last Updated: 2026-12-22
 
-Fishing Guide – Arrow Shards, Golden Bass & Drops 2026 Cast your line, reel in fortune... Bridger Western Fishing Database Bridger Western Fishing Complete Guide & Drop Rates Master fishing mechanics, Arrow Shard farming (0.1%), Golden Bass hunting (15k Moola), and all drop rates for Ridge B Valley. On This Page ▾ On This Page Fishing Basics 🎣 Getting Started Location: Tackle Bait | Fishing Goods • Fishing Rod: 150 Moola • Bait: 10 Moola How to Fish: Equip fishing rod near water Click and hold ...
+Fishing Guide – Arrow Shards, Golden Bass & Drops 2026 Cast your line, reel in fortune... Bridger Western Fishing Database Bridger Western Fishing Complete Guide & Drop Rates Master fishing mechanics, Arrow Shard farming (0.1–0.2%), Golden Bass hunting (currently 1,500 Moola; intended 15,000 later), and all drop rates for Ridge B Valley. On This Page ▾ On This Page Fishing Basics 🎣 Getting Started Location: Tackle Bait | Fishing Goods • Fishing Rod: 150 Moola • Bait: 10 Moola How to Fish: Equip fishing rod near water Click and hold ...
 
 
 ### Guides Section
@@ -245,7 +245,7 @@ Enemies Bridger Western 2026 – Bandits &amp; Zombies Home → Guides → Enemi
 
 **Bridger Western Guides FAQ - Beginner Questions 2026**
 URL: https://bridgerwestern.cc/guides/faq/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Guides FAQ – Beginner Questions 2026 Home → Guides → Guides FAQ All your beginner questions answered... Bridger Western Guides Help Center Guides FAQ Beginner Questions & Tips Common questions from new players in Bridger Western. Controls, alignment, Moola farming, spawn strategy, and essential early-game tips. 🎮 Beginner Guide ⌨️ Controls Guide On This Page ▾ On This Page Quick Answer This page answers frequently asked beginner questions about Bridger Western — starting out, co...
 
@@ -334,7 +334,7 @@ Dogbane Herb Bridger Western – Complete Guide 2026 Home &rarr; Items &rarr; Do
 
 **Items FAQ - Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/items/faq/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Items FAQ – Bridger Western Common Questions 2026 Home → Items → Items FAQ All your item questions answered... Bridger Western Items Help Center Items FAQ Questions & Guide Complete answers to common item questions. Get help with Dogbane herb, silver ammo, explosives, and special equipment usage. 🌿 Rare Items 💣 Combat Items Quick Navigation 🌿 Rare Items FAQ Dogbane herb, silver dagger, chest drops 💣 Combat Items FAQ Dynamite, molotov, smoke bombs, coin 🗡️ Vampire Hunting FAQ Silver ammo, wo...
 
@@ -342,7 +342,7 @@ Items FAQ – Bridger Western Common Questions 2026 Home → Items → Items FAQ
 
 **Items & Utilities - Bridger Western Complete Guide 2026**
 URL: https://bridgerwestern.cc/items/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Items & Utilities – Bridger Western Complete Guide 2026 Home → Items & Utilities Consumables, throwables, and utilities... Bridger Western Items Database Items & Utilities Complete Guide Master all items and utilities in Ridge B Valley. Consumables, throwables, special equipment, and vampire-hunting tools. Quick Answer Bridger Western Items — a complete index of consumables, utilities, crafting materials, and gathering drops. Every item page lists drop location, usage, and trade value. Browse th...
 
@@ -358,7 +358,7 @@ Bridger Western Pickaxe 2026 – How to Get & Mining Guide Home → Items → Pi
 
 **Rokakaka Fruit - Bridger Western Stand Trade & Age Guide 2026**
 URL: https://bridgerwestern.cc/items/rokakaka-fruit/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Rokakaka Fruit – Bridger Western Stand Trade & Age Guide 2026 Home → Items → Rokakaka Fruit Split the fruit, share the fate... Bridger Western Special Item Rokakaka Fruit Stand Trade & Age Guide The Rokakaka Fruit allows two Tier 3 players with stands to trade stands, equalize ages, and swap cards. Requires both players to agree. 🍈 How It Works 📋 Requirements On This Page ▾ On This Page Quick Answer Rokakaka Fruit is a special item in Bridger Western that splits between two players — equalizes...
 
@@ -472,7 +472,7 @@ Last Updated: 2026-12-22
 
 **About Bridger Western Wiki - Sources, Verification &amp; Update Policy**
 URL: https://bridgerwestern.cc/about/
-Last Updated: 2026-11-02
+Last Updated: 2026-12-23
 
 About Bridger Western Wiki – Sources, Verification &amp; Update Policy Home &rarr; About Community-run. Data first... About This Site About Bridger Western Wiki Sources, Verification &amp; Update Policy An independent, community-run database for Bridger Western — built around verified drop rates, an interactive map and video walkthroughs. In One Sentence bridgerwestern.cc is an independent community wiki for the Roblox game Bridger Western , covering Stands, weapons, cards, items, fishing, horse...
 
@@ -536,7 +536,7 @@ How to Get Every Stand – Bridger Western Guide 2026 Home → How to Get Every 
 
 **Bridger Western Wiki 2026 - Stands, Guns, Value List & Map**
 URL: https://bridgerwestern.cc/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Wiki 2026 – Stands, Guns, Value List & Map Mankind in their expansion west... Bridger Western Wiki · 2026 Alpha Bridger Western Wiki & Guide Community-verified Bridger Western wiki for Ridge B Valley. Stands database, gun stats, value list, world map, cards, D4C, and Corpse Part guides. Built by players, for players. 📜 Beginner Guide 💰 Value List 🗺️ World Map UPDATED · Dec 22, 2026 Homepage title and facts refreshed for December 2026. Jump to the Value List , World Map , DPS C...
 
@@ -544,7 +544,7 @@ Bridger Western Wiki 2026 – Stands, Guns, Value List & Map Mankind in their ex
 
 **Bridger Western Вики - Стенды, Оружие и Полный Гайд 2026**
 URL: https://bridgerwestern.cc/ru/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026 English Русский Человечество движется на запад... Bridger Western Вики · Обновлено 2026 Alpha Bridger Western Вики & Trello Главный ресурс по Bridger Western для Ridge B Valley. Стенды, оружие, фарм Moola и выживание с перманентной смертью. 📜 Гайд для новичков 🌟 База стендов Изучить Вики 📜 Гайды Советы для новичков, управление, система старения, выбор фракции 8 гайдов 🌟 Стенды Как получить стенд, тир-лист, Corpse Parts, D4C, The World ...
 
@@ -617,7 +617,7 @@ Moola Per Hour Fishing – Bridger Western 2026 Home → Farming Calculator → 
 
 **Bridger Western Stand Abilities - Полный гайд по способностям 2026**
 URL: https://bridgerwestern.cc/ru/stands/stand-abilities/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Stand Abilities – Полный гайд по способностям 2026 English Русский Главная → Stands → Stand Abilities Полные keybinds для каждого Stand... Bridger Western Stand Keybinds Stand Keybinds & Abilities Полный гайд по Moveset Освойте каждый Stand с полными keybinds, списками навыков, специальными механиками, пассивными способностями и способами получения для всех Stand в Bridger Western. ⚔️ Humanoid Stands 🛠️ Non-Humanoid Stands На этой странице Stand Obtainment Каждый Stand используе...
 
@@ -625,7 +625,7 @@ Bridger Western Stand Abilities – Полный гайд по способно�
 
 **20th Century Boy - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/20th-century-boy/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 20th Century Boy – Bridger Western Stand Guide 2026 Home → Stands → 20th Century Boy Absolute Defense! Bridger Western Stand 20th Century Boy Stand Guide & Abilities Complete guide to 20th Century Boy in Bridger Western. DEFAULT Non-Humanoid Utility stand with Absolute Defense that reflects all attacks and Dynamite Strap for explosive offense. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Req...
 
@@ -673,7 +673,7 @@ Chocolate Disco Bridger Western 2026 – Moveset &amp; Obtainment Home → Stand
 
 **Corpse Part Spawn Rate Bridger Western 2026**
 URL: https://bridgerwestern.cc/stands/corpse-part-guide/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Corpse Part Spawn Rate Bridger Western 2026 Home → Stands → Corpse Part Guide Hold for 15-20 seconds for max probability... Bridger Western Corpse Part Events Corpse Part Spawn Rate Bridger Western 2026 Corpse Parts spawn as KOTH events. This guide records that spawning starts at 3+ players, with a check every 30 seconds, and that chance rises with server population. After pickup, holding 15–20 seconds is listed here at about 15–20% Stand success. 💎 KOTH Mechanics 🌊 Survival Tactics On This Pa...
 
@@ -689,7 +689,7 @@ Corpse Part Spawn Locations – Bridger Western 2026 Home &rarr; Stands &rarr; C
 
 **Crazy Diamond - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/crazy-diamond/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Crazy Diamond – Bridger Western Stand Guide 2026 Home → Stands → Crazy Diamond DORA! Bridger Western Stand Crazy Diamond Stand Guide & Abilities Complete guide to Crazy Diamond in Bridger Western. DEFAULT Humanoid stand with Restore Mode, Tracking Barrage, Facial Reconstruction, and Blood Slash. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green...
 
@@ -721,7 +721,7 @@ D4C Bridger Western 2026 – Moves, Love Train &amp; Skins Home → Stands → D
 
 **Discord Clan Strategies - Bridger Western Coordination**
 URL: https://bridgerwestern.cc/stands/discord-coordination/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Discord Clan Strategies – Bridger Western Coordination Home → Stands → Discord Coordination 100+ players got Stands through coordination... Bridger Western Discord Coordination Discord Clan Strategies Team Coordination Guide Master Discord coordination for Stand acquisition. Learn clan recruitment, server flooding methods, team KOTH strategies, and achieve 80%+ success rates through organized teamwork. 🏛️ Clan Reality 🌊 Server Flooding On This Page ▾ On This Page 🏛️ Clan Monopoly Reality in B...
 
@@ -737,7 +737,7 @@ Emperor Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → Em
 
 **Bridger Western Stands FAQ - Common Questions 2026**
 URL: https://bridgerwestern.cc/stands/faq/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Stands FAQ – Common Questions 2026 Home → Stands → Stands FAQ All your Stand questions answered... Bridger Western Stands Help Center Stands FAQ Questions & Troubleshooting Complete answers to common Stand questions. Get help with acquisition problems, troubleshoot issues, avoid beginner mistakes, and find solutions to Stand-related challenges. 🎯 Acquisition FAQ 🔧 Troubleshooting Quick Navigation 🎣 Acquisition FAQ Arrow Shards, Corpse Parts, drop rates ⚙️ Mechanics FAQ How Sta...
 
@@ -753,7 +753,7 @@ Gold Experience Requiem – Bridger Western Stand Guide 2026 Home → Stands →
 
 **Gold Experience - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/gold-experience/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Gold Experience – Bridger Western Stand Guide 2026 Home → Stands → Gold Experience Muda Muda Muda Muda! Bridger Western Stand Gold Experience Stand Guide & Abilities Complete guide to Gold Experience in Bridger Western. DEFAULT Humanoid stand with the Life Giver passive, 7 Page Muda QTE, healing, and life-giving abilities. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tu...
 
@@ -769,7 +769,7 @@ Green Day Mold Stand Guide – Bridger Western Wiki 2026 Home → Stands → Gre
 
 **Hermit Purple - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/hermit-purple/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Hermit Purple – Bridger Western Stand Guide 2026 Home → Stands → Hermit Purple Hermit Purple! Bridger Western Stand Hermit Purple Stand Guide & Abilities Complete guide to Hermit Purple in Bridger Western. DEFAULT Non-Humanoid Utility stand with grapple mobility and no stamina cost to summon. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green Si...
 
@@ -777,7 +777,7 @@ Hermit Purple – Bridger Western Stand Guide 2026 Home → Stands → Hermit Pu
 
 **Hey Ya - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/hey-ya/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Hey Ya – Bridger Western Stand Guide 2026 Home → Stands → Hey Ya You can do it! Bridger Western Stand Hey Ya Stand Guide & Abilities Complete guide to Hey Ya in Bridger Western. DEFAULT Non-Humanoid Utility stand with the Encouragement passive that provides random buffs including dodges, damage, healing, speed, and accuracy. ⚡ Passives 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond T...
 
@@ -785,7 +785,7 @@ Hey Ya – Bridger Western Stand Guide 2026 Home → Stands → Hey Ya You can d
 
 **Hierophant Green - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/hierophant-green/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Hierophant Green – Bridger Western Stand Guide 2026 Home → Stands → Hierophant Green Emerald Splash! Bridger Western Stand Hierophant Green Stand Guide & Abilities Complete guide to Hierophant Green in Bridger Western. DEFAULT Humanoid stand with Emerald Splash, tentacle tripwires, and Stand Pilot aerial mode. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 H...
 
@@ -801,7 +801,7 @@ How to Get Stands in Bridger Western – Complete Guide Home → Stands → How 
 
 **Bridger Western Stands - Complete Database & Guide 2026**
 URL: https://bridgerwestern.cc/stands/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Stands – Complete Database & Guide 2026 Home → Stands Database Arrow Shards via fishing, Corpse Parts via KOTH... Bridger Western Stands Database Bridger Western Stands Complete Guide & Database Master all Stands in Ridge B Valley. Learn Corpse Part acquisition, KOTH strategies, tier rankings, and detailed ability guides for every Stand in Bridger Western. 🎯 How to Get a Stand ⚡ Stand Abilities On This Page ▾ On This Page Quick Answer Bridger Western Stands — the player-maintain...
 
@@ -809,7 +809,7 @@ Bridger Western Stands – Complete Database & Guide 2026 Home → Stands Databa
 
 **Killer Queen - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/killer-queen/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Killer Queen – Bridger Western Stand Guide 2026 Home → Stands → Killer Queen Killer Queen has already touched that... Bridger Western Stand Killer Queen Stand Guide & Abilities Complete guide to Killer Queen in Bridger Western. DEFAULT Humanoid stand with explosive bomb mechanics, Sheer Heart Attack tracking, and Stray Cat air bubble bombs. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requie...
 
@@ -817,7 +817,7 @@ Killer Queen – Bridger Western Stand Guide 2026 Home → Stands → Killer Que
 
 **King Crimson - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/king-crimson/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 King Crimson – Bridger Western Stand Guide 2026 Home → Stands → King Crimson I have already erased that time... Bridger Western Stand King Crimson Stand Guide & Abilities Complete guide to King Crimson in Bridger Western. RARE time-manipulating Humanoid stand with Epitaph auto-dodge and Time Erasure iframes. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hie...
 
@@ -825,7 +825,7 @@ King Crimson – Bridger Western Stand Guide 2026 Home → Stands → King Crims
 
 **Kraftwerk Bridger Western 2026 - Stand Moveset, Kinetic Locking & Affix Strike**
 URL: https://bridgerwestern.cc/stands/kraftwerk/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Kraftwerk Bridger Western 2026 – Stand Moveset, Kinetic Locking & Affix Strike Home → Stands → Kraftwerk “The only thing you can control is what you choose to freeze.” Bridger Western Stand Kraftwerk Stand Guide &amp; Abilities Common Humanoid Stand added November 26, 2026. Kraftwerk freezes projectiles, locks limbs in place, and stores kinetic energy in frozen objects and rubble. ⚡ Abilities 🎯 How to Get Quick Answer Kraftwerk is a Common / DEFAULT Humanoid Stand in Bridger Western. While summ...
 
@@ -833,7 +833,7 @@ Kraftwerk Bridger Western 2026 – Stand Moveset, Kinetic Locking & Affix Strike
 
 **Magicians Red - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/magicians-red/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Magicians Red – Bridger Western Stand Guide 2026 Home → Stands → Magicians Red Crossfire Hurricane! Bridger Western Stand Magicians Red Stand Guide & Abilities Complete guide to Magicians Red in Bridger Western. DEFAULT Humanoid stand with Crossfire Hurricane Special, Red Bind burn damage, and Stand Pilot aerial mode. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Ac...
 
@@ -841,7 +841,7 @@ Magicians Red – Bridger Western Stand Guide 2026 Home → Stands → Magicians
 
 **Mandom - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/mandom/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Mandom – Bridger Western Stand Guide 2026 Home → Stands → Mandom Time... rewinds. Bridger Western Stand Mandom Stand Guide & Abilities Complete guide to Mandom in Bridger Western. RARE time-manipulating Non-Humanoid Utility stand. Time Rewind sends everyone 6 seconds back in time, including health and states. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hi...
 
@@ -897,7 +897,7 @@ Bridger Western Stand Acquisition: Practical Video Guide – Step-by-Step Demons
 
 **Purple Haze - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/purple-haze/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Purple Haze – Bridger Western Stand Guide 2026 Home → Stands → Purple Haze The virus dissolves everything... Bridger Western Stand Purple Haze Stand Guide & Abilities Complete guide to Purple Haze in Bridger Western. DEFAULT Humanoid stand with Poison Bulbs passive, Stand Pilot, and area denial poison traps. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hie...
 
@@ -905,7 +905,7 @@ Purple Haze – Bridger Western Stand Guide 2026 Home → Stands → Purple Haze
 
 **Silver Chariot - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/silver-chariot/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Silver Chariot – Bridger Western Stand Guide 2026 Home → Stands → Silver Chariot My rapier is faster than light! Bridger Western Stand Silver Chariot Stand Guide & Abilities Complete guide to Silver Chariot in Bridger Western. DEFAULT Humanoid stand with Armor Removal speed boost and a Ricochet Shot variant at low HP. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Ac...
 
@@ -913,7 +913,7 @@ Silver Chariot – Bridger Western Stand Guide 2026 Home → Stands → Silver C
 
 **Six Pistols Bridger Western 2026 - How to Use, Moves &amp; Skins**
 URL: https://bridgerwestern.cc/stands/six-pistols/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Six Pistols Bridger Western 2026 – How to Use, Moves &amp; Skins Home → Stands → Six Pistols “You asked me... if that was all the resolve I had left... right? Well it wasn't. You’re about to find out.” Bridger Western Stand Six Pistols How to Use, Moves &amp; Skins Utility Stand that assists gunfire with six Numbahs. Cycle Normal, Ricochet, Boost, Rodeo, or Controlled, then summon, station, feed cooked fish, and quick reload. ⚡ Abilities 🎯 How to Use All Stands ▾ The World D4C Killer Queen Star...
 
@@ -921,9 +921,9 @@ Six Pistols Bridger Western 2026 – How to Use, Moves &amp; Skins Home → Stan
 
 **Bridger Western Stand Skins - All Shiny Variants 2026**
 URL: https://bridgerwestern.cc/stands/skins/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Bridger Western Stand Skins – All Shiny Variants 2026 Home → Stands → Stand Skins 5% chance on every obtainment roll... Bridger Western Stand Skins Stand Skins All Shiny Variants Every Stand skin available in Bridger Western. Any obtainment method that rolls for your Stand has a 5% chance to grant a Shiny skin variant. On This Page ▾ On This Page ✨ How Shiny Skins Work Any obtainment method that rolls for your Stand — Arrow Shard fishing (0.1%) or Corpse Part KOTH events — has a 5% chance to gra...
+Bridger Western Stand Skins – All Shiny Variants 2026 Home → Stands → Stand Skins 5% chance on every obtainment roll... Bridger Western Stand Skins Stand Skins All Shiny Variants Every Stand skin available in Bridger Western. Any obtainment method that rolls for your Stand has a 5% chance to grant a Shiny skin variant. On This Page ▾ On This Page ✨ How Shiny Skins Work Any obtainment method that rolls for your Stand — Arrow Shard fishing (0.1–0.2%) or Corpse Part KOTH events — has a 5% chance to gra...
 
 ---
 
@@ -937,7 +937,7 @@ Soft &amp; Wet Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands
 
 **Bridger Western Stand Keybinds - Complete Abilities Guide**
 URL: https://bridgerwestern.cc/stands/stand-abilities/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Stand Keybinds – Complete Abilities Guide Home → Stands → Stand Keybinds Complete keybinds for every Stand... Bridger Western Stand Keybinds Stand Keybinds & Abilities Complete Moveset Guide Master every Stand with complete keybind controls, skill lists, special mechanics, passive abilities, and obtainment methods for all Stands in Bridger Western. ⚔️ Combat Stands 🛠️ Utility Stands On This Page ▾ Quick Answer ⚡ All Stand Skills | 🎮 Keybinds & Controls | 🔮 Special Mechanics | ...
 
@@ -945,7 +945,7 @@ Bridger Western Stand Keybinds – Complete Abilities Guide Home → Stands → 
 
 **Bridger Western Stand Tier List 2026 - Best Stands Ranked**
 URL: https://bridgerwestern.cc/stands/stand-tier-list/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Stand Tier List 2026 – Best Stands Ranked Home → Stands → Stand Tier List Time manipulation stands are Rare... Bridger Western Stand Tier List Stand Tier List 2026 Best Stands Ranked Combat ranking, not trading values. Use this Stand Tier List for fight strength. For Stand and skin trade values, use the Bridger Western Value List . 🌟 Rare Stands 🎯 Best Stand by Situation Direct Answer Combat strength is ranked on this Stand Tier List. Trading value is ranked on the Value List ....
 
@@ -961,7 +961,7 @@ Star Platinum The World – Bridger Western Stand Guide 2026 Home → Stands →
 
 **Star Platinum - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/star-platinum/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Star Platinum – Bridger Western Stand Guide 2026 Home → Stands → Star Platinum ORA ORA ORA ORA! Bridger Western Stand Star Platinum Stand Guide & Abilities Complete guide to Star Platinum in Bridger Western. RARE time-manipulating Humanoid stand with Skull Breaker execution and evolution through Star's Essence. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 ...
 
@@ -977,7 +977,7 @@ Sticky Fingers Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands
 
 **Stone Free - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/stone-free/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Stone Free – Bridger Western Stand Guide 2026 Home → Stands → Stone Free Stone Free! Bridger Western Stand Stone Free Stand Guide & Abilities Complete guide to Stone Free in Bridger Western. DEFAULT Humanoid stand with Ora Punch, String Heal, Tether, String Barrier, and String Dropkick. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green Silver C...
 
@@ -1001,7 +1001,7 @@ The Hand Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → T
 
 **The World - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/the-world/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 The World – Bridger Western Stand Guide 2026 Home → Stands → The World Za Warudo... Bridger Western Stand The World Stand Guide & Abilities Complete guide to The World in Bridger Western. RARE time-manipulating stand with a devastating long timestop and Checkmate passive. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green Silver Chariot Magician...
 
@@ -1009,7 +1009,7 @@ The World – Bridger Western Stand Guide 2026 Home → Stands → The World Za 
 
 **Tubular Bells - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/tubular-bells/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Tubular Bells – Bridger Western Stand Guide 2026 Home → Stands → Tubular Bells TUBULAR BELLS!!! Bridger Western Stand Tubular Bells Stand Guide & Abilities Complete guide to Tubular Bells in Bridger Western. DEFAULT Non-Humanoid Utility stand with Dog, Snail, and Swan balloon attacks. No stamina cost to summon. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 ...
 
@@ -1025,7 +1025,7 @@ Tusk Bridger Western 2026 – Acts, Left Arm & How to Get Home → Stands → Tu
 
 **TWAU - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/twau/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 TWAU – Bridger Western Stand Guide 2026 Home → Stands → TWAU Za Warudo... Toki wo tomare! Bridger Western Stand TWAU Stand Guide & Abilities Complete guide to TWAU in Bridger Western. RARE time-manipulating Humanoid stand with both short and long timestop options and the Checkmate knife passive. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green...
 
@@ -1057,7 +1057,7 @@ White Album – Bridger Western Stand Guide 2026 Home → Stands → White Album
 
 **Whitesnake - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/whitesnake/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Whitesnake – Bridger Western Stand Guide 2026 Home → Stands → Whitesnake I'll take your Stand disc... Bridger Western Stand Whitesnake Stand Guide & Abilities Complete guide to Whitesnake in Bridger Western. RARE Humanoid stand with Disc Grab to disable enemy stands, Acid Spit sleep effect, and Stand Pilot. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hier...
 
@@ -1259,8 +1259,8 @@ URL: https://bridgerwestern.cc/weapons/weapon-mechanics.html
 ## Complete Game Mechanics Summary
 
 **Stand System:**
-- Arrow Shard fishing: 0.1% drop rate
-- Corpse Part KOTH: 15-20% success rate with holding
+- Arrow Shard fishing: 0.1–0.2% per cast (official Trello)
+- Corpse Part KOTH: 15-20% success rate with holding (community estimate)
 - Clan coordination: 80%+ success vs 5% solo
 - Stand penalty: Reduces gun damage
 
@@ -1547,8 +1547,8 @@ Content: Complete fishing guide with drop rates, mechanics, and Moola farming st
 URL: https://bridgerwestern.cc/fishing/faq/
 
 **Key Q&A:**
-- Arrow Shard drop rate: 0.1% (Legendary). Expected attempts: 1,000. 50% chance: approximately 693. 90% chance: approximately 2,302.
-- Golden Bass value: 15,000 Moola
+- Arrow Shard drop rate: 0.1–0.2% per cast (official Trello Arrow Shards card; Legendary). Expected attempts: about 500–1,000. 50% chance: about 347–693. 90% chance: about 1,150–2,302.
+- Golden Bass value: currently 1,500 Moola; intended 15,000 later
 - Fishing gear location: Tackle Bait shop (follow train tracks)
 - Fishing Rod cost: 150 Moola
 - Bait cost: 10 Moola (makes fishing 2x faster)
@@ -1852,7 +1852,7 @@ URL: https://bridgerwestern.cc/stands/skins/
 
 **How Shiny Skins Work:**
 - Any obtainment method that rolls for your Stand has a 5% chance to grant a Shiny skin variant
-- Includes Arrow Shard fishing (0.1%) and Corpse Part KOTH events
+- Includes Arrow Shard fishing (0.1–0.2%) and Corpse Part KOTH events
 - Shiny skins are purely cosmetic — no gameplay effect
 
 **Available Skins by Stand:**
@@ -2007,7 +2007,7 @@ URL: https://bridgerwestern.cc/guides/faq/
 **Progression:**
 - Fastest Moola: Fishing (Golden Bass = 15,000 Moola)
 - Aging system: Character ages over time. Dogbane Herb (4% chest drop) → Mud Witch for -20 years
-- How to get a Stand: Arrow Shard fishing (0.1%) or Corpse Part KOTH. No Stand Arrows in Bridger Western.
+- How to get a Stand: Arrow Shard fishing (0.1–0.2%) or Corpse Part KOTH. A Stand Arrow is crafted from four Arrow Shards.
 
 **Common Beginner Mistakes:**
 - Spawned with little Moola → Use wipe strategy, re-roll until 200+

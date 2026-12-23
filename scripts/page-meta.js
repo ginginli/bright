@@ -128,7 +128,17 @@ function metaTargets(meta) {
     return [...targets].filter((urlPath) => fs.existsSync(urlToFile(urlPath)));
 }
 
-function sourcesBlock(meta, urlPath) {
+const DEFAULT_SOURCE_NOTE = 'Facts are checked against the official Bridger: Western II Trello where it covers them; community figures are labelled as such — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.';
+
+function existingSourceNote(html) {
+    const section = html.match(/<section id="page-update-meta"[\s\S]*?<\/section>/)
+        || html.match(/<section id="sources"[\s\S]*?<\/section>/);
+    if (!section) return null;
+    const note = section[0].match(/data-site-updated>[^<]*<\/time>\.\s*([\s\S]*?)<\/p>/);
+    return note && note[1].trim() ? note[1].trim() : null;
+}
+
+function sourcesBlock(meta, urlPath, note = DEFAULT_SOURCE_NOTE) {
     const updated = pageUpdated(meta, urlPath);
     const longDate = formatLong(updated);
     const siteLong = formatLong(meta.siteUpdated);
@@ -138,7 +148,7 @@ function sourcesBlock(meta, urlPath) {
         <div class="container">
             <h2 class="section-title">${heading}</h2>
             <div class="sketch-card">
-                <p style="margin:0;"><strong>Wiki version:</strong> <span data-site-version>${meta.wikiVersion}</span>. <strong>Game version:</strong> <span data-game-version>${meta.gameVersion}</span>. <strong>${pageLabel}:</strong> <time datetime="${updated}" data-page-updated>${longDate}</time>. <strong>Site last updated:</strong> <time datetime="${meta.siteUpdated}" data-site-updated>${siteLong}</time>. Stand drop rates, item mechanics, and guide content are confirmed through in-game testing and cross-checked with community reports — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>
+                <p style="margin:0;"><strong>Wiki version:</strong> <span data-site-version>${meta.wikiVersion}</span>. <strong>Game version:</strong> <span data-game-version>${meta.gameVersion}</span>. <strong>${pageLabel}:</strong> <time datetime="${updated}" data-page-updated>${longDate}</time>. <strong>Site last updated:</strong> <time datetime="${meta.siteUpdated}" data-site-updated>${siteLong}</time>. ${note}</p>
             </div>
         </div>
     </section>
@@ -166,7 +176,7 @@ function footerVersionLine(meta) {
 }
 
 function upsertSources(html, meta, urlPath) {
-    const block = sourcesBlock(meta, urlPath);
+    const block = sourcesBlock(meta, urlPath, existingSourceNote(html) || undefined);
     if (html.includes('id="page-update-meta"')) {
         return html.replace(/[ \t]*<section id="page-update-meta"[\s\S]*?<\/section>\n?/, block);
     }

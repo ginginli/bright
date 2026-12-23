@@ -1,7 +1,7 @@
 {
-  "wikiVersion": "2026.12.22",
+  "wikiVersion": "2026.12.23",
   "gameVersion": "2026 Alpha",
-  "siteUpdated": "2026-12-22",
+  "siteUpdated": "2026-12-23",
   "pageCount": 131,
   "priorityPages": [
     "/",
@@ -15,7 +15,7 @@
   ],
   "pages": {
     "/about/": {
-      "updated": "2026-11-02"
+      "updated": "2026-12-23"
     },
     "/best-guns/": {
       "updated": "2026-12-22"
@@ -57,7 +57,7 @@
       "updated": "2026-12-22"
     },
     "/fishing/faq/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/fishing/": {
       "updated": "2026-12-22"
@@ -102,7 +102,7 @@
       "updated": "2026-12-22"
     },
     "/guides/faq/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/guides/gamepasses/": {
       "updated": "2026-12-22"
@@ -132,7 +132,7 @@
       "updated": "2026-12-22"
     },
     "/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/items/clockwork-arm/": {
       "updated": "2026-12-22"
@@ -141,16 +141,16 @@
       "updated": "2026-11-03"
     },
     "/items/faq/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/items/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/items/pickaxe/": {
       "updated": "2026-11-03"
     },
     "/items/rokakaka-fruit/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/items/silver-dagger/": {
       "updated": "2026-11-03"
@@ -189,16 +189,16 @@
       "updated": "2026-12-22"
     },
     "/ru/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/ru/locations/map/": {
       "updated": "2026-12-22"
     },
     "/ru/stands/stand-abilities/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/20th-century-boy/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/arrow-shard/": {
       "updated": "2026-12-22"
@@ -216,13 +216,13 @@
       "updated": "2026-12-22"
     },
     "/stands/corpse-part-guide/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/corpse-part-locations/": {
       "updated": "2026-11-03"
     },
     "/stands/crazy-diamond/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/cream-starter/": {
       "updated": "2026-12-22"
@@ -234,52 +234,52 @@
       "updated": "2026-12-22"
     },
     "/stands/discord-coordination/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/emperor/": {
       "updated": "2026-12-22"
     },
     "/stands/faq/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/gold-experience-requiem/": {
       "updated": "2026-11-03"
     },
     "/stands/gold-experience/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/green-day/": {
       "updated": "2026-12-22"
     },
     "/stands/hermit-purple/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/hey-ya/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/hierophant-green/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/how-to-get-stand/": {
       "updated": "2026-12-22"
     },
     "/stands/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/killer-queen/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/king-crimson/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/kraftwerk/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/magicians-red/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/mandom/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/metallica/": {
       "updated": "2026-12-22"
@@ -300,25 +300,25 @@
       "updated": "2026-11-03"
     },
     "/stands/purple-haze/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/silver-chariot/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/six-pistols/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/skins/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/soft-and-wet/": {
       "updated": "2026-12-22"
     },
     "/stands/stand-abilities/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/stand-tier-list/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/star-platinum-the-world/": {
       "updated": "2026-12-22"
@@ -330,7 +330,7 @@
       "updated": "2026-12-22"
     },
     "/stands/stone-free/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/the-fool/": {
       "updated": "2026-12-22"
@@ -339,16 +339,16 @@
       "updated": "2026-12-22"
     },
     "/stands/the-world/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/tubular-bells/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/stands/tusk-acts/": {
       "updated": "2026-12-22"
     },
     "/stands/twau/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/stands/value-tier-list/": {
       "updated": "2026-12-22"
@@ -360,7 +360,7 @@
       "updated": "2026-12-22"
     },
     "/stands/whitesnake/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/tools/dps-calculator/": {
       "updated": "2026-12-22"
@@ -378,7 +378,7 @@
       "updated": "2026-12-22"
     },
     "/tools/farming-calculator/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/tools/farming-calculator/mares-leg/": {
       "updated": "2026-12-22"
@@ -406,6 +406,9 @@
     },
     "/weapons/weapon-mechanics/": {
       "updated": "2026-11-03"
+    },
+    "/alignments/faq/": {
+      "updated": "2026-12-22"
     }
   }
 }

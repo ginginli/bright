@@ -1,6 +1,6 @@
 # Makefile for Bridger Western Wiki
 
-.PHONY: help new-page index-content sync-all sync-meta check-meta test clean enable-dynamic-ads
+.PHONY: help new-page index-content sync-all sync-meta check-meta trello-snapshot test clean enable-dynamic-ads
 
 # Default target
 help:
@@ -11,6 +11,7 @@ help:
 	@echo "  make sync-meta        Sync wiki version and last-updated dates"
 	@echo "  make check-meta       Check homepage/FAQ version and date consistency"
 	@echo "  make sync-all         Sync page dates, then index all content"
+	@echo "  make trello-snapshot  Snapshot the official Trello board and list changed cards"
 	@echo "  make enable-dynamic-ads Enable dynamic ads for existing pages"
 	@echo "  make test             Test the scripts"
 	@echo "  make clean            Remove temporary files"
@@ -34,6 +35,10 @@ sync-meta:
 check-meta:
 	@echo "🔎 Checking version and update-date consistency..."
 	@node scripts/page-meta.js check
+
+trello-snapshot:
+	@echo "📋 Snapshotting official Trello board..."
+	@python3 scripts/snapshot-trello.py
 
 # Sync everything (run all sync tasks)
 sync-all: sync-meta index-content

@@ -245,7 +245,7 @@ SOURCES_BLOCK = (
     '        <section id="sources" style="margin-top:40px;">\n'
     '            <h2 class="section-title">📌 Sources &amp; Last Verified</h2>\n'
     '            <div class="sketch-card">\n'
-    f'                <p style="margin:0;">Last verified: <strong>{TODAY}</strong>. Drop rates and mechanics confirmed through in-game testing and cross-checked with community reports — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>\n'
+    f'                <p style="margin:0;">Last verified: <strong>{TODAY}</strong>. Facts are checked against the official Bridger: Western II Trello where it covers them; community figures are labelled as such — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>\n'
     '            </div>\n'
     '        </section>\n'
 )
