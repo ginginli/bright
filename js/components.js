@@ -159,7 +159,7 @@ class ComponentLoader {
             // Dropdown on mobile tap
             document.querySelectorAll('.nav-link').forEach(link => {
                 link.addEventListener('click', e => {
-                    if (window.innerWidth <= 768) {
+                    if (window.innerWidth <= 1099) {
                         e.preventDefault();
                         link.closest('.nav-item').classList.toggle('active');
                     }

@@ -917,6 +917,71 @@ a.logo {
     font-family: var(--font-body);
 }
 
+.main-nav .nav-link {
+    margin-left: 0;
+    padding: 8px 10px;
+    letter-spacing: 0.5px;
+}
+
+header .search-trigger {
+    margin-left: 12px;
+    margin-right: 0;
+}
+
+@media (max-width: 1299px) {
+    .search-placeholder { display: none; }
+    .search-trigger-btn { padding: 8px 12px; }
+}
+
+@media (max-width: 1199px) {
+    .main-nav .nav-link {
+        padding: 8px 7px;
+        font-size: 0.8rem;
+        letter-spacing: 0.3px;
+    }
+    a.logo { font-size: 1.4rem; }
+}
+
+@media (min-width: 769px) and (max-width: 1099px) {
+    header .container { flex-wrap: wrap; }
+    header .search-trigger { margin-left: auto; margin-right: 12px; }
+    .nav-toggle { display: block; min-height: 44px; min-width: 44px; }
+
+    .main-nav {
+        display: none;
+        order: 10;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        border-top: var(--border-sketch);
+        margin-top: 10px;
+        padding-top: 10px;
+    }
+    .main-nav.open { display: flex; }
+    .nav-item { width: 100%; }
+    .nav-dropdown {
+        position: static;
+        display: none;
+        box-shadow: none;
+        border: none;
+        border-left: 3px solid var(--accent-fade);
+        margin-left: 14px;
+        background: rgba(255, 255, 255, 0.2);
+    }
+    .nav-item.active .nav-dropdown { display: block; }
+}
+
+@media (max-width: 1099px) {
+    .main-nav .nav-link {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px 14px;
+        font-size: 0.88rem;
+        letter-spacing: 1px;
+        border-bottom: 1px dashed var(--accent-fade);
+    }
+}
+
 /* =========================================
    Hero 扩展
    ========================================= */
