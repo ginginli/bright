@@ -683,7 +683,7 @@ Official Trello: corpse parts spawn only with 3+ players. Every 30 seconds the c
 URL: https://bridgerwestern.cc/stands/corpse-part-locations/
 Last Updated: 2026-12-23
 
-Corpse Part Spawn Locations – Bridger Western 2026 Home &rarr; Stands &rarr; Corpse Part Spawn Locations Eight locations across Ridge B Valley... Bridger Western Stands Guide Corpse Part Spawn Locations All 8 Locations with Map Every confirmed Corpse Part spawn location in Ridge B Valley. Click a pin on the map or a card below to highlight the location. 💀 KOTH Survival Guide 🎯 How to Get a Stand 🗺️ World Map 💀 All 8 Spawn Locations 1 Swamp Biome Swamp — Forest (Mud Witch Area) In the Swamp, ...
+Direct Answer: Corpse Parts spawn at random spots across Ridge B Valley when 3+ players are online — official Trello lists a check every 30 seconds, from 1/150 at 3 players to 1/40 at 25 players (cap), marked by a loud sound and a yellow beam for 30 seconds. The 8 locations this wiki lists (Swamp near the Mud Witch, Anthill Island, Red Corner watch tower, Pit of Doom in the Digsite, Mineshaft Entrance and cave near Ridge B. County, the grassy area between the Forest and the Abandoned Town, Death Valley) are community-reported; official Trello publishes no spawn-point list. Merge: 0.5% on the first pulse, +0.5% per pulse, cap 50%. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -755,7 +755,7 @@ Gold Experience Requiem – Bridger Western Stand Guide 2026 Home → Stands →
 URL: https://bridgerwestern.cc/stands/gold-experience/
 Last Updated: 2026-12-23
 
-Gold Experience – Bridger Western Stand Guide 2026 Home → Stands → Gold Experience Muda Muda Muda Muda! Bridger Western Stand Gold Experience Stand Guide & Abilities Complete guide to Gold Experience in Bridger Western. DEFAULT Humanoid stand with the Life Giver passive, 7 Page Muda QTE, healing, and life-giving abilities. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tu...
+Gold Experience – Bridger Western Stand Guide 2026 Home → Stands → Gold Experience Muda Muda Muda Muda! Bridger Western Stand Gold Experience Stand Guide & Abilities Complete guide to Gold Experience in Bridger Western. RARE Humanoid stand with the Life Giver passive, 7 Page Muda QTE, healing, and life-giving abilities. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tu...
 
 ---
 
@@ -943,11 +943,11 @@ Bridger Western Stand Keybinds – Complete Abilities Guide Home → Stands → 
 
 ---
 
-**Bridger Western Stand Tier List 2026 - Best Stands Ranked**
+**Bridger Western Stand Tier List 2026 - Rarities & Best Stands**
 URL: https://bridgerwestern.cc/stands/stand-tier-list/
 Last Updated: 2026-12-23
 
-Bridger Western Stand Tier List 2026 – Best Stands Ranked Home → Stands → Stand Tier List Time manipulation stands are Rare... Bridger Western Stand Tier List Stand Tier List 2026 Best Stands Ranked Combat ranking, not trading values. Use this Stand Tier List for fight strength. For Stand and skin trade values, use the Bridger Western Value List . 🌟 Rare Stands 🎯 Best Stand by Situation Direct Answer Combat strength is ranked on this Stand Tier List. Trading value is ranked on the Value List ....
+Direct Answer: official Trello labels 10 Stands Rare (The World, Star Platinum, King Crimson, TWAU, Mandom, Whitesnake, Gold Experience, Green Day, Weather Report, Soft & Wet) and 8 Unique Obtainment (D4C, Tusk, Star Platinum | The World, C-MOON, Emperor, White Album, Ball Breaker, Oh Lonesome Me); all others are Default. Rare is a drop label, not a power rank: around 3% rare from Arrow Shards, 5% from other rolls, 5% Shiny. Special odds: Tusk 6%, D4C 16%, Emperor ~8%, White Album ~8% (Winter), Ball Breaker 10%, Oh Lonesome Me 100%. Wiki editorial picks: The World for PvP, D4C solo, Killer Queen best Default. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1897,7 +1897,7 @@ RARE time-manipulating Humanoid stand. Epitaph auto-dodge (G hold), Time Erasure
 
 ## Gold Experience Stand Guide
 URL: https://bridgerwestern.cc/stands/gold-experience/
-DEFAULT Humanoid stand with Life Giver passive (yellow bar). 7 Page Muda barrage, Life Giver Punch/Tree/Eagle/Scorpions, Self/Other Heal (~30 HP).
+RARE Humanoid stand with Life Giver passive (yellow bar). 7 Page Muda barrage, Life Giver Punch/Tree/Eagle/Scorpions, Self/Other Heal (~30 HP).
 
 ## Gold Experience Requiem Stand Guide
 URL: https://bridgerwestern.cc/stands/gold-experience-requiem/

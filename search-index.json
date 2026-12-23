@@ -1148,7 +1148,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Bridger Western Stand Tier List 2026",
+      "title": "Bridger Western Stand Tier List 2026 – Rarities & Best Stands",
       "url": "/stands/stand-tier-list/",
       "category": "Stands",
       "keywords": [
@@ -1181,9 +1181,14 @@
         "silver",
         "Bridger Western trello tier list",
         "mandom",
-        "purple"
+        "purple",
+        "rare stands",
+        "unique obtainment",
+        "stand rarity",
+        "gold experience rare",
+        "stand odds"
       ],
-      "description": "Combat ranking, not trading values. Bridger Western Stand tier list 2026: best Stands ranked, plus Default and Rare classifications. For trade values, use the Value List.",
+      "description": "Every Stand's official Trello rarity: 10 Rare, 8 Unique Obtainment, the rest Default. Special obtainment odds (Tusk 6%, D4C 16%, Emperor ~8%, Ball Breaker 10%) and this wiki's best-Stand picks.",
       "icon": "🏆"
     },
     {
@@ -1631,670 +1636,105 @@
       "icon": "📚"
     },
     {
-      "title": "🎯 Evaluation Framework",
-      "url": "/stands/stand-tier-list/#title-3",
+      "title": "Quick Answer: Best and Rare Stands",
+      "url": "/stands/stand-tier-list/#quick-answer",
       "category": "Stands",
       "keywords": [
-        "🎯 evaluation framework",
-        "evaluation",
-        "framework"
+        "quick",
+        "answer:",
+        "best",
+        "and",
+        "rare",
+        "stands"
       ],
-      "description": "🎯 Evaluation Framework - Stand Tier List 2026 – Bridger Western Meta Rankings",
+      "description": "The World for PvP, D4C solo, Killer Queen best Default (wiki picks); 10 Rare Stands per official Trello.",
       "icon": "⭐"
     },
     {
-      "title": "⚔️ PvP Performance (40%)",
-      "url": "/stands/stand-tier-list/#title-4",
+      "title": "Stand Obtainment Probability Table",
+      "url": "/stands/stand-tier-list/#probability",
       "category": "Stands",
       "keywords": [
-        "pvp",
-        "performance",
-        "⚔️ pvp performance (40%)"
+        "stand",
+        "obtainment",
+        "probability",
+        "table"
       ],
-      "description": "⚔️ PvP Performance (40%) - Stand Tier List 2026 – Bridger Western Meta Rankings",
+      "description": "Rare ~3% from Arrow Shards, 5% other rolls; Tusk 6%, D4C 16%, Emperor ~8%, White Album ~8%, Ball Breaker 10%, Oh Lonesome Me 100%.",
       "icon": "⭐"
     },
     {
-      "title": "🏞️ PvE Performance (25%)",
-      "url": "/stands/stand-tier-list/#title-5",
+      "title": "Official Stand Rarity System",
+      "url": "/stands/stand-tier-list/#rarity-overview",
       "category": "Stands",
       "keywords": [
-        "pve",
-        "performance",
-        "🏞️ pve performance (25%)"
+        "official",
+        "stand",
+        "rarity",
+        "system"
       ],
-      "description": "🏞️ PvE Performance (25%) - Stand Tier List 2026 – Bridger Western Meta Rankings",
+      "description": "Default, Rare and Unique Obtainment labels from official Trello Stand cards.",
       "icon": "⭐"
     },
     {
-      "title": "🎮 Accessibility & Meta (35%)",
-      "url": "/stands/stand-tier-list/#title-6",
+      "title": "Complete Bridger Western Stands List",
+      "url": "/stands/stand-tier-list/#complete-stands-list",
       "category": "Stands",
       "keywords": [
-        "accessibility",
-        "meta"
-      ],
-      "description": "🎮 Accessibility & Meta (35%) - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "👑 Why These Stands Rule the Meta",
-      "url": "/stands/stand-tier-list/#title-8",
-      "category": "Stands",
-      "keywords": [
-        "stands",
-        "why",
-        "these",
-        "the",
-        "meta",
-        "rule"
-      ],
-      "description": "👑 Why These Stands Rule the Meta - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "The World",
-      "url": "/stands/stand-tier-list/#title-9",
-      "category": "Stands",
-      "keywords": [
-        "world",
-        "the",
-        "the world"
-      ],
-      "description": "The World - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Strengths:",
-      "url": "/stands/stand-tier-list/#title-10",
-      "category": "Stands",
-      "keywords": [
-        "strengths:",
-        "strengths"
-      ],
-      "description": "Strengths: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Weaknesses:",
-      "url": "/stands/stand-tier-list/#title-11",
-      "category": "Stands",
-      "keywords": [
-        "weaknesses",
-        "weaknesses:"
-      ],
-      "description": "Weaknesses: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "D4C",
-      "url": "/stands/stand-tier-list/#title-12",
-      "category": "Stands",
-      "keywords": [
-        "d4c"
-      ],
-      "description": "D4C - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Strengths:",
-      "url": "/stands/stand-tier-list/#title-13",
-      "category": "Stands",
-      "keywords": [
-        "strengths:",
-        "strengths"
-      ],
-      "description": "Strengths: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Weaknesses:",
-      "url": "/stands/stand-tier-list/#title-14",
-      "category": "Stands",
-      "keywords": [
-        "weaknesses",
-        "weaknesses:"
-      ],
-      "description": "Weaknesses: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Killer Queen",
-      "url": "/stands/stand-tier-list/#title-15",
-      "category": "Stands",
-      "keywords": [
-        "queen",
-        "killer queen",
-        "killer"
-      ],
-      "description": "Killer Queen - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Strengths:",
-      "url": "/stands/stand-tier-list/#title-16",
-      "category": "Stands",
-      "keywords": [
-        "strengths:",
-        "strengths"
-      ],
-      "description": "Strengths: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Weaknesses:",
-      "url": "/stands/stand-tier-list/#title-17",
-      "category": "Stands",
-      "keywords": [
-        "weaknesses",
-        "weaknesses:"
-      ],
-      "description": "Weaknesses: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "🥈 Strong Contenders with Specific Advantages",
-      "url": "/stands/stand-tier-list/#title-19",
-      "category": "Stands",
-      "keywords": [
-        "advantages",
-        "strong",
-        "contenders",
-        "specific",
-        "with"
-      ],
-      "description": "🥈 Strong Contenders with Specific Advantages - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Star Platinum",
-      "url": "/stands/stand-tier-list/#title-20",
-      "category": "Stands",
-      "keywords": [
-        "star",
-        "star platinum",
-        "platinum"
-      ],
-      "description": "Star Platinum - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Strengths:",
-      "url": "/stands/stand-tier-list/#title-21",
-      "category": "Stands",
-      "keywords": [
-        "strengths:",
-        "strengths"
-      ],
-      "description": "Strengths: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Weaknesses:",
-      "url": "/stands/stand-tier-list/#title-22",
-      "category": "Stands",
-      "keywords": [
-        "weaknesses",
-        "weaknesses:"
-      ],
-      "description": "Weaknesses: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "TWAU",
-      "url": "/stands/stand-tier-list/#title-23",
-      "category": "Stands",
-      "keywords": [
-        "twau"
-      ],
-      "description": "TWAU - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Strengths:",
-      "url": "/stands/stand-tier-list/#title-24",
-      "category": "Stands",
-      "keywords": [
-        "strengths:",
-        "strengths"
-      ],
-      "description": "Strengths: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Weaknesses:",
-      "url": "/stands/stand-tier-list/#title-25",
-      "category": "Stands",
-      "keywords": [
-        "weaknesses",
-        "weaknesses:"
-      ],
-      "description": "Weaknesses: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "King Crimson",
-      "url": "/stands/stand-tier-list/#title-26",
-      "category": "Stands",
-      "keywords": [
-        "king crimson",
-        "crimson",
-        "king"
-      ],
-      "description": "King Crimson - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Strengths:",
-      "url": "/stands/stand-tier-list/#title-27",
-      "category": "Stands",
-      "keywords": [
-        "strengths:",
-        "strengths"
-      ],
-      "description": "Strengths: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Weaknesses:",
-      "url": "/stands/stand-tier-list/#title-28",
-      "category": "Stands",
-      "keywords": [
-        "weaknesses",
-        "weaknesses:"
-      ],
-      "description": "Weaknesses: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Star Platinum The World",
-      "url": "/stands/stand-tier-list/#title-29",
-      "category": "Stands",
-      "keywords": [
-        "star platinum the world",
-        "star",
-        "world",
-        "platinum",
-        "the"
-      ],
-      "description": "Star Platinum The World - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Strengths:",
-      "url": "/stands/stand-tier-list/#title-30",
-      "category": "Stands",
-      "keywords": [
-        "strengths:",
-        "strengths"
-      ],
-      "description": "Strengths: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Weaknesses:",
-      "url": "/stands/stand-tier-list/#title-31",
-      "category": "Stands",
-      "keywords": [
-        "weaknesses",
-        "weaknesses:"
-      ],
-      "description": "Weaknesses: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "🎯 Reliable Options for Most Players",
-      "url": "/stands/stand-tier-list/#title-33",
-      "category": "Stands",
-      "keywords": [
-        "most",
-        "options",
-        "for",
-        "reliable",
-        "players"
-      ],
-      "description": "🎯 Reliable Options for Most Players - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Golden Experience",
-      "url": "/stands/stand-tier-list/#title-34",
-      "category": "Stands",
-      "keywords": [
-        "experience",
-        "golden experience",
-        "golden"
-      ],
-      "description": "Golden Experience - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Tubular Bells",
-      "url": "/stands/stand-tier-list/#title-35",
-      "category": "Stands",
-      "keywords": [
-        "tubular",
-        "tubular bells",
-        "bells"
-      ],
-      "description": "Tubular Bells - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Hierophant Green",
-      "url": "/stands/stand-tier-list/#title-36",
-      "category": "Stands",
-      "keywords": [
-        "hierophant green",
-        "green",
-        "hierophant"
-      ],
-      "description": "Hierophant Green - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Silver Chariot",
-      "url": "/stands/stand-tier-list/#title-37",
-      "category": "Stands",
-      "keywords": [
-        "chariot",
-        "silver chariot",
-        "silver"
-      ],
-      "description": "Silver Chariot - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Tusk Acts 1-4",
-      "url": "/stands/stand-tier-list/#title-38",
-      "category": "Stands",
-      "keywords": [
-        "acts",
-        "tusk acts 1-3",
-        "tusk"
-      ],
-      "description": "Tusk Acts 1-3 - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "20th Century Boy",
-      "url": "/stands/stand-tier-list/#title-39",
-      "category": "Stands",
-      "keywords": [
-        "century",
-        "20th century boy",
-        "boy"
-      ],
-      "description": "20th Century Boy - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Hermit Purple",
-      "url": "/stands/stand-tier-list/#title-40",
-      "category": "Stands",
-      "keywords": [
-        "hermit",
-        "hermit purple",
-        "purple"
-      ],
-      "description": "Hermit Purple - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "🔍 Under Review",
-      "url": "/stands/stand-tier-list/#title-42",
-      "category": "Stands",
-      "keywords": [
-        "review",
-        "🔍 under review",
-        "under"
-      ],
-      "description": "🔍 Under Review - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Purple Haze",
-      "url": "/stands/stand-tier-list/#title-43",
-      "category": "Stands",
-      "keywords": [
-        "haze",
-        "purple",
-        "purple haze"
-      ],
-      "description": "Purple Haze - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Mandom",
-      "url": "/stands/stand-tier-list/#title-44",
-      "category": "Stands",
-      "keywords": [
-        "mandom"
-      ],
-      "description": "Mandom - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Hey Ya",
-      "url": "/stands/stand-tier-list/#title-45",
-      "category": "Stands",
-      "keywords": [
-        "hey ya",
-        "hey"
-      ],
-      "description": "Hey Ya - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "🎯 Current Meta Trends",
-      "url": "/stands/stand-tier-list/#title-47",
-      "category": "Stands",
-      "keywords": [
-        "🎯 current meta trends",
-        "trends",
-        "meta",
-        "current"
-      ],
-      "description": "🎯 Current Meta Trends - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "📊 Acquisition vs Performance",
-      "url": "/stands/stand-tier-list/#title-48",
-      "category": "Stands",
-      "keywords": [
-        "acquisition",
-        "performance",
-        "📊 acquisition vs performance"
-      ],
-      "description": "📊 Acquisition vs Performance - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Clan-Monopolized (S-Tier):",
-      "url": "/stands/stand-tier-list/#title-49",
-      "category": "Stands",
-      "keywords": [
-        "tier",
-        "clan",
-        "monopolized",
-        "clan-monopolized (s-tier):"
-      ],
-      "description": "Clan-Monopolized (S-Tier): - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Solo-Accessible (B/C-Tier):",
-      "url": "/stands/stand-tier-list/#title-50",
-      "category": "Stands",
-      "keywords": [
-        "solo-accessible (b/c-tier):",
-        "tier",
-        "solo",
-        "accessible"
-      ],
-      "description": "Solo-Accessible (B/C-Tier): - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "🎮 Different Stands Excel in Different Content",
-      "url": "/stands/stand-tier-list/#title-52",
-      "category": "Stands",
-      "keywords": [
-        "stands",
-        "excel",
-        "content",
-        "different"
-      ],
-      "description": "🎮 Different Stands Excel in Different Content - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "👑 PvP Specialists",
-      "url": "/stands/stand-tier-list/#title-53",
-      "category": "Stands",
-      "keywords": [
-        "👑 pvp specialists",
-        "pvp",
-        "specialists"
-      ],
-      "description": "👑 PvP Specialists - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "🏞️ PvE Specialists",
-      "url": "/stands/stand-tier-list/#title-54",
-      "category": "Stands",
-      "keywords": [
-        "pve",
-        "🏞️ pve specialists",
-        "specialists"
-      ],
-      "description": "🏞️ PvE Specialists - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "🎯 Hybrid Performers",
-      "url": "/stands/stand-tier-list/#title-55",
-      "category": "Stands",
-      "keywords": [
-        "🎯 hybrid performers",
-        "hybrid",
-        "performers"
-      ],
-      "description": "🎯 Hybrid Performers - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "✅ Recommended Progression Path",
-      "url": "/stands/stand-tier-list/#title-57",
-      "category": "Stands",
-      "keywords": [
-        "recommended",
-        "path",
-        "✅ recommended progression path",
-        "progression"
-      ],
-      "description": "✅ Recommended Progression Path - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "⚠️ Common Acquisition Mistakes",
-      "url": "/stands/stand-tier-list/#title-58",
-      "category": "Stands",
-      "keywords": [
-        "mistakes",
-        "acquisition",
-        "common",
-        "⚠️ common acquisition mistakes"
-      ],
-      "description": "⚠️ Common Acquisition Mistakes - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "📈 Expected Meta Evolution",
-      "url": "/stands/stand-tier-list/#title-60",
-      "category": "Stands",
-      "keywords": [
-        "evolution",
-        "expected",
-        "meta",
-        "📈 expected meta evolution"
-      ],
-      "description": "📈 Expected Meta Evolution - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Likely Developments:",
-      "url": "/stands/stand-tier-list/#title-61",
-      "category": "Stands",
-      "keywords": [
-        "likely",
-        "likely developments:",
-        "developments"
-      ],
-      "description": "Likely Developments: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Investment Advice:",
-      "url": "/stands/stand-tier-list/#title-62",
-      "category": "Stands",
-      "keywords": [
-        "investment advice:",
-        "investment",
-        "advice"
-      ],
-      "description": "Investment Advice: - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Tier Rankings",
-      "url": "/stands/stand-tier-list/#tier-rankings",
-      "category": "Stands",
-      "keywords": [
-        "tier",
-        "tier rankings",
-        "rankings"
-      ],
-      "description": "Tier Rankings - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Performance Analysis",
-      "url": "/stands/stand-tier-list/#title-65",
-      "category": "Stands",
-      "keywords": [
-        "performance analysis",
-        "performance",
-        "analysis"
-      ],
-      "description": "Performance Analysis - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Related Guides",
-      "url": "/stands/stand-tier-list/#title-66",
-      "category": "Stands",
-      "keywords": [
-        "related guides",
-        "related",
-        "guides"
-      ],
-      "description": "Related Guides - Stand Tier List 2026 – Bridger Western Meta Rankings",
-      "icon": "⭐"
-    },
-    {
-      "title": "Bridger Western Wiki & Trello",
-      "url": "/stands/stand-tier-list/#title-67",
-      "category": "Stands",
-      "keywords": [
-        "western",
+        "complete",
         "bridger",
-        "trello",
-        "wiki"
+        "western",
+        "stands",
+        "list"
       ],
-      "description": "Bridger Western Wiki & Trello - Stand Tier List 2026 – Bridger Western Meta Rankings",
+      "description": "Every Stand with type, official Trello rarity and key moves.",
+      "icon": "⭐"
+    },
+    {
+      "title": "Rare Stands",
+      "url": "/stands/stand-tier-list/#rare-stands",
+      "category": "Stands",
+      "keywords": [
+        "rare",
+        "stands"
+      ],
+      "description": "The 10 Stands labelled Rare on official Trello.",
+      "icon": "⭐"
+    },
+    {
+      "title": "Default and Unique Obtainment Stands",
+      "url": "/stands/stand-tier-list/#default-stands",
+      "category": "Stands",
+      "keywords": [
+        "default",
+        "and",
+        "unique",
+        "obtainment",
+        "stands"
+      ],
+      "description": "Default roster plus D4C, Star Platinum The World and Tusk.",
+      "icon": "⭐"
+    },
+    {
+      "title": "Shiny Skins",
+      "url": "/stands/stand-tier-list/#shiny-skins",
+      "category": "Stands",
+      "keywords": [
+        "shiny",
+        "skins"
+      ],
+      "description": "5% Shiny chance on any Stand roll.",
+      "icon": "⭐"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/stand-tier-list/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification",
+        "source"
+      ],
+      "description": "Official Trello cards used, sample size and last verified date.",
       "icon": "⭐"
     },
     {
@@ -11362,94 +10802,76 @@
       "icon": "❓"
     },
     {
-      "title": "Corpse Part Spawn Locations",
+      "title": "Corpse Part Spawn Locations – Bridger Western 2026",
       "url": "/stands/corpse-part-locations/",
       "section": "Stands",
       "type": "guide",
       "keywords": "corpse part spawn locations, KOTH locations, where do corpse parts spawn, corpse part map",
       "icon": "💀",
-      "description": ""
+      "description": "All 8 community-reported Corpse Part spawn locations, official Trello spawn odds 1/150 to 1/40, the 30-second yellow beam, and merge rules (0.5% per pulse to 50%)."
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/stands/corpse-part-locations/#quick-answer",
+      "section": "Stands",
+      "type": "guide",
+      "keywords": "corpse part spawn locations, spawn rules, 30 second beam, merge chance",
+      "icon": "⚡",
+      "description": "Where Corpse Parts spawn, the 8 community-reported spots, spawn signals, and whether location changes the odds."
+    },
+    {
+      "title": "Probability Table",
+      "url": "/stands/corpse-part-locations/#probability",
+      "section": "Stands",
+      "type": "guide",
+      "keywords": "corpse part spawn chance, 1/150 3 players, 1/40 25 players, spawn rate by player count",
+      "icon": "⚖️",
+      "description": "Official Trello spawn chance every 30 seconds, 1/150 at 3 players to 1/40 at 25 players, with average wait."
+    },
+    {
+      "title": "Official Spawn Rules",
+      "url": "/stands/corpse-part-locations/#spawn-rules",
+      "section": "Stands",
+      "type": "guide",
+      "keywords": "official corpse parts card, spawn sound, yellow beam, merge pulse 0.5%",
+      "icon": "📖",
+      "description": "Official Trello Corpse Parts card text: spawn, beam, merge, loss conditions, 30 seconds."
+    },
+    {
+      "title": "World Map",
+      "url": "/stands/corpse-part-locations/#spawn-map",
+      "section": "Stands",
+      "type": "guide",
+      "keywords": "bridger western world map, corpse part map",
+      "icon": "🗺️",
+      "description": "World map of Ridge B Valley."
     },
     {
       "title": "All 8 Spawn Locations",
-      "url": "/stands/corpse-part-locations/",
+      "url": "/stands/corpse-part-locations/#spawn-locations",
       "section": "Stands",
       "type": "guide",
-      "keywords": "8 spawn locations, corpse part locations list",
-      "icon": "🗺️",
-      "description": ""
+      "keywords": "swamp, anthill island, red corner watch tower, pit of doom, mineshaft, cave, grassy area, death valley",
+      "icon": "💀",
+      "description": "The 8 community-reported Corpse Part spawn locations with landmarks."
     },
     {
-      "title": "Swamp — Forest (Mud Witch Area)",
-      "url": "/stands/corpse-part-locations/",
+      "title": "KOTH Tips",
+      "url": "/stands/corpse-part-locations/#tips",
       "section": "Stands",
       "type": "guide",
-      "keywords": "swamp corpse part, mud witch location, forest spawn",
-      "icon": "💀",
-      "description": ""
+      "keywords": "corpse part koth tips, spawn detection, water escape, horse",
+      "icon": "⚡",
+      "description": "How to detect a spawn, escape by river, and the official merge and loss rules."
     },
     {
-      "title": "Anthill Island",
-      "url": "/stands/corpse-part-locations/",
+      "title": "Verification & Source",
+      "url": "/stands/corpse-part-locations/#verification",
       "section": "Stands",
       "type": "guide",
-      "keywords": "anthill island corpse part spawn",
-      "icon": "💀",
-      "description": ""
-    },
-    {
-      "title": "Red Corner — Top of Watch Tower",
-      "url": "/stands/corpse-part-locations/",
-      "section": "Stands",
-      "type": "guide",
-      "keywords": "red corner watch tower corpse part",
-      "icon": "💀",
-      "description": ""
-    },
-    {
-      "title": "Pit of Doom — Bottom of the Pit",
-      "url": "/stands/corpse-part-locations/",
-      "section": "Stands",
-      "type": "guide",
-      "keywords": "pit of doom corpse part digsite",
-      "icon": "💀",
-      "description": ""
-    },
-    {
-      "title": "Mineshaft Entrance — Ridge B. County",
-      "url": "/stands/corpse-part-locations/",
-      "section": "Stands",
-      "type": "guide",
-      "keywords": "mineshaft entrance corpse part ridge b county",
-      "icon": "💀",
-      "description": ""
-    },
-    {
-      "title": "Cave — Near Ridge B. County",
-      "url": "/stands/corpse-part-locations/",
-      "section": "Stands",
-      "type": "guide",
-      "keywords": "cave corpse part ridge b county",
-      "icon": "💀",
-      "description": ""
-    },
-    {
-      "title": "Grassy Area — Between Forest and Abandoned Town",
-      "url": "/stands/corpse-part-locations/",
-      "section": "Stands",
-      "type": "guide",
-      "keywords": "grassy plains corpse part swamp abandoned town",
-      "icon": "💀",
-      "description": ""
-    },
-    {
-      "title": "Death Valley",
-      "url": "/stands/corpse-part-locations/",
-      "section": "Stands",
-      "type": "guide",
-      "keywords": "death valley corpse part spawn",
-      "icon": "💀",
-      "description": ""
+      "keywords": "corpse part trello, last verified, sample size, official source",
+      "icon": "❓",
+      "description": "Official Trello cards used, sample size and last verified date."
     },
     {
       "title": "How to Get an Arrow Shard in Bridger Western (2026)",
@@ -12056,7 +11478,7 @@
         "stand guide",
         "stand abilities"
       ],
-      "description": "DEFAULT Humanoid stand with Life Giver passive. 7 Page Muda, healing, life-giving abilities.",
+      "description": "RARE Humanoid stand with Life Giver passive. 7 Page Muda, healing, life-giving abilities.",
       "icon": "🌟"
     },
     {
