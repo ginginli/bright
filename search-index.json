@@ -14478,6 +14478,586 @@
       "description": "Stand Reroll, Horse Reroll, Face, Name, and Storage Disc prices.",
       "keywords": "bridger western gamepass stand reroll",
       "icon": "🎫"
+    },
+    {
+      "title": "Bridger Western Brewing Guide – Tea Recipes & All Leaves 2026",
+      "url": "/guides/brewing/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Complete Bridger Western brewing guide: all 6 tea recipes, 6 tea leaf locations, kettle locations, and Portable Tea Kettle from FAUX: Tea Time card. Official Trello data 2026.",
+      "keywords": "brewing bridger western, bridger western brewing, brewing guide 2026, brewing",
+      "icon": "🍵"
+    },
+    {
+      "title": "Brewing Station",
+      "url": "/guides/brewing/#brewing-station",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Find kettles near campsites scattered across the map. Interact with a kettle whilst holding a tea plant to begin the brewing process. After a short while the kettle will start...",
+      "keywords": "brewing station, brewing brewing station, bridger western brewing",
+      "icon": "🍵"
+    },
+    {
+      "title": "Portable Tea Kettle",
+      "url": "/guides/brewing/#portable-tea-kettle",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "From FAUX: Tea Time card.",
+      "keywords": "portable tea kettle, brewing portable tea kettle, bridger western brewing",
+      "icon": "🍵"
+    },
+    {
+      "title": "Teas (all 6 types)",
+      "url": "/guides/brewing/#teas",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Various environment specific plants used for brewing can be found around the map. They have a subtle glow to help distinguish them. There is a random chance to dig up a Dogbane Herb...",
+      "keywords": "teas (all 6 types), brewing teas (all 6 types), bridger western brewing",
+      "icon": "🍵"
+    },
+    {
+      "title": "Tea Leaves",
+      "url": "/guides/brewing/#tea-leaves",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Various environment specific plants used for brewing can be found around the map. They have a subtle glow to help distinguish them. There is a random chance to dig up a Dogbane Herb...",
+      "keywords": "tea leaves, brewing tea leaves, bridger western brewing",
+      "icon": "🍵"
+    },
+    {
+      "title": "Bridger Western Tree Chopping Guide – Axe, Wood & Rokakaka 2026",
+      "url": "/guides/tree-chopping/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Tree chopping guide for Bridger Western: Lumberjack NPC location, Axe (250 Moola), wood drops, Rokakaka Seeds (2%), Wooden Stakes (5%), and Dogbane Herb from swamp trees (5%).",
+      "keywords": "tree chopping bridger western, bridger western tree chopping, tree chopping guide 2026, tree chopping",
+      "icon": "🪓"
+    },
+    {
+      "title": "Lumberjack NPC",
+      "url": "/guides/tree-chopping/#lumberjack-npc",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Located behind Anthill Island to the left of the Red Corner tunnel.",
+      "keywords": "lumberjack npc, tree chopping lumberjack npc, bridger western tree chopping",
+      "icon": "🪓"
+    },
+    {
+      "title": "Axe",
+      "url": "/guides/tree-chopping/#axe",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Used to chop trees in the forests near outlaw camp, swamp, and on Anthill Island. Doubles as an impromptu melee weapon.",
+      "keywords": "axe, tree chopping axe, bridger western tree chopping",
+      "icon": "🪓"
+    },
+    {
+      "title": "Rokakaka Seeds",
+      "url": "/guides/tree-chopping/#rokakaka-seeds",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Rokakaka Seeds cannot be dropped, but are kept upon death/leave and can be stored in bank. You can only carry ten Rokakaka Seeds on your person.",
+      "keywords": "rokakaka seeds, tree chopping rokakaka seeds, bridger western tree chopping",
+      "icon": "🪓"
+    },
+    {
+      "title": "Rokakaka Fruit",
+      "url": "/guides/tree-chopping/#rokakaka-fruit",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Rokakakas cannot be dropped, but are kept upon death/leave and can be stored in bank. You can only carry ten Rokakakas on your person (only 10 will save).",
+      "keywords": "rokakaka fruit, tree chopping rokakaka fruit, bridger western tree chopping",
+      "icon": "🪓"
+    },
+    {
+      "title": "Bridger Western Mining Guide – Ores, Foundry & Pickaxe 2026",
+      "url": "/guides/mining/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Bridger Western mining guide: Pickaxe from the Digsite (250 Moola), all ore types, ore vein locations, and Foundry for smelting ingots. Official Trello data 2026.",
+      "keywords": "mining bridger western, bridger western mining, mining guide 2026, mining & metallurgy",
+      "icon": "⛏️"
+    },
+    {
+      "title": "Pickaxe Girl",
+      "url": "/guides/mining/#pickaxe-girl",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Located at the Digsite. Sells the Pickaxe for 250 Moola, which can be used to mine ore veins and meteorites.",
+      "keywords": "pickaxe girl, mining pickaxe girl, bridger western mining",
+      "icon": "⛏️"
+    },
+    {
+      "title": "Pickaxe & Mining QTE",
+      "url": "/guides/mining/#pickaxe",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Once obtained you're able to mine ore veins with a timing-based QTE. If you hit the small green area 3 times in a row you'll mine the entire vein perfectly. If you don't do it...",
+      "keywords": "pickaxe & mining qte, mining pickaxe & mining qte, bridger western mining",
+      "icon": "⛏️"
+    },
+    {
+      "title": "Ore Vein Locations",
+      "url": "/guides/mining/#ore-vein-locations",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Location for smelting and metallurgy. A great deal of these foundry components can also be obtained from destroying safes.",
+      "keywords": "ore vein locations, mining ore vein locations, bridger western mining",
+      "icon": "⛏️"
+    },
+    {
+      "title": "Foundry",
+      "url": "/guides/mining/#foundry",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Location for smelting and metallurgy. A great deal of these foundry components can also be obtained from destroying safes.",
+      "keywords": "foundry, mining foundry, bridger western mining",
+      "icon": "⛏️"
+    },
+    {
+      "title": "Bridger Western Tips & Info – Spawn Locations, Trivia & Map 2026",
+      "url": "/guides/tips/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Bridger Western tips and info: all spawn locations for Inlaw and Outlaw, game trivia (HP, heal on kill, damage resist), mini safe locations, and tumbleweeds. Official Trello data.",
+      "keywords": "tips bridger western, bridger western tips, tips guide 2026, tips & info",
+      "icon": "💡"
+    },
+    {
+      "title": "Map",
+      "url": "/guides/tips/#map",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Labeled Map 4 (8/25/26) — displays the current map layout.",
+      "keywords": "map, tips map, bridger western tips",
+      "icon": "💡"
+    },
+    {
+      "title": "Spawn Locations",
+      "url": "/guides/tips/#spawn-locations",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "You can change your spawn point by interacting with each location's corresponding NPC and paying 150 Moola. Dying in your spawn point has a 30% chance to change it to prevent spawn...",
+      "keywords": "spawn locations, tips spawn locations, bridger western tips",
+      "icon": "💡"
+    },
+    {
+      "title": "Trivia",
+      "url": "/guides/tips/#trivia",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Destroying safes will also drop crafting materials.",
+      "keywords": "trivia, tips trivia, bridger western tips",
+      "icon": "💡"
+    },
+    {
+      "title": "Mini Safe Locations & Info",
+      "url": "/guides/tips/#mini-safes",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Destroying safes will also drop crafting materials.",
+      "keywords": "mini safe locations & info, tips mini safe locations & info, bridger western tips",
+      "icon": "💡"
+    },
+    {
+      "title": "Tumbleweeds",
+      "url": "/guides/tips/#tumbleweeds",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Tumbleweeds occasionally roll around the map. Shoot them to collect what's inside.",
+      "keywords": "tumbleweeds, tips tumbleweeds, bridger western tips",
+      "icon": "💡"
+    },
+    {
+      "title": "Q&A Links",
+      "url": "/guides/tips/#qa-links",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "(Made by community members on the Discord)",
+      "keywords": "q&a links, tips q&a links, bridger western tips",
+      "icon": "💡"
+    },
+    {
+      "title": "Bridger Western C-MOON Quest Guide – All Steps & Requirements 2026",
+      "url": "/guides/quests/c-moon-quest/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Complete C-MOON quest guide for Bridger Western: Whitesnake required, give Pucci 7 items, get Dio's Bone, bury it, kill 3 players nearby, survive the Green Baby. Official Trello steps.",
+      "keywords": "c moon quest bridger western, bridger western c moon quest, c moon quest guide 2026, c-moon quest",
+      "icon": "🌒"
+    },
+    {
+      "title": "Requirements",
+      "url": "/guides/quests/c-moon-quest/#requirements",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Quest is granted by Pucci. Before starting, confirm you meet all three requirements:",
+      "keywords": "requirements, c moon quest requirements, bridger western c moon quest",
+      "icon": "🌒"
+    },
+    {
+      "title": "Quest Steps",
+      "url": "/guides/quests/c-moon-quest/#steps",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "You need Whitesnake, Inlaw or Neutral rep (Outlaw with 0 Bounty also works), and Pucci quest completion with his Disc.",
+      "keywords": "quest steps, c moon quest quest steps, bridger western c moon quest",
+      "icon": "🌒"
+    },
+    {
+      "title": "Bridger Western Road to Spin Quest – Full Guide 2026",
+      "url": "/guides/quests/road-to-spin/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Complete Road to Spin quest guide for Bridger Western: 4 requirements (resonate Spin activity, Gyro quest, toughen knuckles, Duelist's Mark), pay 25,000 Moola. Official Trello steps.",
+      "keywords": "road to spin bridger western, bridger western road to spin, road to spin guide 2026, road to spin quest",
+      "icon": "🌪️"
+    },
+    {
+      "title": "First Requirement: Witness a Miracle",
+      "url": "/guides/quests/road-to-spin/#req1",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Witness a miracle by resonating with Spin activity found around the map. The Spin source has to be actively sparking for it to count.",
+      "keywords": "first requirement: witness a miracle, road to spin first requirement: witness a miracle, bridger western road to spin",
+      "icon": "🌪️"
+    },
+    {
+      "title": "Second Requirement: Speak with Gyro",
+      "url": "/guides/quests/road-to-spin/#req2",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Speak with Gyro to initiate the questline. Gyro is found in various points around the map, particularly behind trees in the forest or swamp.",
+      "keywords": "second requirement: speak with gyro, road to spin second requirement: speak with gyro, bridger western road to spin",
+      "icon": "🌪️"
+    },
+    {
+      "title": "Third Requirement: Toughen Your Knuckles",
+      "url": "/guides/quests/road-to-spin/#req3",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "\"Toughen your knuckles\" — either have Tusk Acts 1, 2, or 3, or achieve at least 16 wins in Fight Club. Then speak to Gyro again.",
+      "keywords": "third requirement: toughen your knuckles, road to spin third requirement: toughen your knuckles, bridger western road to spin",
+      "icon": "🌪️"
+    },
+    {
+      "title": "Fourth Requirement: Duelist's Mark",
+      "url": "/guides/quests/road-to-spin/#req4",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Obtain the Duelist's Mark by defeating the Duelist NPC (True Man NPC, formerly called Duelist) in a rare encounter.",
+      "keywords": "fourth requirement: duelist's mark, road to spin fourth requirement: duelist's mark, bridger western road to spin",
+      "icon": "🌪️"
+    },
+    {
+      "title": "Final Step & After Spin",
+      "url": "/guides/quests/road-to-spin/#final",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Speak to Gyro again and pay him 25,000 Moola to obtain Spin.",
+      "keywords": "final step & after spin, road to spin final step & after spin, bridger western road to spin",
+      "icon": "🌪️"
+    },
+    {
+      "title": "Bridger Western Super Spin Quest – Ball Breaker & Tusk Act 4 Guide 2026",
+      "url": "/guides/quests/super-spin/",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Super Spin quest guide for Bridger Western: requires max Spin mastery, kill 6 stand users, pay 15,000 Moola, complete race quest. Unlocks Ball Breaker and Tusk Act 4. Official Trello data.",
+      "keywords": "super spin bridger western, bridger western super spin, super spin guide 2026, super spin quest",
+      "icon": "🌀"
+    },
+    {
+      "title": "Prerequisites",
+      "url": "/guides/quests/super-spin/#prerequisites",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "This is the second Gyro questline for Ball Breaker and Tusk users. It allows you to attain \"Super Spin\" by using a conduit to access perfect rotation — reaching maximum speed on...",
+      "keywords": "prerequisites, super spin prerequisites, bridger western super spin",
+      "icon": "🌀"
+    },
+    {
+      "title": "Quest Steps",
+      "url": "/guides/quests/super-spin/#steps",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "After interacting with Gyro again:",
+      "keywords": "quest steps, super spin quest steps, bridger western super spin",
+      "icon": "🌀"
+    },
+    {
+      "title": "Activation",
+      "url": "/guides/quests/super-spin/#activation",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "After unlocking Super Spin:",
+      "keywords": "activation, super spin activation, bridger western super spin",
+      "icon": "🌀"
+    },
+    {
+      "title": "Bridger Western Mystic NPC – Card Shop & Worthiness Guide 2026",
+      "url": "/locations/npcs/mystic/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Mystic NPC in Bridger Western: buy back any previously used card for 1,500 Moola, check Vessel worthiness. Located at N'Cantu Canyons. All 10 worthiness dialogue lines.",
+      "keywords": "mystic bridger western, mystic npc bridger western, where to find mystic bridger western, mystic guide 2026",
+      "icon": "🔮"
+    },
+    {
+      "title": "Worthiness Dialogue",
+      "url": "/locations/npcs/mystic/#worthiness",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "There are 10 worthiness levels, ranging from an empty soul to full. The Mystic's response for each level:",
+      "keywords": "worthiness dialogue, mystic worthiness dialogue, bridger western mystic",
+      "icon": "🔮"
+    },
+    {
+      "title": "Bridger Western Pucci NPC – Stand Disc & C-MOON Evolution 2026",
+      "url": "/locations/npcs/pucci/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Pucci NPC in Bridger Western: trade 3 Arrow Shards for a free Stand Storage Disc (Tier 3 required), evolve Whitesnake into C-MOON, and revert Vampire to human. Located next to Moe's Guns.",
+      "keywords": "pucci bridger western, pucci npc bridger western, where to find pucci bridger western, pucci guide 2026",
+      "icon": "🧛"
+    },
+    {
+      "title": "Bridger Western Astronomer NPC – Meteor Shard Info Guide 2026",
+      "url": "/locations/npcs/astronomer/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Astronomer NPC in Bridger Western: only appears at night on a cliff in Outlaw Hills. Tells you about Meteor Shards and their properties. Despawns at dawn.",
+      "keywords": "astronomer bridger western, astronomer npc bridger western, where to find astronomer bridger western, astronomer guide 2026",
+      "icon": "🌌"
+    },
+    {
+      "title": "Bridger Western Bridger Post Girl – Deliver 10 Letters Quest 2026",
+      "url": "/locations/npcs/bridger-post-girl/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Bridger Post Girl NPC in Bridger Western: Deliver 10 Letters quest rewards 1,000 Moola and 35 EXP. Located in the Bridger Post building at Ridge B. County.",
+      "keywords": "bridger post girl bridger western, bridger post girl npc bridger western, where to find bridger post girl bridger western, bridger post girl guide 2026",
+      "icon": "📬"
+    },
+    {
+      "title": "Bridger Western Vampire Insider NPC – Stakes, Silver Ammo & Crossbow 2026",
+      "url": "/locations/npcs/vampire-insider/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Vampire Insider NPC in Bridger Western: spawning NPC (Autumn only) that sells Wooden Stakes, Silver Ammo, and the Crossbow (after 4 Sunblessed Leaves). Same spawn locations as Wekapipo.",
+      "keywords": "vampire insider bridger western, vampire insider npc bridger western, where to find vampire insider bridger western, vampire insider guide 2026",
+      "icon": "🩸"
+    },
+    {
+      "title": "Bridger Western Flint Blacksmith NPC – Can Quest & Weapon Repair 2026",
+      "url": "/locations/npcs/flint/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Flint the Blacksmith in Bridger Western: Can Questline (3/4/6 hits, +100 Moola +30 EXP), repair rusted Mares Leg and Snubnose for 1,500 Moola each. Located at the bridge in Ridge B. County.",
+      "keywords": "flint bridger western, flint npc bridger western, where to find flint bridger western, flint guide 2026",
+      "icon": "⚒️"
+    },
+    {
+      "title": "Can Questline",
+      "url": "/locations/npcs/flint/#can-questline",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Flint throws a can into the air. You must shoot it the required number of times before it lands. Failure costs 100 Moola with a 75–95 second cooldown between attempts. Each...",
+      "keywords": "can questline, flint can questline, bridger western flint",
+      "icon": "⚒️"
+    },
+    {
+      "title": "Hunt The Vampire",
+      "url": "/locations/npcs/flint/#hunt-vampire",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "After completing the last stage of the Can Questline (shooting the can 6 times), Flint gives you a quest to hunt a player vampire.",
+      "keywords": "hunt the vampire, flint hunt the vampire, bridger western flint",
+      "icon": "⚒️"
+    },
+    {
+      "title": "Bridger Western Doctor NPC – Heal, Limb Repair & Definitely Medicine 2026",
+      "url": "/locations/npcs/doctor/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Doctor NPC in Bridger Western (L.P. Haris Medical Help): heal ~35 HP and repair limbs for 80 Moola (no combat), learn Definitely Medicine recipe for 750 Moola (3x Tonics + Hellfire Sprout + Reservoir Root).",
+      "keywords": "doctor bridger western, doctor npc bridger western, where to find doctor bridger western, doctor guide 2026",
+      "icon": "🩺"
+    },
+    {
+      "title": "Definitely Medicine Recipe",
+      "url": "/locations/npcs/doctor/#definitely-medicine",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "The Definitely Medicine recipe is learned from the Doctor for 750 Moola. The recipe is not unlocked at a Crafting Station — it must be purchased from the Doctor directly.",
+      "keywords": "definitely medicine recipe, doctor definitely medicine recipe, bridger western doctor",
+      "icon": "🩺"
+    },
+    {
+      "title": "Bridger Western Arms Dealer NPC – Bank & Train Robbery Guide 2026",
+      "url": "/locations/npcs/arms-dealer/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Arms Dealer NPC in Bridger Western (Outlaw Hideout): buy Makeshift Explosives (1,000 Moola), redeem bank robbery earnings, and start train robberies. Complete bank robbery guide and mini-safe info.",
+      "keywords": "arms dealer bridger western, arms dealer npc bridger western, where to find arms dealer bridger western, arms dealer guide 2026",
+      "icon": "💣"
+    },
+    {
+      "title": "Bank Robbery",
+      "url": "/locations/npcs/arms-dealer/#bank-robbery",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Outlaws initiate a bank robbery at Ridge B. County by using the Makeshift Explosive item inside the bank's saferoom.",
+      "keywords": "bank robbery, arms dealer bank robbery, bridger western arms dealer",
+      "icon": "💣"
+    },
+    {
+      "title": "Train Robbery",
+      "url": "/locations/npcs/arms-dealer/#train-robbery",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "\"You hear a screech/explosion in the wilds.\"",
+      "keywords": "train robbery, arms dealer train robbery, bridger western arms dealer",
+      "icon": "💣"
+    },
+    {
+      "title": "Bridger Western Jailer NPC – Bounties, Arrests & Hunt 5 Outlaws 2026",
+      "url": "/locations/npcs/jailer/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Jailer NPC in Bridger Western: Inlaw-only bounty system (Bounty Poster required, 2x reward + chest), lasso outlaws for arrest. Also grants Hunt 5 Outlaws quest leading to Wesley and Akimbo 1857s.",
+      "keywords": "jailer bridger western, jailer npc bridger western, where to find jailer bridger western, jailer guide 2026",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Hunt 5 Outlaws Quest",
+      "url": "/locations/npcs/jailer/#hunt-5-outlaws",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "The Hunt 5 Outlaws quest is granted by Gabriel the Jailer.",
+      "keywords": "hunt 5 outlaws quest, jailer hunt 5 outlaws quest, bridger western jailer",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Bridger Western Salt Sensei NPC – Salt Quest Guide 2026",
+      "url": "/locations/npcs/salt-sensei/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Salt Sensei NPC in Bridger Western: complete the Salt Quest (avenge 10 innocent souls / kill 10 vampires) to receive A Bag of Table Salt. Located at the waterfall, top-left of the map.",
+      "keywords": "salt sensei bridger western, salt sensei npc bridger western, where to find salt sensei bridger western, salt sensei guide 2026",
+      "icon": "🧂"
+    },
+    {
+      "title": "Bridger Western Seamstress NPC – Advanced Ponchos & Blueprint Guide 2026",
+      "url": "/locations/npcs/seamstress/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Seamstress NPC in Bridger Western (Tailor Shop): roll Advanced Ponchos with Poncho Blueprints, 800 Moola for first (no blueprint needed). Legendary Ponchos at 10% chance. Stats, colors, and crafting at General Store.",
+      "keywords": "seamstress bridger western, seamstress npc bridger western, where to find seamstress bridger western, seamstress guide 2026",
+      "icon": "🧵"
+    },
+    {
+      "title": "Advanced Poncho Stats",
+      "url": "/locations/npcs/seamstress/#poncho-stats",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "The Seamstress is found inside the Tailor Shop and allows you to roll advanced ponchos via Poncho Blueprints. Your first advanced poncho can be bought without a blueprint for 800...",
+      "keywords": "advanced poncho stats, seamstress advanced poncho stats, bridger western seamstress",
+      "icon": "🧵"
+    },
+    {
+      "title": "Bridger Western The Professional NPC – Sniper Quest Guide 2026",
+      "url": "/locations/npcs/the-professional/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "The Professional NPC in Bridger Western: located at a vantage point in Greenlands (right edge of map). Assigns the Sniper Quest. Complete it to earn his reward.",
+      "keywords": "the professional bridger western, the professional npc bridger western, where to find the professional bridger western, the professional guide 2026",
+      "icon": "🎯"
+    },
+    {
+      "title": "Bridger Western Vance NPC – Gang Creation Guide 2026",
+      "url": "/locations/npcs/vance/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Vance NPC in Bridger Western: Outlaw-exclusive NPC at the Outlaw Hideout who allows you to create a gang for 40,000 Moola.",
+      "keywords": "vance bridger western, vance npc bridger western, where to find vance bridger western, vance guide 2026",
+      "icon": "🏴"
+    },
+    {
+      "title": "Bridger Western Wesley NPC – Akimbo 1857s & Defuse Quests 2026",
+      "url": "/locations/npcs/wesley/",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Wesley NPC in Bridger Western: complete Hunt 5 Outlaws, then do Wesley Defuse, Defense, and Recover quests to unlock Akimbo 1857's for 2,500 Moola and throwable purchases.",
+      "keywords": "wesley bridger western, wesley npc bridger western, where to find wesley bridger western, wesley guide 2026",
+      "icon": "🔫"
+    },
+    {
+      "title": "Wesley Quests",
+      "url": "/locations/npcs/wesley/#quests",
+      "category": "Locations",
+      "section": "Locations",
+      "type": "guide",
+      "description": "Three Wesley quests must be completed:",
+      "keywords": "wesley quests, wesley wesley quests, bridger western wesley",
+      "icon": "🔫"
     }
   ]
 }
