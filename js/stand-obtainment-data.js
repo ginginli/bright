@@ -55,7 +55,7 @@
             '/stands/tusk-acts/',
             false,
             true,
-            "Saint's Left Arm fusion. Official Trello lists a 6% chance. Cripple passive: reduced movement, no sprint, no guns."
+            "Saint's Left Arm fusion. Official Trello lists a 6% chance. Crippled passive: reduced movement, no sprint, no guns."
         ),
         randomStand('hierophant-green', 'Hierophant Green', '/stands/hierophant-green/'),
         randomStand('silver-chariot', 'Silver Chariot', '/stands/silver-chariot/'),

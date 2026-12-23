@@ -54,7 +54,7 @@ Killer Queen: Plant Bomb/Detonate, Sheer Heart Attack, Stray Cat air bubble. DEF
 Star Platinum: Skull Breaker, Star Finger, Timestop Movement. Star's Essence is guaranteed from using timestop movement; use Star's Essence to evolve to SPTW. RARE.
 Star Platinum The World: Barrage, Ora Punch, Bearing Shot, Time Stop 1-3s, Beatdown. DEFAULT.
 King Crimson: Epitaph auto-dodge, Time Erasure (iframes+speed), Donut impale. RARE.
-Tusk Acts 1-4: Cripple passive (cannot walk or use guns). Left Arm only (official Trello 6%). Nail Bullets, Nail Glide, Golden Rotation Bullet.
+Tusk Acts 1-4: Crippled passive (greatly slowed, no sprint, dash, or guns until Super Spin). Left Arm only (official Trello 6%). Nail Bullets, Nail Glide, Golden Rotation Bullet.
 Hermit Purple: Grapple, Chop/Dropkick. Utility. DEFAULT.
 Silver Chariot: Rapier Uptilt, Lunge 20dmg, Whirlwind Slash, Armor Removal (speed+dmg boost). DEFAULT.
 Hierophant Green: Tentacle Wire, Emerald Splash, 20 Meter Emerald Splash, Stand Pilot. DEFAULT.

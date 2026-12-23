@@ -326,7 +326,7 @@ Clockwork Arm Bridger Western 2026 – Craft, Buffs &amp; Paint Home → Items �
 
 **Dogbane Herb Bridger Western - Complete Guide 2026**
 URL: https://bridgerwestern.cc/items/dogbane-herb/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Dogbane Herb Bridger Western – Complete Guide 2026 Home &rarr; Items &rarr; Dogbane Herb A rare herb with powerful uses... Bridger Western Items Guide �� Dogbane Herb Rare Item Guide A rare 4% chest, 3% safe, 5% swamp tree with three powerful uses at the Mud Witch: Moola, age regression, or Stand removal. 🧙 Mud Witch Uses 🎒 All Items On This Page ▾ Quick Answer Dogbane Herb is a rare item with a 4% drop chance from chests. It can be traded to the Mud Witch in the Swamp for 2500 Moola, age regr...
 
@@ -399,7 +399,7 @@ Gyro Bridger Western 2026 – Spin NPC Spawn &amp; Quest Home → Locations → 
 
 **Horse Guide - Stats, Rarities & Stables in BW 2026**
 URL: https://bridgerwestern.cc/locations/horses/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Horse Guide – Stats, Rarities & Stables in BW 2026 Ride across the frontier... Bridger Western Horse Database Horse Stables Stats, Rarities & Locations Everything you need to know about horses in Ridge B Valley. Stats, rarities, and where to find Horse Stables. On This Page ▾ On This Page 📊 Horse Stats How to View Horse Stats Press M while mounted to see your horse's stats and name on the bottom left of the screen. Horse Stats — Range: 0.85 to 1.25 • Speed: How fast your horse can run • Stamina...
 
@@ -488,7 +488,7 @@ Bridger Western Best Guns &amp; DPS Guide – Ranked 2026 Home → Best Guns & D
 
 **Bridger Western Best Stand Tier List - Combat 2026**
 URL: https://bridgerwestern.cc/best-stand-tier-list/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Best Stand Tier List – Combat 2026 Home → Best Stand Tier List Combat rank is not trade value... 2026 Alpha · Updated December 22, 2026 Bridger Western Best Stand Tier List Combat Ranking for 2026 Alpha Best Stands ranked for fights, with situation picks, pending ranks, and links to obtainment. Best by Situation Value List Direct Answer The best Stand in Bridger Western on this wiki’s combat ranking is The World, because of roughly 5 seconds of Timestop plus Checkmate. D4C is the...
 
@@ -528,7 +528,7 @@ Bridger Western Farming Guide – Fastest Moola 2026 Home → Farming Guide Fish
 
 **How to Get Every Stand - Bridger Western Guide 2026**
 URL: https://bridgerwestern.cc/how-to-get-every-stand/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 How to Get Every Stand – Bridger Western Guide 2026 Home → How to Get Every Stand You cannot pick most Stands... 2026 Alpha · Updated December 22, 2026 How to Get Every Stand in Bridger Western Complete Obtainment List Random Stand rolls, unique obtainment routes, and the evidence behind each method. General Methods Every Stand Table Direct Answer Most Stands in Bridger Western come from a random roll after you use an Arrow Shard or hold a Corpse Part. Official Trello lists Legendary fishing at ...
 
@@ -576,7 +576,7 @@ Tarot Card Roll Cost – Bridger Western 2026 Home → Farming Calculator → Ta
 
 **Corpse Part KOTH Farm - Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/corpse-part/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Corpse Part KOTH Farm – Bridger Western 2026 Home → Farming Calculator → Corpse Part KOTH Farming Write the numbers down, partner... Bridger Western Farm Target Corpse Part KOTH Farming Solo Success Rate, Attempts &amp; Time Solo Corpse Part KOTH success is listed at about 15–20% after holding the part. Using 15%, expected attempts for one success are 7. At a modeled 10 minutes per attempt, that is about 1.2 hours. Spawning starts at 3+ players, with a check every 30 seconds. Open calculator Jum...
 
@@ -633,7 +633,7 @@ Last Updated: 2026-12-23
 
 **How to Get an Arrow Shard in Bridger Western (2026)**
 URL: https://bridgerwestern.cc/stands/arrow-shard/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 How to Get an Arrow Shard in Bridger Western (2026) Home &rarr; Stands &rarr; Arrow Shard The prophesized secondary Stand obtainment method... Bridger Western Stands Guide How to Get an Arrow Shard in Bridger Western (2026) An Arrow Shard is a Stand obtainment item in Bridger Western. Official Trello lists it as a Legendary fishing pull at 0.1–0.2%, and the Fishing Rod card lists Legendary pulls at 0.2% without bait or 0.4% with bait. This page covers the current drop rates, expected fishing att...
 
@@ -675,13 +675,13 @@ Chocolate Disco Bridger Western 2026 – Moveset &amp; Obtainment Home → Stand
 URL: https://bridgerwestern.cc/stands/corpse-part-guide/
 Last Updated: 2026-12-23
 
-Corpse Part Spawn Rate Bridger Western 2026 Home → Stands → Corpse Part Guide Hold for 15-20 seconds for max probability... Bridger Western Corpse Part Events Corpse Part Spawn Rate Bridger Western 2026 Corpse Parts spawn as KOTH events. This guide records that spawning starts at 3+ players, with a check every 30 seconds, and that chance rises with server population. After pickup, holding 15–20 seconds is listed here at about 15–20% Stand success. 💎 KOTH Mechanics 🌊 Survival Tactics On This Pa...
+Official Trello: corpse parts spawn only with 3+ players. Every 30 seconds the chance is 1/150 at 3 players, dropping the denominator by 5 per extra player to 1/40 at 25 players (cap); average wait about 75 minutes at 3 players and 20 minutes at 25. While holding a part you pulse yellow; the first pulse has a 0.5% merge chance and each pulse adds 0.5% up to 50% (about 17 pulses on average; pulse interval not published). The part is lost if you get knocked or the limb holding it is broken or dismembered. Special merges: Tusk 6% (Saint's Left Arm), D4C 16% (Saint's Heart after Sandtown sacrifice), White Album ~8% (Winter), Emperor ~8% (gun out), Ball Breaker 10% (max spin mastery), Oh Lonesome Me 100% (lasso). The 15–20% solo hold success is a community estimate.
 
 ---
 
 **Corpse Part Spawn Locations - Bridger Western 2026**
 URL: https://bridgerwestern.cc/stands/corpse-part-locations/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Corpse Part Spawn Locations – Bridger Western 2026 Home &rarr; Stands &rarr; Corpse Part Spawn Locations Eight locations across Ridge B Valley... Bridger Western Stands Guide Corpse Part Spawn Locations All 8 Locations with Map Every confirmed Corpse Part spawn location in Ridge B Valley. Click a pin on the map or a card below to highlight the location. 💀 KOTH Survival Guide 🎯 How to Get a Stand 🗺️ World Map 💀 All 8 Spawn Locations 1 Swamp Biome Swamp — Forest (Mud Witch Area) In the Swamp, ...
 
@@ -713,9 +713,9 @@ Cream Bridger Western 2026 – Stand Moveset Guide Home → Stands → Cream One
 
 **D4C Bridger Western 2026 - Moves, Love Train &amp; Skins**
 URL: https://bridgerwestern.cc/stands/d4c/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-D4C Bridger Western 2026 – Moves, Love Train &amp; Skins Home → Stands → D4C My heart and actions are utterly unclouded. Bridger Western Stand D4C Stand Guide &amp; Abilities Complete guide to D4C in Bridger Western. Humanoid Stand with Dimension Hop, clones, Love Train, and unique Saint's Heart obtainment after a Sandtown pit sacrifice. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem C...
+How to get D4C: sacrifice 5 Dogbanes, 3 Rokas, or 1 Arrow Shard + 1 Roka or Dogbane to the pit in Sandtown; the next corpse part is a Saint's Heart. Merge while standless with 125+ career kills; with a 15 current killstreak you have a 16% chance (official Trello Stand Info). Otherwise you get another rare or common Stand. Expected qualifying merges 6.25; 50% by merge 4, 90% by merge 14. Arrow Shards cannot give D4C. Humanoid Stand with Dimension Hop, clones, Clone Swap, and Love Train (fuse every corpse part except the Heart).
 
 ---
 
@@ -793,7 +793,7 @@ Hierophant Green – Bridger Western Stand Guide 2026 Home → Stands → Hierop
 
 **How to Get Stands in Bridger Western - Complete Guide**
 URL: https://bridgerwestern.cc/stands/how-to-get-stand/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 How to Get Stands in Bridger Western – Complete Guide Home → Stands → How to Get Stands Two methods: Arrow Shards & Corpse Parts... Bridger Western Stand Acquisition Guide How to Get Stands Complete Acquisition Guide Master Arrow Shard fishing, Corpse Part KOTH events, and the shared obtainment fields used by every Stand page: Arrow Shard, Corpse Part, and Special Method. 🎯 Acquisition Methods 🌊 Advanced Tactics 📹 Video Demonstrations On This Page ▾ On This Page Bridger Western Stand Acquisit...
 
@@ -1003,7 +1003,7 @@ The Hand Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → T
 URL: https://bridgerwestern.cc/stands/the-world/
 Last Updated: 2026-12-23
 
-The World – Bridger Western Stand Guide 2026 Home → Stands → The World Za Warudo... Bridger Western Stand The World Stand Guide & Abilities Complete guide to The World in Bridger Western. RARE time-manipulating stand with a devastating long timestop and Checkmate passive. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green Silver Chariot Magician...
+How to get The World: roll for a Stand with an Arrow Shard or Corpse Part while standless. The World is a RARE time-manipulating Stand. Official Trello publishes no rate for The World itself: the Arrow Shards card lists around 3% for a rare Stand from arrows, and Stand Info lists 5% rare / 95% common (different from arrow rates). Any Rare: about 33 rolls on average at 3%, 20 at 5%. A crafted Stand Arrow gives equal odds to every eligible Stand. Time Stop (V) lasts 1–5 seconds by hold, 55 s cooldown; Teleport, Strong Muda Kick, Donut, Knife Throw, Kick Barrage.
 
 ---
 
@@ -1017,9 +1017,9 @@ Tubular Bells – Bridger Western Stand Guide 2026 Home → Stands → Tubular B
 
 **Tusk Bridger Western 2026 - Acts, Left Arm & How to Get**
 URL: https://bridgerwestern.cc/stands/tusk-acts/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Tusk Bridger Western 2026 – Acts, Left Arm & How to Get Home → Stands → Tusk Acts 1-4 The power of the Golden Spin... Bridger Western Stand Tusk Bridger Western Acts, Left Arm &amp; How to Get How to get Tusk: fuse with Saint's Left Arm. This page covers Tusk Acts, the Cripple passive, and Left Arm obtainment. Official Trello lists the Left Arm chance as 6%. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold...
+How to get Tusk: fuse with a Saint's Left Arm corpse part; official Trello lists a 6% chance per fusion (about 17 fusions on average; 50% by 12, 90% by 38). Arrow Shards cannot give Tusk. Crippled passive: greatly reduced movement speed, no sprinting, dashing, or guns, gun cards at 50%; Super Spin fully restores mobility. Cycle Acts with V; Act 4 moves need Spin progression.
 
 ---
 
@@ -1737,7 +1737,7 @@ Content: Complete guide to horses in Bridger Western including stats, rarities, 
 - Various other locations across the map
 
 **Why Horses Matter for Tusk:**
-- Tusk users cannot walk (crawl only) and cannot use weapons
+- Tusk users have greatly reduced movement and cannot sprint, dash, or use guns until Super Spin
 - A legendary or mythical horse is essential for Tusk mobility
 
 ---
@@ -1780,7 +1780,7 @@ Content: All NPCs in Bridger Western. Flint the Blacksmith is located in front o
 
 **Horse-Related Content:**
 - A True Cowboy Card: Lasso auto-aims on horseback, +17% gun damage while mounted
-- Tusk Stand: Requires legendary/mythical horse for mobility (Tusk users cannot walk, crawl only, cannot use weapons)
+- Tusk Stand: Requires legendary/mythical horse for mobility (Tusk's Crippled passive greatly reduces movement and blocks sprinting, dashing, and guns)
 
 
 ---
@@ -1873,11 +1873,11 @@ The Rokakaka Fruit is a special item that allows two Tier 3 players who both pos
 
 ## The World Stand Guide
 URL: https://bridgerwestern.cc/stands/the-world/
-RARE time-manipulating Humanoid stand. Long Timestop (~5 seconds), Checkmate passive (knife barrages), Shinei autolock punch.
+RARE time-manipulating Humanoid stand. Time Stop 1–5 seconds (55 s cooldown), Teleport, Knife Throw, Kick Barrage. No published per-Stand rate; ~3% rare from Arrow Shards.
 
 ## D4C Stand Guide
 URL: https://bridgerwestern.cc/stands/d4c/
-DEFAULT Humanoid stand. Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice. Standless, 125+ career kills, 16% with 15 killstreak.
+Humanoid stand. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice. Standless, 125+ career kills, 16% with 15 killstreak. Dimension Hop, clones, Love Train.
 
 ## Killer Queen Stand Guide
 URL: https://bridgerwestern.cc/stands/killer-queen/
@@ -1909,7 +1909,7 @@ DEFAULT Humanoid stand. Restore Mode reverses damage to healing. Tracking Barrag
 
 ## Tusk Acts 1-4 Stand Guide
 URL: https://bridgerwestern.cc/stands/tusk-acts/
-DEFAULT Humanoid stand. Cripple passive (cannot walk or use guns). Obtainable via Saint's Left Arm fusion (6%). Nail Bullets, Nail Glide, Golden Rotation Bullet (62 dmg).
+DEFAULT Humanoid stand. Crippled passive (slowed, no sprint, dash, or guns until Super Spin). Obtainable via Saint's Left Arm fusion (6%). Nail Bullets, Nail Glide, Act 4 moves.
 
 ## Hierophant Green Stand Guide
 URL: https://bridgerwestern.cc/stands/hierophant-green/

@@ -48,6 +48,30 @@
         "mainEntity": [
             {
                 "@type": "Question",
+                "name": "Can you get The World from an Arrow Shard?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. The World is a standard random roll, so an Arrow Shard or a Corpse Part roll can give it. You must be standless: official Trello says an Arrow Shard cannot be used if you already have a Stand."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the chance to get The World?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Official Trello does not publish a rate for The World itself. The Arrow Shards card lists around a 3% chance for a rare Stand from arrows. The Stand Info card lists 5% rare / 95% common and notes that this differs from arrow rates. The World is one of several Rare Stands, so its own chance per roll is lower than either figure."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is The World a Rare Stand?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Official Trello lists two Stand rarities, Default and Rare, with time-manipulating Stands in Rare. The World's Time Stop (V) lasts 1 to 5 seconds depending on how long you hold it, with a 55 second cooldown."
+                }
+            },
+            {
+                "@type": "Question",
                 "name": "Can I get The World specifically, or is it random?",
                 "acceptedAnswer": {
                     "@type": "Answer",
@@ -59,7 +83,7 @@
                 "name": "How long is The World's Timestop?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Roughly 5 seconds, activated with V. It is the longest Timestop available to Rare Stands in Bridger Western."
+                    "text": "Official Trello lists a 1 to 5 second Time Stop on V. Duration depends on how long the bind is held. Cooldown is 55 seconds."
                 }
             },
             {
@@ -67,15 +91,15 @@
                 "name": "What is the difference between The World and Star Platinum The World?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "They are two different Stands. The World is a RARE time-manipulating Stand obtained from Arrow Shard or Corpse Part rolls. Star Platinum The World is a DEFAULT Humanoid Stand that evolves from Star Platinum with Star's Essence."
+                    "text": "They are two different Stands. The World is a RARE time-manipulating Stand obtained from rolls. Star Platinum The World is a separate DEFAULT Humanoid Stand that evolves from Star Platinum with Star's Essence."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Does Knife Toss work without knives?",
+                "name": "Does Knife Throw work without knives?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. Knife Toss (T) requires knives in your inventory, and the Checkmate passive also only triggers while you are using knives."
+                    "text": "No. Knife Throw (T) requires Knives in inventory. Official Trello says the knives are not consumed."
                 }
             }
         ]
@@ -99,6 +123,17 @@
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="nTbRFoNsJOu5uckpUk+qlg" async></script>
     <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
     <link rel="stylesheet" href="/style.css">
+    <style>
+        #probability .data-table,
+        #verification .data-table { min-width: 0; }
+        #probability .data-table th,
+        #verification .data-table td { white-space: normal; overflow-wrap: break-word; vertical-align: top; }
+        #verification .data-table td:first-child { width: 34%; }
+        #probability .data-table th:first-child,
+        #probability .data-table td:first-child { white-space: nowrap; width: 30%; }
+        #probability .data-table th { letter-spacing: 0.4px; }
+        @media (max-width: 600px) { #probability .data-table th { letter-spacing: 0; } }
+    </style>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-FQ74EMR38G"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FQ74EMR38G');</script>
 </head>
@@ -180,11 +215,11 @@
         </div>
     </div>
 
-    <main>
+    <main id="main-content">
     <section class="container" style="margin-top:24px;">
         <div class="answer-box">
-            <span class="answer-label">Quick Answer</span>
-            <p><strong>The World</strong> is a RARE time-manipulating Stand in Bridger Western, obtained through a random Arrow Shard or Corpse Part roll. Official Trello lists Legendary fishing at <strong>0.2%</strong> without bait and <strong>0.4%</strong> with bait; an older Alpha v0.4 community sample listed the Legendary pool at 0.1%. Current kit: Time Stop (V, 1–5 s hold, 55 s cooldown), Teleport, Strong Muda Kick, Donut, Knife Throw, and Kick Barrage.</p>
+            <span class="answer-label">Direct Answer</span>
+            <p>To get <strong>The World</strong> in Bridger Western, roll for a Stand with an Arrow Shard or a Corpse Part while standless and hope the roll lands on it. The World is a RARE time-manipulating Stand, and official Trello lists only <strong>around a 3% chance for a rare Stand</strong> from arrows; it does not publish The World's own share of that pool. Arrow Shards come from Legendary fishing at <strong>0.2%</strong> without bait and <strong>0.4%</strong> with bait. Current kit: Time Stop (V, 1–5 s hold, 55 s cooldown), Teleport, Strong Muda Kick, Donut, Knife Throw, and Kick Barrage.</p>
         </div>
     </section>
     <div class="page-with-sidebar">
@@ -246,13 +281,58 @@
             <div class="sketch-card">
                 <h2 style="margin:0 0 10px;">Contents</h2>
                 <ul style="line-height:1.9; margin:0; padding-left:20px;">
+                    <li><a href="#quick-answer">Quick answer: how to get The World</a></li>
+                    <li><a href="#probability">Rare Stand probability table</a></li>
                     <li><a href="#what-is">What is The World?</a></li>
                     <li><a href="#obtainment">How to obtain The World</a></li>
                     <li><a href="#abilities">Abilities and stats</a></li>
                     <li><a href="#skins">Skins</a></li>
                     <li><a href="#faq">Frequently asked questions</a></li>
-                    <li><a href="#sources">Sources &amp; last verified</a></li>
+                    <li><a href="#verification">Verification &amp; source</a></li>
+                    <li><a href="#related">Related questions</a></li>
                 </ul>
+            </div>
+        </section>
+
+        <section id="quick-answer" style="margin-bottom: 32px;">
+            <h2 class="section-title" id="quick-answer-heading">Quick Answer</h2>
+            <div class="sketch-card">
+                <h3>Can you get The World from an Arrow Shard?</h3>
+                <p><strong>Yes.</strong> The World is a standard random roll, so an Arrow Shard or a Corpse Part roll can give it. You must be standless: official Trello says an Arrow Shard cannot be used if you already have a Stand.</p>
+                <h3>What is the chance to get The World?</h3>
+                <p>Official Trello does not publish a rate for The World itself. The <a href="https://trello.com/c/ejwBKp0q/156-arrow-shards" target="_blank" rel="noopener noreferrer">Arrow Shards</a> card lists <strong>around a 3% chance for a rare Stand</strong> from arrows. The <a href="https://trello.com/c/ASjmceYJ/187-stand-info" target="_blank" rel="noopener noreferrer">Stand Info</a> card lists <strong>5% rare / 95% common</strong> and notes that this differs from arrow rates. The World is one of several Rare Stands, so its own chance per roll is lower than either figure.</p>
+                <h3>Can I target The World specifically?</h3>
+                <p><strong>No.</strong> Every roll is random. A full Stand Arrow, crafted from four Arrow Shards, gives <strong>equal odds</strong> to every common and rare Stand that has no special obtainment method, according to the <a href="https://trello.com/c/SWSzB0KC/589-stand-arrows" target="_blank" rel="noopener noreferrer">Stand Arrows</a> card. It still does not let you pick The World.</p>
+                <h3>Is The World a Rare Stand?</h3>
+                <p><strong>Yes.</strong> Official Trello lists two Stand rarities, Default and Rare, with time-manipulating Stands in Rare. The World's Time Stop (V) lasts 1 to 5 seconds depending on how long you hold it, with a 55 second cooldown.</p>
+            </div>
+        </section>
+
+        <section id="probability" style="margin-bottom: 32px;">
+            <h2 class="section-title" id="probability-heading">Probability Table</h2>
+            <div class="sketch-card">
+                <p>This table shows the chance of rolling <strong>any Rare Stand</strong>, not The World specifically, because Trello does not publish how the Rare pool is split. It assumes a fixed rate per roll and independent rolls. Every roll needs a fresh Arrow Shard or Corpse Part and an empty Stand slot. The 3% column uses the Arrow Shards card; the 5% column uses the Stand Info card.</p>
+                <div class="data-table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Stand rolls</th>
+                                <th>Any Rare at 3%</th>
+                                <th>Any Rare at 5%</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>3.0%</td><td>5.0%</td></tr>
+                            <tr><td>5</td><td>14.1%</td><td>22.6%</td></tr>
+                            <tr><td>10</td><td>26.3%</td><td>40.1%</td></tr>
+                            <tr><td>20</td><td>45.6%</td><td>64.2%</td></tr>
+                            <tr><td>30</td><td>59.9%</td><td>78.5%</td></tr>
+                            <tr><td>50</td><td>78.2%</td><td>92.3%</td></tr>
+                            <tr><td>75</td><td>89.8%</td><td>97.9%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Expected rolls for any Rare: about <strong>33</strong> at 3% (50% of players by roll 23, 90% by roll 76) and <strong>20</strong> at 5% (50% by roll 14, 90% by roll 45). Formula: <strong>1 − (1 − p)<sup>n</sup></strong>. The Arrow Shards card says “around 3%”, so treat that column as approximate.</p>
             </div>
         </section>
 
@@ -371,10 +451,54 @@
             </div>
         </section>
 
+        <section id="verification" style="margin-top:40px;">
+            <h2 class="section-title" id="verification-heading">Verification &amp; Source</h2>
+            <div class="sketch-card">
+                <div class="data-table-wrapper">
+                    <table class="data-table">
+                        <tbody>
+                            <tr>
+                                <td><strong>Game version</strong></td>
+                                <td>Bridger: Western II. This wiki labels the current build 2026 Alpha. Official Trello does not publish a version string on The World, Stand Info, or Arrow Shards cards.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Drop rate</strong></td>
+                                <td>No rate is published for The World itself. Rare Stand chance: around 3% from arrows (Arrow Shards card); 5% rare / 95% common, noted as different from arrow rates (Stand Info card). Arrow Shard fishing: Legendary 0.2%, or 0.4% with bait (Fishing Rod card).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Sample size</strong></td>
+                                <td>None. This wiki has not published an in-game sample of Stand rolls. The Corpse Part hold success of about 15–20% is a community estimate, not a Trello figure.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Data collection method</strong></td>
+                                <td>Official Trello card text read from a full board snapshot taken December 23, 2026, and compared line by line with this page.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Last verified date</strong></td>
+                                <td>December 23, 2026</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Official Trello / in-game source</strong></td>
+                                <td>
+                                    <a href="https://trello.com/c/NjPeSxIj" target="_blank" rel="noopener noreferrer">The World</a> (moveset; last activity December 2, 2026);
+                                    <a href="https://trello.com/c/ASjmceYJ/187-stand-info" target="_blank" rel="noopener noreferrer">Stand Info</a> (rarities and rare chance; November 28, 2026);
+                                    <a href="https://trello.com/c/ejwBKp0q/156-arrow-shards" target="_blank" rel="noopener noreferrer">Arrow Shards</a> (November 29, 2026);
+                                    <a href="https://trello.com/c/SWSzB0KC/589-stand-arrows" target="_blank" rel="noopener noreferrer">Stand Arrows</a> (December 22, 2026);
+                                    <a href="https://trello.com/c/rF1RWHaF/145-fishing-rod" target="_blank" rel="noopener noreferrer">Fishing Rod</a> (December 1, 2026);
+                                    <a href="https://trello.com/c/gUUKisli" target="_blank" rel="noopener noreferrer">The World skins</a> (November 6, 2026).
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin-top:12px;">If a live in-game result differs from these Trello cards, the in-game result should replace the card text after it is rechecked.</p>
+            </div>
+        </section>
+
         <section id="sources" style="margin-top:40px;">
             <h2 class="section-title">📌 Sources & Last Verified</h2>
             <div class="sketch-card">
-                <p style="margin:0;">Last verified: <strong>December 22, 2026</strong>. Moveset numbers are taken from the official The World Trello card dated December 2, 2026. See <a href="/about/">our methodology</a>.</p>
+                <p style="margin:0;">Last verified: <strong>December 23, 2026</strong>. Moveset numbers are taken from the official The World Trello card dated December 2, 2026. Rarity and roll chances come from the Stand Info and Arrow Shards cards linked in Verification &amp; Source. See <a href="/about/">our methodology</a>.</p>
             </div>
         </section>
 
