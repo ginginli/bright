@@ -189,6 +189,10 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [Secondary Weapons - Bridger Western Complete Guide 2026](https://bridgerwestern.cc/weapons/secondary-weapons/): Complete secondary weapons: Mares Leg, Tommy Gun, DB Shotgun, Sabre. Tier 3 requirement, stats, and best secondary weapons for combat 2026.
 - [Specialty Bridger Western 2026 - Spin &amp; Shabon](https://bridgerwestern.cc/weapons/specialty/): Specialty classes in Bridger Western from official Trello: Spin from Gyro, Shabōn Hamon from Will Zeppeli, and Wrecking Ball from Wekapipo.
 - [Weapon Mechanics - Bridger Western Complete System Guide](https://bridgerwestern.cc/weapons/weapon-mechanics/): Master weapon mechanics: tier 3 dual wield, Stand penalty, revolver reloads, and combat systems. Complete guide to Bridger Western weapons 2026.
+- [Bridger Western Alignments – All Factions Guide 2026](https://bridgerwestern.cc/alignments/): All Bridger Western alignments explained: Inlaw, Outlaw, and Vampire. Spawn locations, abilities, how to switch, and which faction to choose.
+- [Bridger Western Inlaw – Alignment Guide, Spawns & Tips 2026](https://bridgerwestern.cc/alignments/inlaw/): Inlaw alignment in Bridger Western: Main Town and Digsite spawns, full NPC access, how to switch from Outlaw, and beginner tips.
+- [Bridger Western Outlaw – Alignment Guide, Spawns & Tips 2026](https://bridgerwestern.cc/alignments/outlaw/): Outlaw alignment in Bridger Western: remote spawns, Outlaw Hideout dealer, Moola farming routes, and how to switch from Inlaw.
+- [Bridger Western Alignments FAQ – Inlaw, Outlaw & Vampire Questions 2026](https://bridgerwestern.cc/alignments/faq/): Common alignment questions answered: how to switch, Inlaw vs Outlaw differences, Vampire obtainment, spawn locations, and NPC access.
 
 
 ## Key Game Mechanics
