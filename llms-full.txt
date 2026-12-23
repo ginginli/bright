@@ -397,17 +397,17 @@ Gyro Bridger Western 2026 – Spin NPC Spawn &amp; Quest Home → Locations → 
 
 ---
 
-**Horse Guide - Stats, Rarities & Stables in BW 2026**
+**Horse Guide – Legendary Odds, Stats & Stables in BW 2026**
 URL: https://bridgerwestern.cc/locations/horses/
 Last Updated: 2026-12-23
 
-Horse Guide – Stats, Rarities & Stables in BW 2026 Ride across the frontier... Bridger Western Horse Database Horse Stables Stats, Rarities & Locations Everything you need to know about horses in Ridge B Valley. Stats, rarities, and where to find Horse Stables. On This Page ▾ On This Page 📊 Horse Stats How to View Horse Stats Press M while mounted to see your horse's stats and name on the bottom left of the screen. Horse Stats — Range: 0.85 to 1.25 • Speed: How fast your horse can run • Stamina...
+Official Trello Horse Stables card: you spawn with a Mule (press H). Horse Stables NPCs at Main Town and Outlaw Camp offer horses for 150 to around 1,500 Moola; a reroll costs 20 Moola. Rarity per horse: Common 99.92%, LEGENDARY 0.07%, MYTHICAL 0.01% (about 1,250 rerolls on average for Legendary or better). Legendary gets 1 stat boost, Mythical 2, raising a stat past the 1.25 cap to 1.4; boosts apply to existing stats. Stats (press M): Speed, Stamina, Jump, Damage, Scale, Turn, from 0.85 to 1.25. There are no Rare or Epic horse tiers. A True Cowboy card: lasso auto-targets players on horseback, 17% more gun damage on horseback.
 
 ---
 
 **Locations Guide - NPCs, Shops & Services in BW 2026**
 URL: https://bridgerwestern.cc/locations/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Locations Guide – NPCs, Shops & Services in BW 2026 Horse Stables | 🏦 Banker | ✂️ Barbershop | 👔 Tailor | ⚒️ Blacksmith | Complete NPC & Shop Guide"> Navigate the frontier... Bridger Western Locations Database Locations & NPCs Complete Guide to Shops & Services Find all NPCs, shops, and services in Ridge B Valley. Gun Store, Mud Witch , Horse Stables, Banker, and more. On This Page ▾ On This Page Quick Answer Bridger Western Locations & NPCs — shop and service locations, horse stables, boss sp...
 
@@ -739,7 +739,7 @@ Emperor Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → Em
 URL: https://bridgerwestern.cc/stands/faq/
 Last Updated: 2026-12-23
 
-Bridger Western Stands FAQ – Common Questions 2026 Home → Stands → Stands FAQ All your Stand questions answered... Bridger Western Stands Help Center Stands FAQ Questions & Troubleshooting Complete answers to common Stand questions. Get help with acquisition problems, troubleshoot issues, avoid beginner mistakes, and find solutions to Stand-related challenges. 🎯 Acquisition FAQ 🔧 Troubleshooting Quick Navigation 🎣 Acquisition FAQ Arrow Shards, Corpse Parts, drop rates ⚙️ Mechanics FAQ How Sta...
+Direct Answer: get a Stand from an Arrow Shard (Legendary fishing pull, 0.1–0.2% per cast, guaranteed Stand when standless) or by holding a Corpse Part until it merges (3+ players; 0.5% per pulse, capped at 50%). Official Trello: around 3% rare Stand from arrows, 5% rare / 95% common from other rolls, 5% Shiny, Tusk 6% from a Saint's Left Arm, D4C 16% from a Saint's Heart. Stands can be removed with Dogbane Herb at the Mud Witch, or traded by splitting a Rokakaka (both players tier 3). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1623,7 +1623,7 @@ Content: Complete guide to all NPCs, shops, and services in Ridge B Valley
 - Location: Various locations
 - Services: Horse replacement and information
 - Press M to view horse stats: Speed, Stamina, Jump, Damage, Scale, Turn
-- Horse rarities: Common, Rare, Epic, Legendary, Mythical
+- Horse rarities (official Trello): Common 99.92%, Legendary 0.07%, Mythical 0.01%
 - Mythical and Legendary horses have best stats
 
 **Flint | Blacksmith:**
@@ -1675,7 +1675,7 @@ URL: https://bridgerwestern.cc/locations/faq/
 - Banker: Provides item storage, but items NOT kept on server wipe
 - Customization costs: Tailor (15-30 Moola), Barbershop (15-25 Moola)
 - Horse stats: Press M to view Speed, Stamina, Jump, Damage, Scale, Turn
-- Horse rarities: Common, Rare, Epic, Legendary, Mythical (best stats)
+- Horse rarities (official Trello): Common 99.92%, Legendary 0.07%, Mythical 0.01%; Legendary and Mythical boost existing stats past the 1.25 cap to 1.4
 - Blacksmith: Repairs rusted Mares Leg for 1500 Moola, offers Can Questline
 - Spawn point change: 150 Moola at Spawn Point NPCs
 - Red Corner Fight Club: PvP fist fighting, lose = 300 Moola cost
