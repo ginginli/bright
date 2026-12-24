@@ -1192,7 +1192,7 @@
       "icon": "🏆"
     },
     {
-      "title": "Bridger Western Value List 2026",
+      "title": "Bridger Western Value List 2026 – Stand & Skin Trading Values",
       "url": "/stands/value-tier-list/",
       "category": "Stands",
       "keywords": [
@@ -1547,8 +1547,33 @@
         "ztw",
         "zwr"
       ],
-      "description": "Current Bridger Western value list: trading values for 176 Stands, skins, and adds. Official list last updated 11/8/2026, with abbreviations and stability tags.",
+      "description": "Bridger Western trading value list: 176 entries from S+ to B mirrored from the official Bridger trading list (updated 11/8/2026), with abbreviations, stability tags and trading adds. A trade-value list, not a combat ranking.",
       "icon": "💰"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/stands/value-tier-list/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "value list quick answer",
+        "most valuable skin",
+        "how values decided",
+        "value list vs tier list"
+      ],
+      "description": "Short answers: what the value list is, the most valuable entry (UD4C 10/10), what sets value, and how it differs from the Stand Tier List.",
+      "icon": "⚡"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/value-tier-list/#verification",
+      "category": "Stands",
+      "keywords": [
+        "value list source",
+        "value list last verified",
+        "value list sample size"
+      ],
+      "description": "Source sheet, tier counts, last verified date, and why official Trello does not cover trade values.",
+      "icon": "❓"
     },
     {
       "title": "How the Value List Works",
@@ -1624,15 +1649,15 @@
       "icon": "✅"
     },
     {
-      "title": "Related Stand Guides",
-      "url": "/stands/value-tier-list/#related-guides",
+      "title": "Related Questions",
+      "url": "/stands/value-tier-list/#related",
       "category": "Stands",
       "keywords": [
         "stand skins gallery",
         "stand rarity list",
         "discord coordination"
       ],
-      "description": "Related Bridger Western stand guides: skins gallery, rarity tier list and Discord coordination.",
+      "description": "Related Bridger Western guides and questions: skins gallery, stand tier list and Discord coordination.",
       "icon": "📚"
     },
     {
