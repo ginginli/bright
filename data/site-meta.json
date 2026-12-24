@@ -408,9 +408,21 @@
       "updated": "2026-11-03"
     },
     "/alignments/faq/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/guides/quests/road-to-spin/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/npcs/conspicuous-vampire/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/npcs/inconspicuous-vampire/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/npcs/vampire-insider/": {
+      "updated": "2026-12-23"
+    },
+    "/alignments/": {
       "updated": "2026-12-23"
     }
   }

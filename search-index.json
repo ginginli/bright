@@ -12462,12 +12462,12 @@
       "icon": "⭐"
     },
     {
-      "title": "Vampire Alignment Bridger Western 2026 – Tiers, Vials & Sins",
+      "title": "Vampire Bridger Western 2026 – Alignment, Tiers & Sins",
       "url": "/guides/vampire/",
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "How to become a vampire: Meteor Shard, Moe Wolff QTE failure, Core quests at 3/6/9 vials (about 40 vials minimum), tiers at 135/143/152/160 HP, moves, seven sins, Cloak and Day Walker Tonic.",
+      "description": "Moe Wolff vampire obtainment, Core quests at 3/6/9 vials and tiers at 135/143/152/160 HP. Listed quest fees sum to 96 vials, conflicting with Trello’s around-40 minimum; the full in-game budget remains unverified.",
       "keywords": "vampire bridger western, how to become a vampire bridger western, moe wolff vampire, core vampire progression, blood vials, vampire tiers, vampire sins, vampire cloak, day walker tonic",
       "icon": "📘"
     },
@@ -12477,7 +12477,7 @@
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Vampire obtainment steps, how Core progression and vial offerings work, how many vials it takes, and HP per tier.",
+      "description": "Vampire obtainment, Core offerings, tier HP and the unresolved conflict between Trello’s around-40-vial minimum and the 96-vial sum of listed quest fees.",
       "keywords": "vampire obtainment steps, core progression, how many blood vials, vampire tier hp",
       "icon": "⚡"
     },
@@ -14397,7 +14397,7 @@
       "category": "Locations",
       "section": "Locations",
       "type": "guide",
-      "description": "Vampire Insider NPC in Bridger Western: spawning NPC (Autumn only) that sells Wooden Stakes, Silver Ammo, and the Crossbow (after 4 Sunblessed Leaves). Same spawn locations as Wekapipo.",
+      "description": "Vampire Insider: Autumn-only NPC at Wekapipo's spawn locations. Trello lists 1/100 every 90 seconds with an increasing countdown chance. Buy stakes and silver ammo; bring 4 Sunblessed Leaves to unlock the Crossbow. Despawn time is unpublished.",
       "keywords": "vampire insider bridger western, vampire insider npc bridger western, where to find vampire insider bridger western, vampire insider guide 2026",
       "icon": "🩸"
     },
@@ -14617,7 +14617,7 @@
       "category": "Locations",
       "section": "Locations",
       "type": "guide",
-      "description": "Conspicuous Vampire in the Bridger Western Nether Realm sells the Vampire Cloak for 2,000 Moola. The cloak blocks sunlight burn, breaks after 1–2 hits and has a 70 second cooldown.",
+      "description": "Find the Conspicuous Vampire under the Nether Realm spawn bridge via Travel. Buy the Vampire Cloak for 2,000 Moola; it prevents sunlight burn, breaks after 1–2 hits and has a 70-second cooldown.",
       "keywords": "conspicuous vampire bridger western, vampire cloak, nether realm npc",
       "icon": "🧥"
     },
@@ -14627,7 +14627,7 @@
       "category": "Locations",
       "section": "Locations",
       "type": "guide",
-      "description": "Inconspicuous Vampire in the Bridger Western Nether Realm turns your blood bar into Blood Vials. Vials use 90% of the bar and are not lost on death or leave.",
+      "description": "The Inconspicuous Vampire creates Blood Vials in the Nether Realm via Travel. Creation uses 90% of a full or nearly full blood bar; vials survive death and leaving. Tier 1 Core access requires 3 vials.",
       "keywords": "inconspicuous vampire bridger western, blood vials, nether realm npc",
       "icon": "🧪"
     },
@@ -14652,23 +14652,23 @@
       "icon": "🔁"
     },
     {
-      "title": "Bridger Western Alignments – All Factions Guide 2026",
+      "title": "Bridger Western Alignments – All Four Factions Guide 2026",
       "url": "/alignments/",
       "category": "Alignments",
       "section": "Alignments",
       "type": "guide",
-      "description": "All Bridger Western alignments explained: Inlaw, Outlaw, and Vampire. Spawn locations, abilities, how to switch, and which faction to choose in 2026.",
-      "keywords": "Bridger Western alignments, Bridger Western factions, Bridger Western Inlaw, Bridger Western Outlaw, Bridger Western Vampire alignment, how to switch alignments Bridger Western",
+      "description": "All four Bridger Western alignments explained: Inlaw, Outlaw, Vampire, and Cleric. Spawn locations, differences, how to switch, and faction obtainment in 2026.",
+      "keywords": "Bridger Western alignments, Bridger Western factions, Bridger Western Inlaw, Bridger Western Outlaw, Bridger Western Vampire alignment, Bridger Western Cleric alignment, how to switch alignments Bridger Western",
       "icon": "⚖️"
     },
     {
-      "title": "Bridger Western Alignments FAQ – Inlaw, Outlaw & Vampire Questions 2026",
+      "title": "Bridger Western Alignments FAQ – Inlaw, Outlaw, Vampire & Cleric 2026",
       "url": "/alignments/faq/",
       "category": "Alignments",
       "section": "Alignments",
       "type": "guide",
-      "description": "Answers to the most common alignment questions in Bridger Western: how to switch, Inlaw vs Outlaw, Vampire obtainment, spawn locations, and more.",
-      "keywords": "Bridger Western alignments FAQ, Bridger Western Inlaw Outlaw difference, how to switch alignment Bridger Western, Bridger Western Vampire how to get, Bridger Western alignment switcher NPC",
+      "description": "Answers to common Bridger Western alignment questions: Inlaw vs Outlaw, Alignment Swapper cost and reset, Vampire and Cleric obtainment, spawn points, and NPC access.",
+      "keywords": "Bridger Western alignments FAQ, Bridger Western Inlaw Outlaw difference, how to switch alignment Bridger Western, Bridger Western Vampire how to get, Bridger Western Cleric how to get, Bridger Western alignment switcher NPC",
       "icon": "❓"
     },
     {

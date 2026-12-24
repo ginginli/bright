@@ -299,11 +299,11 @@ Upcoming Updates &amp; Dev Q&amp;A Notes 2026 – Bridger Western Home → Guide
 
 ---
 
-**Vampire Bridger Western 2026 - Alignment, Tiers &amp; Sins**
+**Vampire Bridger Western 2026 – Alignment, Tiers & Sins**
 URL: https://bridgerwestern.cc/guides/vampire/
 Last Updated: 2026-12-23
 
-Direct Answer: you become a vampire in Bridger Western through Moe Wolff — hold a Meteor Shard at night in his dwelling behind Ridge B. County, help defeat him while dealing at least 10% or the most damage in the last 30 seconds, then interact with him again and fail the QTE struggle. You keep your Stand, throwables and money but lose access to most NPCs. Progression runs through the Core in the nether realm with blood vials: 3 quests at 3 vials each for Tier 2, 4 at 6 vials each for Tier 3 and 7 at 9 vials each for Tier 4 — about 40 vials minimum, 1 vial per quest reroll and 2 per move card change. Each tier-up needs a trial, HP goes 135 → 143 → 152 → 160 and every tier opens one more move slot. Last verified 2026-12-23 against official Trello.
+Direct Answer: Vampire is a Bridger Western alignment gained through Moe Wolff: hold a Meteor Shard at night in his dwelling behind Ridge B. County, help defeat Moe while dealing at least 10% or the most damage in the last 30 seconds, then interact with him again and fail the QTE struggle. You keep your Stand, throwables and money, but lose the ability to interact with most NPCs. Progression runs through the Core in the nether realm, paid for with blood vials: 3 quests at 3 vials each take you to Tier 2, 4 quests at 6 vials each to Tier 3, and 7 quests at 9 vials each to Tier 4, which totals 96 vials by arithmetic from those fees. The Blood Vials card also says "around 40 minimum", so the source conflicts and the actual full-progression budget remains unverified. Each tier-up needs a trial first, and HP climbs from 135 at Tier 1 to 160 at Tier 4 while one more move slot opens per tier. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -2106,7 +2106,7 @@ Oh Lonesome Me in Bridger Western. 100% corpse part while holding a lasso. Moves
 
 ## Vampire Alignment
 URL: https://bridgerwestern.cc/guides/vampire/
-Vampire obtainment through Moe Wolff, Core quests and vials (about 40 minimum), tiers 135–160 HP, moves, seven sins, Cloak, and Day Walker Tonic.
+Moe Wolff vampire obtainment, Core quests at 3/6/9 vials and tiers at 135/143/152/160 HP. Listed quest fees sum to 96 vials, conflicting with Trello’s around-40 minimum; the full in-game budget remains unverified.
 
 ## Quests
 URL: https://bridgerwestern.cc/guides/quests/
@@ -2192,9 +2192,11 @@ Astronomer NPC in Bridger Western: only appears at night on a cliff in Outlaw Hi
 URL: https://bridgerwestern.cc/locations/npcs/bridger-post-girl/
 Bridger Post Girl NPC in Bridger Western: Deliver 10 Letters quest rewards 1,000 Moola and 35 EXP. Located in the Bridger Post building at Ridge B. County.
 
-## Conspicuous Vampire NPC
+## Bridger Western Conspicuous Vampire NPC – Vampire Cloak 2026
 URL: https://bridgerwestern.cc/locations/npcs/conspicuous-vampire/
-Conspicuous Vampire in the Bridger Western Nether Realm sells the Vampire Cloak for 2,000 Moola. The cloak blocks sunlight burn, breaks after 1–2 hits and has a 70 second cooldown.
+Last Updated: 2026-12-23
+
+Direct Answer: The Conspicuous Vampire sells the Vampire Cloak (vampire poncho) for 2,000 Moola in the Nether Realm, under the start of the bridge at the spawn area reached with Travel. The cloak prevents sunlight burn while intact, but is destroyed after 1–2 hits, depending on the source, and has a 70-second cooldown. It is a purchased item, not a random drop. Do not confuse this seller with the Inconspicuous Vampire, who creates Blood Vials from a vampire's blood bar. Last verified 2026-12-23 against official Trello.
 
 ## Doctor NPC
 URL: https://bridgerwestern.cc/locations/npcs/doctor/
@@ -2208,9 +2210,11 @@ Flint the Blacksmith in Bridger Western: Can Questline (3/4/6 hits, +100 Moola +
 URL: https://bridgerwestern.cc/locations/npcs/hat-vendor/
 Hat Vendor NPC in Bridger Western: found outside Coyote General Store, rolls your hat appearance for 150 Moola. Also one of the ten stops in the Deliver 10 Letters quest.
 
-## Inconspicuous Vampire NPC
+## Bridger Western Inconspicuous Vampire NPC – Blood Vials 2026
 URL: https://bridgerwestern.cc/locations/npcs/inconspicuous-vampire/
-Inconspicuous Vampire in the Bridger Western Nether Realm turns your blood bar into Blood Vials. Vials use 90% of the bar and are not lost on death or leave.
+Last Updated: 2026-12-23
+
+Direct Answer: The Inconspicuous Vampire creates Blood Vials for vampires in the Nether Realm, reached with the Travel tool. Your blood bar must be full or a little less, and creating a vial empties 90% of the bar. Both of the NPC's two dialogue options lead to vial creation, and the resulting vials are not lost on death or leaving. Blood Vials are currency for the Core; at Tier 1 you must possess 3 vials before speaking to the Core, or it instantly kills you. Last verified 2026-12-23 against official Trello.
 
 ## Jailer (Gabriel) NPC
 URL: https://bridgerwestern.cc/locations/npcs/jailer/
@@ -2240,9 +2244,11 @@ Seamstress NPC in Bridger Western (Tailor Shop): roll Advanced Ponchos with Ponc
 URL: https://bridgerwestern.cc/locations/npcs/the-professional/
 The Professional NPC in Bridger Western: located at a vantage point in Greenlands (right edge of map). Assigns the Sniper Quest. Complete it to earn his reward.
 
-## Vampire Insider NPC
+## Bridger Western Vampire Insider NPC – Stakes, Silver Ammo & Crossbow 2026
 URL: https://bridgerwestern.cc/locations/npcs/vampire-insider/
-Vampire Insider NPC in Bridger Western: spawning NPC (Autumn only) that sells Wooden Stakes, Silver Ammo, and the Crossbow (after 4 Sunblessed Leaves). Same spawn locations as Wekapipo.
+Last Updated: 2026-12-23
+
+Direct Answer: The Vampire Insider is an Autumn-only spawning NPC who shares Wekapipo's spawn pattern and locations. Official Trello lists a 1/100 spawn chance every 90 seconds, a red server-wide message, and a limit of one Insider per server, but also says the chance becomes more common as the countdown progresses. The NPC sells Wooden Stakes and Silver Ammo; bringing 4 Sunblessed Leaves unlocks the Crossbow purchase, and the Wooden Stake card lists a 100 Moola price. The despawn time is written as ??? minutes, so no exact lifetime or guaranteed wait is published. Last verified 2026-12-23 against official Trello.
 
 ## Vance NPC
 URL: https://bridgerwestern.cc/locations/npcs/vance/
@@ -2274,7 +2280,11 @@ Tree chopping guide for Bridger Western: Lumberjack NPC location, Axe (250 Moola
 
 ## Alignments
 URL: https://bridgerwestern.cc/alignments/
-All Bridger Western alignments explained: Inlaw, Outlaw, and Vampire. Spawn locations, abilities, how to switch, and which faction to choose in 2026.
+Last Updated: 2026-12-23
+
+Direct Answer: Bridger Western has four alignments: Inlaw, Outlaw, Vampire, and Cleric. Inlaw and Outlaw are chosen at character creation: Inlaws get slight Lasso auto-tracking and choose Ridge B. County or Digsite, while Outlaws throw three Dynamites per throw instead of one and choose five spawns across the map (Campsite, Outlaw Hideout, Outlaw Hills, Red Corner, Sandtown). Vampire (Vampire Ruins / Ominous Cave) and Cleric (The Crucible) are unlocked through quests. The Alignment Swapper behind the Grand Hotel in Ridge B. County switches Inlaw ↔ Outlaw for 500 Moola and resets EXP and Tier; it does not handle Vampire or Cleric. Last verified 2026-12-23 against official Trello.
+
+---
 
 ## Inlaw
 URL: https://bridgerwestern.cc/alignments/inlaw/
@@ -2286,4 +2296,8 @@ Bridger Western Outlaw alignment guide: spawn locations, Outlaw Hideout, Moola f
 
 ## Alignments FAQ
 URL: https://bridgerwestern.cc/alignments/faq/
-Answers to the most common alignment questions in Bridger Western: how to switch, Inlaw vs Outlaw, Vampire obtainment, spawn locations, and more.
+Last Updated: 2026-12-23
+
+Direct Answer: Bridger Western has four alignments: Inlaw, Outlaw, Vampire, and Cleric. Inlaw and Outlaw are chosen at creation and differ mainly in spawn points and utilities: Inlaws get slight Lasso auto-tracking and choose Ridge B. County or Digsite; Outlaws throw three Dynamites per throw and choose five spawns across the map. The Alignment Swapper behind the Grand Hotel in Ridge B. County switches Inlaw ↔ Outlaw for 500 Moola and resets EXP and Tier. Vampire is obtained by failing Moe Wolff's QTE and can revert to human through Pucci with 3 Arrow Shards at Tier 3 with a Stand, while Cleric is obtained through the Cleric NPC quest. Last verified 2026-12-23 against official Trello.
+
+---
