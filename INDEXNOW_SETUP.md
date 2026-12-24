@@ -105,17 +105,21 @@ curl -X POST "https://api.indexnow.org/indexnow" \
 ### 步骤 3：设置 GitHub Actions 自动化
 **目标：** 每次部署后自动提交到 IndexNow
 
-`.github/workflows/indexnow.yml` 在 `main` 推送后运行 `python3 scripts/submit-indexnow.py --wait`：
+`.github/workflows/indexnow.yml` 在 `main` 推送后运行 `python3 scripts/submit-indexnow.py --wait --changed-only --base-ref <before-sha>`：
 
 1. 等待密钥文件上线
 2. 等待线上 `sitemap.xml` 包含本次仓库里的 URL
-3. 把返回 HTTP 200 的 sitemap URL（含首页）提交到 IndexNow
+3. 通过 `git diff` 找出本次 push 改动的 `index.html` 对应 URL，以及 `sitemap.xml` 里新增的 URL（仅提交这些，避免每次全量重提）
+4. 确认返回 HTTP 200 后提交到 IndexNow
+
+手动触发 `workflow_dispatch` 时仍为全量提交。若 `base-ref` 不可用（如首次推送、force push），脚本会自动回退为全量提交。
 
 新页面只要写入 `sitemap.xml`，部署后就会被自动提交，不必再改工作流里的 URL 清单。本地可运行：
 
 ```bash
 ./indexnow-submit.sh --dry-run
 ./indexnow-submit.sh
+./indexnow-submit.sh --changed-only --base-ref HEAD~1 --dry-run
 ```
 
 ---

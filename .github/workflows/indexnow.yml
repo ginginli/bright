@@ -12,8 +12,17 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Wait for deploy and submit live sitemap URLs
+      - name: Submit changed URLs after deploy
+        if: github.event_name == 'push'
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python3 scripts/submit-indexnow.py --wait --changed-only --base-ref "${{ github.event.before }}"
+
+      - name: Submit full sitemap after deploy
+        if: github.event_name == 'workflow_dispatch'
         env:
           PYTHONUNBUFFERED: "1"
         run: python3 scripts/submit-indexnow.py --wait

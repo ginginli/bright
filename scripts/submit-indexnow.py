@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
@@ -124,14 +125,49 @@ def wait_for_sitemap(attempts: int, delay: int) -> list[str]:
     raise SystemExit("Live sitemap.xml did not become available.")
 
 
-def collect_submit_urls(sitemap_urls: list[str]) -> list[str]:
-    candidates: list[str] = []
-    seen: set[str] = set()
-    for url in [HOMEPAGE, *sitemap_urls]:
-        if url in seen or not same_host(url):
-            continue
-        seen.add(url)
-        candidates.append(url)
+def git(args: list[str]) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(["git", "-C", str(REPO_ROOT), *args], capture_output=True, text=True)
+
+
+def file_to_url(path: str) -> str | None:
+    if path == "index.html":
+        return HOMEPAGE
+    if path.endswith("/index.html"):
+        return f"{SITE_URL}/{path[: -len('index.html')]}"
+    return None
+
+
+def changed_urls_since(base_ref: str, sitemap_urls: list[str]) -> list[str] | None:
+    """Sitemap URLs whose HTML file or sitemap entry changed since base_ref.
+
+    Returns None when base_ref is unusable so the caller falls back to a full submit.
+    """
+    if not base_ref or set(base_ref) == {"0"}:
+        return None
+    if git(["cat-file", "-e", f"{base_ref}^{{commit}}"]).returncode != 0:
+        return None
+    diff = git(["diff", "--name-only", "--diff-filter=d", base_ref, "HEAD"])
+    if diff.returncode != 0:
+        return None
+    changed_files = [line.strip() for line in diff.stdout.splitlines() if line.strip()]
+
+    changed: set[str] = set()
+    for path in changed_files:
+        url = file_to_url(path)
+        if url:
+            changed.add(url)
+
+    if "sitemap.xml" in changed_files:
+        old = git(["show", f"{base_ref}:sitemap.xml"])
+        if old.returncode == 0:
+            old_urls = set(parse_locs(old.stdout.encode("utf-8")))
+            changed.update(url for url in sitemap_urls if url not in old_urls)
+
+    return [url for url in [HOMEPAGE, *sitemap_urls] if url in changed and same_host(url)]
+
+
+def collect_submit_urls(candidates: list[str]) -> list[str]:
+    candidates = list(dict.fromkeys(url for url in candidates if same_host(url)))
 
     live: list[str] = []
     skipped: list[tuple[str, str]] = []
@@ -143,7 +179,7 @@ def collect_submit_urls(sitemap_urls: list[str]) -> list[str]:
         else:
             skipped.append((url, "not HTTP 200"))
 
-    print(f"Sitemap candidates: {len(candidates)}")
+    print(f"Candidates: {len(candidates)}")
     print(f"Live URLs to submit: {len(live)}")
     if skipped:
         print("Skipped:")
@@ -198,6 +234,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Submit live sitemap URLs to IndexNow")
     parser.add_argument("--wait", action="store_true", help="Wait until key file and sitemap are deployed")
     parser.add_argument("--dry-run", action="store_true", help="Print URLs without submitting")
+    parser.add_argument(
+        "--changed-only",
+        action="store_true",
+        help="Submit only URLs changed since --base-ref (falls back to full submit if the ref is unusable)",
+    )
+    parser.add_argument("--base-ref", default="", help="Git ref to diff against for --changed-only (default HEAD~1)")
     parser.add_argument("--attempts", type=int, default=48)
     parser.add_argument("--delay", type=int, default=10)
     args = parser.parse_args()
@@ -215,7 +257,22 @@ def main() -> int:
         sitemap_urls = parse_locs(body)
         print(f"Read {len(sitemap_urls)} URLs from live sitemap.")
 
-    urls = collect_submit_urls(sitemap_urls)
+    if args.changed_only:
+        base_ref = args.base_ref or "HEAD~1"
+        changed = changed_urls_since(base_ref, sitemap_urls)
+        if changed is None:
+            print(f"Base ref unavailable ({base_ref}); falling back to full sitemap submission.")
+            candidates = [HOMEPAGE, *sitemap_urls]
+        elif not changed:
+            print(f"No HTML or sitemap changes since {base_ref}; nothing to submit.")
+            return 0
+        else:
+            print(f"Changed since {base_ref}: {len(changed)} URL(s).")
+            candidates = changed
+    else:
+        candidates = [HOMEPAGE, *sitemap_urls]
+
+    urls = collect_submit_urls(candidates)
     submit(urls, dry_run=args.dry_run)
     return 0
 
