@@ -165,7 +165,7 @@ rg -n "15-20%|Not yet implemented|permanent" path/index.html   # 抽查常见错
 - `ae39c3a`：`stands/value-tier-list/` 改造（Direct / Quick Answer、Verification、交易价值与战斗排名口径区分）。
 - `8e9860e`：`guides/cleric/obtainment/` 改造（本规范亦在此提交创建）——任务四步、三处圣所、念珠配方、竞技场重试、NPC 位置 `???`；新增 Direct / Quick Answer、Verification（明确「无掉落率」）、Sources、Related Questions；删除底部 SEO 区块与重复 FAQ 问答；390/1280 已验证（scrollWidth 等于视口宽）。
 - `43996c7`：`guides/vampire/` 改造（Trello 列表 `Vampire Alignment`）——Direct / Quick Answer、Verification、Core 与血瓶事实对齐官方 Trello；索引已同步。
-- 本批提交：`guides/quests/road-to-spin/` 改造——Direct Answer、Quick Answer（4 问）、Probability Table（Gyro 1/100 每 90 秒、True Man NPC 10–20% 稀有遭遇）、Verification（固定 6 行，明确无掉落率、Sample size 为 None、5–10 次系 1÷p 派生）、Sources、Related Questions；删重复 FAQPage 与 SEO 区块。事实逐条回查 6 张卡：`oX3MpNXQ`、`sIERgpnd`、`wm3k9pH3`、`mYDl1PdB`、`vJjAZlel`、`JWoWsCjo`。3 列概率表也加 `prob-wide`（390px 横向滚动），补齐概率表样式块两条规则，meta/og/twitter/Article description 与 hero subtitle 同步新文案。索引（llms / llms-full / search-index / sitemap / site-meta）已同步；390/1280 双宽度、`validate-links.py` MISS 0、JSON-LD 三块、FAQPage 6 问均已验证。
+- `bb0e026`：`guides/quests/road-to-spin/` 改造——Direct Answer、Quick Answer（4 问）、Probability Table（Gyro 1/100 每 90 秒、True Man NPC 10–20% 稀有遭遇）、Verification（固定 6 行，明确无掉落率、Sample size 为 None、5–10 次系 1÷p 派生）、Sources、Related Questions；删重复 FAQPage 与 SEO 区块。事实逐条回查 6 张卡：`oX3MpNXQ`、`sIERgpnd`、`wm3k9pH3`、`mYDl1PdB`、`vJjAZlel`、`JWoWsCjo`。3 列概率表也加 `prob-wide`（390px 横向滚动），补齐概率表样式块两条规则，meta/og/twitter/Article description 与 hero subtitle 同步新文案。索引（llms / llms-full / search-index / sitemap / site-meta）已同步；390/1280 双宽度、`validate-links.py` MISS 0、JSON-LD 三块、FAQPage 6 问均已验证。
 
 工作区状态：本批提交并推送后干净。`.workbuddy/` 是本地工作记忆目录，已加入 `.gitignore`，不入库。
 
