@@ -10068,119 +10068,114 @@
       "icon": "📚"
     },
     {
-      "title": "Complete Beginner Guide",
+      "title": "Bridger Western Beginner Guide – Start Here 2026",
       "url": "/guides/beginner-guide/",
       "category": "Guides",
-      "keywords": [
-        "beginner guide",
-        "complete beginner guide",
-        "character creation",
-        "starting money",
-        "horse selection",
-        "early game",
-        "first hour loop"
-      ],
-      "description": "Complete Beginner Guide - Start your journey in Ridge B Valley with comprehensive beginner tutorial",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Create a character, choose Outlaw or Inlaw, pick a spawn, buy a rod (150 Moola) and bait (10 Moola), fish (Legendary 0.2%, 0.4% with bait), upgrade a horse (150-1,500 Moola), and get free cards at Tier 2 and Tier 3.",
+      "keywords": "bridger western beginner guide, bridger western how to start, bridger western new player, bridger western moola farming, bridger western red corner spawn",
       "icon": "🎮"
     },
     {
-      "title": "Step 1: Character Creation",
-      "url": "/guides/beginner-guide/#step-1-character-creation",
+      "title": "Quick Answer",
+      "url": "/guides/beginner-guide/#quick-answer",
       "category": "Guides",
-      "keywords": [
-        "character creation",
-        "create character",
-        "alignment",
-        "outlaw",
-        "inlaw",
-        "spawn point",
-        "red corner"
-      ],
-      "description": "Step 1: Character Creation - Create character, select alignment, and choose spawn point",
+      "section": "Guides",
+      "type": "guide",
+      "description": "What to do first, Outlaw vs Inlaw, early Moola routes, and how to get your first card at the Mud Witch in the Swamp.",
+      "keywords": "bridger western beginner quick answer, outlaw or inlaw, first card mud witch",
+      "icon": "⚡"
+    },
+    {
+      "title": "Probability Table",
+      "url": "/guides/beginner-guide/#probability",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Official rates behind the early route: fishing rarities (Legendary 0.2%, 0.4% with Bait), ~3% rare Stand from Arrow Shards, Mares Leg, and Horse Stables rarity.",
+      "keywords": "bridger western fishing odds, legendary fishing chance, horse stables rarity, arrow shard rare chance",
+      "icon": "🎲"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/beginner-guide/#verification",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Beginner guide sources: Trello cards for character creation, alignments, spawn points, early Moola, fishing, horses, the Mud Witch and cards, plus the last verified date.",
+      "keywords": "bridger western beginner guide source, trello cards, last verified",
+      "icon": "❓"
+    },
+    {
+      "title": "Step 1: Character Creation & Alignment",
+      "url": "/guides/beginner-guide/#character-creation",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Choose gender, alignment and spawn point, then get a random name and appearance. Inlaws get Lasso auto-tracking and Ridge B. County or Digsite; Outlaws throw three Dynamites and pick from five spawns.",
+      "keywords": "bridger western character creation, alignment, outlaw vs inlaw, lasso, dynamite",
       "icon": "🎮"
     },
     {
-      "title": "Step 2: Initial Moola Strategy",
-      "url": "/guides/beginner-guide/#step-2-initial-moola-strategy",
+      "title": "Step 2: Spawn Point Strategy",
+      "url": "/guides/beginner-guide/#spawn-strategy",
       "category": "Guides",
-      "keywords": [
-        "moola strategy",
-        "starting money",
-        "wipe strategy",
-        "money management",
-        "fishing start"
-      ],
-      "description": "Step 2: Initial Moola Strategy - Manage starting money and implement wipe strategy if needed",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Change spawn at the Spawn Point NPC for 150 Moola, 30% chance to move when dying there, and the full list of Inlaw and Outlaw spawns.",
+      "keywords": "bridger western spawn locations, red corner spawn, spawn point npc, 150 moola",
+      "icon": "📍"
+    },
+    {
+      "title": "Step 3: Starting Moola & Early Income",
+      "url": "/guides/beginner-guide/#starting-moola",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Starting Moola (50-500, earlier wiki copy), Wipe reroll, and Trello's early routes: killing players, NPC ambushes, the Can Quest and the Red Corner Fight Club.",
+      "keywords": "bridger western starting moola, wipe strategy, can quest, red corner fight club, early moola",
       "icon": "💰"
     },
     {
-      "title": "Step 3: Fishing Start",
-      "url": "/guides/beginner-guide/#step-3-fishing-start",
+      "title": "Step 4: Start Fishing",
+      "url": "/guides/beginner-guide/#fishing-start",
       "category": "Guides",
-      "keywords": [
-        "fishing start",
-        "fishing priority",
-        "safest moola source",
-        "dog bane fishing",
-        "fishing basics"
-      ],
-      "description": "Step 3: Fishing Start - Begin with fishing for safe Moola farming without PvP risk",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Fishing Rod 150 Moola, Bait 10 Moola, fish at any water source. Golden Bass, Arrow Shards and the rusted Mares Leg (refurbish at Flint for 1,500 Moola).",
+      "keywords": "bridger western fishing guide, fishing rod 150, bait 10, golden bass, mares leg, arrow shard",
       "icon": "🎣"
     },
     {
-      "title": "Step 4: Horse Upgrade",
-      "url": "/guides/beginner-guide/#step-4-horse-upgrade",
+      "title": "Step 5: Upgrade Your Horse",
+      "url": "/guides/beginner-guide/#horse-upgrade",
       "category": "Guides",
-      "keywords": [
-        "horse upgrade",
-        "better horse",
-        "horse selection",
-        "rich b county",
-        "horse water tech"
-      ],
-      "description": "Step 4: Horse Upgrade - Get a better horse and master horse water technology",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Horse Stables at Main Town and Outlaw Camp: 150 to around 1,500 Moola, 20 Moola reroll, 800+ ideal range, Common 99.92%, LEGENDARY 0.07%, MYTHICAL 0.01%.",
+      "keywords": "bridger western horse upgrade, horse stables, horse price, horse reroll, horse water tech",
       "icon": "🐎"
     },
     {
-      "title": "Step 5: Unlocking Cards",
-      "url": "/guides/beginner-guide/#step-5-unlocking-cards",
+      "title": "Step 6: Get Cards at the Mud Witch",
+      "url": "/guides/beginner-guide/#first-card",
       "category": "Guides",
-      "keywords": [
-        "unlocking cards",
-        "mud witch",
-        "card system",
-        "tarot cards",
-        "card builds"
-      ],
-      "description": "Step 5: Unlocking Cards - Visit Mud Witch in swamp to unlock Tarot Card system",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Mud Witch in the Swamp: free 1-of-3 card choices at Tier 2, Tier 3 and completing Tier 3 at 350 EXP; current max 6 cards; earlier wiki copy lists 150 Moola per roll.",
+      "keywords": "bridger western cards, mud witch, tier 2 card, 350 exp, six cards",
       "icon": "🃏"
     },
     {
-      "title": "Quick Reference Checklist",
-      "url": "/guides/beginner-guide/#quick-reference-checklist",
+      "title": "Quick Start Checklist",
+      "url": "/guides/beginner-guide/#checklist",
       "category": "Guides",
-      "keywords": [
-        "quick reference",
-        "checklist",
-        "beginner checklist",
-        "progression guide"
-      ],
-      "description": "Quick Reference Checklist - Essential checklist for new players starting Bridger Western",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Step-by-step checklist for new players: character, spawn, rod and bait, fishing, horse, Mud Witch and card tiers.",
+      "keywords": "bridger western beginner checklist, quick start checklist",
       "icon": "✅"
-    },
-    {
-      "title": "Pro Tips from Guide Videos",
-      "url": "/guides/beginner-guide/#pro-tips-from-guide-videos",
-      "category": "Guides",
-      "keywords": [
-        "pro tips",
-        "guide videos",
-        "game understanding",
-        "money management",
-        "fishing priority"
-      ],
-      "description": "Pro Tips from Guide Videos - Expert advice from Bridger Western guide creators",
-      "icon": "💡"
     },
     {
       "title": "Complete Controls & Keybinds Guide",

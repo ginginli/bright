@@ -147,11 +147,11 @@ Bridger Western Appearance 2026 – Names, Faces &amp; Hats Home → Guides → 
 
 ---
 
-**Bridger Western Beginner Guide - Start Here 2026**
+**Bridger Western Beginner Guide – Start Here 2026**
 URL: https://bridgerwestern.cc/guides/beginner-guide/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
-Bridger Western Beginner Guide – Start Here 2026 Home → Guides → Beginner Guide Start your journey in Ridge B Valley... Bridger Western Beginner Guide Complete Beginner Guide Start Here – Step by Step Everything you need to start in Ridge B Valley. Character creation, spawn strategy, Moola farming, horse upgrade, and your first card. ⌨️ Controls Guide → On This Page ▾ On This Page 🎮 Step 1: Character Creation & Alignment Creating Your Character When you first enter the game, select Create Chara...
+Direct Answer: to start in Bridger Western, create a character with an alignment and spawn point — gender, alignment and spawn are chosen at creation, while name and appearance are random. This wiki's editorial pick is Outlaw with the Red Corner spawn: Outlaws can choose five spawns across the map and throw three Dynamites per throw, while Inlaws choose Ridge B. County or Digsite and get slight Lasso auto-tracking. Buy a Fishing Rod (150 Moola) and Bait (10 Moola) at Tackle Bait, fish at any water source (0.2% Legendary, 0.4% with bait), and sell common fish. At Horse Stables (Main Town or Outlaw Camp), horses cost 150 to around 1,500 Moola with a 20 Moola reroll and 800+ Moola as Trello's ideal range; in the Swamp the Mud Witch handles cards, and humans get a free choice of 1 of 3 at Tier 2, Tier 3 and completing Tier 3 at 350 EXP, with a current max of 6 cards. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1826,9 +1826,9 @@ Content: Complete collection of game guides covering beginner tutorials, control
 
 **Available Guides:**
 
-**Complete Beginner Guide**
+**Beginner Guide – Start Here 2026**
 URL: https://bridgerwestern.cc/guides/beginner-guide/
-Content: Comprehensive beginner tutorial covering character creation, starting money management, horse selection, early game priorities, and first-hour progression loop
+Content: Bridger Western beginner guide: create a character, choose Outlaw or Inlaw, pick a spawn, buy a rod (150 Moola) and bait (10 Moola), fish (Legendary 0.2%, 0.4% with bait), upgrade a horse (150–1,500 Moola), and get free cards at Tier 2 and Tier 3.
 
 **Controls & Keybinds Guide**
 URL: https://bridgerwestern.cc/guides/controls/
@@ -1991,17 +1991,17 @@ Community notes from June 7 and November 29, 2026. Later snapshot: Requiem stand
 URL: https://bridgerwestern.cc/guides/faq/
 
 **Getting Started:**
-- Should I choose Outlaw or Inlaw? → Choose Outlaw. More freedom, community-recommended. Currently minimal mechanical difference.
-- Where should I spawn as a beginner? → Always spawn at Red Corner. Closest to the fishing area for early Moola farming.
-- What should I do first? → Start fishing immediately. Safest way to earn Moola without PvP risk.
-- Starting Moola wipe strategy: Starting Moola is random 50–500. If you get less than 200–300, press Wipe in character menu and create a new character.
-- How much Moola for a good horse? → Only buy horses that cost 1,000+ Moola. Cheaper horses have poor stats.
+- Should I choose Outlaw or Inlaw? → Official Trello says they are fundamentally the same with slight changes: Inlaws get slight Lasso auto-tracking and choose Ridge B. County or Digsite; Outlaws throw three Dynamites per throw and choose five spawns. This wiki's editorial pick for beginners: Outlaw.
+- Where should I spawn as a beginner? → Red Corner is this wiki's editorial pick (Trello: spawns you in the tunnel; Red Corner Fight Club is there). Trello does not say it is closest to fishing; fishing works at any water source.
+- What should I do first? → This wiki's editorial pick: buy a Fishing Rod (150 Moola) and Bait (10 Moola) and fish at any water source (Legendary 0.2%, 0.4% with Bait).
+- Starting Moola wipe strategy: Earlier wiki copy lists starting Moola as random 50–500 and a 200–300 reroll cut-off; Trello does not publish either number. The Wipe option lets you change gender, alignment or spawn location.
+- How much Moola for a good horse? → Official Trello says 800 Moola and up is generally the ideal range; prices run 150 to around 1,500 Moola with a 20 Moola reroll.
 
 **Controls:**
 - Sprint: Double-tap W. Auto-vaults over obstacles. On horse: hold Shift.
 - Dodge/Roll: Press Q
 - Aim Down Sights: Press Z
-- Horse across water: Hold Shift to sprint, hold Space when entering water
+- Horse across water: community tip (not on official Trello) — hold Shift to sprint, hold Space when entering water
 - Stand abilities: E, R, T, Y, F, G, H (varies by Stand)
 
 **Progression:**
