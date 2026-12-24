@@ -14222,9 +14222,39 @@
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Complete Road to Spin quest guide for Bridger Western: 4 requirements (resonate Spin activity, Gyro quest, toughen knuckles, Duelist's Mark), pay 25,000 Moola. Official Trello steps.",
+      "description": "Road to Spin in four steps: sparking Spin activity, Gyro (age 40 or under, Battle Hardened), Tusk Acts 1-3 or 16 Fight Club wins, and the Duelist's Mark from the True Man NPC (10-20% rare encounter). Pay 25,000 Moola.",
       "keywords": "road to spin bridger western, bridger western road to spin, road to spin guide 2026, road to spin quest",
       "icon": "🌪️"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/quests/road-to-spin/#quick-answer",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "The four Road to Spin requirements, where Gyro spawns and why he refuses you, the Tusk or Fight Club alternative, and how the Duelist's Mark drops.",
+      "keywords": "road to spin quick answer, gyro requirements, duelists mark, fight club wins",
+      "icon": "⚡"
+    },
+    {
+      "title": "Probability Table",
+      "url": "/guides/quests/road-to-spin/#probability",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Official rates behind the quest: Gyro's 1 in 100 spawn roll every 90 seconds and the 10-20% rare encounter that carries the True Man NPC.",
+      "keywords": "gyro spawn rate, rare encounter chance, duelist spawn",
+      "icon": "🎲"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/quests/road-to-spin/#verification",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Road to Spin sources: Trello cards for the quest, Gyro spawns, the True Man NPC, Fight Club, Spin and Super Spin, plus the last verified date.",
+      "keywords": "road to spin source, gyro trello card, last verified",
+      "icon": "❓"
     },
     {
       "title": "First Requirement: Witness a Miracle",
@@ -14242,7 +14272,7 @@
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Speak with Gyro to initiate the questline. Gyro is found in various points around the map, particularly behind trees in the forest or swamp.",
+      "description": "Gyro refuses above age 40 and requires Battle Hardened: 125+ kills, Tier 3, 15+ highest killstreak. One Gyro per server, 1 in 100 spawn roll every 90 seconds, 5 minute despawn.",
       "keywords": "second requirement: speak with gyro, road to spin second requirement: speak with gyro, bridger western road to spin",
       "icon": "🌪️"
     },
@@ -14262,7 +14292,7 @@
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Obtain the Duelist's Mark by defeating the Duelist NPC (True Man NPC, formerly called Duelist) in a rare encounter.",
+      "description": "Duelist's Mark comes from the True Man NPC (formerly Duelist) in a rare encounter: 10-20% base chance, higher at Ringo's Cabin, 200 HP, second phase at 40% HP.",
       "keywords": "fourth requirement: duelist's mark, road to spin fourth requirement: duelist's mark, bridger western road to spin",
       "icon": "🌪️"
     },
@@ -14272,7 +14302,7 @@
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Speak to Gyro again and pay him 25,000 Moola to obtain Spin.",
+      "description": "Pay Gyro 25,000 Moola for Spin; charging trains mastery, 2,000 Moola grills at max proficiency, firearms preserved but unusable while Spin is equipped, Mud Witch removal with Dogbane Herb.",
       "keywords": "final step & after spin, road to spin final step & after spin, bridger western road to spin",
       "icon": "🌪️"
     },

@@ -31,3 +31,6 @@ out/
 CONTENT_ROADMAP.md
 .vercel
 .env*
+
+# WorkBuddy local workspace memory (not site content)
+.workbuddy/

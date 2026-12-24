@@ -2166,7 +2166,7 @@ Deliver 10 Letters (Post Boy Quest) in Bridger Western: accept from the Bridger 
 
 ## Road to Spin Quest
 URL: https://bridgerwestern.cc/guides/quests/road-to-spin/
-Complete Road to Spin quest guide for Bridger Western: 4 requirements (resonate Spin activity, Gyro quest, toughen knuckles, Duelist's Mark), pay 25,000 Moola. Official Trello steps.
+Direct Answer: Road to Spin unlocks Spin in four steps — resonate with actively sparking Spin activity, speak with Gyro (he refuses above age 40 and only helps the Battle Hardened: 125+ kills, Tier 3, 15+ highest killstreak), toughen your knuckles with Tusk Acts 1/2/3 or 16+ Fight Club wins, then take the Duelist's Mark from the True Man NPC (rare encounter, 10–20% base chance). Pay Gyro 25,000 Moola to finish. Gyro spawns on a 1 in 100 roll every 90 seconds, is essentially guaranteed each hour, and despawns after 5 minutes. Last verified 2026-12-23 against official Trello.
 
 ## Sniper Quest
 URL: https://bridgerwestern.cc/guides/quests/sniper-quest/

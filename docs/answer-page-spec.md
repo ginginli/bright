@@ -157,21 +157,22 @@ rg -n "15-20%|Not yet implemented|permanent" path/index.html   # 抽查常见错
 - "Rare = 时间系 Stand" → 官方说法是 "time-manipulating and other quirk-orientated"。
 - 无法验证的说法如 "All S-tier Stands are clan-monopolized"、编造的权重百分比（PvP 40% 等）要删。
 
-## 8. 当前进度（2026-12-23）
+## 8. 当前进度（2026-12-24）
 
 已完成并推送：
 - `b6cbf24`：Arrow Shard、D4C、The World、Corpse Part Guide、Tusk Acts、Horses、Stands FAQ、导航修复。
 - `aee3c47`：`stands/corpse-part-locations/` 改造 + 全站 Corpse Part pulse 事实修正；同一提交已含 `stands/stand-tier-list/`（含 390/1280 双宽度验证）、`stands/gold-experience/` 改 RARE、`stands/index.html` 的 D4C / SPTW / Tusk 改 UNIQUE、`stands/faq/` Rare 名单修正。
 - `ae39c3a`：`stands/value-tier-list/` 改造（Direct / Quick Answer、Verification、交易价值与战斗排名口径区分）。
-- `guides/cleric/obtainment/`：任务四步、三处圣所、念珠配方、竞技场重试、NPC 位置 `???`；新增 Direct / Quick Answer、Verification（明确「无掉落率」）、Sources、Related Questions；删除底部 SEO 区块与重复 FAQ 问答；390/1280 已验证（scrollWidth 等于视口宽）。
+- `8e9860e`：`guides/cleric/obtainment/` 改造（本规范亦在此提交创建）——任务四步、三处圣所、念珠配方、竞技场重试、NPC 位置 `???`；新增 Direct / Quick Answer、Verification（明确「无掉落率」）、Sources、Related Questions；删除底部 SEO 区块与重复 FAQ 问答；390/1280 已验证（scrollWidth 等于视口宽）。
+- `43996c7`：`guides/vampire/` 改造（Trello 列表 `Vampire Alignment`）——Direct / Quick Answer、Verification、Core 与血瓶事实对齐官方 Trello；索引已同步。
+- 本批提交：`guides/quests/road-to-spin/` 改造——Direct Answer、Quick Answer（4 问）、Probability Table（Gyro 1/100 每 90 秒、True Man NPC 10–20% 稀有遭遇）、Verification（固定 6 行，明确无掉落率、Sample size 为 None、5–10 次系 1÷p 派生）、Sources、Related Questions；删重复 FAQPage 与 SEO 区块。事实逐条回查 6 张卡：`oX3MpNXQ`、`sIERgpnd`、`wm3k9pH3`、`mYDl1PdB`、`vJjAZlel`、`JWoWsCjo`。3 列概率表也加 `prob-wide`（390px 横向滚动），补齐概率表样式块两条规则，meta/og/twitter/Article description 与 hero subtitle 同步新文案。索引（llms / llms-full / search-index / sitemap / site-meta）已同步；390/1280 双宽度、`validate-links.py` MISS 0、JSON-LD 三块、FAQPage 6 问均已验证。
 
-工作区状态：干净，无待提交改动。
+工作区状态：本批提交并推送后干净。`.workbuddy/` 是本地工作记忆目录，已加入 `.gitignore`，不入库。
 
 **Batch 2 剩余页面**（逐页按本规范做）：
-1. vampire 相关页（Trello 列表 `Vampire Alignment`）
-2. road-to-spin（Trello 搜 `Spin`、`Super Spin` `JWoWsCjo`）
-3. `guides/beginner-guide/`
-4. spawn-locations
+1. `guides/beginner-guide/`
+2. `locations/spawn-locations/`
+3. vampire 相关 NPC 页（`locations/npcs/conspicuous-vampire/`、`inconspicuous-vampire/`、`vampire-insider/`）——是否纳入本批待确认
 
 之后：Batch 3 长尾页面；全站审计重复的 FAQPage（例如 `locations/faq/` 有 3 个）和 `search-index.json` 里失效的 `#title-N` 子条目。
 
