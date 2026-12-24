@@ -170,11 +170,13 @@ rg -n "15-20%|Not yet implemented|permanent" path/index.html   # 抽查常见错
 - `e644d08`：`guides/quests/road-to-spin/` 概率表 390px 可读性修正（3 列也加 `prob-wide`）与进度记录。
 - `e7d714e`：`guides/beginner-guide/` 改造——Direct Answer、Quick Answer（4 问）、Probability Table（钓鱼/Arrow Shard/Mares Leg/马厩，3 列 `prob-wide`）、6 步正文按 Trello 修正、FAQ 2 问、Verification 固定 6 行、Sources、Related Questions；删除 HowTo 与重复 Article，补 FAQPage；同步 llms / llms-full / search-index（11 条真实锚点）。全站顺手修正：`guides/faq/`、`guides/index.html`、`farming-guide/`、`alignments/outlaw/`、`alignments/inlaw/`、`alignments/faq/` 中的 Outlaw/Inlaw 差异、Alignment Swapper 重置 EXP/Tier、800+ 理想马价、Red Corner 钓鱼说法、起始 Moola 标注、四阵营（含 Cleric）。390/1280 双宽度、JSON-LD 三块、`validate-links.py` MISS 0 已验证。
 
-工作区状态：已提交并推送后干净。`.workbuddy/` 是本地工作记忆目录，已加入 `.gitignore`，不入库。
+- `locations/spawn-locations/` 改造——Direct Answer、Quick Answer（4 问）、Probability Table（30% 死亡改点 + 1 of 3 建筑 / 1 of 2 营火 / Sandtown 随机建筑；3 列 `prob-wide`）、7 个出生点概览表与按 Trello 措辞的 INLAW/OUTLAW 详情卡、FAQ 3 问、Verification 固定 6 行、Sources、Related Questions（6 卡）；删除旧 TechArticle、重复 Article、`#related-guides` 重复区块与 `#footer-container`，补 BreadcrumbList 与 FAQPage。无法在 Trello 验证的旧说法（Hotel 标签、靠近商店/Banker、Digsite 孤立、Mud Witch 邻近、要塞保护、Sandtown 沙漠/东部、隧道掩体、反蹲理由）已删除或标注为 "This wiki's note / editorial suggestions"。全站顺手修正：`locations/faq/`（Red Corner Fight Club 在 Red Corner 外而非 Main Town，4 处 schema 与可见文本一致；补阵营锁定说明）、`locations/red-corner-fight-club/`（副标题与 Quick Facts 的位置说明）。索引 llms / llms-full / search-index（entry 312）/ sitemap / site-meta 已同步。390/1280 双宽度、`validate-links.py` MISS 0（164 条，因删重复区块减少 6 条）、JSON-LD 三块已验证。
+
+本次提交范围：`locations/spawn-locations/` 答案页、`locations/faq/` 与 `locations/red-corner-fight-club/` 事实修正、索引与本规范进度记录，共 9 个文件。`.workbuddy/` 是本地工作记忆目录，已加入 `.gitignore`，不入库。
 
 **Batch 2 剩余页面**（逐页按本规范做）：
 1. ~~`guides/beginner-guide/`~~（已完成，`e7d714e`）
-2. `locations/spawn-locations/`
+2. ~~`locations/spawn-locations/`~~（已完成，随本次提交入库）
 3. vampire 相关 NPC 页（`locations/npcs/conspicuous-vampire/`、`inconspicuous-vampire/`、`vampire-insider/`）——是否纳入本批待确认
 
 之后：Batch 3 长尾页面；全站审计重复的 FAQPage（例如 `locations/faq/` 有 3 个）和 `search-index.json` 里失效的 `#title-N` 子条目。

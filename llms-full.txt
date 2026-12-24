@@ -445,11 +445,11 @@ Red Corner Fight Club – Bridger Western PvP Arena Guide 2026 Home → Location
 
 ---
 
-**Spawn Locations Guide - Bridger Western 2026**
+**Bridger Western Spawn Locations – All Inlaw & Outlaw Spawns 2026**
 URL: https://bridgerwestern.cc/locations/spawn-locations/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
-Spawn Locations Guide – Bridger Western 2026 Home → Locations → Spawn Locations Bridger Western Locations Guide Spawn Locations Inlaw & Outlaw Spawns All spawn points in Ridge B Valley. Learn where each faction spawns, how to change your spawn point, and how the anti-spawn-kill system works. ⚖️ Inlaw Spawns 🔫 Outlaw Spawns On This Page ▾ On This Page Spawn Locations Overview All spawn points marked on the map — accurate to the exact location dot How Spawn Points Work 📍 Changing Your Spawn Poin...
+Direct Answer: Bridger Western has 7 spawn locations split by alignment: Inlaw can spawn at Ridge B. County (1 of 3 buildings) or Digsite (adjacent digsite caravan), while Outlaw can spawn at Campsite (just outside of swamp), Outlaw Hideout (woods fortress), Outlaw Hills (1 of 2 campfires), Red Corner (in the tunnel) or Sandtown (random building). Change your spawn point by paying the location's corresponding NPC 150 Moola; Outlaws cannot set spawn at Inlaw spawns and vice versa, and a Wipe lets you change gender, alignment or spawn location. Dying in your spawn point has a 30% chance to change it to prevent spawn killing or just returning back the moment you spawn, and the Alignment Swapper behind the Grand Hotel at Ridge B. County switches Inlaw and Outlaw for 500 Moola while resetting EXP and Tier. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1745,7 +1745,7 @@ Content: Complete guide to horses in Bridger Western including stats, rarities, 
 ### Spawn Locations
 URL: https://bridgerwestern.cc/locations/spawn-locations/
 
-Content: All spawn locations for Inlaw and Outlaw factions. Inlaw spawns: Ridge B. County (3 buildings: Hotel, LP. Haris Medical Help, Random Red Building) and Digsite (adjacent caravan). Outlaw spawns: Campsite (outside swamp), Outlaw Hideout (woods fortress), Outlaw Hills (1 of 2 campfires), Red Corner (tunnel), Sandtown (random building). Change spawn by interacting with location NPC for 150 Moola. Dying at own spawn has 30% chance to auto-change spawn to prevent spawn killing. Outlaws cannot use Inlaw spawns and vice versa.
+Content: Bridger Western spawn locations: Inlaw spawns at Ridge B. County and Digsite; Outlaw spawns at Campsite, Outlaw Hideout, Outlaw Hills, Red Corner and Sandtown. Change spawn at the location NPC for 150 Moola; dying at your spawn has a 30% chance to move it.
 
 ---
 
