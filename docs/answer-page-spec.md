@@ -172,18 +172,18 @@ rg -n "15-20%|Not yet implemented|permanent" path/index.html   # 抽查常见错
 
 - `4a66089`：`locations/spawn-locations/` 改造——Direct Answer、Quick Answer（4 问）、Probability Table（30% 死亡改点 + 1 of 3 建筑 / 1 of 2 营火 / Sandtown 随机建筑；3 列 `prob-wide`）、7 个出生点概览表与按 Trello 措辞的 INLAW/OUTLAW 详情卡、FAQ 3 问、Verification 固定 6 行、Sources、Related Questions（6 卡）；删除旧 TechArticle、重复 Article、`#related-guides` 重复区块与 `#footer-container`，补 BreadcrumbList 与 FAQPage。无法在 Trello 验证的旧说法（Hotel 标签、靠近商店/Banker、Digsite 孤立、Mud Witch 邻近、要塞保护、Sandtown 沙漠/东部、隧道掩体、反蹲理由）已删除或标注为 "This wiki's note / editorial suggestions"。全站顺手修正：`locations/faq/`（Red Corner Fight Club 在 Red Corner 外而非 Main Town，4 处 schema 与可见文本一致；补阵营锁定说明）、`locations/red-corner-fight-club/`（副标题与 Quick Facts 的位置说明）。索引 llms / llms-full / search-index（entry 312）/ sitemap / site-meta 已同步。390/1280 双宽度、`validate-links.py` MISS 0（164 条，因删重复区块减少 6 条）、JSON-LD 三块已验证。
 
-已完成，待用户决定是否提交：
+已完成并提交（`5b10bf6`）：
 - `locations/npcs/conspicuous-vampire/`：新增 Direct Answer、Quick Answer（4 问）、Verification 固定 6 行、Sources、Related Questions；无掉落概率，不加 Probability Table。披风卖家在 Travel 到达的 Nether Realm 出生桥起点下方，价格 2,000 Moola、承受 1–2 次命中、70 秒冷却逐条对齐 `CCsFPL7r` / `vRGZQUkt`。纠正 Day Walker Tonic 的“持久保护”说法：`0vdrNqHG` 仅列吸血鬼火焰与银灼烧伤害减半 5 分钟，不是永久免疫。
 - `locations/npcs/inconspicuous-vampire/`：新增同样的答案页结构，无掉落概率。按 `fUPbL9tT` / `FdrQh3Sg` / `XaOms9qc` / `9Zd4lxBk` 说明满或接近满血条制作血瓶、消耗血条的 90%、两个对话选项均可制作、死亡与离服保留血瓶；Tier 1 见 Core 前须持有 3 瓶，否则即死。明确卡片未给数值化最低血量和命名地标，不能套用披风卖家的桥下位置。
 - `locations/npcs/vampire-insider/`：新增 Direct Answer、Quick Answer（4 问）、Probability Table（3 列 `prob-wide`）、Verification 固定 6 行、Sources、Related Questions。按 `El1B6pYq` / `IDLC0xd5` / `gFgtMVmM` 确认 Autumn only、与 Wekapipo 共用出生地点、1/100 每 90 秒、红色全服提示、每服一个；概率随倒计时增加但未给增长表，离场时间仍为 `???`，不能套用 Wekapipo 的 Winter / 5 分钟。100 次 / 150 分钟仅为独立固定 1% 的假设例子，不是实际等待时间或保证。4 片 Sunblessed Leaves 解锁 Crossbow 购买，不是免费奖品；木桩 100 Moola、银弹箱 10 发逐条对齐物品卡，不编造 Silver Ammo / Crossbow 价格。
 - 关联事实修正：血瓶卡同时写“around 40 minimum”与任务费用 3×3、4×6、7×9（算术合计 96），三者所在的 NPC 页、`guides/vampire/` 与索引均明确披露冲突，不把任一数字当作实测或已验证总预算；`alignments/index.html` 删除可靠“40+”预算说法。吸血鬼指南里的 100–150 建议仍标为贡献者提示。
 - 三张 NPC 页与吸血鬼指南各保留 Article / BreadcrumbList / FAQPage 三块，FAQPage 均为 6 问且与可见问答一致；删除与公共 `js/search.js` 重复的内联 FAQ 点击处理器。llms / llms-full / search-index / sitemap / site-meta 已同步。
-- 验证：三张 NPC 页及吸血鬼指南在独立 Chrome 中 390 / 1280 双宽度实测均满足 innerWidth 与根 scrollWidth 等于目标宽度，无整页溢出；概率表仅在手机端容器内横向滚动，截图已检查。FAQ 鼠标、Enter、空格键开合均通过，未见应用异常。内置预览的点击未到达 FAQ 元素，未计为通过；独立 Chrome 已完成上述交互验证。`page-meta.js check` 通过、`validate-links.py` OK 164 / MISS 0、JSON-LD / 锚点 / 来源卡链接 / 索引解析 / `git diff --check` 均通过。未修改 `ru/`，本轮未提交或推送，本轮涉及 11 个文件（含本规范）。收尾时工作区另有 `alignments/index.html` / `alignments/faq/index.html` 的大幅修改，非本轮操作；保留这些内容，不计入本轮交付。
+- 验证：三张 NPC 页及吸血鬼指南在独立 Chrome 中 390 / 1280 双宽度实测均满足 innerWidth 与根 scrollWidth 等于目标宽度，无整页溢出；概率表仅在手机端容器内横向滚动，截图已检查。FAQ 鼠标、Enter、空格键开合均通过，未见应用异常。内置预览的点击未到达 FAQ 元素，未计为通过；独立 Chrome 已完成上述交互验证。`page-meta.js check` 通过、`validate-links.py` OK 164 / MISS 0、JSON-LD / 锚点 / 来源卡链接 / 索引解析 / `git diff --check` 均通过。未修改 `ru/`，本批已提交为 `5b10bf6`（10 个文件，含本规范）。提交时未包含 `alignments/index.html` / `alignments/faq/index.html` 的大幅修改，非本轮操作；保留这些内容，不计入本轮交付。
 
 **Batch 2 页面状态**：
 1. ~~`guides/beginner-guide/`~~（已完成，`e7d714e`）
 2. ~~`locations/spawn-locations/`~~（已完成，`4a66089`）
-3. ~~vampire 相关 NPC 页（`locations/npcs/conspicuous-vampire/`、`inconspicuous-vampire/`、`vampire-insider/`）~~（已完成，待提交）
+3. ~~vampire 相关 NPC 页（`locations/npcs/conspicuous-vampire/`、`inconspicuous-vampire/`、`vampire-insider/`）~~（已完成，`5b10bf6`）
 
 之后：Batch 3 长尾页面；全站审计重复的 FAQPage（例如 `locations/faq/` 有 3 个）和 `search-index.json` 里失效的 `#title-N` 子条目。
 
