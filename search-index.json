@@ -12467,14 +12467,34 @@
       "icon": "⭐"
     },
     {
-      "title": "Vampire Alignment Bridger Western 2026",
+      "title": "Vampire Alignment Bridger Western 2026 – Tiers, Vials & Sins",
       "url": "/guides/vampire/",
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Moe Wolff obtainment, Core, vials, tiers, sins.",
-      "keywords": "vampire alignment bridger western 2026",
+      "description": "How to become a vampire: Meteor Shard, Moe Wolff QTE failure, Core quests at 3/6/9 vials (about 40 vials minimum), tiers at 135/143/152/160 HP, moves, seven sins, Cloak and Day Walker Tonic.",
+      "keywords": "vampire bridger western, how to become a vampire bridger western, moe wolff vampire, core vampire progression, blood vials, vampire tiers, vampire sins, vampire cloak, day walker tonic",
       "icon": "📘"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/vampire/#quick-answer",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Vampire obtainment steps, how Core progression and vial offerings work, how many vials it takes, and HP per tier.",
+      "keywords": "vampire obtainment steps, core progression, how many blood vials, vampire tier hp",
+      "icon": "⚡"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/vampire/#verification",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Vampire page sources: Trello card links for tiers, vials, sins and items, why there is no drop rate, and the last verified date.",
+      "keywords": "vampire source, vampire trello cards, last verified",
+      "icon": "❓"
     },
     {
       "title": "Bridger Western Quests 2026",

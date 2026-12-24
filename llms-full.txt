@@ -301,9 +301,9 @@ Upcoming Updates &amp; Dev Q&amp;A Notes 2026 – Bridger Western Home → Guide
 
 **Vampire Bridger Western 2026 - Alignment, Tiers &amp; Sins**
 URL: https://bridgerwestern.cc/guides/vampire/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Vampire Bridger Western 2026 – Alignment, Tiers &amp; Sins Home → Guides → Vampire Bridger Western Guide Vampire Alignment, Core Progression &amp; Sins Vampire alignment in Bridger Western: Moe Wolff obtainment, Core progression, blood vials, tiers, sins, cloak, and Day Walker Tonic. On This Page ▾ On This Page Quick Answer Vampire is a Bridger Western alignment. Official Trello lists obtainment through Moe Wolff: hold a Meteor Shard at night in Moe’s dwelling behind Ridge B. County, defeat Moe ...
+Direct Answer: you become a vampire in Bridger Western through Moe Wolff — hold a Meteor Shard at night in his dwelling behind Ridge B. County, help defeat him while dealing at least 10% or the most damage in the last 30 seconds, then interact with him again and fail the QTE struggle. You keep your Stand, throwables and money but lose access to most NPCs. Progression runs through the Core in the nether realm with blood vials: 3 quests at 3 vials each for Tier 2, 4 at 6 vials each for Tier 3 and 7 at 9 vials each for Tier 4 — about 40 vials minimum, 1 vial per quest reroll and 2 per move card change. Each tier-up needs a trial, HP goes 135 → 143 → 152 → 160 and every tier opens one more move slot. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -2106,7 +2106,7 @@ Oh Lonesome Me in Bridger Western. 100% corpse part while holding a lasso. Moves
 
 ## Vampire Alignment
 URL: https://bridgerwestern.cc/guides/vampire/
-Vampire obtainment through Moe Wolff, Core progression, vials, tiers, sins, cloak, and Day Walker Tonic.
+Vampire obtainment through Moe Wolff, Core quests and vials (about 40 minimum), tiers 135–160 HP, moves, seven sins, Cloak, and Day Walker Tonic.
 
 ## Quests
 URL: https://bridgerwestern.cc/guides/quests/
