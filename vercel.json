@@ -2,6 +2,15 @@
   "trailingSlash": true,
   "headers": [
     {
+      "source": "/components/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/sitemap.xml",
       "headers": [
         {
