@@ -42,6 +42,11 @@ def visible_qa(body):
         a = re.search(r'<div class="faq-answer"[^>]*>', item)
         if q and a:
             pairs.append((text(q.group(1)), text(balanced_div(item, a.start()))))
+        elif q:
+            # Some older FAQ blocks put <p> directly after <h3> without a .faq-answer wrapper.
+            answer = text(item[q.end():])
+            if answer:
+                pairs.append((text(q.group(1)), answer))
     seen, out = set(), []
     for q, a in pairs:
         if q not in seen:

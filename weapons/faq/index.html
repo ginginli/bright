@@ -36,67 +36,46 @@
     <meta name="twitter:image" content="https://bridgerwestern.cc/background.png">
     <meta name="twitter:image:alt" content="Bridger Western Weapons FAQ">
 
-    <!-- Schema.org -->
+    <link href="https://fonts.googleapis.com/css2?family=Rye&family=Caveat:wght@600&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <!-- Ahrefs Analytics -->
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nTbRFoNsJOu5uckpUk+qlg" async></script>
+
+    <!-- Fuse.js for fuzzy search -->
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FQ74EMR38G"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-FQ74EMR38G');
+    </script>
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "name": "Bridger Western Weapons FAQ",
-        "description": "Frequently asked questions about weapons in Bridger Western, covering tier 3 dual wield, Stand penalty, and weapon selection.",
+        "@type": "Article",
+        "headline": "Weapons FAQ – Bridger Western Common Questions 2026",
+        "description": "Weapons FAQ: tier 3 dual wield, Stand penalty, best guns, reload mechanics, and troubleshooting. Get answers to all weapon questions 2026.",
         "url": "https://bridgerwestern.cc/weapons/faq/",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "When can I dual wield weapons in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "You cannot equip both a primary and secondary weapon until your character reaches tier 3. Before tier 3, you must choose one or the other."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What are the best primary weapons in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Best primary weapons: Winchester Repeater for all-around combat (8 bullets, high fire rate), Malcom .70 for sniping (50 damage headshots), Whitney Dragoon for high damage, Dual Derringers for high fire rate, and Bow for ranged builds with Archer's Child card."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How does the Stand penalty affect weapons in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Having a Stand decreases your base gun damage across ALL weapons. This creates a trade-off: with a Stand you get reduced gun damage but gain Stand abilities; without a Stand you have full gun damage but no Stand abilities."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What should I equip before tier 3 in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Prioritize primary weapons before tier 3. Recommended options: Taurus .357 (starting weapon, reliable mid-range), Winchester Repeater (8-bullet capacity, high fire rate), or Bow (mid-range sniper with arrow switching)."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How does bow arrow switching work?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Right click to switch between Silver Arrows and Dynamite Arrows. Silver Arrows deal standard damage with faster reload. Dynamite Arrows deal explosive area damage. Switch based on situation: Silver for single targets, Dynamite for groups or area denial."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I parry with the sabre in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, the sabre can parry other sabres and vampires. Pair it with Boy With Fists card (+20% melee damage) and Show Me A Good Time card (0.45s parry frames) for optimal melee builds."
-                }
-            }
-        ]
+        "mainEntityOfPage": "https://bridgerwestern.cc/weapons/faq/",
+        "dateModified": "2026-12-22",
+        "author": {
+            "@type": "Organization",
+            "name": "Bridger Western Wiki & Trello",
+            "url": "https://bridgerwestern.cc/"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Bridger Western Wiki & Trello",
+            "url": "https://bridgerwestern.cc/"
+        }
     }
     </script>
-    <!-- BreadcrumbList Schema -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -126,17 +105,6 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Article",
-        "url": "https://bridgerwestern.cc/weapons/faq/",
-        "mainEntityOfPage": "https://bridgerwestern.cc/weapons/faq/",
-        "dateModified": "2026-12-22",
-        "author": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
-        "publisher": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
         "@type": "FAQPage",
         "url": "https://bridgerwestern.cc/weapons/faq/",
         "mainEntity": [
@@ -145,31 +113,95 @@
                 "name": "When can I dual wield weapons in Bridger Western?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "You cannot equip both a primary and secondary weapon until your character reaches tier 3. Before tier 3, you must choose one or the other."
+                    "text": "You cannot equip both a primary and secondary weapon until your character reaches tier 3. Before tier 3, you must choose between: Equipping a primary weapon only (revolver, pistol, rifle, bow, sniper) Equipping a secondary weapon only (shotgun, SMG, sabre, etc.) Tier 3 Milestone: Once you reach tier 3, you can equip both simultaneously for maximum combat effectiveness."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What are the best primary weapons in Bridger Western?",
+                "name": "How do I reach tier 3?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Best primary weapons: Winchester Repeater for all-around combat (8 bullets, high fire rate), Malcom .70 for sniping (50 damage headshots), Whitney Dragoon for high damage, Dual Derringers for high fire rate, and Bow for ranged builds with Archer's Child card."
+                    "text": "Tier progression is based on character experience and gameplay time. To reach tier 3: Complete quests and objectives Gain combat experience through PvP and PvE Survive and accumulate playtime Progress through the aging system Tier 3 is a significant progression milestone that unlocks dual wielding capabilities."
                 }
             },
             {
                 "@type": "Question",
-                "name": "How does the Stand penalty affect weapons in Bridger Western?",
+                "name": "What should I equip before tier 3?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Having a Stand decreases your base gun damage across ALL weapons. This creates a trade-off: with a Stand you get reduced gun damage but gain Stand abilities; without a Stand you have full gun damage but no Stand abilities."
+                    "text": "Prioritize primary weapons before tier 3. Recommended primary weapons for early game: Taurus .357: Starting weapon, reliable mid-range stats Winchester Repeater: 8-bullet capacity, high fire rate Bow: Mid-range sniper with arrow switching Primary weapons offer more versatility before you can dual wield. Secondary weapons are best saved for post-tier 3 loadouts."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What should I equip before tier 3 in Bridger Western?",
+                "name": "Can I switch between primary and secondary before tier 3?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Prioritize primary weapons before tier 3. Recommended options: Taurus .357 (starting weapon, reliable mid-range), Winchester Repeater (8-bullet capacity, high fire rate), or Bow (mid-range sniper with arrow switching)."
+                    "text": "Yes, but you can only have one equipped at a time. You can swap between primary and secondary weapons, but you cannot carry both simultaneously until tier 3. Plan your loadout based on your current situation."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What are the best primary weapons?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Best primary weapons by category: Category Weapon Why It's Good All-Around Winchester Repeater 8 bullets, high fire rate, good range Sniper Malcom .70 50 damage headshots, scoped, long range High Damage Whitney Dragoon High damage revolver (slow reload) High Fire Rate Dual Derringers Fast shooting, fast reload Ranged Bow Arrow switching, mid-range sniper"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What are the best secondary weapons?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Best secondary weapons by playstyle: Close Combat: DB Shotgun (double barrel, wide spread, devastating damage) Spray & Pray: Tommy Gun (25 bullets, heavy spread, high speed) Precision: Colt Ocelot (ricochet bullets, high damage) Melee: Sabre (parry mechanics, vampire counter) Balanced: Maverick 88 (pump shotgun, low spread, 9 pellets, 4 chambered)"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What's the best weapon combination for tier 3+?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Recommended dual wield combinations: Versatile Loadout: Primary: Winchester Repeater (mid-range combat) Secondary: DB Shotgun (close-range backup) Sniper Loadout: Primary: Malcom .70 (long-range headshots) Secondary: Tommy Gun (close-range defense) Aggressive Loadout: Primary: Dual Derringers (high fire rate) Secondary: Maverick 88 (precision shotgun)"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Should I use bow or guns?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Depends on your playstyle and card build: Bow advantages: Arrow switching (Silver/Dynamite), mid-range sniper, works with Archer's Child card Gun advantages: Higher fire rate, more ammo capacity, works with gun-focused cards Recommendation: If you have Archer's Child card (1.5x drawspeed, 2x firerate), bow becomes extremely powerful. Otherwise, guns offer more versatility."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is the Malcom .70 worth using?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, if you can land headshots consistently. Malcom .70 strengths: 50 damage on headshots (highest single-shot damage) Scoped for long-range precision 4-bullet capacity Best for: Skilled players who can consistently land headshots. Not recommended for beginners or close-range combat."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How does the Stand penalty work?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Having a Stand decreases your base gun damages. This creates a strategic trade-off: With Stand: Reduced gun damage, but gain Stand abilities Without Stand: Full gun damage, but no Stand abilities Important: The Stand penalty affects ALL weapons (primary and secondary). Consider your playstyle before obtaining a Stand."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Should I get a Stand if I use guns?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It depends on your priorities: Pure gun build: Avoid Stands to maximize weapon damage Hybrid build: Get a Stand if abilities outweigh damage loss Stand-focused: Accept reduced gun damage for Stand abilities Many top-tier Stands (The World, D4C, Killer Queen) provide combat advantages that can compensate for reduced gun damage."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What does \"wasteful reload\" mean for revolvers?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Revolvers have less efficient reload mechanics compared to other weapons. Affected weapons: Taurus .357 Schofield 6 Whitney Dragoon Colt Ocelot (secondary) Impact: Reloading takes longer and leaves you vulnerable. Plan your engagements carefully and reload during safe moments."
                 }
             },
             {
@@ -177,157 +209,83 @@
                 "name": "How does bow arrow switching work?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Right click to switch between Silver Arrows and Dynamite Arrows. Silver Arrows deal standard damage with faster reload. Dynamite Arrows deal explosive area damage. Switch based on situation: Silver for single targets, Dynamite for groups or area denial."
+                    "text": "Right click to switch between Silver Arrows and Dynamite Arrows. Silver Arrows: Standard damage, faster reload Dynamite Arrows: Explosive damage, area effect Switch arrows based on your situation - Silver for single targets, Dynamite for groups or area denial."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Can I parry with the sabre in Bridger Western?",
+                "name": "Do weapon cards affect all weapons?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, the sabre can parry other sabres and vampires. Pair it with Boy With Fists card (+20% melee damage) and Show Me A Good Time card (0.45s parry frames) for optimal melee builds."
+                    "text": "No, most weapon cards are specific to weapon types: Archer's Child: Only affects bows (1.5x drawspeed, 2x firerate) Desperado: Only affects guns (more damage at low HP, doesn't work with bows) Quick Draw: Only affects primary weapons A True Cowboy: Only affects horseback gun combat Universal cards: Free Runner, EXECUTIONER, and Poltergeist work with all weapon types."
                 }
             },
             {
                 "@type": "Question",
-                "name": "When can I dual wield weapons in Bridger Western?",
+                "name": "Can I parry with the sabre?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "You cannot equip both a primary and secondary weapon until your character reaches tier 3. Before tier 3, you must choose one or the other."
+                    "text": "Yes, the sabre can parry other sabres and vampires. The sabre is a melee secondary weapon with parry mechanics. Time your parry correctly to deflect incoming sabre attacks or vampire abilities. Tip: Pair sabre with Boy With Fists card (+20% melee damage) and Show Me A Good Time card (0.45s parry frames) for optimal melee builds."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What are the best primary weapons in Bridger Western?",
+                "name": "How do ricochet bullets work on Colt Ocelot?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Best primary weapons: Winchester Repeater for all-around combat (8 bullets, high fire rate), Malcom .70 for sniping (50 damage headshots), Whitney Dragoon for high damage, Dual Derringers for high fire rate, and Bow for ranged builds with Archer's Child card."
+                    "text": "Colt Ocelot bullets ricochet 3 times. Bullets bounce off surfaces up to 3 times before disappearing. This allows for: Hitting enemies around corners Dealing damage in enclosed spaces Creative angle shots Master ricochet angles to maximize Colt Ocelot's effectiveness."
                 }
             },
             {
                 "@type": "Question",
-                "name": "How does the Stand penalty affect weapons in Bridger Western?",
+                "name": "Trying to dual wield before tier 3",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Having a Stand decreases your base gun damage across ALL weapons. This creates a trade-off: with a Stand you get reduced gun damage but gain Stand abilities; without a Stand you have full gun damage but no Stand abilities."
+                    "text": "Mistake: Expecting to equip both primary and secondary weapons immediately Reality: You must reach tier 3 first. Focus on mastering one weapon type before tier 3, then optimize your dual wield loadout afterward."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What should I equip before tier 3 in Bridger Western?",
+                "name": "Getting a Stand without considering gun damage penalty",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Prioritize primary weapons before tier 3. Recommended options: Taurus .357 (starting weapon, reliable mid-range), Winchester Repeater (8-bullet capacity, high fire rate), or Bow (mid-range sniper with arrow switching)."
+                    "text": "Mistake: Obtaining a Stand without understanding the weapon damage trade-off. Better approach: Decide if you want a gun-focused or Stand-focused build Understand that Stand penalty affects ALL weapons Consider if Stand abilities compensate for damage loss Plan your build before committing to Stand acquisition"
                 }
             },
             {
                 "@type": "Question",
-                "name": "How does bow arrow switching work?",
+                "name": "Using revolvers without understanding reload mechanics",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Right click to switch between Silver Arrows and Dynamite Arrows. Silver Arrows deal standard damage with faster reload. Dynamite Arrows deal explosive area damage. Switch based on situation: Silver for single targets, Dynamite for groups or area denial."
+                    "text": "Mistake: Reloading revolvers in the middle of combat. Correct method: Revolvers have wasteful reloads (longer, more vulnerable) Reload during safe moments (behind cover, after kills) Consider switching to non-revolver weapons if reload timing is an issue Plan engagements around your ammo count"
                 }
             },
             {
                 "@type": "Question",
-                "name": "Can I parry with the sabre in Bridger Western?",
+                "name": "Ignoring weapon synergy with cards",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, the sabre can parry other sabres and vampires. Pair it with Boy With Fists card (+20% melee damage) and Show Me A Good Time card (0.45s parry frames) for optimal melee builds."
+                    "text": "Mistake: Using bow without Archer's Child, or guns without gun-focused cards. Better approach: Bow builds NEED Archer's Child card (1.5x drawspeed, 2x firerate) Gun builds benefit from Desperado or Quick Draw cards Melee builds require Boy With Fists card Plan your weapon choice around your card build"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Using Malcom .70 without headshot accuracy",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Mistake: Equipping sniper rifle without the skill to land headshots. Reality: Malcom .70 is only effective if you can consistently land headshots (50 damage). If you miss headshots, other weapons offer better DPS. Recommendation: Practice with Winchester Repeater or Taurus .357 first, then graduate to Malcom .70 once your aim improves."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Not switching bow arrows based on situation",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Mistake: Using only Silver Arrows or only Dynamite Arrows. Correct usage: Silver Arrows: Single target combat, faster reload Dynamite Arrows: Groups, area denial, explosive damage Right click to switch arrows mid-combat based on your situation."
                 }
             }
         ]
     }
-    </script>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "url": "https://bridgerwestern.cc/weapons/faq/",
-        "mainEntityOfPage": "https://bridgerwestern.cc/weapons/faq/",
-        "dateModified": "2026-12-22",
-        "author": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" },
-        "publisher": { "@type": "Organization", "name": "Bridger Western Wiki & Trello", "url": "https://bridgerwestern.cc/" }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "url": "https://bridgerwestern.cc/weapons/faq/",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "When can I dual wield weapons in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "You cannot equip both a primary and secondary weapon until your character reaches tier 3. Before tier 3, you must choose one or the other."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What are the best primary weapons in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Best primary weapons: Winchester Repeater for all-around combat (8 bullets, high fire rate), Malcom .70 for sniping (50 damage headshots), Whitney Dragoon for high damage, Dual Derringers for high fire rate, and Bow for ranged builds with Archer's Child card."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How does the Stand penalty affect weapons in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Having a Stand decreases your base gun damage across ALL weapons. This creates a trade-off: with a Stand you get reduced gun damage but gain Stand abilities; without a Stand you have full gun damage but no Stand abilities."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What should I equip before tier 3 in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Prioritize primary weapons before tier 3. Recommended options: Taurus .357 (starting weapon, reliable mid-range), Winchester Repeater (8-bullet capacity, high fire rate), or Bow (mid-range sniper with arrow switching)."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How does bow arrow switching work?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Right click to switch between Silver Arrows and Dynamite Arrows. Silver Arrows deal standard damage with faster reload. Dynamite Arrows deal explosive area damage. Switch based on situation: Silver for single targets, Dynamite for groups or area denial."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I parry with the sabre in Bridger Western?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, the sabre can parry other sabres and vampires. Pair it with Boy With Fists card (+20% melee damage) and Show Me A Good Time card (0.45s parry frames) for optimal melee builds."
-                }
-            }
-        ]
-    }
-    </script>
-
-
-    <link href="https://fonts.googleapis.com/css2?family=Rye&family=Caveat:wght@600&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/png" href="/favicon.png">
-
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="nTbRFoNsJOu5uckpUk+qlg" async></script>
-    
-    <!-- Fuse.js for fuzzy search -->
-    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
-    
-    <link rel="stylesheet" href="/style.css">
-
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FQ74EMR38G"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-FQ74EMR38G');
     </script>
 </head>
 <body>
