@@ -180,6 +180,9 @@ rg -n "15-20%|Not yet implemented|permanent" path/index.html   # 抽查常见错
 - 三张 NPC 页与吸血鬼指南各保留 Article / BreadcrumbList / FAQPage 三块，FAQPage 均为 6 问且与可见问答一致；删除与公共 `js/search.js` 重复的内联 FAQ 点击处理器。llms / llms-full / search-index / sitemap / site-meta 已同步。
 - 验证：三张 NPC 页及吸血鬼指南在独立 Chrome 中 390 / 1280 双宽度实测均满足 innerWidth 与根 scrollWidth 等于目标宽度，无整页溢出；概率表仅在手机端容器内横向滚动，截图已检查。FAQ 鼠标、Enter、空格键开合均通过，未见应用异常。内置预览的点击未到达 FAQ 元素，未计为通过；独立 Chrome 已完成上述交互验证。`page-meta.js check` 通过、`validate-links.py` OK 164 / MISS 0、JSON-LD / 锚点 / 来源卡链接 / 索引解析 / `git diff --check` 均通过。未修改 `ru/`，本批已提交为 `5b10bf6`（10 个文件，含本规范）。提交时未包含 `alignments/index.html` / `alignments/faq/index.html` 的大幅修改，非本轮操作；保留这些内容，不计入本轮交付。
 
+已完成并推送（独立提交）：
+- `b585947`：`alignments/index.html` 与 `alignments/faq/index.html` 改造（原为工作区他方改动，经检查后单独入库）——四阵营（新增 Cleric）、Alignment Swapper 500 Moola 并重置 EXP/Tier、Vampire/Cleric 获取与离开、Pucci 3 Arrow Shards、Manual Wipe、Inlaw/Outlaw 与 Vampire/Cleric 出生点等按 `08odeJpH`、`9XorHMHD`、`4oo19qNm`、`sEIeRtwB`、`eXS6kZIQ`、`9Zd4lxBk`、`UWYekK3I`、`XvGhUFpi`、`TRHA6hS8`、`kVrY1oLE`、`SVQIU7Cl` 等卡片；新增 Direct Answer、Quick Answer、Verification 固定 6 行、Sources、Related Questions，删除旧 SEO 区块与重复结构；Article headline 与 `<title>` 对齐；FAQPage 由 `sync-faq-schema.py` 重建为 10 问 / 25 问；索引 llms / llms-full / search-index 已同步。验证：两页 JSON-LD 均为 Article / BreadcrumbList / FAQPage 三块、`sync-faq-schema.py` 幂等、`page-meta.js check` 通过、`validate-links.py` OK 164 / MISS 0、`git diff --check` 通过。未修改 `ru/`。
+
 **Batch 2 页面状态**：
 1. ~~`guides/beginner-guide/`~~（已完成，`e7d714e`）
 2. ~~`locations/spawn-locations/`~~（已完成，`4a66089`）
