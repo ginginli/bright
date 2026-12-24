@@ -12192,9 +12192,19 @@
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Speak to the Cleric NPC, put down 8 undead or vampire players, pray at three Order shrines, craft the Order’s Rosary, and beat one of the Order. NPC location is ???.",
-      "keywords": "how to become a cleric bridger western, order rosary, cleric npc, order shrines",
+      "description": "How to become a Cleric: Cleric NPC quest with 8 undead or vampire players, 3 Order shrines, the Order’s Rosary recipe and the Order arena. NPC location is listed as ??? on official Trello.",
+      "keywords": "how to become a cleric bridger western, cleric npc bridger western, cleric obtainment, order rosary, order shrines, hymnal shrine death valley, ignis shrine ghost town, terra shrine greenlands",
       "icon": "⚗️"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/cleric/obtainment/#quick-answer",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Quest steps in order, the three Order shrine locations, the Order’s Rosary recipe, and what happens if you lose the arena fight.",
+      "keywords": "cleric quest steps, order shrine locations, cleric arena retry, cleric obtainment quick answer",
+      "icon": "⚡"
     },
     {
       "title": "Order’s Rosary recipe",
@@ -12202,9 +12212,19 @@
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "1 Gold Leaf, 2 Silver Wire, 1 Wood.",
-      "keywords": "order rosary bridger western, gold leaf silver wire wood",
+      "description": "1x Gold Leaf, 2x Silver Wire and 1x Wood — the full Order’s Rosary recipe from the official Cleric obtainment card.",
+      "keywords": "order rosary bridger western, order rosary recipe, gold leaf silver wire wood",
       "icon": "⚗️"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/cleric/obtainment/#verification",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "What the Cleric obtainment page is based on: Trello card links, why there is no drop rate, sample size, and the last verified date.",
+      "keywords": "cleric obtainment source, cleric trello card, last verified",
+      "icon": "❓"
     },
     {
       "title": "Cleric Progression – Cards and Devotion",

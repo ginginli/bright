@@ -1,0 +1,187 @@
+# AI 答案页改造规范（Batch 2 交接）
+
+适用仓库：`/Users/gingin/Desktop/1127/bright/bright`（bridgerwestern.cc 静态站，纯 HTML，无构建步骤）。
+
+## 1. 硬性原则
+
+1. **回答必须以最新、已验证的数据为准，不能为了关键词而编造数据。**
+2. 每个数字、技能名、获取方式都必须能在官方 Trello 快照 `data/trello-snapshot.json` 里找到；找不到的要么删掉，要么明确标成 "community estimate / community tip" 或 "this wiki's editorial pick"。
+3. 页面原有的事实如果和 Trello 冲突，以 Trello 为准并改正；同一事实在其他页面出现的错误也要顺手全站修（用 `rg` 搜）。
+4. 不要凭记忆写名单或数字。写完后逐条回查快照。
+5. 未经用户要求不要 `git commit` / `git push`。
+6. 不改 `ru/` 目录。
+
+## 2. 数据源：Trello 快照
+
+`data/trello-snapshot.json` 结构：`{board, fetchedAt, lists, cards}`；每张卡 `{id, shortLink, url, name, list, labels, dateLastActivity, desc}`。`list` 是列表名（如 `Stands`、`Items & Utilities`、`Mechanics`、`Vampire Alignment`、`Cleric Alignment`、`Fishing`）。
+
+常用查询：
+
+```bash
+# 按名字找卡
+python3 -c "
+import json,re
+d=json.load(open('data/trello-snapshot.json'))
+for c in d['cards']:
+    if re.search(r'(?i)vampire', c['name']): print(c['shortLink'], c['list'], c['labels'], c['name'])
+"
+# 打印某张卡全文
+python3 -c "
+import json
+d=json.load(open('data/trello-snapshot.json'))
+print(next(c['desc'] for c in d['cards'] if c['shortLink']=='ASjmceYJ'))
+"
+# 全文搜关键词
+python3 -c "
+import json
+d=json.load(open('data/trello-snapshot.json'))
+for c in d['cards']:
+    if 'Dogbane' in c['desc']: print(c['shortLink'], c['name'])
+"
+```
+
+引用格式：`https://trello.com/c/<shortLink>`。写进页面前用快照确认 shortLink 存在。
+
+### Stand 稀有度规则（看卡片 `labels`）
+- `Rare` 标签（10 个）：The World, Star Platinum, King Crimson, TWAU, Mandom, Whitesnake, Gold Experience, Green Day, Weather Report, Soft & Wet。
+- `Unique Obtainment`（8 个）：D4C, Tusk, Star Platinum | The World, C-MOON（desc 里写明）, Emperor, White Album, Ball Breaker, Oh Lonesome Me。
+- 无标签 = Default。
+- Gold Experience Requiem 在 Trello 上没有卡片，只能写"本站数据库"。
+- Tusk 在 Trello 的 NONHUMANOID 分组下。
+
+### 已核实的官方事实速查（2026-12-23 快照）
+| 事实 | 值 | 卡片 |
+|---|---|---|
+| Arrow Shard 钓鱼 | 0.1–0.2%/次，standless 使用必得 Stand；~3% 出 rare | Arrow Shards `ejwBKp0q`, Fishing Rod `rF1RWHaF`（Legendary 0.2%，带饵 0.4%） |
+| 其他 roll rare 概率 | 5% rare / 95% common | Stand Info `ASjmceYJ` |
+| Shiny | 任意 roll 5% | Stand Info |
+| Stand Arrow（合成） | 所有 common/rare 等概率，必得 | Stand Arrows `SWSzB0KC` |
+| Corpse Part 刷新 | 每 30 秒，3 人 1/150 → 25 人 1/40；光柱 30 秒消失 | Corpse Parts `1YlLMFbn` |
+| Corpse Part 融合 | 首次 pulse 0.5%，每次 +0.5%，上限 50%（均值约 17 次 pulse） | Corpse Parts |
+| 特殊获取 | Tusk 6%（Left Arm）；D4C 16%（Heart，125+ 击杀 + 15 连杀）；Emperor ~8%（拿枪）；White Album ~8%（冬季）；Ball Breaker 10%（满 spin mastery）；Oh Lonesome Me 100%（拿套索）；SPTW 用 Star's Essence `b5IZvyFq` | 各自卡片 |
+| Stand 移除 | Dogbane Herb 找 Mud Witch：2500 Moola / 移除 spin / 年轻 20 岁（最低 18）/ 移除 Stand。掉落：沼泽树 5%、宝箱 4%、保险箱 3%，上限 20 | Dogbane Herb `3ti68ECV` |
+| Stand 交易 | 分食 Rokakaka，双方 tier 3 且有 Stand；base Stand 3% 变随机 shiny；不可丢弃，上限 10 | Rokakaka Fruit `AeTaLAUx` |
+| 持有 Stand 的枪伤惩罚 | Humanoid −8%，Non-Humanoid −5%（Spin 同理），吸血鬼持 Stand −15% | Stand Info |
+| 时停规则 | 时停 Stand 可在别人时停中反时停；时停中伤害 −75% 上限 60；非时停 Stand 无法追踪 | Stand Info；The World `NjPeSxIj`（1–5 秒） |
+| 马 | Common 99.92% / LEGENDARY 0.07% / MYTHICAL 0.01%；马厩在 Main Town 与 Outlaw Camp | Horse Stables `43xr7xQb` |
+
+## 3. 页面结构（按顺序）
+
+1. **Direct Answer**：`<div class="answer-box" id="main-content"><span class="answer-label">Direct Answer</span><p>…</p></div>`。3–5 句，直接回答页面主问题，带关键数字。整页只能有一个 `id="main-content"`（skip link 指向它）。
+2. **Quick Answer**：`<section id="quick-answer">`，内含 `sketch-card`，4 组 `<h3>问题</h3><p>答案</p>`。这 4 问会被脚本收进 FAQPage schema。
+3. **Probability Table**：`<section id="probability">`，只在有真实官方概率时加；列出概率、条件、期望次数（1 ÷ p）或累计概率 1−(1−p)^n。没有真实概率就不加这个模块。
+4. 原有正文（保留结构，修正事实）。
+5. **Verification & Source**：`<section id="verification">`，固定 6 行表格：
+   - Game version（"Bridger: Western II. This wiki labels the current build 2026 Alpha. Official Trello does not publish a version string…"）
+   - Drop rate
+   - Sample size（没有实测就写 "None…" 并说明社区数字已标注）
+   - Data collection method（"Official Trello card text read from a full board snapshot taken December 23, 2026…"）
+   - Last verified date
+   - Official Trello / in-game source（卡片链接列表）
+6. **Sources**：`<section id="sources">`，标题 `📌 Sources &amp; Last Verified`，一段话 + 链接 `/about/`。
+7. **Related Questions**：把原来的 Related Guides 区块改 `id="related"`，标题改 "Related Questions"；卡片描述里的错误/夸张说法一并改正。
+8. 删除底部关键词堆砌的 SEO 区块（`id="*-seo"`、`.seo-block`、"about-xxx" 段）以及页脚后面游离的 HTML。
+
+参考已完成页面：`stands/faq/`、`locations/horses/`、`stands/stand-tier-list/`、`stands/d4c/`、`stands/arrow-shard/`。
+
+### 页面内样式块（放在 `<link rel="stylesheet" href="/style.css">` 后）
+```html
+<style>
+    #probability .data-table,
+    #verification .data-table { min-width: 0; }
+    #probability .data-table th,
+    #probability .data-table td,
+    #verification .data-table td { white-space: normal; overflow-wrap: break-word; vertical-align: top; }
+    #verification .data-table td:first-child { width: 34%; }
+    #probability .data-table th { letter-spacing: 0.4px; }
+    #probability .prob-wide { min-width: 520px; }
+    @media (max-width: 600px) { #probability .data-table th { letter-spacing: 0; } }
+</style>
+```
+4 列及以上的表格加 `class="data-table prob-wide"`，手机上横向滚动而不是逐字断行。
+
+## 4. 结构化数据
+
+- 每页只保留：1 个 Article、1 个 BreadcrumbList、1 个 FAQPage。删除重复的 Article。缺 BreadcrumbList 就补。
+- 更新 Article 的 `headline` 与 `<title>` 一致。
+- FAQPage 一律用脚本从可见内容生成（Quick Answer 的 h3+p，加上 `.faq-item` 的 h3 + `.faq-answer`）：
+  ```bash
+  python3 scripts/sync-faq-schema.py stands/stand-tier-list   # 可传多个目录
+  ```
+  每次改动 Quick Answer 或 FAQ 文本后都要重跑。
+- 校验 JSON-LD 能解析：
+  ```bash
+  python3 -c "
+  import re,json,sys
+  s=open(sys.argv[1]).read()
+  print([json.loads(b).get('@type') for b in re.findall(r'<script type=\"application/ld\+json\">(.*?)</script>',s,re.S)])
+  " path/index.html
+  ```
+- `<title>`、meta description、og/twitter description 要与新内容一致，不要写页面上没有的数字。
+
+## 5. 索引同步
+
+每改一页都要同步：
+- `llms.txt`：该页一行的标题和描述。
+- `llms-full.txt`：该页块的标题行，以及正文摘要段（改成 "Direct Answer: …" 开头的一段，含关键数字和 "Last verified 2026-12-23 against official Trello"）。
+- `search-index.json`：主条目的 `title`/`description`；该页的子条目（`url` 带 `#` 的）如果指向已不存在的锚点（大量 `#title-N` 是失效的旧条目），替换成当前真实区块（`#quick-answer`、`#probability`、`#verification` 等）。用 Python `json.load` → 修改 → `json.dumps(d, indent=2, ensure_ascii=False) + '\n'` 写回，格式与原文件一致。
+
+## 6. 验证（每页必做）
+
+```bash
+node scripts/page-meta.js touch /stands/xxx/ --date 2026-12-23   # 更新页面日期
+node scripts/page-meta.js check
+python3 scripts/validate-links.py        # 必须 MISS: 0
+python3 -c "import json;json.load(open('search-index.json'))"
+rg -n "15-20%|Not yet implemented|permanent" path/index.html   # 抽查常见错误残留
+```
+
+浏览器验证（必须）：
+- 本地服务：`python3 -m http.server 8766 --bind 127.0.0.1`（在仓库根目录）。
+- 浏览器会缓存 `/style.css`，打开页面后用 CDP `Runtime.evaluate` 执行：
+  `l=document.querySelector('link[href^="/style.css"]'); l.href='/style.css?v='+Date.now()`
+- 分别在 390px（mobile）和 1280px 宽度检查：`document.documentElement.scrollWidth` 必须等于视口宽度；除 `.data-table-wrapper` 内部外不能有元素溢出；截图看概率表和 Verification 表。
+- 结束后清除设备模拟（`Emulation.clearDeviceMetricsOverride`）。
+
+## 7. 常见错误清单（已在多页发现）
+
+- Corpse Part "上限 15–20%" → 官方是每 pulse +0.5%，上限 50%；15–20% 只能作为社区估计出现。
+- "Stand 是永久的、不能移除/交易" → 错，见 Dogbane / Rokakaka。
+- "Tusk Act 4 未实装" → 错，Trello 有 Act 4 全套技能。
+- Hey Ya 的 buff 是 healing / speed / auto aim / lucky dodges（没有 damage、accuracy）。
+- Silver Chariot：E Barrage, R Flying Star, T Last Gambit, G Circular Slash, V Armor Off。
+- Star Platinum：R 是 Ora Punch（Skull Breaker 为低血处决变体），G Stand Jump，G2 Time Stop Movement，V Judgement Grab。
+- Gold Experience 是 Rare，不是 Default；变体是 Tree / Eagle / Crocodile（没有 scorpion）。
+- King Crimson：G Foresight，V Time Erase（不是 "Epitaph auto-dodge"）。
+- Killer Queen：T Primary Bomb，G Secondary Bomb（Sheer Heart Attack），V Bubble Bomb（Stray Cat）。
+- "Rare = 时间系 Stand" → 官方说法是 "time-manipulating and other quirk-orientated"。
+- 无法验证的说法如 "All S-tier Stands are clan-monopolized"、编造的权重百分比（PvP 40% 等）要删。
+
+## 8. 当前进度（2026-12-23）
+
+已完成并推送：
+- `b6cbf24`：Arrow Shard、D4C、The World、Corpse Part Guide、Tusk Acts、Horses、Stands FAQ、导航修复。
+- `aee3c47`：`stands/corpse-part-locations/` 改造 + 全站 Corpse Part pulse 事实修正；同一提交已含 `stands/stand-tier-list/`（含 390/1280 双宽度验证）、`stands/gold-experience/` 改 RARE、`stands/index.html` 的 D4C / SPTW / Tusk 改 UNIQUE、`stands/faq/` Rare 名单修正。
+- `ae39c3a`：`stands/value-tier-list/` 改造（Direct / Quick Answer、Verification、交易价值与战斗排名口径区分）。
+- `guides/cleric/obtainment/`：任务四步、三处圣所、念珠配方、竞技场重试、NPC 位置 `???`；新增 Direct / Quick Answer、Verification（明确「无掉落率」）、Sources、Related Questions；删除底部 SEO 区块与重复 FAQ 问答；390/1280 已验证（scrollWidth 等于视口宽）。
+
+工作区状态：干净，无待提交改动。
+
+**Batch 2 剩余页面**（逐页按本规范做）：
+1. vampire 相关页（Trello 列表 `Vampire Alignment`）
+2. road-to-spin（Trello 搜 `Spin`、`Super Spin` `JWoWsCjo`）
+3. `guides/beginner-guide/`
+4. spawn-locations
+
+之后：Batch 3 长尾页面；全站审计重复的 FAQPage（例如 `locations/faq/` 有 3 个）和 `search-index.json` 里失效的 `#title-N` 子条目。
+
+## 9. 工作流程建议（每页）
+
+1. 读整页，列出所有数字、技能名、获取方式、名单。
+2. 逐条到快照里查；记下 shortLink。
+3. 改正文 → 加 Direct Answer / Quick Answer / 概率表（如有）/ Verification / Sources / Related。
+4. 跑 `sync-faq-schema.py`，补 BreadcrumbList，删重复 Article。
+5. 同步 llms / llms-full / search-index。
+6. `page-meta.js touch` → `check` → `validate-links.py`。
+7. 浏览器 390 + 1280 验证。
+8. 向用户汇报改了什么、哪些说法因无法验证被删或标注；等用户决定是否提交。
