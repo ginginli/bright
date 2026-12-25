@@ -199,6 +199,18 @@ rg -n "15-20%|Not yet implemented|permanent" path/index.html   # 抽查常见错
 - 索引同步：`llms.txt` 8 行、`llms-full.txt` 8 个 Direct Answer 块、`search-index.json` 8 主页 + 56 个真实锚点（`#quick-answer`、正文 section、`#faq`、`#verification`、`#sources`、`#related`）、`sitemap.xml` 8 URL、`data/site-meta.json` 全部更新为 2026-12-23。
 - 验证：8 页 JSON-LD 均为 Article / BreadcrumbList / FAQPage，FAQPage 7 问，`id="main-content"` / `id="quick-answer"` / `id="verification"` 各 1；4 列 Throwable 表加 `data-table prob-wide`；`page-meta.js check` 通过（9 页）；`validate-links.py` OK 157 / MISS 0；`search-index.json` 652 条、469 个带锚点 URL 全部解析到现有 id（MISS 0）；`git diff --check` 通过。无头 Chrome 对 8 页 + `locations/index.html` 在 390px 与 1280px 实测 `innerWidth == root.scrollWidth`，除屏幕外 skip link 外无元素溢出（Throwable 表仅在 `.data-table-wrapper` 内横滚），截图检查正常。未修改 `ru/`。
 
+### 2026-12-25 缺口补齐 · 第二批：Halloween 2026 内链与过期日期（`8b829c7`）
+- Halloween 2026 入口补齐（原先孤立页面 `guides/halloween-2026/`）
+  - `guides/index.html`：新增 🎃 Halloween 2026 Archive 卡片（标注 `Archived · not live obtainment`）；meta / og / twitter / CollectionPage description 同步改为覆盖 Bridgmas 2026 与 inactive Halloween archive；CollectionPage `numberOfItems` 13→14 并新增 ListItem 14；页底 Last verified 更新为 December 23, 2026。
+  - `stands/skins/index.html`：`#halloween-archive` 区块增加指向 `/guides/halloween-2026/` 的段落（Candy 掉落概率、The Spirit of Halloween 配方 35 Candy + 2 Arrow Shards at Mud Witch、Event NPCs、skins）。
+  - 首页 `index.html`：Bridgmas 卡片后新增 `#halloween-2026` 入口区块，概述 archived 状态并链接完整指南。
+- 过期日期清理
+  - 17 页 `Last verified` 从 November 3, 2026 改为 December 23, 2026：`items/dogbane-herb/`、`items/rokakaka-fruit/`、`guides/index.html` 及 14 个 stands 页（20th-century-boy、crazy-diamond、gold-experience-requiem、hermit-purple、hey-ya、killer-queen、king-crimson、magicians-red、mandom、purple-haze、silver-chariot、stone-free、tubular-bells、whitesnake）。
+  - `page-meta.js touch --date 2026-12-23` 更新 26 个路径的 `data/site-meta.json`、页内 `#page-update-meta`、footer、`sitemap.xml` lastmod 与 `llms-full.txt` Last Updated。其中 8 个原本停留在 2026-11-03 的旧页为日期/元数据清理，未做正文重建：`cards/card-builds/`、`cards/high-noon/`、`cards/how-to-get-cards/`、`items/pickaxe/`、`items/silver-dagger/`、`locations/red-corner-fight-club/`、`stands/gold-experience-requiem/`、`stands/practical-acquisition/`；这些仍可作为 Phase 4 结构改造候选。
+  - 保留两处合法 November 3, 2026 历史引用：`guides/halloween-2026/` 的卡片最后活动日期说明、`stands/mr-president/` 的 “Trello card last active November 3, 2026”。
+- 索引同步：`llms.txt` guides 行、`llms-full.txt` `/guides/` Direct Answer 与 Updated 日期、`search-index.json` guides 描述、`sitemap.xml`。
+- 验证：`page-meta.js check` 通过（9 页）；`validate-links.py` OK 157 / MISS 0；全站扫描无残留 `2026-11-03` / `Last verified: November 3, 2026` 页面；`guides/index.html` JSON-LD（CollectionPage / WebSite / BreadcrumbList）解析正常、`numberOfItems` 14 与 14 个 ListItem 一致；sitemap XML 可解析；`git diff --check` 通过。无头 Chrome 对 `/guides/`、`/stands/skins/`、`/`、`/guides/halloween-2026/` 及抽查页（`/stands/whitesnake/`、`/stands/gold-experience-requiem/`、`/items/dogbane-herb/`、`/cards/high-noon/`、`/locations/red-corner-fight-club/`）在 390px 与 1280px 实测 `innerWidth == root.scrollWidth` 且无溢出。未修改 `ru/`。
+
 ## 9. 工作流程建议（每页）
 
 1. 读整页，列出所有数字、技能名、获取方式、名单。
