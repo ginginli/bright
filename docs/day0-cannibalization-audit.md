@@ -152,7 +152,8 @@
 | Vampire | how to get vampire bridger western | /guides/vampire/ | ___ | ___ | ___ | ___ | ___ | ___ | |
 | Vampire | vampire bridger western | /guides/vampire/ | ___ | ___ | ___ | ___ | ___ | ___ | |
 | TierList | bridger western stand tier list | /best-stand-tier-list/ | ___ | ___ | ___ | ___ | ___ | ___ | |
-| TierList | bridger western value list | /stands/value-tier-list/ | ___ | ___ | ___ | ___ | ___ | ___ | |
+| TierList | bridger western value list | /stands/value-tier-list/ | ✅ /stands/value-tier-list/（Pos 1.95） | 523 | 63 | 12.05% | 5.29 | ✅ 定位正确 | 🟢 页面级复查：value-tier-list/ 页 239 impr / 57 clicks / 23.85% CTR / Pos 1.95，为正确 landing。意图错位假设已撤销（2026-12-25） |
+| TierList | bridger western tier list | /best-stand-tier-list/ 或 /stands/stand-tier-list/ | /stands/stand-tier-list/（252 imp/ 4 clicks / 1.59% / 7.95） | 138 | 21 | 15.22% | 5.99 | 🟡 | P0-2 转向：stand-tier-list 页高曝光低点击（252/4/1.59%），title/snippet 与 tier intent 不匹配，独立处理 |
 
 > 🔑 关键列是「实际排名页(GSC)」：GSC 里 query 排名的 page ≠ 我们期望的 canonical page，就是自相残杀实锤。一个 query 若在 GSC 中出现 2 个以上 page 有 impressions，即确认 cannibalization。
 
