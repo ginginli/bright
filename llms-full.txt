@@ -155,11 +155,11 @@ Direct Answer: to start in Bridger Western, create a character with an alignment
 
 ---
 
-**Bridger Western Bosses 2026 - Moe Wolff, Events &amp; Raids**
+**Bridger Western Bosses 2026 – Moe Wolff, Events & Raids**
 URL: https://bridgerwestern.cc/guides/bosses/
 Last Updated: 2026-12-23
 
-Bridger Western Bosses 2026 – Moe Wolff, Events &amp; Raids Home → Guides → Bosses Bridger Western Guide Bosses &amp; Events Moe Wolff, Robberies &amp; Server Events Bridger Western bosses and events from official Trello: Moe Wolff, Brulaques, Thriller Night, Train Robbery, It Blooms, True Man, and Bank Robberies. On This Page ▾ On This Page Quick Answer Moe Wolff is one of three Update 2.0 event encounters and is linked to Vampire obtainment. Using a Meteor Shard in Moe’s arena can also spawn B...
+Direct Answer: Moe Wolff is one of three Update 2.0 event encounters and is linked to Vampire obtainment. Using a Meteor Shard in Moe's arena adjacent to Ridge B. County can also spawn Brulaques or Thriller Night at a listed 33% chance. Other Trello events include Train Robbery, It Blooms, True Man and Bank Robberies. Meteor Shard bosses reward everyone present with their own chest containing 1–2 Roka seeds (max 3 across all chests combined). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -332,11 +332,11 @@ Direct Answer: The Arrow Pack “Gives 5 arrows, costs 5 Moola” and is “For 
 
 ---
 
-**Clockwork Arm Bridger Western 2026 - Craft, Buffs &amp; Paint**
+**Clockwork Arm Bridger Western 2026 – Craft, Buffs & Paint**
 URL: https://bridgerwestern.cc/items/clockwork-arm/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Clockwork Arm Bridger Western 2026 – Craft, Buffs &amp; Paint Home → Items → Clockwork Arm It stays on through death. Bridger Western Cleric Item Clockwork Arm Craft Recipe, Buffs, Costs &amp; Paint The Clockwork Arm is Cleric equipment. Craft it at a crafting bench, keep it through death, and paint it in The Crucible for 300 Moola. Recipe Paint colours On This Page ▾ On This Page Quick Answer Craft a Clockwork Arm from 2 Steel Plate, 2 Steel Spring, 3 Copper Wire, 2 Brass Ingot, and 1 Zinc Ingo...
+Direct Answer: Craft a Clockwork Arm from 2 Steel Plate, 2 Steel Spring, 3 Copper Wire, 2 Brass Ingot and 1 Zinc Ingot. It unlocks Weapon Transmutation for Terra, Ignis and Nihil (same C-shaped cast pattern), or Metronome for Hymnal. It stays on through death, slows movement 8%, and can be painted for 300 Moola in The Crucible. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -348,11 +348,11 @@ Direct Answer: The Coin is obtained through the “Can you teach me that coin tr
 
 ---
 
-**Dogbane Herb Bridger Western - Complete Guide 2026**
+**Dogbane Herb Bridger Western – Drops, Mud Witch Uses & Carry Limit**
 URL: https://bridgerwestern.cc/items/dogbane-herb/
 Last Updated: 2026-12-23
 
-Dogbane Herb Bridger Western – Complete Guide 2026 Home &rarr; Items &rarr; Dogbane Herb A rare herb with powerful uses... Bridger Western Items Guide �� Dogbane Herb Rare Item Guide A rare 4% chest, 3% safe, 5% swamp tree with three powerful uses at the Mud Witch: Moola, age regression, or Stand removal. 🧙 Mud Witch Uses 🎒 All Items On This Page ▾ Quick Answer Dogbane Herb is a rare item with a 4% drop chance from chests. It can be traded to the Mud Witch in the Swamp for 2500 Moola, age regr...
+Direct Answer: Dogbane Herb is a drop from swamp trees (5%), any chest (4%) and safes (3%), and the It Blooms event awards around 6–9 per bloom. Bring it to the Mud Witch in the Swamp to choose one of five offers: Wipe your Path (Stand, only if you have one), age −20 years (floor 18), 2500 Moola, Wipe your Specialty (Spin) with EXP/Tier/Mastery, or Purchase/Swap your Vessel. You can carry 20; Dogbanes can be dropped, are kept on death/leave and can be banked. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -404,11 +404,11 @@ Direct Answer: To get the Pickaxe in Bridger Western, buy it from Pickaxe Girl a
 
 ---
 
-**Rokakaka Fruit - Bridger Western Stand Trade & Age Guide 2026**
+**Rokakaka Fruit Bridger Western – Split, Stand Trade & Seeds Guide**
 URL: https://bridgerwestern.cc/items/rokakaka-fruit/
 Last Updated: 2026-12-23
 
-Rokakaka Fruit – Bridger Western Stand Trade & Age Guide 2026 Home → Items → Rokakaka Fruit Split the fruit, share the fate... Bridger Western Special Item Rokakaka Fruit Stand Trade & Age Guide The Rokakaka Fruit allows two Tier 3 players with stands to trade stands, equalize ages, and swap cards. Requires both players to agree. 🍈 How It Works 📋 Requirements On This Page ▾ On This Page Quick Answer Rokakaka Fruit is a special item in Bridger Western that splits between two players — equalizes...
+Direct Answer: Rokakaka Fruit is a two-player Split item. Click another player to prompt them to optionally Split the Rokakaka with you, which performs all at once: equalize your ages, swap 1–2 cards, trade Stands, and a 3% chance to turn base Stands into a random shiny variant when trading. Both players must be Tier 3 and possess a Stand. Rokakakas cannot be dropped, are kept on death/leave, can be banked, and you can carry 10 (only 10 will save). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -470,11 +470,11 @@ Direct Answer: The Bounty Board is found by the train station of Ridge B. County
 
 ---
 
-**The Crucible Bridger Western 2026 - Divine Ascent Access**
+**The Crucible Bridger Western 2026 – Divine Ascent Access**
 URL: https://bridgerwestern.cc/locations/crucible/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-The Crucible Bridger Western 2026 – Divine Ascent Access Home → Locations → The Crucible Divine Ascent. Bridger Western Cleric Location The Crucible Divine Ascent &amp; Clockwork Arm Paint The Crucible Trello card says it is accessed by using Divine Ascent. INFO Trello calls the same travel Divine Ascent and says it carries you to The Crucible. How to enter Clockwork Arm On This Page ▾ On This Page Quick Answer The Crucible is the Cleric location reached with Divine Ascent . Official Trello curr...
+Direct Answer: The Crucible is the Cleric location reached with Divine Ascent. The Crucible Trello card only says "Accessed by using divine ascension"; the Cleric INFO card says Divine Ascent carries you to The Crucible. Current public cards confirm two uses there: Clockwork Arm colour customisation and painting the arm for 300 Moola. Specialty Quests lists Deacon Hollis, Vesper, Cantor Aurelio and The Arbiter, but does not say which of them are in The Crucible. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -502,11 +502,11 @@ Direct Answer: The Gun Store is found at the main town and sells most of the gun
 
 ---
 
-**Gyro Bridger Western 2026 - Spin NPC Spawn &amp; Quest**
+**Gyro Bridger Western 2026 – Spin NPC Spawn & Quest**
 URL: https://bridgerwestern.cc/locations/gyro/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Gyro Bridger Western 2026 – Spin NPC Spawn &amp; Quest Home → Locations → Gyro Nyo-ho Bridger Western NPC Gyro Spin NPC Spawn &amp; Road to Spin Gyro is the spawning NPC who sells Spin for 25,000 Moola after you finish his Road to Spin requirements. Official Trello lists one Gyro per server and a 5 minute despawn. Spawn rules Road to Spin On This Page ▾ On This Page Quick Answer Gyro is a spawning NPC in Bridger Western. After you finish Road to Spin , he sells Spin for 25,000 Moola . Only one G...
+Direct Answer: Gyro is a spawning NPC in Bridger Western. After you finish Road to Spin, he sells Spin for 25,000 Moola. Only one Gyro exists per server. Official Trello lists a 1/100 spawn chance every 90 seconds, a server-wide message, and a 5 minute despawn. He refuses the quest if you are above 40 years old or are not Battle Hardened (at least 125 kills, Tier 3, 15+ highest killstreak). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -590,11 +590,11 @@ Direct Answer: The Tailor | Seamster lets you select your character’s clothing
 
 ---
 
-**Wekapipo NPC &amp; Wrecking Ball - Bridger Western 2026**
+**Wekapipo NPC & Wrecking Ball – Bridger Western 2026**
 URL: https://bridgerwestern.cc/locations/wekapipo/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Wekapipo NPC &amp; Wrecking Ball – Bridger Western 2026 Home → Locations → Wekapipo There is nowhere left for me on this earth... Bridger Western NPC Wekapipo Winter Spawn &amp; Wrecking Ball Quest Wekapipo is a spawning NPC in Bridger Western. Completing his request unlocks the Wrecking Ball quest reward path, similar to the Spin Quest from Gyro . How to Find Him Wrecking Ball Quest On This Page ▾ On This Page Quick Answer Wekapipo only appears during Winter . Watch for an orange server-wide me...
+Direct Answer: Wekapipo only appears during Winter. Watch for an orange server-wide message, find him before he despawns in 5 minutes, then complete his request to eliminate 6 different Spin users. After that you can buy Wrecking Ball for 2000 Moola and FAUX: Wrecking Ball for 3000 Moola. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -784,11 +784,11 @@ Ball Breaker Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands �
 
 ---
 
-**C-MOON Bridger Western 2026 - Moveset &amp; Obtainment**
+**C-MOON Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/c-moon/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-C-MOON Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → C-MOON HIKKONDERO.. Bridger Western Stand C-MOON Gravitationalized, Center of Gravity, Surface Inversion C-MOON in Bridger Western. Official Trello lists the kit, damage, and cooldowns on this page. On This Page ▾ Quick Answer C-MOON is a HUMANOID Stand in Bridger Western. Official Trello lists Gravitationalized, Center of Gravity, Surface Inversion. Official Trello Stand Info lists C-MOON Obtainment. Have Whitesnake. Be an I...
+Direct Answer: C-MOON is a HUMANOID Stand in Bridger Western. Official Trello lists the passives Gravitationalized, Time Acceleration and Gravity Shift, plus moves E Barrage, R Double Arm Strike, T Surface Inversion, G All I Need is One Punch and V I Am The 'Center Of Gravity'. It is obtained through Pucci's C-MOON quest: have Whitesnake, be an Inlaw or Neutral rep (Outlaw with 0 Bounty), complete Pucci's quest with his Disc, hand over the listed items, follow the Dio's Bone and Green Baby steps, then merge the Green Baby with Whitesnake. It is Arrow Shard: No and Corpse Part: No. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1470,7 +1470,7 @@ Content: Silver Dagger drops from chests at an unknown rate and from safes at 1%
 - **Ammo Box**: Replenishes ammo for all weapons
 - **Silver Ammo**: Applies silver damage to vampires. [Silver Prodigy] card spawns you with +1 silver ammo pack each life
 - **Tonic**: Left click (or R to throw) heals a small amount of HP; screen blur increases with repeated use in a short period, and 4–5 tonics cause a pass-out for about 9 seconds. Tonic Master applies the blur to targets hit
-- **Dogbane Herb**: Rare 4% chance from chests. Can be brought to the Mud Witch for 2500 moola, age regression (-20 years), or a stand removal
+- **Dogbane Herb**: 5% from swamp trees, 4% from any chest, 3% from safes, and about 6–9 per It Blooms bloom. Bring it to the Mud Witch for one of five choices: Wipe your Path (Stand, only if you have one), age regression (−20 years, floor 18), 2500 Moola, Wipe your Specialty (Spin) with EXP/Tier/Mastery, or Purchase/Swap your Vessel. Carry limit 20; kept on death/leave; bankable
 - **Arrow Pack**: For all your bow shooting needs (gives 5 arrows)
 - **Knives**: Can be bought nearly all around the map
 
@@ -1495,7 +1495,7 @@ Content: Silver Dagger drops from chests at an unknown rate and from safes at 1%
 URL: https://bridgerwestern.cc/items/faq/
 
 **Key Q&A:**
-- Dogbane Herb: 4% chance from chests, trade at Mud Witch for 2500 moola, age regression (-20 years), or stand removal
+- Dogbane Herb: 5% swamp trees, 4% any chest, 3% safes, about 6–9 per It Blooms bloom; Mud Witch options are Wipe your Path (Stand, only if you have one), age −20 (floor 18), 2500 Moola, Wipe your Specialty (Spin), or Purchase/Swap your Vessel; carry limit 20
 - Silver Ammo: Applies silver damage to vampires, [Silver Prodigy] card gives +1 pack per life
 - Wooden Stake: Anti-vampire tool, leaves stake for ~10s with burn damage
 - Silver Dagger: 8 base damage (16 to vampires), M2 grab and shank, leaves silver fire on vampires
@@ -1627,12 +1627,14 @@ Content: Complete guide to all NPCs, shops, and services in Ridge B Valley
 **Mud Witch's Hut:**
 - Location: Swamp area
 - Services: Fortune reading and Dogbane Herb trades
-- Card Rolls: 150 Moola per roll, choose 1 from 3 random cards, max 6 cards on official Trello
-- Dogbane Herb Trades:
-  - Option 1: Get 2500 Moola
-  - Option 2: Decrease age by 20 years
-  - Option 3: Wipe/remove your Stand
-- Note: Dogbane Herb is rare 4% drop from chests
+- Card fortune: earlier wiki copy listed 150 Moola per roll and a 1-of-3 selection; current Cards and Mud Witch cards print no roll price; max 6 cards on official Trello
+- Dogbane Herb Trades (five options on Mud Witch card):
+  - Option 1: Wipe your Path (Stand) (only appears if you have one)
+  - Option 2: Decrease age by 20 years (floor 18)
+  - Option 3: 2500 Moola
+  - Option 4: Wipe your Specialty (Spin) with EXP/Tier and Mastery
+  - Option 5: Purchase/Swap your Vessel (character slot)
+- Dogbane Herb rates: 5% swamp trees, 4% any chest, 3% safes; It Blooms awards around 6–9 per bloom; carry limit 20
 
 **Outlaw Camp Dealer:**
 - Location: Outlaw Camp
@@ -1700,7 +1702,7 @@ URL: https://bridgerwestern.cc/locations/faq/
 - Spawn point change: 150 Moola at Spawn Point NPCs
 - Red Corner Fight Club: PvP fist fighting, lose = 300 Moola cost
 - Outlaw Camp Dealer: Sells Colt Ocelot (550), Huot Automatic (1150), Double Barrel Shotgun (499), throwables in 1/5/10/50 packs, and Steel Wireset (350 Moola); Trello does not state an Outlaw faction requirement
-- Dogbane Herb uses: 2500 Moola, age regression (-20 years), or Stand removal
+- Dogbane Herb uses (Mud Witch): Wipe your Path (Stand, only if you have one), age regression (−20 years, floor 18), 2500 Moola, Wipe your Specialty (Spin) with EXP/Tier/Mastery, or Purchase/Swap your Vessel; carry limit 20
 
 ---
 
@@ -1893,7 +1895,7 @@ Magicians Red: Purple
 
 ## Rokakaka Fruit
 URL: https://bridgerwestern.cc/items/rokakaka-fruit/
-The Rokakaka Fruit is a special item that allows two Tier 3 players who both possess a Stand to split the fruit together. Splitting equalizes both players' ages, swaps 1-2 cards, and optionally trades Stands with a 3% chance to turn a base Stand into a random shiny variant. The fruit cannot be dropped but is kept upon death and can be stored in the bank. A known bug may consume multiple Rokakakas at once, so store them individually.
+Rokakaka Fruit in Bridger Western is a two-player Split item. Click another player to prompt them to optionally Split: both must be Tier 3 and both must possess a Stand, and Splitting equalizes ages, swaps 1–2 cards, trades Stands, and has a 3% chance to turn base Stands into a random shiny variant when trading. Rokakakas cannot be dropped, are kept on death/leave, can be banked, and you can carry 10 (only 10 will save). Grow them from Rokakaka Seeds (2% from logging both swamp and normal trees per the Axe card) planted in the Rokakaka ground at Grasslands: about 30s to sprout, another 30s for fruit, bearing 1–3 fruits per seed.
 
 ## The World Stand Guide
 URL: https://bridgerwestern.cc/stands/the-world/
@@ -2030,7 +2032,7 @@ URL: https://bridgerwestern.cc/guides/faq/
 
 **Progression:**
 - Fastest Moola: Fishing (Golden Bass = 15,000 Moola)
-- Aging system: Character ages over time. Dogbane Herb (4% chest drop) → Mud Witch for -20 years
+- Aging system: Character ages over time. Dogbane Herb (5% swamp trees, 4% any chest, 3% safes) → Mud Witch for -20 years (floor 18) or other options
 - How to get a Stand: Arrow Shard fishing (0.1–0.2%) or Corpse Part KOTH. A Stand Arrow is crafted from four Arrow Shards.
 
 **Common Beginner Mistakes:**
@@ -2070,7 +2072,7 @@ Sticky Fingers in Bridger Western. Zippers, Unzipped, zipper portals. Moves, dam
 
 ## C-MOON
 URL: https://bridgerwestern.cc/stands/c-moon/
-C-MOON in Bridger Western. Pucci / Green Baby unique obtainment. Moves, damage, and cooldowns from official Trello.
+C-MOON in Bridger Western is a HUMANOID Stand with Gravitationalized (+5% per hit up to +50% damage intake and +50% longer cooldowns), Time Acceleration (timestop ticks 30% faster), Gravity Shift (Center of Gravity tool), and moves E Barrage, R Double Arm Strike, T Surface Inversion, G All I Need is One Punch and V I Am The 'Center Of Gravity'. Obtainment: Pucci's C-MOON quest (Whitesnake, Inlaw or Neutral rep, Pucci's Disc, listed items, Dio's Bone, three unique kills within 250 studs, 14 phrases, Green Baby merge). Arrow Shard: No; Corpse Part: No. Moves, damage and cooldowns from official Trello.
 
 ## Cream
 URL: https://bridgerwestern.cc/stands/cream/
@@ -2138,7 +2140,7 @@ Can Questline, C-MOON, Road to Spin, Super Spin, Wrecking Ball, Salt, Sniper, an
 
 ## Bosses and Events
 URL: https://bridgerwestern.cc/guides/bosses/
-Moe Wolff, Brulaques, Thriller Night, Train Robbery, It Blooms, True Man, and Bank Robberies.
+Moe Wolff, Brulaques, Thriller Night, Train Robbery, It Blooms, True Man, and Bank Robberies. Meteor Shard encounters have a listed 33% chance, increasing every time a Thriller Night is not spawned; Moe Wolff has a ~5 minute cooldown and despawns at daytime. Meteor Shard bosses reward everyone present with their own chest containing 1–2 Roka seeds (max 3 across all chests combined). Moe Wolff links directly to Vampire obtainment.
 
 ## Mechanics
 URL: https://bridgerwestern.cc/guides/mechanics/
