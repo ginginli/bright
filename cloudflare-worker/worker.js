@@ -88,9 +88,11 @@ Arrow Shard: 0.1% fishing drop. Guarantees random Stand. Cannot be stored/traded
 
 ## Weapons
 
-Primary weapons (9): Taurus .357 (starter revolver), Schofield 6 (revolver), Whitney Dragoon (high dmg revolver), Dual Derringers (fast pistol), Mauser (low recoil pistol), Winchester Repeater (8-bullet rifle), Bow (Silver/Dynamite arrows), Malcom .70 (sniper, headshots 50dmg), Bolt Action Rifle (unobtainable).
+Primary weapons (13, official Trello -PRIMARY WEAPONS-): Repeater, M1911, Nagant M1895, Colt Navy, Taurus .357, Schofield 6, Whitney Dragoon, Derringers, Mauser, Colt Ocelot, Bow, Coin Gun, Snubnose.
 
-Secondary weapons (6, requires Tier 3): Mares Leg (7 bullets, faster Winchester), Sabre (melee, parries sabres/vampires), Colt Ocelot (ricochet revolver), DB Shotgun (double barrel), Tommy Gun (25 bullets SMG), Maverick 88 (pump shotgun, 9 pellets, 4 chambered).
+Secondary weapons (14, official Trello -2NDARY WEAPONS-, requires Tier 3 to pair with a primary): Sharps Rifle, Winchester 1887, Leather Whip, Winchester Repeater, Mares Leg, Malcolm .70, Martini Henry, DB Shotgun, Maverick 88, Tommy Gun, Huot Automatic, Sabre, Crossbow, Bolt Action Rifle (unobtainable). Akimbo 1857's is -TERTIARY WEAPONS-; Shabōn Hamon, Spin, and Spin: Wrecking Ball are -SPECIALTY- entries.
+
+Malcolm .70: secondary scoped 4-round rifle, 5000 studs; Trello stat index lists 40 headshot point-blank and 55 at max range. Winchester Repeater: secondary 8-round rifle with extended range. Colt Ocelot: primary revolver whose bullets ricochet 3 times.
 
 Mares Leg: Fish it (2% Epic drop), drops rusted. Repair at Flint the Blacksmith for 1,500 Moola. Tier 3 required to equip with primary.
 
@@ -120,7 +122,7 @@ All cards:
 - Quick Draw: quickdraw state on equipping primary
 - Evil Eye: Ocular prowess 50% longer, 50% longer cooldown
 - EXECUTIONER: headshots that deal more than 35 damage and would knock the target decapitate
-- Coin Roller: disabled
+- Coin Roller: makes the Coin deflection a special attack (Burn, Silver Burn, or Explosion)
 
 Card builds:
 - Bow: Archer's Child + EXECUTIONER + Free Runner
@@ -132,11 +134,11 @@ Card builds:
 
 ## Items
 
-Consumables: Ammo Box (replenish ammo), Silver Ammo (silver damage to vampires), Tonic (heals HP, blurs screen if overused), Dogbane Herb (4% chest drop — trade at Mud Witch for 2500 Moola / -20 years age / Stand removal), Arrow Pack (5 arrows), Knives.
+Consumables: Ammo Box (replenish ammo), Silver Ammo (silver damage to vampires), Tonic (heals a small amount of HP, blurs screen with overuse, ~9s pass-out after 4–5 tonics, R throws), Dogbane Herb (4% chest drop — trade at Mud Witch for 2500 Moola / -20 years age / Stand removal), Arrow Pack (5 arrows), Knives.
 
 Combat items: Dynamite (Outlaws throw 2 at tier 2, 3 at tier 3), Molotov (fire pool), Smoke Bomb (smoke screen — combine with Molotov for big explosion), Silver Dagger (8 dmg base, 16 vs vampires, M2 grab+shank 28 dmg), Wooden Stake (anti-vampire, burns for ~10s), Steel Wireset (silver burn vs vampires with Silver Wireset card).
 
-Equipment: Lasso, Poncho (less overall damage, more limb damage), Cowboy Hat (blocks 1 headshot), Lantern, Coin (deflects hitscan shot when shot during glimmer).
+Equipment: Lasso, Poncho (less overall damage, more limb damage), Cowboy Hat (blocks 1 headshot), Lantern, Coin (toss for 10 Moola or press E; shoot/melee during glimmer to deflect hitscan to the last entity you damaged; pick it up to recover 10 Moola; Coin Roller turns it into a special attack).
 
 Rokakaka Fruit: Two Tier 3 Stand users split it together. Equalizes ages, swaps 1-2 cards, 3% chance to turn a base Stand into a shiny variant on trade. Cannot be dropped, kept on death, can be banked.
 
@@ -148,7 +150,7 @@ All water sources have same drop rates. Fishing is safest Moola farming method.
 
 ## Locations
 
-Main Town: Gun Store (most guns), General Store (Knives, Cowboy Hat, Poncho, Lasso, Coin, Lantern), Banker (item storage — NOT kept on wipe), Tailor (shirt/pants 15 Moola, accessory 30 Moola), Barbershop (hairstyle 25 Moola, hair color 15 Moola), Red Corner Fight Club (PvP fist fights, lose = 300 Moola).
+Main Town: Gun Store (Chia; 14 listed guns $129–$4999 plus the Series 1 Blueprint), General Store (Knives, Cowboy Hat, Poncho, Lasso, Coin, Lantern), Banker (item storage: max 15 stored items, 30 with a certain gamepass; slots universal across slots; carry 2 guns and 4 utilities), Tailor | Seamster (shirt 15 Moola, pants 15 Moola, matching outfit 30 Moola, accessory 30 Moola with current limit 2; outfits can be saved and loaded), Barbershop (hairstyle 25 Moola, hair color 15 Moola), Red Corner Fight Club (PvP fist fights, lose = 300 Moola).
 
 Mud Witch's Hut (Swamp): Card rolls 150 Moola, Dogbane Herb trades (2500 Moola / -20 years / Stand removal).
 
@@ -165,7 +167,7 @@ Outlaw spawns: Campsite (outside swamp), Outlaw Hideout (woods fortress), Outlaw
 
 Red Corner Fight Club: Interact with NPC → step on green mat (vacant) or red mat (occupied). Both mats occupied → teleported underground. Fist fight only (Stand abilities allowed, guns/utilities disabled). Lose = 300 Moola. Spectators can throw items in.
 
-World Map: Shows all locations in Ridge B Valley. Outlaw Camp Dealer (extra guns/throwables, may need Outlaw faction).
+World Map: Shows all locations in Ridge B Valley. Outlaw Camp Dealer sells Colt Ocelot (550 Moola), Huot Automatic (1150 Moola), Double Barrel Shotgun (499 Moola), throwables (Dynamite, Molotov, Smoke Bomb, Throwing Knife in 1/5/10/50 packs), and Steel Wireset (350 Moola). Trello does not state an Outlaw faction requirement.
 
 ## Beginner Guide / FAQ
 
