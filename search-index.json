@@ -7887,6 +7887,685 @@
       ],
       "description": "Related Questions - Priest 2 NPC",
       "icon": "⛪"
+    },
+    {
+      "title": "Bridger Western Bank – Storage Limit 15 & 30, Universal Slots 2026",
+      "url": "/locations/bank/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western bank",
+        "bridger western banker",
+        "bridger western bank storage",
+        "bridger western bank limit",
+        "bridger western bank slots",
+        "bridger western storage gamepass"
+      ],
+      "description": "Bridger Western Bank guide: store guns, utilities and items; max 15 stored items, raised to 30 by buying a certain gamepass; bank slots are universal across character slots; carry limit 2 guns and 4 utilities.",
+      "icon": "🏦"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/bank/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Bank",
+      "icon": "🏦"
+    },
+    {
+      "title": "Bank Storage Rules",
+      "url": "/locations/bank/#storage-rules",
+      "category": "Locations",
+      "keywords": [
+        "bank storage rules"
+      ],
+      "description": "Bank Storage Rules - Bank",
+      "icon": "🏦"
+    },
+    {
+      "title": "FAQ",
+      "url": "/locations/bank/#faq",
+      "category": "Locations",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Bank",
+      "icon": "🏦"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/bank/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Bank",
+      "icon": "🏦"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/locations/bank/#sources",
+      "category": "Locations",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Bank",
+      "icon": "🏦"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/locations/bank/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "📚 Related Questions - Bank",
+      "icon": "🏦"
+    },
+    {
+      "title": "Bridger Western Barbershop – Hair, Beard & Shave Prices 2026",
+      "url": "/locations/barbershop/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western barbershop",
+        "bridger western hair prices",
+        "bridger western beard",
+        "bridger western shave",
+        "bridger western hairstyle cost"
+      ],
+      "description": "Bridger Western Barbershop prices: Style $25, Color $15, Beard $30 and Shave $15. Shave removes the beard. Official Trello prices for hair customization.",
+      "icon": "✂️"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/barbershop/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Barbershop",
+      "icon": "✂️"
+    },
+    {
+      "title": "Barbershop Prices",
+      "url": "/locations/barbershop/#prices",
+      "category": "Locations",
+      "keywords": [
+        "barbershop prices"
+      ],
+      "description": "Barbershop Prices - Barbershop",
+      "icon": "✂️"
+    },
+    {
+      "title": "FAQ",
+      "url": "/locations/barbershop/#faq",
+      "category": "Locations",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Barbershop",
+      "icon": "✂️"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/barbershop/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Barbershop",
+      "icon": "✂️"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/locations/barbershop/#sources",
+      "category": "Locations",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Barbershop",
+      "icon": "✂️"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/locations/barbershop/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "📚 Related Questions - Barbershop",
+      "icon": "✂️"
+    },
+    {
+      "title": "Bridger Western Bounty Board – Location, Refresh & Tracking 2026",
+      "url": "/locations/bounty-board/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western bounty board",
+        "bridger western bounties",
+        "bridger western bounty poster",
+        "bridger western outlaw bounty",
+        "bridger western bounty tracker",
+        "ridge b county bounty board"
+      ],
+      "description": "Bridger Western Bounty Board guide: found by the Ridge B. County train station, refreshes occasionally, click posters to accept Outlaw bounties; posters double as trackers showing bounty location every 10 or so seconds.",
+      "icon": "📌"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/bounty-board/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Bounty Board",
+      "icon": "📌"
+    },
+    {
+      "title": "How the Bounty Board Works",
+      "url": "/locations/bounty-board/#how-it-works",
+      "category": "Locations",
+      "keywords": [
+        "how the bounty board works"
+      ],
+      "description": "How the Bounty Board Works - Bounty Board",
+      "icon": "📌"
+    },
+    {
+      "title": "Bounty Posters & the Jailer",
+      "url": "/locations/bounty-board/#jailer-connection",
+      "category": "Locations",
+      "keywords": [
+        "bounty posters & the jailer"
+      ],
+      "description": "Bounty Posters & the Jailer - Bounty Board",
+      "icon": "📌"
+    },
+    {
+      "title": "FAQ",
+      "url": "/locations/bounty-board/#faq",
+      "category": "Locations",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Bounty Board",
+      "icon": "📌"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/bounty-board/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Bounty Board",
+      "icon": "📌"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/locations/bounty-board/#sources",
+      "category": "Locations",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Bounty Board",
+      "icon": "📌"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/locations/bounty-board/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "📚 Related Questions - Bounty Board",
+      "icon": "📌"
+    },
+    {
+      "title": "Bridger Western General Store – Prices, Coin Trick & Advanced Poncho 2026",
+      "url": "/locations/general-store/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western general store",
+        "bridger western coyote general store",
+        "bridger western lasso price",
+        "bridger western poncho price",
+        "bridger western coin trick",
+        "bridger western advanced poncho"
+      ],
+      "description": "Bridger Western General Store (Coyote General Store): Lasso $150, Poncho $250, Cowboy Hat $125, Lantern $80, Banjo $150, Coin trick $125, Knives x15 ($8) and Salt ($25); Advanced Poncho via Blueprint.",
+      "icon": "🏪"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/general-store/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - General Store",
+      "icon": "🏪"
+    },
+    {
+      "title": "General Store Prices",
+      "url": "/locations/general-store/#prices",
+      "category": "Locations",
+      "keywords": [
+        "general store prices"
+      ],
+      "description": "General Store Prices - General Store",
+      "icon": "🏪"
+    },
+    {
+      "title": "Advanced Poncho & Seamstress",
+      "url": "/locations/general-store/#advanced-poncho",
+      "category": "Locations",
+      "keywords": [
+        "advanced poncho & seamstress"
+      ],
+      "description": "Advanced Poncho & Seamstress - General Store",
+      "icon": "🏪"
+    },
+    {
+      "title": "FAQ",
+      "url": "/locations/general-store/#faq",
+      "category": "Locations",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - General Store",
+      "icon": "🏪"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/general-store/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - General Store",
+      "icon": "🏪"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/locations/general-store/#sources",
+      "category": "Locations",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - General Store",
+      "icon": "🏪"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/locations/general-store/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "📚 Related Questions - General Store",
+      "icon": "🏪"
+    },
+    {
+      "title": "Bridger Western Gun Store – Chia, Weapon Prices & Series 1 Blueprint 2026",
+      "url": "/locations/gun-store/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western gun store",
+        "bridger western chia",
+        "bridger western weapon prices",
+        "bridger western series 1 blueprint",
+        "bridger western gun store location",
+        "bridger western coin gun price"
+      ],
+      "description": "Bridger Western Gun Store guide: speak to Chia in the main town, 14 listed weapon prices from Taurus .357 ($129) to Coin Gun ($4999), and the Series 1 Blueprint that unlocks four craftable SERIES-1 guns.",
+      "icon": "🔫"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/gun-store/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Gun Store",
+      "icon": "🔫"
+    },
+    {
+      "title": "Weapon Prices",
+      "url": "/locations/gun-store/#prices",
+      "category": "Locations",
+      "keywords": [
+        "weapon prices"
+      ],
+      "description": "Weapon Prices - Gun Store",
+      "icon": "🔫"
+    },
+    {
+      "title": "Series 1 Blueprint",
+      "url": "/locations/gun-store/#series-1-blueprint",
+      "category": "Locations",
+      "keywords": [
+        "series 1 blueprint"
+      ],
+      "description": "Series 1 Blueprint - Gun Store",
+      "icon": "🔫"
+    },
+    {
+      "title": "Other Gun Store Notes",
+      "url": "/locations/gun-store/#other-stock",
+      "category": "Locations",
+      "keywords": [
+        "other gun store notes"
+      ],
+      "description": "Other Gun Store Notes - Gun Store",
+      "icon": "🔫"
+    },
+    {
+      "title": "FAQ",
+      "url": "/locations/gun-store/#faq",
+      "category": "Locations",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Gun Store",
+      "icon": "🔫"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/gun-store/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Gun Store",
+      "icon": "🔫"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/locations/gun-store/#sources",
+      "category": "Locations",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Gun Store",
+      "icon": "🔫"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/locations/gun-store/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "📚 Related Questions - Gun Store",
+      "icon": "🔫"
+    },
+    {
+      "title": "Bridger Western Outlaw Camp Dealer – Gun & Throwable Prices 2026",
+      "url": "/locations/outlaw-camp-dealer/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western outlaw camp dealer",
+        "bridger western outlaw camp",
+        "bridger western colt ocelot price",
+        "bridger western huot automatic",
+        "bridger western steel wireset",
+        "bridger western throwables prices"
+      ],
+      "description": "Bridger Western Outlaw Camp Dealer prices: Colt Ocelot 550, Huot Automatic 1150, Double Barrel Shotgun 499, Dynamite/Molotov/Smoke Bomb/Throwing Knife 1/5/10/50 packs, and Steel Wireset 350 Moola.",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/outlaw-camp-dealer/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Outlaw Camp Dealer",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "Guns Sold",
+      "url": "/locations/outlaw-camp-dealer/#guns",
+      "category": "Locations",
+      "keywords": [
+        "guns sold"
+      ],
+      "description": "Guns Sold - Outlaw Camp Dealer",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "Throwable Prices",
+      "url": "/locations/outlaw-camp-dealer/#throwables",
+      "category": "Locations",
+      "keywords": [
+        "throwable prices"
+      ],
+      "description": "Throwable Prices - Outlaw Camp Dealer",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "Special Item & Faction Note",
+      "url": "/locations/outlaw-camp-dealer/#special",
+      "category": "Locations",
+      "keywords": [
+        "special item & faction note"
+      ],
+      "description": "Special Item & Faction Note - Outlaw Camp Dealer",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "FAQ",
+      "url": "/locations/outlaw-camp-dealer/#faq",
+      "category": "Locations",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Outlaw Camp Dealer",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/outlaw-camp-dealer/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Outlaw Camp Dealer",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/locations/outlaw-camp-dealer/#sources",
+      "category": "Locations",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Outlaw Camp Dealer",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/locations/outlaw-camp-dealer/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "📚 Related Questions - Outlaw Camp Dealer",
+      "icon": "🏴‍☠️"
+    },
+    {
+      "title": "Bridger Western Sheriff's Department – Jailer Gabriel & Wesley 2026",
+      "url": "/locations/sheriff-department/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western sheriff's department",
+        "bridger western jailer",
+        "bridger western gabriel",
+        "bridger western wesley",
+        "bridger western akimbo 1857",
+        "bridger western jail"
+      ],
+      "description": "Bridger Western Sheriff's Department guide: Jailer Gabriel (Bounty Poster, Inlaw-only bounties over 100 Moola, 2x lasso arrest reward, buy back confiscated items) and Wesley (Hunt 5 Outlaws unlock, Akimbo 1857's $2500, throwables).",
+      "icon": "🤠"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/sheriff-department/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Sheriff's Department",
+      "icon": "🤠"
+    },
+    {
+      "title": "Jailer NPC Gabriel & Bounties",
+      "url": "/locations/sheriff-department/#jailer",
+      "category": "Locations",
+      "keywords": [
+        "jailer npc gabriel & bounties"
+      ],
+      "description": "Jailer NPC Gabriel & Bounties - Sheriff's Department",
+      "icon": "🤠"
+    },
+    {
+      "title": "Wesley & His Request Chain",
+      "url": "/locations/sheriff-department/#wesley",
+      "category": "Locations",
+      "keywords": [
+        "wesley & his request chain"
+      ],
+      "description": "Wesley & His Request Chain - Sheriff's Department",
+      "icon": "🤠"
+    },
+    {
+      "title": "FAQ",
+      "url": "/locations/sheriff-department/#faq",
+      "category": "Locations",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Sheriff's Department",
+      "icon": "🤠"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/sheriff-department/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Sheriff's Department",
+      "icon": "🤠"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/locations/sheriff-department/#sources",
+      "category": "Locations",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Sheriff's Department",
+      "icon": "🤠"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/locations/sheriff-department/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "📚 Related Questions - Sheriff's Department",
+      "icon": "🤠"
+    },
+    {
+      "title": "Bridger Western Tailor (Seamster) – Clothing & Accessory Prices 2026",
+      "url": "/locations/tailor/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western tailor",
+        "bridger western seamster",
+        "bridger western clothing prices",
+        "bridger western accessory limit",
+        "bridger western outfits",
+        "bridger western seamstress"
+      ],
+      "description": "Bridger Western Tailor | Seamster prices: Shirt $15, Pants $15, Matching Outfit $30, Accessory $30 (current limit 2), outfits can be saved and loaded. Seamstress inside rolls advanced ponchos.",
+      "icon": "👔"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/tailor/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Tailor | Seamster",
+      "icon": "👔"
+    },
+    {
+      "title": "Tailor | Seamster Prices",
+      "url": "/locations/tailor/#prices",
+      "category": "Locations",
+      "keywords": [
+        "tailor | seamster prices"
+      ],
+      "description": "Tailor | Seamster Prices - Tailor | Seamster",
+      "icon": "👔"
+    },
+    {
+      "title": "Seamstress & Advanced Ponchos",
+      "url": "/locations/tailor/#seamstress",
+      "category": "Locations",
+      "keywords": [
+        "seamstress & advanced ponchos"
+      ],
+      "description": "Seamstress & Advanced Ponchos - Tailor | Seamster",
+      "icon": "👔"
+    },
+    {
+      "title": "FAQ",
+      "url": "/locations/tailor/#faq",
+      "category": "Locations",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Tailor | Seamster",
+      "icon": "👔"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/tailor/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Tailor | Seamster",
+      "icon": "👔"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/locations/tailor/#sources",
+      "category": "Locations",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Tailor | Seamster",
+      "icon": "👔"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/locations/tailor/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "📚 Related Questions - Tailor | Seamster",
+      "icon": "👔"
     }
   ]
 }

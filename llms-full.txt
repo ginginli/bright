@@ -381,6 +381,30 @@ Silver Dagger Guide – Bridger Western Anti-Vampire Weapon 2026 The last line o
 
 ### Locations Section
 
+**Bridger Western Bank – Storage Limit 15 &amp; 30, Universal Slots 2026**
+URL: https://bridgerwestern.cc/locations/bank/
+Last Updated: 2026-12-23
+
+Direct Answer: The Bank lets you store guns, utilities, items, etc. in the bank’s storage, which helps you alternate between gear instead of repurchasing because you can carry at most 2 guns and 4 utilities on your person. The storage limit is 15 items, and the card says it can be increased to 30 by buying a certain gamepass. Bank slots are universal and save across character slots; the Character Slots card also says bank storage is universal across all slots. Last verified 2026-12-23 against official Trello.
+
+---
+
+**Bridger Western Barbershop – Hair, Beard &amp; Shave Prices 2026**
+URL: https://bridgerwestern.cc/locations/barbershop/
+Last Updated: 2026-12-23
+
+Direct Answer: The Barbershop lets you select your character’s hair. Official Trello prices are Style $25, Color $15, Beard $30 and Shave $15; the card notes that shave removes the beard. Last verified 2026-12-23 against official Trello.
+
+---
+
+**Bridger Western Bounty Board – Location, Refresh &amp; Tracking 2026**
+URL: https://bridgerwestern.cc/locations/bounty-board/
+Last Updated: 2026-12-23
+
+Direct Answer: The Bounty Board is found by the train station of Ridge B. County and refreshes occasionally. Accept Outlaw bounties by clicking on their respective posters; those posters also double as trackers that tell you the location of your bounty every 10 or so seconds. The Jailer card connects the board to arrests: you need a Bounty Poster from a Bounty Board, only Inlaws can do bounties, and targets need a bounty of at least 100 Moola. Last verified 2026-12-23 against official Trello.
+
+---
+
 **The Crucible Bridger Western 2026 - Divine Ascent Access**
 URL: https://bridgerwestern.cc/locations/crucible/
 Last Updated: 2026-12-22
@@ -394,6 +418,22 @@ URL: https://bridgerwestern.cc/locations/faq/
 Last Updated: 2026-12-23
 
 Direct Answer: The Bank stores guns, utilities, and items with a 15-item limit (30 with a certain gamepass) and universal slots saved across slots; you can carry 2 guns and 4 utilities on your person. The Gun Store is in Main Town with Chia selling 14 listed weapons and the Series 1 Blueprint unlocking 4 craftable guns. Tailor | Seamster charges 15 Moola for shirt or pants, 30 for a matching outfit, and 30 for an accessory (limit 2), and outfits can be saved and loaded. Last verified 2026-12-23 against official Trello.
+
+---
+
+**Bridger Western General Store – Prices, Coin Trick &amp; Advanced Poncho 2026**
+URL: https://bridgerwestern.cc/locations/general-store/
+Last Updated: 2026-12-23
+
+Direct Answer: The General Store sells gear and utility items for fixed Moola prices: Lasso $150, Poncho $250, Advanced Poncho (Blueprint), Cowboy Hat $125, Lantern $80, Banjo $150 and a Coin trick for $125. Sold around the interior of the store are Knives x15 for $8 and Salt for $25. The Hat Vendor card calls it Coyote General Store and says the Hat Vendor stands outside it, rolling hat appearance for 150 Moola; the Seamstress inside the Tailor Shop handles Advanced Ponchos. Last verified 2026-12-23 against official Trello.
+
+---
+
+**Bridger Western Gun Store – Chia, Weapon Prices &amp; Series 1 Blueprint 2026**
+URL: https://bridgerwestern.cc/locations/gun-store/
+Last Updated: 2026-12-23
+
+Direct Answer: The Gun Store is found at the main town and sells most of the guns currently in the game; speak to Chia to discuss purchases. Official Trello lists 14 weapons with fixed prices from Taurus .357 and Colt Navy at $129 each up to the Coin Gun at $4999. Chia also hands over the Series 1 Blueprint: talk to him, select the top option, and fetch materials for him to be granted the item, which unlocks the four SERIES-1 gun blueprints. The card does not publish the exact material quantities. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -445,6 +485,14 @@ NPCs Guide – Bridger Western All Characters & Quests 2026 Home → Locations �
 
 ---
 
+**Bridger Western Outlaw Camp Dealer – Gun &amp; Throwable Prices 2026**
+URL: https://bridgerwestern.cc/locations/outlaw-camp-dealer/
+Last Updated: 2026-12-23
+
+Direct Answer: The Outlaw Camp Dealer sells extra guns, throwables and a special item. Guns are Colt Ocelot 550 Moola, Huot Automatic 1150 Moola and Double Barrel Shotgun 499 Moola. Throwables come in 1 / 5 / 10 / 50 packs: Dynamite $8/$40/$80/$400, Molotov $25/$125/$250/$1250, Smoke Bomb $15/$75/$150/$750 and Throwing Knife $4/$20/$40/$200. The special item is Steel Wireset for 350 Moola. The official card does not state an Outlaw faction requirement. Last verified 2026-12-23 against official Trello.
+
+---
+
 **Red Corner Fight Club - Bridger Western PvP Arena Guide 2026**
 URL: https://bridgerwestern.cc/locations/red-corner-fight-club/
 Last Updated: 2026-11-03
@@ -453,11 +501,27 @@ Red Corner Fight Club – Bridger Western PvP Arena Guide 2026 Home → Location
 
 ---
 
+**Bridger Western Sheriff's Department – Jailer Gabriel &amp; Wesley 2026**
+URL: https://bridgerwestern.cc/locations/sheriff-department/
+Last Updated: 2026-12-23
+
+Direct Answer: The Sheriff’s Department harbors the Jailer NPC (Gabriel), Wesley and prisoner cells for captured Outlaws. The Jailer requires a Bounty Poster from a Bounty Board, and only Inlaws can do bounties: bring any Outlaw with a bounty of at least 100 Moola using a Lasso to earn 2x the poster reward plus a chest that has a chance to reward a Stand Arrow. Wesley unlocks after completing Hunt 5 Outlaws; after his three requests (Defuse, Defense, Recover) you can return to buy Akimbo 1857’s for $2500 and purchase throwables. Last verified 2026-12-23 against official Trello.
+
+---
+
 **Bridger Western Spawn Locations – All Inlaw & Outlaw Spawns 2026**
 URL: https://bridgerwestern.cc/locations/spawn-locations/
 Last Updated: 2026-12-23
 
 Direct Answer: Bridger Western has 7 spawn locations split by alignment: Inlaw can spawn at Ridge B. County (1 of 3 buildings) or Digsite (adjacent digsite caravan), while Outlaw can spawn at Campsite (just outside of swamp), Outlaw Hideout (woods fortress), Outlaw Hills (1 of 2 campfires), Red Corner (in the tunnel) or Sandtown (random building). Change your spawn point by paying the location's corresponding NPC 150 Moola; Outlaws cannot set spawn at Inlaw spawns and vice versa, and a Wipe lets you change gender, alignment or spawn location. Dying in your spawn point has a 30% chance to change it to prevent spawn killing or just returning back the moment you spawn, and the Alignment Swapper behind the Grand Hotel at Ridge B. County switches Inlaw and Outlaw for 500 Moola while resetting EXP and Tier. Last verified 2026-12-23 against official Trello.
+
+---
+
+**Bridger Western Tailor (Seamster) – Clothing &amp; Accessory Prices 2026**
+URL: https://bridgerwestern.cc/locations/tailor/
+Last Updated: 2026-12-23
+
+Direct Answer: The Tailor | Seamster lets you select your character’s clothing and adjust accessories for Moola. Official Trello prices are Shirt $15, Pants $15, Matching Outfit $30 and Accessory $30; the current accessory limit is 2, and outfits can be saved and loaded. The Seamstress NPC is found inside the Tailor Shop and rolls advanced ponchos via Poncho Blueprints. Last verified 2026-12-23 against official Trello.
 
 ---
 

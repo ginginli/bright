@@ -457,6 +457,30 @@
     },
     "/locations/npcs/priest-2/": {
       "updated": "2026-12-23"
+    },
+    "/locations/gun-store/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/general-store/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/bank/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/tailor/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/barbershop/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/outlaw-camp-dealer/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/sheriff-department/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/bounty-board/": {
+      "updated": "2026-12-23"
     }
   }
 }
