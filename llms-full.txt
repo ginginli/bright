@@ -73,11 +73,11 @@ Direct Answer: Official Trello lists 82 Tarot Cards. Corrected card details incl
 
 ---
 
-**Card Builds - Best 3-Card Combinations for BW 2026**
+**Bridger Western Card Builds – Best Combinations & Verified Effects 2026**
 URL: https://bridgerwestern.cc/cards/card-builds/
 Last Updated: 2026-12-23
 
-Card Builds – Best 3-Card Combinations for BW 2026 Home → Cards → Card Builds Optimized Card Combinations Card Builds Best 3-Card Setups Optimized card combinations for different playstyles. Official Trello lists current max Cards as 6. On This Page ▾ On This Page 🏹 Bow Build Pure Bow DPS 🏹 Archer's Child 1.5x drawspeed, 2x firerate 💀 EXECUTIONER Headshot decapitation 🏃 Free Runner +20 stamina, slide Playstyle: Long-range sniper. Focus on headshots for instant kills. Use slide for reposition...
+Direct Answer: Card builds in Bridger Western are player-chosen combinations of cards. Official Trello lists the current max as 6 cards, with a limit of 2 legendary cards plus 1 common card at Tier 3 or 3 common cards at Tier 6. The build examples on this page are this wiki's editorial suggestions, not official loadouts or measured win-rate rankings. Every card effect shown is quoted from the official Trello snapshot taken December 23, 2026; cards are obtained at the Mud Witch in the Swamp. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -89,19 +89,19 @@ Cards FAQ – Bridger Western Common Questions 2026 Home → Cards → Cards FAQ
 
 ---
 
-**High Noon Card - Bridger Western Tarot Card Guide 2026**
+**High Noon & FAUX: High Noon – Bridger Western Cards 2026**
 URL: https://bridgerwestern.cc/cards/high-noon/
 Last Updated: 2026-12-23
 
-High Noon Card – Bridger Western Tarot Card Guide 2026 Home → Cards → High Noon The clock strikes twelve... Bridger Western Tarot Cards High Noon Tarot Card Guide -10 Max HP. When the time reaches noon, plays an audio cue and grants autoaim for 5 seconds. On This Page ▾ On This Page Card Overview 🌅 High Noon HIGH RISK TAROT CARD Cost −10 Max HP Trigger When the time reaches noon Audio Cue Yes Effect Autoaim for 5 seconds Card Builds High Noon Sniper 🌅 High Noon 💀 EXECUTIONER ⚡ Quick Draw See ...
+Direct Answer: High Noon is a card obtained at the Mud Witch in the Swamp. It reduces your maximum HP by 10; when the in-game time reaches noon it plays an audio cue and grants auto-aim for 5 seconds. FAUX: High Noon also reduces maximum HP by 10, and if you have the High Noon card it grants auto-aim during Ocular Prowess in exchange for significantly reducing its duration. Official Trello's High Noon and FAUX: High Noon cards do not print a rarity, roll price or drop rate. Last verified 2026-12-23 against official Trello.
 
 ---
 
-**How to Get Cards - Bridger Western Mud Witch Guide 2026**
+**How to Get Cards – Bridger Western Mud Witch Guide 2026**
 URL: https://bridgerwestern.cc/cards/how-to-get-cards/
 Last Updated: 2026-12-23
 
-How to Get Cards – Bridger Western Mud Witch Guide 2026 Home → Cards → How to Get Cards Card Acquisition Guide How to Get Cards Complete Guide Official Trello also lists: humans receive a free choice of 1 of 3 cards upon reaching Tier 2, reaching Tier 3, and completing Tier 3 at 350 EXP. You may only carry 2 legendary cards at a time along with 1 common card at Tier 3 or 3 common cards at Tier 6. Current max Cards is 6. Specialty cards cannot be rolled at the Mud Witch if you do not have the req...
+Direct Answer: To get cards in Bridger Western, visit the Mud Witch in the Swamp and have her read your fortune. Official Trello's Cards card says cards are mostly passive abilities and buffs; humans get a free choice of 1 of 3 cards at Tier 2, Tier 3 and on completing Tier 3 at 350 EXP; the current max is 6 cards; and you may carry 2 legendary cards plus 1 common card at Tier 3 or 3 common cards at Tier 6. Specialty-related cards cannot be rolled at the Mud Witch without the required specialty. This wiki's earlier copy lists 150 Moola per roll and a pick-one-of-three selection, but the current Trello cards do not publish the roll price or the number of cards offered. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -396,11 +396,11 @@ Direct Answer: The Meteor Shard is obtainable from the chest and mini-safe loot 
 
 ---
 
-**Bridger Western Pickaxe 2026 - How to Get & Mining Guide**
+**Bridger Western Pickaxe – Price, 13 Ores, QTE & Smelting Guide 2026**
 URL: https://bridgerwestern.cc/items/pickaxe/
 Last Updated: 2026-12-23
 
-Bridger Western Pickaxe 2026 – How to Get & Mining Guide Home → Items → Pickaxe Dig deep for rare treasures... Bridger Western Items Guide Bridger Western Pickaxe How to Get &amp; Mining Guide Buy the Pickaxe from Pickaxe Girl at the Digsite for 250 Moola. Then mine 13 resources, from common Rock to Zicardite, and Meteor Shards during shower events. Quick Answer To get the Pickaxe in Bridger Western, buy it from Pickaxe Girl at the Digsite for 250 Moola . No quest is required. Use it to mine ore...
+Direct Answer: To get the Pickaxe in Bridger Western, buy it from Pickaxe Girl at the Digsite for 250 Moola. Official Trello says mining uses a timing-based QTE: hit the small green area 3 times in a row to mine the entire vein perfectly; otherwise you get only 1 ore. The Pickaxe card lists 13 mineable resources — Rock, Sandstone, Coal, Copper Ore, Iron Ore, Zinc Ore, Sulfur, Silver Ore (sort of rare), Cobalt Ore, Palladium Ore (really rare), Gold Ore, Zicardite (0.02%) and Meteor during Meteor Showers. Smelting is done at the Foundry, not at Flint the Blacksmith; Flint is in front of Ridge B. County near the bridge by the train stop and handles repairs and the Can Questline. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -420,18 +420,11 @@ Direct Answer: Salt costs $25 at the General Store, refills 1/4 of the salt gaug
 
 ---
 
-**Silver Dagger Guide - Bridger Western Anti-Vampire Weapon 2026**
+**Bridger Western Silver Dagger – Drop Rate, 8/16 Damage & Grab Guide 2026**
 URL: https://bridgerwestern.cc/items/silver-dagger/
 Last Updated: 2026-12-23
 
-Silver Dagger Guide – Bridger Western Anti-Vampire Weapon 2026 The last line of defense against vampires... Bridger Western Items Guide 🗡️ Silver Dagger Guide Anti-Vampire Melee Weapon 8 base damage (16 vs vampires), silver fire effect, and devastating grab attack. The ultimate anti-vampire melee weapon in Bridger Western. Home → Items → Silver Dagger ⚔️ Quick Stats 🗡️ Basic Attack Base Damage: 8 per swing vs Vampires: 16 damage (double) Effect: Leaves silver fire on vampires Cost: Consumes st...
-
-
-**Bridger Western Stand Discs – Pucci Free Disc &amp; 500 Robux Storage Guide 2026**
-URL: https://bridgerwestern.cc/items/stand-discs/
-Last Updated: 2026-12-23
-
-Direct Answer: The Stand Discs card says stand storage discs are permanent and transcend character wipes, becoming empty discs; the Stand stored in a disc is wiped if your character wipes. Using a disc transfers or swaps your current Stand alongside its skin into the disc. You can obtain one free Stand Storage Disc from Pucci in exchange for three Arrow Shards, or buy one for 500 Robux. Pucci requires Tier 3 and a Stand. The card strikes through the old “refresh your character” and return-to-spawn text, so that line is not an active rule. Last verified 2026-12-23 against official Trello.
+Direct Answer: The Silver Dagger drops from chests with an unknown current rate and from safes with a 1% chance. It slashes forward, takes stamina, deals 8 base damage and already does double damage to vampires (16 per swing). It leaves silver fire on vampires but only damages humans; pressing M2 performs a forward grab and shank before kicking the target away, listed as 28 damage total. The official card says it deals no damage in timestop. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -565,11 +558,11 @@ Direct Answer: The Outlaw Camp Dealer sells extra guns, throwables and a special
 
 ---
 
-**Red Corner Fight Club - Bridger Western PvP Arena Guide 2026**
+**Red Corner Fight Club – Bridger Western PvP Fist Arena Guide 2026**
 URL: https://bridgerwestern.cc/locations/red-corner-fight-club/
 Last Updated: 2026-12-23
 
-Red Corner Fight Club – Bridger Western PvP Arena Guide 2026 Home → Locations → Red Corner Fight Club Step on the mat. May the best fighter win... Bridger Western Locations Red Corner Fight Club PvP Fist Fighting Arena Guide The underground arena in Main Town where players settle scores with their fists. No guns, no utilities — just raw combat until someone hits 0 HP. 🥊 How to Enter 📋 Fight Rules On This Page ▾ On This Page 🥊 Overview Outside of the Red Corner The Fight Club arena Quick Facts...
+Direct Answer: The Red Corner Fight Club lets you fist fight other players by stepping on either mat in front of the NPC outside of the Red Corner. After interacting, the two mats glow neon green when vacant and neon red when occupied; once both players are initiated, they are teleported to the arena below and fight until the other player reaches 0 HP. Losing costs 300 Moola. Guns, utilities and similar items are disabled inside the arena, but other people can throw things in. The Red Corner itself is an Outlaw spawn in the tunnel according to the official Spawn Locations card. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -887,11 +880,11 @@ Direct Answer: get a Stand from an Arrow Shard (Legendary fishing pull, 0.1–0.
 
 ---
 
-**Gold Experience Requiem - Bridger Western Stand Guide 2026**
+**Gold Experience Requiem – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/gold-experience-requiem/
 Last Updated: 2026-12-23
 
-Gold Experience Requiem – Bridger Western Stand Guide 2026 Home → Stands → Gold Experience Requiem Return to zero... Bridger Western Stand Gold Experience Requiem Stand Guide & Abilities Complete guide to Gold Experience Requiem in Bridger Western. UNOBTAINABLE/SPEC stand with Return To Zero, True Life Giver passive, and 7 Page Muda dealing 90 damage. ⚡ Abilities 🎯 Obtainment All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experi...
+Direct Answer: Gold Experience Requiem (GER) is listed by this wiki as an UNOBTAINABLE / SPEC Stand. The official Trello card for GER (zL5YtBIc) is an empty placeholder on TBA | To be added, so it does not verify any ability, rarity or obtainment. The values commonly shown for GER — Return To Zero, the True Life Giver passive and the 7 Page Muda QTE — come from this wiki's Stand database / community entries, not official Trello text. The obtainable base form, Gold Experience, is a RARE Stand with a separate official card; do not treat Gold Experience's card as GER's card. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1031,11 +1024,11 @@ Oyecomova Bridger Western 2026 – Pin Bomb Stand Guide Home → Stands → Oyec
 
 ---
 
-**Bridger Western Stand Acquisition: Practical Video Guide - Step-by-Step Demonstrations**
+**Bridger Western Practical Stand Acquisition – Fishing & Corpse Parts 2026**
 URL: https://bridgerwestern.cc/stands/practical-acquisition/
 Last Updated: 2026-12-23
 
-Bridger Western Stand Acquisition: Practical Video Guide – Step-by-Step Demonstrations Real gameplay demonstrations from YouTube guides... Bridger Western Stands Guide Practical Stand Acquisition Video Demonstration Guide Step-by-step Stand acquisition based on actual gameplay videos. Real fishing demonstrations, Corpse Part chases, horse water techniques, and survival tactics. 📚 Complete Theory Guide 📹 Video Demonstrations On This Page ▾ On This Page © 2026 Bridger Western Wiki & Trello. Vide...
+Direct Answer: In practice, getting a Stand in Bridger Western means choosing between two routes. Route 1: buy a Fishing Rod for 150 Moola and Bait for 10 Moola at Tackle Bait, fish with the cast-and-QTE minigame, and land a Legendary pull — the Fishing Rod card lists 0.2% Legendary (0.4% with bait), while the Arrow Shards card lists 0.1–0.2% from Legendary fishing. Use the Arrow Shard while Standless for a guaranteed Stand. Route 2: when 3+ players are online, a Corpse Part can spawn; grab and hold it while pulsing — merge chance starts at 0.5%, rises by 0.5% per pulse and caps at 50%. This page is a written walkthrough; it does not embed gameplay videos. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1424,83 +1417,31 @@ Available in-game but lack detailed descriptions:
 ### Card Builds
 URL: https://bridgerwestern.cc/cards/card-builds/
 
-**Bow Build (Pure Bow DPS):**
-- Archer's Child + EXECUTIONER + Free Runner
-- Playstyle: Long-range sniper, focus on headshots for instant kills
+Editorial combinations (not official loadouts or measured win-rate rankings). Official Trello lists the current max as 6 cards, with 2 legendary cards plus 1 common card at Tier 3 or 3 common cards at Tier 6.
 
-**Aggressive Gunslinger:**
-- Desperado + Quick Draw + Poltergeist
-- Playstyle: High-risk aggressive combat, stay at low HP for maximum damage
-
-**Mounted Gunslinger:**
-- A True Cowboy + Quick Draw + EXECUTIONER
-- Playstyle: Stay mounted for damage bonus, use lasso and headshots
-
-**Pure Melee Brawler:**
-- Boy With Fists + Show Me A Good Time + Free Runner
-- Playstyle: Close-range combat, use parry timing and slide
-
-**Vampire Hunter:**
-- Belmont Family Crest + Show Me A Good Time + Free Runner
-- Playstyle: Specialized anti-vampire build, avoid human PvP
-
-**Explosive Specialist:**
-- Demolitions Expert + Archer's Child + Free Runner
-- Playstyle: Dynamite arrows and explosives, reduced self-damage
-
-**Stealth Assassin:**
-- Poltergeist + EXECUTIONER + Quick Draw
-- Playstyle: Invisible roll, one-shot headshots, quick weapon swap
-
-**Kamikaze Bomber (Meme Build):**
-- Flesh Automaton + Demolitions Expert + Desperado
-- Playstyle: Rush enemies at low HP, explode on death
-
-**High Noon Sniper (Meme Build):**
-- High Noon + EXECUTIONER + Quick Draw
-- Playstyle: Wait for noon (12:00 in-game) for 5 seconds of autoaim
+**Bow Build:** Archer's Child + EXECUTIONER + Free Runner. Archer's Child gives 1.5x bow draw speed and 2x bow fire rate (no dynamite arrows).
+**Aggressive Gunslinger:** Desperado + Quick Draw + Poltergeist.
+**Mounted Gunslinger:** A True Cowboy + Quick Draw + EXECUTIONER.
+**Pure Melee Brawler:** Boy With Fists + Show Me A Good Time + Free Runner.
+**Vampire Hunter:** Belmont Family Crest + Show Me A Good Time + Free Runner.
+**Explosive Specialist:** Demolitions Expert + Flesh Automaton + Free Runner.
+**Stealth Assassin:** Poltergeist + EXECUTIONER + Quick Draw.
+**Kamikaze Bomber:** Flesh Automaton + Demolitions Expert + Desperado.
+**High Noon Sniper:** High Noon + EXECUTIONER + Quick Draw. FAUX: High Noon requires High Noon and grants auto-aim during Ocular Prowess at significantly reduced duration.
 
 ---
 
 ### How to Get Cards
 URL: https://bridgerwestern.cc/cards/how-to-get-cards/
 
-**Step-by-Step Process:**
-1. Visit Mud Witch in Swamp area
-2. Pay 150 Moola to roll for cards
-3. 3 random cards will be presented
-4. Choose 1 card from the 3 options
-5. Repeat until you have 3 cards total
+Cards are obtained at the Mud Witch in the Swamp by having her read your fortune. Official Trello says cards are mostly passive abilities and buffs.
 
-**Card Priority (High Priority):**
-- Archer's Child: Essential for bow builds
-- Free Runner: Universal mobility boost
-- EXECUTIONER: Instant kill potential
-- Quick Draw: Combat versatility
-- Desperado: High damage potential
-
-**Card Priority (Situational):**
-- Boy With Fists: Only for pure melee
-- Belmont Family Crest: Only vs vampires
-- A True Cowboy: Only for mounted combat
-- High Noon: Timing-dependent
-- Poltergeist: High stamina cost
-
-**Reroll Strategy:**
-- Wait until you see at least one good card in 3-card selection
-- Don't waste Moola on bad rolls
-- Budget 450-600 Moola total (3-4 rolls)
-
-**Moola Farming:**
-- Dog Bane fishing: Safest solo income route
-- Co-op farming: Team up with players, doubles efficiency
-- Budget planning: 150 Moola per roll × 3-4 rolls = 450-600 Moola
-
-**Important Notes:**
-- max 6 cards on official Trello
-- Once you have 3 cards, must remove one before rolling again
-- Card selection is completely random
-- No way to guarantee specific cards
+- **Free cards:** humans receive a free choice of 1 of 3 cards at Tier 2, Tier 3 and on completing Tier 3 at 350 EXP.
+- **Current max:** 6 cards; carry 2 legendary cards at a time along with 1 common card at Tier 3 or 3 common cards at Tier 6.
+- **Standless buffs:** Cards card names SecretTechnique, QuickDraw, Lungshot, BoyWithFists and ShowMeAGoodTime.
+- **Specialty cards:** -SPECIALTY CARDS- card says specialty-related cards cannot be rolled at the Mud Witch without the required specialty.
+- **Roll price caveat:** earlier wiki copy lists 150 Moola per roll and a 3-card pick-one selection; the current Trello Cards and Mud Witch cards do not publish a roll price or number of options.
+- **Dogbane Herb choices at Mud Witch:** Wipe your Path (Stand, only if you have one); decrease age by 20 years; 2500 Moola; Wipe your Specialty (Spin) with EXP/Tier/Mastery; Purchase/Swap your Vessel.
 
 ---
 
@@ -1512,16 +1453,16 @@ Content: Complete Items & Utilities guide with consumables, combat items, and eq
 
 ### Silver Dagger Guide
 URL: https://bridgerwestern.cc/items/silver-dagger/
-Content: Complete Silver Dagger guide covering combat mechanics, damage stats, vampire effectiveness, and card synergies
+Content: Silver Dagger drops from chests at an unknown rate and from safes at 1%. 8 base damage (16 vs vampires), silver fire on vampires, M2 grab 28 total, and no damage in timestop.
 
 **Silver Dagger Details:**
-- **Base Damage**: 8 per swing (16 vs vampires - automatic double damage)
-- **Grab Attack (M2)**: 28 total damage (56 vs vampires)
-- **Silver Fire**: Leaves burning effect on vampires only
-- **Stamina Cost**: Each attack consumes stamina
-- **Card Synergies**: Silver Prodigy (silver weapon damage), Boy With Fists (melee damage)
-- **Combat Strategy**: Last resort when out of ammo, highly effective vs vampires
-- **Animation**: Grab → Shank → Kick away combo for M2 attack
+- **Drop Sources**: chests (percent chance, current rate unknown); safes (1%)
+- **Base Damage**: 8 per swing; already does double damage to vampires (16)
+- **Grab Attack (M2)**: 28 damage total printed; no separate vampire grab total is printed (56 is arithmetic)
+- **Silver Fire**: leaves silver fire on vampires; humans are just damaged; no DOT value printed
+- **Timestop**: deals no damage in timestop
+- **Card Synergies**: Silver Prodigy (ammo reserve 35 to 70; dagger base 8 to 9; ~25% larger hitbox; sprint+M1 lunge; M2 final-hit QTE +10 damage and 50% Anti-Heal for 5s; does not mention silver fire); Boy With Fists (+20% melee damage, more while Standless, -35% gun accuracy)
+- **Combat Note**: last line of defense against vampires, or humans when out of ammo
 
 **All Items & Utilities:**
 
@@ -1537,7 +1478,7 @@ Content: Complete Silver Dagger guide covering combat mechanics, damage stats, v
 - **Dynamite**: Throw dynamite, explodes after a little. Outlaws throw 2 at tier 2 and 3 at tier 3
 - **Molotov**: Leaves a fire pool
 - **Smoke Bomb**: Leaves a smoke screen. Tossing a molotov on it creates a large explosion
-- **Silver Dagger**: Drops from chests. Slashes forward and takes stamina, leaves silver fire on vampires. Does 8 base damage (double to vampires). M2 does a grab and shank
+- **Silver Dagger**: Drops from chests at an unknown rate and from safes at 1%. Slashes forward and takes stamina; 8 base damage (double to vampires, 16); leaves silver fire on vampires; M2 grab 28 total; no damage in timestop.
 - **Wooden Stake**: Emergency anti-vampire solution. Leaves a stake in them for ~10s, burns them while it's in them
 - **Steel Wireset**: Click to place origin, click again to send it forth. Gains silver burn to vampires if accompanied by the [Silver Wireset] card
 
@@ -1735,7 +1676,7 @@ Content: Interactive world map showing all locations, NPCs, shops, and points of
 
 **Key Locations:**
 - Main Town: Central hub with most essential services
-- Swamp: Mud Witch's Hut location (Cards 150 Moola, Dogbane trades)
+- Swamp: Mud Witch's Hut location (Cards fortune; 150 Moola roll price is earlier wiki copy and not printed on current Trello cards; Dogbane trades)
 - Outlaw Camp: Dealer for extra guns and throwables
 - Horse Stables: Replace horse, press M for stats (Speed, Stamina, Jump, Damage, Scale, Turn)
 - Blacksmith: Can Questline, Mares Leg repair (1500 Moola)
@@ -1748,7 +1689,7 @@ URL: https://bridgerwestern.cc/locations/faq/
 
 **Key Q&A:**
 - Mud Witch location: Swamp area (Mud Witch's Hut)
-- Mud Witch services: Card rolls (150 Moola) and Dogbane Herb trades (2500 Moola, age -20 years, Stand removal)
+- Mud Witch services: Card fortune (150 Moola roll price is earlier wiki copy, not on current Trello cards) and Dogbane Herb trades (Wipe your Path (Stand), age -20 years, 2500 Moola, Wipe Specialty, Purchase/Swap Vessel)
 - Gun Store: Main Town (Chia; 14 listed guns $129–$4999, Series 1 Blueprint)
 - General Store: Main Town, sells Cowboy Hat, Poncho, Lasso, Coin, Lantern, Knives
 - Banker: Item storage — max 15 stored items, raised to 30 by a certain gamepass; slots are universal across slots; carry 2 guns and 4 utilities
@@ -1765,7 +1706,7 @@ URL: https://bridgerwestern.cc/locations/faq/
 
 ### Red Corner Fight Club
 URL: https://bridgerwestern.cc/locations/red-corner-fight-club/
-PvP fist fighting arena located in Main Town at the Red Corner. Interact with the NPC to register, then step on a glowing mat (green = vacant, red = occupied). Once both mats are taken, both players are teleported to the underground arena. Fight until one player reaches 0 HP. Guns, utilities, and throwables are disabled inside. Losing costs 300 Moola. Spectators outside can throw items into the arena.
+Fight Club NPC outside of the Red Corner (card caption). The Spawn Locations card lists Red Corner as an Outlaw spawn in the tunnel; the Fight Club card does not name Main Town. Interact with the NPC, then step on a mat (neon green = vacant, neon red = occupied). Once both players are initiated, both are teleported to the arena below and fight until the other reaches 0 HP. Guns, utilities and etc. are disabled inside; other people can throw stuff in. Losing costs 300 Moola. The card does not mention Stands or confirm they work in the arena.
 
 ---
 
@@ -1984,7 +1925,7 @@ RARE Humanoid stand with Life Giver passive (yellow bar). 7 Page Muda barrage, L
 
 ## Gold Experience Requiem Stand Guide
 URL: https://bridgerwestern.cc/stands/gold-experience-requiem/
-UNOBTAINABLE/SPEC stand. True Life Giver passive (green bar, 2.5x bigger). Return To Zero nullifies all attacks (60s cooldown). 7 Page Muda 90 dmg.
+UNOBTAINABLE/SPEC. Official Trello card zL5YtBIc is an empty TBA | To be added placeholder; no ability or obtainment is Trello-verified. Wiki database/community values (not Trello): True Life Giver passive (green bar, 2.5x bigger, 5 moves at once), Return To Zero (60s cooldown, ragdoll 5s), 7 Page Muda 90 dmg. Base Gold Experience is a separate RARE Stand with its own card.
 
 ## Crazy Diamond Stand Guide
 URL: https://bridgerwestern.cc/stands/crazy-diamond/
@@ -2101,7 +2042,7 @@ URL: https://bridgerwestern.cc/guides/faq/
 
 ## High Noon Card
 URL: https://bridgerwestern.cc/cards/high-noon/
-High Noon is a High Risk Tarot Card in Bridger Western. Cost: −10 Max HP permanently. Effect: When in-game time reaches noon, plays an audio cue and grants autoaim for 5 seconds. Best used in the High Noon Sniper build (High Noon + Evil Eye + EXECUTIONER) for guaranteed headshots at noon. Situational card — only effective for players who track in-game time and run dedicated sniper builds.
+High Noon reduces maximum HP by 10; when in-game time reaches noon it plays an audio cue and grants auto-aim for 5 seconds. FAUX: High Noon also reduces maximum HP by 10; if you have High Noon, it grants auto-aim during Ocular Prowess at the cost of significantly reducing its duration. Official Trello prints no rarity, roll price or drop rate. Cards come from the Mud Witch in the Swamp; humans get a free 1-of-3 choice at Tier 2, Tier 3 and on completing Tier 3 at 350 EXP. Editorial High Noon Sniper core: High Noon + EXECUTIONER + Quick Draw (not an official loadout).
 
 ---
 
