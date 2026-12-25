@@ -75,7 +75,7 @@ Direct Answer: Official Trello lists 82 Tarot Cards. Corrected card details incl
 
 **Card Builds - Best 3-Card Combinations for BW 2026**
 URL: https://bridgerwestern.cc/cards/card-builds/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Card Builds – Best 3-Card Combinations for BW 2026 Home → Cards → Card Builds Optimized Card Combinations Card Builds Best 3-Card Setups Optimized card combinations for different playstyles. Official Trello lists current max Cards as 6. On This Page ▾ On This Page 🏹 Bow Build Pure Bow DPS 🏹 Archer's Child 1.5x drawspeed, 2x firerate 💀 EXECUTIONER Headshot decapitation 🏃 Free Runner +20 stamina, slide Playstyle: Long-range sniper. Focus on headshots for instant kills. Use slide for reposition...
 
@@ -91,7 +91,7 @@ Cards FAQ – Bridger Western Common Questions 2026 Home → Cards → Cards FAQ
 
 **High Noon Card - Bridger Western Tarot Card Guide 2026**
 URL: https://bridgerwestern.cc/cards/high-noon/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 High Noon Card – Bridger Western Tarot Card Guide 2026 Home → Cards → High Noon The clock strikes twelve... Bridger Western Tarot Cards High Noon Tarot Card Guide -10 Max HP. When the time reaches noon, plays an audio cue and grants autoaim for 5 seconds. On This Page ▾ On This Page Card Overview 🌅 High Noon HIGH RISK TAROT CARD Cost −10 Max HP Trigger When the time reaches noon Audio Cue Yes Effect Autoaim for 5 seconds Card Builds High Noon Sniper 🌅 High Noon 💀 EXECUTIONER ⚡ Quick Draw See ...
 
@@ -99,7 +99,7 @@ High Noon Card – Bridger Western Tarot Card Guide 2026 Home → Cards → High
 
 **How to Get Cards - Bridger Western Mud Witch Guide 2026**
 URL: https://bridgerwestern.cc/cards/how-to-get-cards/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 How to Get Cards – Bridger Western Mud Witch Guide 2026 Home → Cards → How to Get Cards Card Acquisition Guide How to Get Cards Complete Guide Official Trello also lists: humans receive a free choice of 1 of 3 cards upon reaching Tier 2, reaching Tier 3, and completing Tier 3 at 350 EXP. You may only carry 2 legendary cards at a time along with 1 common card at Tier 3 or 3 common cards at Tier 6. Current max Cards is 6. Specialty cards cannot be rolled at the Mud Witch if you do not have the req...
 
@@ -271,7 +271,7 @@ Bridger Western Gamepasses 2026 – Prices &amp; Rates Home → Guides → Gamep
 URL: https://bridgerwestern.cc/guides/
 Last Updated: 2026-12-23
 
-Direct Answer: The guides hub collects beginner-to-advanced walkthroughs plus the Bridgmas 2026 event page, covering Santa tasks in Ridge B. County and the Advent Calendar (December 22: 1 random emote + 2,500 Moola). Last verified 2026-12-23 against official Trello.
+Direct Answer: The guides hub collects beginner-to-advanced walkthroughs plus the Bridgmas 2026 event page (Santa tasks in Ridge B. County; December 22 Advent Calendar reward: 1 random emote + 2,500 Moola) and the inactive Halloween 2026 archive (Candy drops, The Spirit of Halloween recipe, Event NPCs, and all 8 Halloween Stand Skins). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -358,7 +358,7 @@ Direct Answer: Coin tosses for 10 Moola (press E to toss without equipping it) a
 
 **Bridger Western Pickaxe 2026 - How to Get & Mining Guide**
 URL: https://bridgerwestern.cc/items/pickaxe/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Bridger Western Pickaxe 2026 – How to Get & Mining Guide Home → Items → Pickaxe Dig deep for rare treasures... Bridger Western Items Guide Bridger Western Pickaxe How to Get &amp; Mining Guide Buy the Pickaxe from Pickaxe Girl at the Digsite for 250 Moola. Then mine 13 resources, from common Rock to Zicardite, and Meteor Shards during shower events. Quick Answer To get the Pickaxe in Bridger Western, buy it from Pickaxe Girl at the Digsite for 250 Moola . No quest is required. Use it to mine ore...
 
@@ -374,7 +374,7 @@ Rokakaka Fruit – Bridger Western Stand Trade & Age Guide 2026 Home → Items �
 
 **Silver Dagger Guide - Bridger Western Anti-Vampire Weapon 2026**
 URL: https://bridgerwestern.cc/items/silver-dagger/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Silver Dagger Guide – Bridger Western Anti-Vampire Weapon 2026 The last line of defense against vampires... Bridger Western Items Guide 🗡️ Silver Dagger Guide Anti-Vampire Melee Weapon 8 base damage (16 vs vampires), silver fire effect, and devastating grab attack. The ultimate anti-vampire melee weapon in Bridger Western. Home → Items → Silver Dagger ⚔️ Quick Stats 🗡️ Basic Attack Base Damage: 8 per swing vs Vampires: 16 damage (double) Effect: Leaves silver fire on vampires Cost: Consumes st...
 
@@ -495,7 +495,7 @@ Direct Answer: The Outlaw Camp Dealer sells extra guns, throwables and a special
 
 **Red Corner Fight Club - Bridger Western PvP Arena Guide 2026**
 URL: https://bridgerwestern.cc/locations/red-corner-fight-club/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Red Corner Fight Club – Bridger Western PvP Arena Guide 2026 Home → Locations → Red Corner Fight Club Step on the mat. May the best fighter win... Bridger Western Locations Red Corner Fight Club PvP Fist Fighting Arena Guide The underground arena in Main Town where players settle scores with their fists. No guns, no utilities — just raw combat until someone hits 0 HP. 🥊 How to Enter 📋 Fight Rules On This Page ▾ On This Page 🥊 Overview Outside of the Red Corner The Fight Club arena Quick Facts...
 
@@ -817,7 +817,7 @@ Direct Answer: get a Stand from an Arrow Shard (Legendary fishing pull, 0.1–0.
 
 **Gold Experience Requiem - Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/gold-experience-requiem/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Gold Experience Requiem – Bridger Western Stand Guide 2026 Home → Stands → Gold Experience Requiem Return to zero... Bridger Western Stand Gold Experience Requiem Stand Guide & Abilities Complete guide to Gold Experience Requiem in Bridger Western. UNOBTAINABLE/SPEC stand with Return To Zero, True Life Giver passive, and 7 Page Muda dealing 90 damage. ⚡ Abilities 🎯 Obtainment All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experi...
 
@@ -961,7 +961,7 @@ Oyecomova Bridger Western 2026 – Pin Bomb Stand Guide Home → Stands → Oyec
 
 **Bridger Western Stand Acquisition: Practical Video Guide - Step-by-Step Demonstrations**
 URL: https://bridgerwestern.cc/stands/practical-acquisition/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
 Bridger Western Stand Acquisition: Practical Video Guide – Step-by-Step Demonstrations Real gameplay demonstrations from YouTube guides... Bridger Western Stands Guide Practical Stand Acquisition Video Demonstration Guide Step-by-step Stand acquisition based on actual gameplay videos. Real fishing demonstrations, Corpse Part chases, horse water techniques, and survival tactics. 📚 Complete Theory Guide 📹 Video Demonstrations On This Page ▾ On This Page © 2026 Bridger Western Wiki & Trello. Vide...
 
