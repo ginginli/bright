@@ -1,0 +1,66 @@
+name: Trello Snapshot & Card Directory
+
+on:
+  schedule:
+    # Daily 06:00 UTC — matches snapshot-trello.py convenience timing; only
+    # commits when the board actually changed (no empty commits).
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Snapshot the official Trello board
+        run: python3 scripts/snapshot-trello.py
+
+      - name: Detect board changes
+        id: changes
+        run: |
+          if git diff --quiet -- data/trello-snapshot.json; then
+            echo "No board change since last snapshot — no empty commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Board changed."
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Rebuild card directory assets
+        if: steps.changes.outputs.changed == 'true'
+        run: python3 -I scripts/build-trello-directory.py
+
+      - name: Sync page dates and sitemap for the Trello page
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          node scripts/page-meta.js touch /bridger-western-trello/
+          node scripts/content-indexer.js
+
+      - name: Commit and push when the board changed
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git add data/trello-snapshot.json data/trello-index.json \
+              data/trello-changelog.json data/trello-changelog-state.json \
+              data/trello-card-map.json bridger-western-trello/ \
+              data/site-meta.json sitemap.xml search-index.json \
+              llms.txt llms-full.txt
+          git -c user.name="zcode[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Update Trello card directory from $(date +%Y-%m-%d) snapshot"
+          git push
+
+      # After push, the existing indexnow.yml (push-triggered) submits changed
+      # URLs to IndexNow automatically, so no extra step is needed here.

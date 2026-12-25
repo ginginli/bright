@@ -72,6 +72,33 @@
       "notes": "Official Trello figures and community-sample figures are different measurements. Do not merge them into one Legendary number."
     },
     {
+      "id": "trello-directory",
+      "name": "Bridger Western Trello Board Card Directory Dataset",
+      "description": "Full machine-readable index of the official Bridger: Western II Trello board snapshot: every real card with its list, labels, last-activity date, short description, and the matching internal wiki page link (or none), plus a structured change log.",
+      "page": "https://bridgerwestern.cc/bridger-western-trello/#card-directory",
+      "sourcePage": "https://bridgerwestern.cc/bridger-western-trello/",
+      "rows": 461,
+      "variables": [
+        "shortLink code",
+        "card name",
+        "board list",
+        "labels",
+        "last activity date",
+        "card description",
+        "internal wiki link (or none)"
+      ],
+      "distributions": [
+        { "format": "application/json", "url": "https://bridgerwestern.cc/data/trello-index.json" },
+        { "format": "application/json", "url": "https://bridgerwestern.cc/data/trello-changelog.json" }
+      ],
+      "dateModified": "2026-12-25",
+      "version": "2026 Alpha",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citation": "Bridger Western Wiki & Trello. Bridger Western Trello Board Card Directory Dataset. 25 December 2026. https://bridgerwestern.cc/data/trello-index.json",
+      "bibtexKey": "bridgerwestern2026trello",
+      "notes": "Placeholder and separator cards (-, placeholders) are excluded. 425 of 461 cards link to an internal wiki page; the rest expand their card text in place. Card shortLinks are plain-text source references, not outbound links."
+    },
+    {
       "id": "farming",
       "name": "Bridger Western Farming Drop Rates, Time and Yield Dataset",
       "description": "Published farming math for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, Moola per hour, and Tarot Card rolls, including expected attempts, time, cost, yield, and 50/75/90/99% confidence ranges.",

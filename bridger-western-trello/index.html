@@ -30,11 +30,17 @@
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Bridger Western Trello – Official Board, Lists & Latest Updates (2026)",
+    "@type": "WebPage",
+    "name": "Bridger Western Trello – Official Board, Lists & Latest Updates (2026)",
     "description": "The official Bridger Western Trello board (Bridger: Western II) has 29 lists and 517 open cards as of December 25, 2026. Official board link, every list explained, and the latest Ranked, Trading, Stand and item changes.",
     "url": "https://bridgerwestern.cc/bridger-western-trello/",
-    "mainEntityOfPage": "https://bridgerwestern.cc/bridger-western-trello/",
+    "mainEntity": {
+        "@type": "ItemList",
+        "name": "Bridger: Western II Trello board card directory",
+        "numberOfItems": 517,
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "url": "https://bridgerwestern.cc/bridger-western-trello/#card-directory"
+    },
     "dateModified": "2026-12-25",
     "author": {
         "@type": "Organization",
@@ -151,6 +157,44 @@
         #lists .data-table { min-width: 560px; }
         #lists .data-table td:nth-child(2) { white-space: nowrap; }
         @media (max-width: 600px) { #probability .data-table th { letter-spacing: 0; } }
+        /* Card directory */
+        .dir-toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+        .dir-toolbar input[type="search"] {
+            flex: 1 1 220px; max-width: 340px; padding: 9px 14px; border: 1px solid rgba(43,28,17,0.35);
+            border-radius: 6px; background: rgba(255,253,245,0.9); font-family: 'Lora', serif; font-size: 0.95rem; color: #2b1c11;
+        }
+        .dir-toolbar select {
+            padding: 9px 10px; border: 1px solid rgba(43,28,17,0.35); border-radius: 6px;
+            background: rgba(255,253,245,0.9); font-family: 'Lora', serif; font-size: 0.9rem; color: #2b1c11; max-width: 240px;
+        }
+        .dir-toolbar label.toggle { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: #2b1c11; cursor: pointer; }
+        .dir-status { font-size: 0.82rem; color: rgba(43,28,17,0.65); margin: 0 0 10px; }
+        .dir-results { margin: 0; padding: 0; list-style: none; }
+        .dir-results li {
+            display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px;
+            padding: 7px 10px; border-bottom: 1px dashed rgba(43,28,17,0.18); font-size: 0.92rem;
+        }
+        .dir-results li .dir-name { color: #2b1c11; }
+        .dir-results li .dir-name a { color: #c0392b; text-decoration: none; font-weight: 600; }
+        .dir-results li .dir-name a:hover { text-decoration: underline; }
+        .dir-results li .dir-list-tag { background: rgba(43,28,17,0.08); border-radius: 4px; padding: 1px 7px; font-size: 0.72rem; letter-spacing: 0.4px; color: rgba(43,28,17,0.75); white-space: nowrap; }
+        .dir-results li .dir-meta { margin-left: auto; font-size: 0.75rem; color: rgba(43,28,17,0.55); white-space: nowrap; }
+        .dir-results li .dir-meta code { font-size: 0.72rem; background: rgba(43,28,17,0.07); padding: 1px 5px; border-radius: 3px; }
+        .dir-results li .dir-desc { flex-basis: 100%; display: none; padding: 4px 2px 2px 12px; color: rgba(43,28,17,0.8); font-size: 0.85rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+        .dir-results li.expanded .dir-desc { display: block; }
+        .dir-results li .dir-expand { background: none; border: none; color: #c0392b; cursor: pointer; font-size: 0.78rem; padding: 0 4px; font-family: 'Lora', serif; }
+        .dir-note { font-size: 0.88rem; color: rgba(43,28,17,0.7); margin: 0 0 10px; }
+        .dir-list-title { font-family: 'Rye', cursive; font-size: 1.05rem; color: #2b1c11; margin: 18px 0 6px; }
+        .dir-list-title .dir-count { background: #ffd700; color: #2b1c11; border-radius: 10px; padding: 1px 9px; font-size: 0.75rem; font-family: 'Lora', serif; vertical-align: middle; }
+        ul.dir-cards { list-style: none; margin: 0; padding: 0; }
+        ul.dir-cards li.dir-card { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; padding: 5px 8px; border-bottom: 1px dashed rgba(43,28,17,0.15); font-size: 0.9rem; }
+        ul.dir-cards li.dir-card .dir-card-link { color: #c0392b; text-decoration: none; font-weight: 600; }
+        ul.dir-cards li.dir-card .dir-card-link:hover { text-decoration: underline; }
+        .dir-tier { font-size: 0.7rem; letter-spacing: 0.5px; border-radius: 4px; padding: 1px 7px; white-space: nowrap; }
+        .dir-tier-page { background: rgba(39,174,96,0.15); color: #1e7e46; }
+        .dir-tier-hub { background: rgba(41,128,185,0.15); color: #1f5f8b; }
+        ul.dir-cards li.dir-card .dir-meta { margin-left: auto; font-size: 0.75rem; color: rgba(43,28,17,0.55); white-space: nowrap; }
+        ul.dir-cards li.dir-card .dir-meta code { font-size: 0.72rem; background: rgba(43,28,17,0.07); padding: 1px 5px; border-radius: 3px; }
     </style>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-FQ74EMR38G"></script>
     <script>
@@ -173,7 +217,7 @@
             <h1>Bridger Western Trello<br><span class="hero-sub">Official Board, Lists &amp; Latest Updates</span></h1>
             <p class="subtitle">The official Bridger: Western II Trello board: 29 lists and 517 open cards in our December 25, 2026 snapshot. Board link, a list-by-list guide, and the latest Ranked, Trading, Stand, wildlife and item changes.</p>
             <div class="hero-cta">
-                <a href="https://trello.com/b/ap00ZcZb/bridger-western-ii" target="_blank" rel="noopener noreferrer" class="btn">Open the Trello board ↗</a>
+                <code>Open the Trello board ↗</code>
                 <a href="#latest-changes" class="btn btn-outline">Latest changes</a>
             </div>
         </div>
@@ -196,7 +240,7 @@
         <section class="container" style="margin-top:24px;">
             <div class="answer-box">
                 <span class="answer-label">Direct Answer</span>
-                <p><strong>Bridger Western</strong>'s official Trello board is <strong>Bridger: Western II</strong> at <a href="https://trello.com/b/ap00ZcZb/bridger-western-ii" target="_blank" rel="noopener noreferrer">trello.com/b/ap00ZcZb</a>. Our full board snapshot from <strong>December 25, 2026</strong> counts <strong>29 lists</strong> and <strong>517 open cards</strong>, led by Cards (91), Stands (50), Stand Skins (42), Weapons (37), Items &amp; Utilities (33) and NPCs (28). The newest lists are <strong>Gamemodes</strong> (Ranked, Ranked Maps, Ranked Trivia, Loyalty Card) and <strong>Trading</strong> (Trader's Rokakaka, Rokakaka Fruit, Rokakaka Seeds); since December 23 the board gained 2 lists and 13 net cards (18 added, 5 removed, 36 edited).</p>
+                <p><strong>Bridger Western</strong>'s official Trello board is <strong>Bridger: Western II</strong> at <code>trello.com/b/ap00ZcZb</code>. Our full board snapshot from <strong>December 25, 2026</strong> counts <strong>29 lists</strong> and <strong>517 open cards</strong>, led by Cards (91), Stands (50), Stand Skins (42), Weapons (37), Items &amp; Utilities (33) and NPCs (28). The newest lists are <strong>Gamemodes</strong> (Ranked, Ranked Maps, Ranked Trivia, Loyalty Card) and <strong>Trading</strong> (Trader's Rokakaka, Rokakaka Fruit, Rokakaka Seeds); since December 23 the board gained 2 lists and 13 net cards (18 added, 5 removed, 36 edited).</p>
             </div>
         </section>
         <section id="quick-answer">
@@ -204,7 +248,7 @@
                 <h2 class="section-title" id="quick-answer-heading">Quick Answer</h2>
                 <div class="sketch-card">
                     <h3>What is the official Bridger Western Trello link?</h3>
-                    <p>The board is <strong>Bridger: Western II</strong> at <a href="https://trello.com/b/ap00ZcZb/bridger-western-ii" target="_blank" rel="noopener noreferrer">trello.com/b/ap00ZcZb/bridger-western-ii</a>. The board's <a href="https://trello.com/c/QrmbDjBf" target="_blank" rel="noopener noreferrer">Trello Credits</a> card names Chybrre / Sunlit Patriarch as Team Leader, with workers Glizzy, 41b40, Kagtsel and Normalol plus six listed contributors.</p>
+                    <p>The board is <strong>Bridger: Western II</strong> at <code>trello.com/b/ap00ZcZb/bridger-western-ii</code>. The board's <code>Trello Credits</code> card names Chybrre / Sunlit Patriarch as Team Leader, with workers Glizzy, 41b40, Kagtsel and Normalol plus six listed contributors.</p>
                     <h3>What is on the Bridger Western Trello board?</h3>
                     <p><strong>29 lists</strong> as of December 25, 2026. The largest are Cards (91 open cards), Stands (50), Stand Skins (42), Weapons (37), Items &amp; Utilities (33) and NPCs (28), followed by Enemies (19), Wildlife (18), Vampire Alignment (16), Mechanics (15) and Cleric Alignment (15). See the <a href="#lists">list table</a> for all 29.</p>
                     <h3>What changed on the Bridger Western Trello recently?</h3>
@@ -220,13 +264,13 @@
                 <div class="sketch-card" style="margin-bottom:16px;">
                     <ul>
                         <li><strong>Board name:</strong> Bridger: Western II</li>
-                        <li><strong>URL:</strong> <a href="https://trello.com/b/ap00ZcZb/bridger-western-ii" target="_blank" rel="noopener noreferrer">https://trello.com/b/ap00ZcZb/bridger-western-ii</a></li>
+                        <li><strong>URL:</strong> <code>https://trello.com/b/ap00ZcZb/bridger-western-ii</code></li>
                         <li><strong>Board short link:</strong> <code>ap00ZcZb</code></li>
                         <li><strong>Snapshot:</strong> December 25, 2026 (UTC) — <strong>29 lists, 517 open cards</strong></li>
                         <li><strong>Previous snapshot:</strong> December 23, 2026 — 27 lists, 504 open cards</li>
                         <li><strong>Board last activity:</strong> December 25, 2026</li>
                     </ul>
-                    <p style="margin:0;">The "Bridger: WESTERN II" list (14 cards) holds board meta cards such as <a href="https://trello.com/c/r5hi11wg" target="_blank" rel="noopener noreferrer">Trello Details</a> (the update log), <a href="https://trello.com/c/QrmbDjBf" target="_blank" rel="noopener noreferrer">Trello Credits</a>, <a href="https://trello.com/c/uCxdSbu3" target="_blank" rel="noopener noreferrer">PLEASE READ ME!!</a> (how to contact the Trello team via the official Bridger server), Discord &amp; Game Link, Controls, and Getting Moola &amp; XP in the Early Game.</p>
+                    <p style="margin:0;">The "Bridger: WESTERN II" list (14 cards) holds board meta cards such as <code>Trello Details</code> (the update log), <code>Trello Credits</code>, <code>PLEASE READ ME!!</code> (how to contact the Trello team via the official Bridger server), Discord &amp; Game Link, Controls, and Getting Moola &amp; XP in the Early Game.</p>
                 </div>
                 <div class="sketch-card">
                     <p style="margin:0;">Counts in this page are open cards in our snapshot. Blank or placeholder cards (for example cards named "ㅤ" or "---") are included in the per-list counts; lists such as Cleric Alignment and Gamemodes mix content cards with layout placeholders.</p>
@@ -280,6 +324,94 @@
                 </div>
             </div>
         </section>
+        <section id="card-directory" class="container" style="margin-top:8px;">
+            <h2 class="section-title" id="card-directory-heading">🗂 Card Directory — every card, linked inside this wiki</h2>
+            <div class="sketch-card">
+                <p>Every entry opens an internal wiki page or expands its official card text right here — you never leave this page for card lookups. Codes like <code>5RxaKG6Y</code> are plain-text source references to the board snapshot, not outbound links.</p>
+                <div class="dir-toolbar">
+                    <input type="search" id="dir-search" placeholder="Search 461 cards… (e.g. Tusk, Ranked, Rosary)" aria-label="Search Trello cards">
+                    <select id="dir-list-filter" aria-label="Filter by board list">
+                        <option value="">All lists</option>
+                    </select>
+                    <label class="toggle"><input type="checkbox" id="dir-linked-only"> Only cards with a wiki page</label>
+                </div>
+                <p class="dir-status" id="dir-status">Loading card directory…</p>
+                <ul class="dir-results" id="dir-results"></ul>
+            </div>
+        </section>
+        <section id="card-directory-static" class="container" style="margin-top:8px;">
+            <h2 class="section-title" id="card-directory-static-heading">📌 Card Directory — wiki pages by board list</h2>
+            <div class="sketch-card">
+<!-- CARDS-STATIC:START -->
+<p class="dir-note">Every card below opens an internal wiki page — 425 of 461 content cards are linked; the rest live in the searchable directory underneath. Card codes are plain-text source references, not outbound links.</p>
+
+<!-- CARDS-STATIC:END -->
+            </div>
+        </section>
+        <script>
+        (function () {
+            var searchInput = document.getElementById('dir-search');
+            var listFilter = document.getElementById('dir-list-filter');
+            var linkedOnly = document.getElementById('dir-linked-only');
+            var resultsEl = document.getElementById('dir-results');
+            var statusEl = document.getElementById('dir-status');
+            var cards = [];
+            function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }
+            fetch('/data/trello-index.json').then(function (r) { return r.json(); }).then(function (data) {
+                cards = data.cards || [];
+                data.lists.forEach(function (l) {
+                    var opt = document.createElement('option'); opt.value = l; opt.textContent = l;
+                    listFilter.appendChild(opt);
+                });
+                statusEl.textContent = cards.length + ' cards loaded · snapshot ' + (data.fetchedAt || '').slice(0, 10) + '. Cards without a wiki page expand in place.';
+                render();
+            }).catch(function () { statusEl.textContent = 'Card directory failed to load.'; });
+            function relativeDate(iso) {
+                if (!iso) return '';
+                var days = Math.floor((Date.now() - new Date(iso).getTime()) / 86400000);
+                return iso + (days > 1 ? ' (' + days + 'd ago)' : '');
+            }
+            function render() {
+                var q = (searchInput.value || '').toLowerCase().trim();
+                var listSel = listFilter.value;
+                var linked = linkedOnly.checked;
+                var shown = 0, html = '';
+                for (var i = 0; i < cards.length; i++) {
+                    var c = cards[i];
+                    if (listSel && c.list !== listSel) continue;
+                    if (linked && !(c.wiki && c.wiki.url)) continue;
+                    if (q && (c.name + ' ' + c.list + ' ' + (c.desc || '')).toLowerCase().indexOf(q) === -1) continue;
+                    shown++;
+                    var nameHtml;
+                    if (c.wiki && c.wiki.url) {
+                        nameHtml = '<a href="' + esc(c.wiki.url) + '">' + esc(c.name) + '</a>';
+                    } else if (c.desc) {
+                        nameHtml = esc(c.name) + '<button class="dir-expand" type="button" data-i="' + i + '">show card text ▾</button>';
+                    } else {
+                        nameHtml = esc(c.name);
+                    }
+                    html += '<li>' +
+                        '<span class="dir-name">' + nameHtml + '</span>' +
+                        '<span class="dir-list-tag">' + esc(c.list) + '</span>' +
+                        '<span class="dir-meta"><time>' + esc(relativeDate(c.date)) + '</time>' +
+                        (c.shortLink ? ' <code>' + esc(c.shortLink) + '</code>' : '') + '</span>' +
+                        (c.desc && !(c.wiki && c.wiki.url) ? '<span class="dir-desc">' + esc(c.desc) + '</span>' : '') +
+                        '</li>';
+                }
+                resultsEl.innerHTML = html;
+                statusEl.textContent = shown + ' of ' + cards.length + ' cards shown';
+            }
+            resultsEl.addEventListener('click', function (e) {
+                if (e.target.classList.contains('dir-expand')) {
+                    e.target.closest('li').classList.toggle('expanded');
+                    e.target.textContent = e.target.textContent.indexOf('▾') !== -1 ? 'hide card text ▴' : 'show card text ▾';
+                }
+            });
+            searchInput.addEventListener('input', render);
+            listFilter.addEventListener('change', render);
+            linkedOnly.addEventListener('change', render);
+        })();
+        </script>
         <section id="latest-changes">
             <div class="container">
                 <h2 class="section-title" id="latest-changes-heading">🆕 Latest Trello Changes (Dec 23–25, 2026)</h2>
@@ -287,48 +419,48 @@
                 <div class="sketch-card" style="margin-bottom:16px;">
                     <h3 style="margin-top:0;">🏆 New Gamemodes list — Ranked</h3>
                     <ul>
-                        <li><strong><a href="https://trello.com/c/5RxaKG6Y" target="_blank" rel="noopener noreferrer">Ranked</a>:</strong> free to play (Loyalty Cards are optional), your build still saves, and at the start of every match you can restock supplies "for quite a hefty amount". Queues are <strong>1v1, 2v2 and 3v3</strong>, party members can join your queue, and the first time you enter Ranked you are asked your region (changeable later).</li>
+                        <li><strong><code>Ranked</code>:</strong> free to play (Loyalty Cards are optional), your build still saves, and at the start of every match you can restock supplies "for quite a hefty amount". Queues are <strong>1v1, 2v2 and 3v3</strong>, party members can join your queue, and the first time you enter Ranked you are asked your region (changeable later).</li>
                         <li><strong>Ranks and Elo:</strong> Elo is gained by successfully completing ranked matches, and consistent placings earn a rank; each alignment has its own rank list and separate leaderboard. Outlaw lists ranges: Pariah (Top 3), Desperado (Top 4–25), Renegade (Top 26–50), Marauder (Top 51–250). Vamp lists Viscount, Nightstalker, Thrall and Hemomancer. Inlaw lists Bloodbound, Bequeathal, Heirloom and Vagabond. Cleric lists Reverend, Preacher, Bishop and Missionary. Only the Outlaw ranks print ranges on the card.</li>
-                        <li><strong><a href="https://trello.com/c/xuf3WlhI" target="_blank" rel="noopener noreferrer">Ranked Maps</a>:</strong> at the beginning of every match players vote for the map and can change their vote during voting. The card shows 8 maps: Dio's Mansion, Banquet, Gulag, Snowy Heights, Ogre Street, Western Standoff, Desert and Gladiator Arena.</li>
-                        <li><strong><a href="https://trello.com/c/spzdAXxT" target="_blank" rel="noopener noreferrer">Ranked Trivia</a>:</strong> Elo is bound to the user, not the party. More than 2 long stuns in a row grants 2 seconds of stun immunity (not for vampires). Vampires start every round at 15% blood and in combat. Ocular heal drops each use (10% → 7% → 5%). Time stop Stands get +0.5s windup against a vampire, and enough damage during it cancels the stop. Blood vials cost 200. All cooldowns and bars reset on round end. Vampire blood and health drain delay is 15 seconds (damage to the vampire delays it; teammates do not). Humans get +30 Moola per round/win against a vampire. Catch the Rainbow's Rain only activates on prayer (40s cooldown) and lasts 20s. D4C Love Train progress resets between rounds. Vampires have −20% max HP when queued against humans in 1v1. A human on the same team as a vampire gets 15% less HP and −15 pts (Betrayer) whether they win or lose. Winning against a vampire in Ranked gives +15 pts (Fought a Vampire) at the end.</li>
-                        <li><strong><a href="https://trello.com/c/imoFSkFl" target="_blank" rel="noopener noreferrer">Loyalty Card</a>:</strong> buy it from the NPC for $1000 in the Ridge B. Train Station; stamps come from playing and winning ("better performance, better stamps"), and a fully stamped card is turned in at the NPC. Rewards range from Ores to Arrow Shards; the card adds "Arrow Shards are only obtained past A rank. (?)".</li>
+                        <li><strong><code>Ranked Maps</code>:</strong> at the beginning of every match players vote for the map and can change their vote during voting. The card shows 8 maps: Dio's Mansion, Banquet, Gulag, Snowy Heights, Ogre Street, Western Standoff, Desert and Gladiator Arena.</li>
+                        <li><strong><code>Ranked Trivia</code>:</strong> Elo is bound to the user, not the party. More than 2 long stuns in a row grants 2 seconds of stun immunity (not for vampires). Vampires start every round at 15% blood and in combat. Ocular heal drops each use (10% → 7% → 5%). Time stop Stands get +0.5s windup against a vampire, and enough damage during it cancels the stop. Blood vials cost 200. All cooldowns and bars reset on round end. Vampire blood and health drain delay is 15 seconds (damage to the vampire delays it; teammates do not). Humans get +30 Moola per round/win against a vampire. Catch the Rainbow's Rain only activates on prayer (40s cooldown) and lasts 20s. D4C Love Train progress resets between rounds. Vampires have −20% max HP when queued against humans in 1v1. A human on the same team as a vampire gets 15% less HP and −15 pts (Betrayer) whether they win or lose. Winning against a vampire in Ranked gives +15 pts (Fought a Vampire) at the end.</li>
+                        <li><strong><code>Loyalty Card</code>:</strong> buy it from the NPC for $1000 in the Ridge B. Train Station; stamps come from playing and winning ("better performance, better stamps"), and a fully stamped card is turned in at the NPC. Rewards range from Ores to Arrow Shards; the card adds "Arrow Shards are only obtained past A rank. (?)".</li>
                     </ul>
                 </div>
                 <div class="sketch-card" style="margin-bottom:16px;">
                     <h3 style="margin-top:0;">🔄 New Trading list — Trader's Rokakaka</h3>
                     <ul>
-                        <li><strong><a href="https://trello.com/c/xjExRc9u" target="_blank" rel="noopener noreferrer">Trader's Rokakaka</a>:</strong> "Combine a Roka and a Gold Leaf to craft a Trader's Rokakaka, which allows you to trade through a new trading menu." The <a href="https://trello.com/c/7UxQfPpe" target="_blank" rel="noopener noreferrer">Crafting Station</a> card now lists the same recipe: 1x Gold Leaf + 1x Rokakaka.</li>
-                        <li><strong><a href="https://trello.com/c/AeTaLAUx" target="_blank" rel="noopener noreferrer">Rokakaka Fruit</a></strong> and <strong><a href="https://trello.com/c/9FMBeRfE" target="_blank" rel="noopener noreferrer">Rokakaka Seeds</a></strong> moved from Tree Chopping into the new Trading list. The Fruit card still describes Splitting a Rokakaka with another Tier 3 player who has a Stand: equalize ages, swap 1–2 cards, trade Stands and a 3% chance to turn base Stands into a random shiny variant. See <a href="/items/rokakaka-fruit/">our Rokakaka Fruit guide</a>.</li>
+                        <li><strong><code>Trader's Rokakaka</code>:</strong> "Combine a Roka and a Gold Leaf to craft a Trader's Rokakaka, which allows you to trade through a new trading menu." The <code>Crafting Station</code> card now lists the same recipe: 1x Gold Leaf + 1x Rokakaka.</li>
+                        <li><strong><code>Rokakaka Fruit</code></strong> and <strong><code>Rokakaka Seeds</code></strong> moved from Tree Chopping into the new Trading list. The Fruit card still describes Splitting a Rokakaka with another Tier 3 player who has a Stand: equalize ages, swap 1–2 cards, trade Stands and a 3% chance to turn base Stands into a random shiny variant. See <a href="/items/rokakaka-fruit/">our Rokakaka Fruit guide</a>.</li>
                     </ul>
                 </div>
                 <div class="sketch-card" style="margin-bottom:16px;">
                     <h3 style="margin-top:0;">🌟 Stands and items</h3>
                     <ul>
-                        <li><strong>Soft &amp; Wet (Josefumi's)</strong> is a new card (<a href="https://trello.com/c/10I2FzEV" target="_blank" rel="noopener noreferrer"><code>10I2FzEV</code></a>) replacing the removed card <code>FMbw02Qb</code>. It is labelled Rare and lists Humanoid M1s (9 + 9 + 9 + 12), Collection Block, E Barrage (0.8–0.6 per hit &amp; 7 finisher | 23 total, 15 sec), R Stomp (header 20 / text 15, 8 sec), T Collection Bubble (20 sec), G Bubble Release (1–18 per projectile, 17 sec) and V Gliding Punch (15 + 10, 1 sec).</li>
-                        <li><strong><a href="https://trello.com/c/6XHSqA9U" target="_blank" rel="noopener noreferrer">The Hand</a>:</strong> adds E2 Erasure Swipe (HOLD, up to 40 damage and 60 sec cooldown by charge, with super armor while holding) and V Erasure Pose (Trello's update log calls it the "V counter"; it closes the distance to whoever hits you).</li>
-                        <li><strong><a href="https://trello.com/c/swDNFz5X" target="_blank" rel="noopener noreferrer">Purple Haze</a>:</strong> adds U "Go Wild!" (60 sec; press U again to call Purple Haze back, and if it finds no opponent it returns briefly to "crash out").</li>
-                        <li><strong><a href="https://trello.com/c/VTp84rGU" target="_blank" rel="noopener noreferrer">Tubular Bells</a></strong>, <strong><a href="https://trello.com/c/OtSifUMC" target="_blank" rel="noopener noreferrer">Catch The Rainbow</a></strong>, <strong><a href="https://trello.com/c/Peuh38LZ" target="_blank" rel="noopener noreferrer">Oh Lonesome Me</a></strong> (lasso synergy: fully extended limbs have 25% larger hitboxes and take 25% more damage), <strong><a href="https://trello.com/c/bHmOyW5i" target="_blank" rel="noopener noreferrer">Green Day</a></strong>, <strong><a href="https://trello.com/c/Ob9NyEGy" target="_blank" rel="noopener noreferrer">Gold Experience</a></strong>, <strong><a href="https://trello.com/c/29t6l87T" target="_blank" rel="noopener noreferrer">Metallica</a></strong> (Fragile Frame no longer −20 max HP; Iron loss applies up to 50% anti-heal), <strong><a href="https://trello.com/c/Q1SRkPrr" target="_blank" rel="noopener noreferrer">Kraftwerk</a></strong> (stuns hit opponents for 2 seconds), <strong><a href="https://trello.com/c/gP9xVbh3" target="_blank" rel="noopener noreferrer">The Fool</a></strong> (Glide can be cancelled by recasting) and <strong><a href="https://trello.com/c/HmJXAtfL" target="_blank" rel="noopener noreferrer">20th Century Boy</a></strong> (0.5s get-up animation and recovery after leaving Absolute Defense) have updated cards or showcases.</li>
-                        <li><strong><a href="https://trello.com/c/tX052QeF" target="_blank" rel="noopener noreferrer">Star Platinum — New Move</a>:</strong> G Stand Jump cooldown changed from 15 sec to <strong>25 sec</strong>, and leaping into a wall no longer deals 10 damage or ragdolls you. The same card is the current source for Star Platinum's kit; see our <a href="/stands/star-platinum/">Star Platinum page</a>.</li>
-                        <li><strong><a href="https://trello.com/c/b5IZvyFq" target="_blank" rel="noopener noreferrer">Star's Essence</a>:</strong> obtainment changed from guaranteed to a <strong>1/50 chance</strong> from using timestop movement with Star Platinum. It evolves Star Platinum into <a href="/stands/star-platinum-the-world/">Star Platinum | The World</a>, can roll a shiny SPTW, and a shiny Star Platinum keeps its shiny status through evolution.</li>
-                        <li><strong><a href="https://trello.com/c/8yGKy8wU" target="_blank" rel="noopener noreferrer">A Bag of Table Salt</a>:</strong> now opens with "Vampires burn to death if they try to use salt."</li>
-                        <li><strong><a href="https://trello.com/c/hkWM41Vl" target="_blank" rel="noopener noreferrer">Coin Roller</a></strong> now states three Coins can be used before the utility goes on cooldown; <strong><a href="https://trello.com/c/3sNYp8H6" target="_blank" rel="noopener noreferrer">Total Checkmate</a></strong> adds a midair M1/M2 airhop and a midair M2 vertical volley.</li>
+                        <li><strong>Soft &amp; Wet (Josefumi's)</strong> is a new card (<code><code>10I2FzEV</code></code>) replacing the removed card <code>FMbw02Qb</code>. It is labelled Rare and lists Humanoid M1s (9 + 9 + 9 + 12), Collection Block, E Barrage (0.8–0.6 per hit &amp; 7 finisher | 23 total, 15 sec), R Stomp (header 20 / text 15, 8 sec), T Collection Bubble (20 sec), G Bubble Release (1–18 per projectile, 17 sec) and V Gliding Punch (15 + 10, 1 sec).</li>
+                        <li><strong><code>The Hand</code>:</strong> adds E2 Erasure Swipe (HOLD, up to 40 damage and 60 sec cooldown by charge, with super armor while holding) and V Erasure Pose (Trello's update log calls it the "V counter"; it closes the distance to whoever hits you).</li>
+                        <li><strong><code>Purple Haze</code>:</strong> adds U "Go Wild!" (60 sec; press U again to call Purple Haze back, and if it finds no opponent it returns briefly to "crash out").</li>
+                        <li><strong><code>Tubular Bells</code></strong>, <strong><code>Catch The Rainbow</code></strong>, <strong><code>Oh Lonesome Me</code></strong> (lasso synergy: fully extended limbs have 25% larger hitboxes and take 25% more damage), <strong><code>Green Day</code></strong>, <strong><code>Gold Experience</code></strong>, <strong><code>Metallica</code></strong> (Fragile Frame no longer −20 max HP; Iron loss applies up to 50% anti-heal), <strong><code>Kraftwerk</code></strong> (stuns hit opponents for 2 seconds), <strong><code>The Fool</code></strong> (Glide can be cancelled by recasting) and <strong><code>20th Century Boy</code></strong> (0.5s get-up animation and recovery after leaving Absolute Defense) have updated cards or showcases.</li>
+                        <li><strong><code>Star Platinum — New Move</code>:</strong> G Stand Jump cooldown changed from 15 sec to <strong>25 sec</strong>, and leaping into a wall no longer deals 10 damage or ragdolls you. The same card is the current source for Star Platinum's kit; see our <a href="/stands/star-platinum/">Star Platinum page</a>.</li>
+                        <li><strong><code>Star's Essence</code>:</strong> obtainment changed from guaranteed to a <strong>1/50 chance</strong> from using timestop movement with Star Platinum. It evolves Star Platinum into <a href="/stands/star-platinum-the-world/">Star Platinum | The World</a>, can roll a shiny SPTW, and a shiny Star Platinum keeps its shiny status through evolution.</li>
+                        <li><strong><code>A Bag of Table Salt</code>:</strong> now opens with "Vampires burn to death if they try to use salt."</li>
+                        <li><strong><code>Coin Roller</code></strong> now states three Coins can be used before the utility goes on cooldown; <strong><code>Total Checkmate</code></strong> adds a midair M1/M2 airhop and a midair M2 vertical volley.</li>
                     </ul>
                 </div>
                 <div class="sketch-card" style="margin-bottom:16px;">
                     <h3 style="margin-top:0;">🐻 Wildlife and enemies</h3>
                     <ul>
-                        <li><strong><a href="https://trello.com/c/GUtgduB8" target="_blank" rel="noopener noreferrer">Bears</a>:</strong> predominantly in Greenlands and Deserts, herd-based with parental figures for cubs, attack directly, walk to water (mainly the big river), defend cubs, growl to intimidate, and take exponentially increased damage from "Longarm" weapons such as the Winchester.</li>
-                        <li><strong><a href="https://trello.com/c/g8IORXYN" target="_blank" rel="noopener noreferrer">Bear Meat</a></strong> is a guaranteed drop that sells to the Hunter for 170 Moola; cooked it heals 22–28 HP, while raw meat makes your character throw up and stuns them briefly. <strong><a href="https://trello.com/c/xL96vYcU" target="_blank" rel="noopener noreferrer">Bear Pelt</a></strong> and <strong><a href="https://trello.com/c/726rwEQU" target="_blank" rel="noopener noreferrer">Bear Claw</a></strong> are chance drops that can each be traded to the Hunter (1 per).</li>
-                        <li><strong><a href="https://trello.com/c/70wsCbsN" target="_blank" rel="noopener noreferrer">Vampire</a></strong> (new regular vampire enemy; the card says it "knows how to 120-0") and <strong><a href="https://trello.com/c/y7WyKuUJ" target="_blank" rel="noopener noreferrer">Sword Vampire</a></strong> (85 HP, randomized vampire moveset) were added to Enemies. The <a href="https://trello.com/c/o5vKuCDw" target="_blank" rel="noopener noreferrer">-VAMPIRES-</a> card now says encounters are rare and unknown, and always guaranteed when fighting <a href="https://trello.com/c/UWYekK3I" target="_blank" rel="noopener noreferrer">Moe Wolff, Elder Vampire</a> during his 2nd phase.</li>
+                        <li><strong><code>Bears</code>:</strong> predominantly in Greenlands and Deserts, herd-based with parental figures for cubs, attack directly, walk to water (mainly the big river), defend cubs, growl to intimidate, and take exponentially increased damage from "Longarm" weapons such as the Winchester.</li>
+                        <li><strong><code>Bear Meat</code></strong> is a guaranteed drop that sells to the Hunter for 170 Moola; cooked it heals 22–28 HP, while raw meat makes your character throw up and stuns them briefly. <strong><code>Bear Pelt</code></strong> and <strong><code>Bear Claw</code></strong> are chance drops that can each be traded to the Hunter (1 per).</li>
+                        <li><strong><code>Vampire</code></strong> (new regular vampire enemy; the card says it "knows how to 120-0") and <strong><code>Sword Vampire</code></strong> (85 HP, randomized vampire moveset) were added to Enemies. The <code>-VAMPIRES-</code> card now says encounters are rare and unknown, and always guaranteed when fighting <code>Moe Wolff, Elder Vampire</code> during his 2nd phase.</li>
                     </ul>
                 </div>
                 <div class="sketch-card">
                     <h3 style="margin-top:0;">📝 TBA, housekeeping and the update log</h3>
                     <ul>
-                        <li><strong><a href="https://trello.com/c/N15ehZe9" target="_blank" rel="noopener noreferrer">Other Requiems</a></strong> was added to TBA | To be added with the line "Confirmed to release along with GER".</li>
-                        <li><strong><a href="https://trello.com/c/gFgtMVmM" target="_blank" rel="noopener noreferrer">Map</a></strong> in Tips now reads "Labeled Map 5 (12/24/26)" and adds "Vampire Insider shares the same spawns as wekapipo*".</li>
+                        <li><strong><code>Other Requiems</code></strong> was added to TBA | To be added with the line "Confirmed to release along with GER".</li>
+                        <li><strong><code>Map</code></strong> in Tips now reads "Labeled Map 5 (12/24/26)" and adds "Vampire Insider shares the same spawns as wekapipo*".</li>
                         <li>The disabled list was renamed from "(Currently Disabled) Wiping | Limbo" to <strong>Wiping | Limbo [DISABLED]</strong>.</li>
-                        <li>The <a href="https://trello.com/c/r5hi11wg" target="_blank" rel="noopener noreferrer">Trello Details</a> update log's open items include the daily Advent Calendar update, wrecking ball, Ball Breaker scan rework, Tonic Mirage for spin, redoing all gun damage and all Stand damage, card changes still to be arranged alphabetically, and "cleric changes (after the missing moves are added)". It also lists gifs still needed for Tubular Bells, Catch the Rainbow, Purple Haze's U move, and The Hand's E variant and V counter; cards still to be written include Tusk, trapper's blueprint and crafted lanterns.</li>
+                        <li>The <code>Trello Details</code> update log's open items include the daily Advent Calendar update, wrecking ball, Ball Breaker scan rework, Tonic Mirage for spin, redoing all gun damage and all Stand damage, card changes still to be arranged alphabetically, and "cleric changes (after the missing moves are added)". It also lists gifs still needed for Tubular Bells, Catch the Rainbow, Purple Haze's U move, and The Hand's E variant and V counter; cards still to be written include Tusk, trapper's blueprint and crafted lanterns.</li>
                     </ul>
                 </div>
             </div>
@@ -341,7 +473,7 @@
                         <li><strong>Search with Ctrl + F:</strong> the board's own "Use ctrl + F to search" and "Click on headers for additional info!!!" cards explain how the lists are collapsed.</li>
                         <li><strong>Check the card, not the list name:</strong> Stand cards print passives, each move's damage and cooldown, plus skins; cards marked "(wip)" are still being edited (Tusk 1-4 is one).</li>
                         <li><strong>Watch for internal conflicts:</strong> when a card prints two different numbers (for example Soft &amp; Wet's Stomp header 20 vs text 15), this wiki records both instead of picking one.</li>
-                        <li><strong>Contact the team:</strong> the <a href="https://trello.com/c/uCxdSbu3" target="_blank" rel="noopener noreferrer">PLEASE READ ME!!</a> card says to @ one of the listed Trello team members in the official Bridger server to send info, ask questions or request changes.</li>
+                        <li><strong>Contact the team:</strong> the <code>PLEASE READ ME!!</code> card says to @ one of the listed Trello team members in the official Bridger server to send info, ask questions or request changes.</li>
                     </ul>
                 </div>
                 <div class="sketch-card">
@@ -358,7 +490,7 @@
         <section id="faq">
             <div class="container">
                 <h2 class="section-title" id="faq-heading">FAQ</h2>
-                <div class="faq-item"><h3>Who runs the Bridger Western Trello board?</h3><div class="faq-answer"><p>The <a href="https://trello.com/c/QrmbDjBf" target="_blank" rel="noopener noreferrer">Trello Credits</a> card lists Chybrre / Sunlit Patriarch as Team Leader; workers Glizzy, 41b40, Kagtsel and Normalol; and contributors LikeMiterous, timemonkey, horse.enjoyer (Deerlover), rainer__ (Rainy), zacwrap1 (Zac) and megal0s_98032 (idk). The <a href="https://trello.com/c/uCxdSbu3" target="_blank" rel="noopener noreferrer">PLEASE READ ME!!</a> card says to contact the listed team members in the official Bridger server.</p></div></div>
+                <div class="faq-item"><h3>Who runs the Bridger Western Trello board?</h3><div class="faq-answer"><p>The <code>Trello Credits</code> card lists Chybrre / Sunlit Patriarch as Team Leader; workers Glizzy, 41b40, Kagtsel and Normalol; and contributors LikeMiterous, timemonkey, horse.enjoyer (Deerlover), rainer__ (Rainy), zacwrap1 (Zac) and megal0s_98032 (idk). The <code>PLEASE READ ME!!</code> card says to contact the listed team members in the official Bridger server.</p></div></div>
                 <div class="faq-item"><h3>Does the Bridger Western Trello list drop rates?</h3><div class="faq-answer"><p>Some cards do: for example Star's Essence now lists a 1/50 chance from timestop movement with Star Platinum. Most gameplay cards print moves, damage and cooldowns rather than rates. The wiki's <a href="/drop-rates/">Drop Rates Database</a> collects the published rates with their source cards.</p></div></div>
                 <div class="faq-item"><h3>How often is the Bridger Western Trello updated?</h3><div class="faq-answer"><p>The board does not state a fixed schedule. Its last activity in our snapshot was December 25, 2026, and the December 23 to December 25 window alone added 18 cards, removed 5 and edited 36. This page mirrors the board snapshot taken December 25, 2026.</p></div></div>
             </div>
@@ -375,7 +507,7 @@
                                 <tr><td><strong>Sample size</strong></td><td>None. Counts come from a full board export, not an in-game test.</td></tr>
                                 <tr><td><strong>Data collection method</strong></td><td>Official Trello board exported to this wiki's full board snapshot on December 25, 2026 (UTC) and stored in <code>data/trello-snapshot.json</code>; counts are open (non-closed) cards. List counts and card changes were compared with the December 23, 2026 snapshot (27 lists, 504 cards).</td></tr>
                                 <tr><td><strong>Last verified date</strong></td><td>December 25, 2026</td></tr>
-                                <tr><td><strong>Official Trello / in-game source</strong></td><td><a href="https://trello.com/b/ap00ZcZb/bridger-western-ii" target="_blank" rel="noopener noreferrer">Bridger: Western II board</a>; <a href="https://trello.com/c/r5hi11wg" target="_blank" rel="noopener noreferrer">Trello Details</a> (<code>r5hi11wg</code>); <a href="https://trello.com/c/QrmbDjBf" target="_blank" rel="noopener noreferrer">Trello Credits</a> (<code>QrmbDjBf</code>); <a href="https://trello.com/c/uCxdSbu3" target="_blank" rel="noopener noreferrer">PLEASE READ ME!!</a> (<code>uCxdSbu3</code>); <a href="https://trello.com/c/5RxaKG6Y" target="_blank" rel="noopener noreferrer">Ranked</a> (<code>5RxaKG6Y</code>); <a href="https://trello.com/c/xuf3WlhI" target="_blank" rel="noopener noreferrer">Ranked Maps</a> (<code>xuf3WlhI</code>); <a href="https://trello.com/c/spzdAXxT" target="_blank" rel="noopener noreferrer">Ranked Trivia</a> (<code>spzdAXxT</code>); <a href="https://trello.com/c/imoFSkFl" target="_blank" rel="noopener noreferrer">Loyalty Card</a> (<code>imoFSkFl</code>); <a href="https://trello.com/c/xjExRc9u" target="_blank" rel="noopener noreferrer">Trader's Rokakaka</a> (<code>xjExRc9u</code>); <a href="https://trello.com/c/10I2FzEV" target="_blank" rel="noopener noreferrer">Soft &amp; Wet (Josefumi's)</a> (<code>10I2FzEV</code>); <a href="https://trello.com/c/b5IZvyFq" target="_blank" rel="noopener noreferrer">Star's Essence</a> (<code>b5IZvyFq</code>); <a href="https://trello.com/c/GUtgduB8" target="_blank" rel="noopener noreferrer">Bears</a> (<code>GUtgduB8</code>); <a href="https://trello.com/c/70wsCbsN" target="_blank" rel="noopener noreferrer">Vampire</a> (<code>70wsCbsN</code>); <a href="https://trello.com/c/N15ehZe9" target="_blank" rel="noopener noreferrer">Other Requiems</a> (<code>N15ehZe9</code>).</td></tr>
+                                <tr><td><strong>Official Trello / in-game source</strong></td><td><code>Bridger: Western II board</code>; <code>Trello Details</code> (<code>r5hi11wg</code>); <code>Trello Credits</code> (<code>QrmbDjBf</code>); <code>PLEASE READ ME!!</code> (<code>uCxdSbu3</code>); <code>Ranked</code> (<code>5RxaKG6Y</code>); <code>Ranked Maps</code> (<code>xuf3WlhI</code>); <code>Ranked Trivia</code> (<code>spzdAXxT</code>); <code>Loyalty Card</code> (<code>imoFSkFl</code>); <code>Trader's Rokakaka</code> (<code>xjExRc9u</code>); <code>Soft &amp; Wet (Josefumi's)</code> (<code>10I2FzEV</code>); <code>Star's Essence</code> (<code>b5IZvyFq</code>); <code>Bears</code> (<code>GUtgduB8</code>); <code>Vampire</code> (<code>70wsCbsN</code>); <code>Other Requiems</code> (<code>N15ehZe9</code>).</td></tr>
                             </tbody>
                         </table>
                     </div>

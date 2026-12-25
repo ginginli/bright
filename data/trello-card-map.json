@@ -1,0 +1,3 @@
+{
+  "_comment": "Manual card overrides for build-trello-directory.py. Key = Trello card shortLink, value = {url, tier: page|hub}. Overrides win over the built-in curated name mapping."
+}

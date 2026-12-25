@@ -1,0 +1,137 @@
+{
+  "entries": [
+    {
+      "snapshotDate": "2026-12-25",
+      "previousDate": "2026-12-23",
+      "counts": {
+        "added": 18,
+        "removed": 5,
+        "edited": 36
+      },
+      "added": [
+        {
+          "shortLink": "5RxaKG6Y",
+          "name": "Ranked",
+          "list": "Gamemodes"
+        },
+        {
+          "shortLink": "xuf3WlhI",
+          "name": "Ranked Maps",
+          "list": "Gamemodes"
+        },
+        {
+          "shortLink": "spzdAXxT",
+          "name": "Ranked Trivia",
+          "list": "Gamemodes"
+        },
+        {
+          "shortLink": "imoFSkFl",
+          "name": "Loyalty Card",
+          "list": "Gamemodes"
+        },
+        {
+          "shortLink": "xjExRc9u",
+          "name": "Trader's Rokakaka",
+          "list": "Trading"
+        },
+        {
+          "shortLink": "10I2FzEV",
+          "name": "Soft & Wet (Josefumi's)",
+          "list": "Stands"
+        },
+        {
+          "shortLink": "g8IORXYN",
+          "name": "Bear Meat",
+          "list": "Wildlife"
+        },
+        {
+          "shortLink": "xL96vYcU",
+          "name": "Bear Pelt",
+          "list": "Wildlife"
+        },
+        {
+          "shortLink": "726rwEQU",
+          "name": "Bear Claw",
+          "list": "Wildlife"
+        },
+        {
+          "shortLink": "70wsCbsN",
+          "name": "Vampire",
+          "list": "Enemies"
+        },
+        {
+          "shortLink": "y7WyKuUJ",
+          "name": "Sword Vampire",
+          "list": "Enemies"
+        }
+      ],
+      "removed": [
+        {
+          "shortLink": "FMbw02Qb",
+          "name": "Soft & Wet (old card)",
+          "list": "Stands"
+        },
+        {
+          "shortLink": "",
+          "name": "Gamemodes/Ranked (wip)",
+          "list": "Mechanics"
+        }
+      ],
+      "edited": [
+        {
+          "shortLink": "b5IZvyFq",
+          "name": "Star's Essence",
+          "list": "Items & Utilities"
+        },
+        {
+          "shortLink": "tX052QeF",
+          "name": "Star Platinum — New Move",
+          "list": "Stands"
+        },
+        {
+          "shortLink": "6XHSqA9U",
+          "name": "The Hand",
+          "list": "Stands"
+        },
+        {
+          "shortLink": "swDNFz5X",
+          "name": "Purple Haze",
+          "list": "Stands"
+        },
+        {
+          "shortLink": "GUtgduB8",
+          "name": "Bears",
+          "list": "Wildlife"
+        },
+        {
+          "shortLink": "8yGKy8wU",
+          "name": "A Bag of Table Salt",
+          "list": "Items & Utilities"
+        },
+        {
+          "shortLink": "TRHA6hS8",
+          "name": "-INFO-",
+          "list": "Cleric Alignment"
+        },
+        {
+          "shortLink": "WlQ6AnJ8",
+          "name": "Specialty Quests",
+          "list": "Cleric Alignment"
+        },
+        {
+          "shortLink": "r5hi11wg",
+          "name": "Trello Details",
+          "list": "Bridger: WESTERN II"
+        }
+      ],
+      "highlights": [
+        "New Gamemodes list: Ranked queues (1v1/2v2/3v3), 8 Ranked Maps, Ranked Trivia rules, Loyalty Card ($1000, Ridge B. Train Station).",
+        "New Trading list: Trader's Rokakaka = 1x Roka + 1x Gold Leaf at the Crafting Station.",
+        "Star's Essence obtainment changed to 1/50 from timestop movement with Star Platinum.",
+        "Star Platinum Stand Jump cooldown 15s -> 25s.",
+        "Bears card reworked; Bear Meat / Pelt / Claw added.",
+        "Vampire and Sword Vampire enemy cards added."
+      ]
+    }
+  ]
+}

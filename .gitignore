@@ -34,3 +34,6 @@ CONTENT_ROADMAP.md
 
 # WorkBuddy local workspace memory (not site content)
 .workbuddy/
+
+# ZCode workspace files
+.zcode/
