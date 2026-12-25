@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://bridgerwestern.cc/guides/bosses/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -247,6 +247,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://bridgerwestern.cc/items/arrow-pack/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://bridgerwestern.cc/items/clockwork-arm/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -277,7 +283,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://bridgerwestern.cc/items/flame-arrow-pack/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://bridgerwestern.cc/items/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bridgerwestern.cc/items/meteor-shard/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -302,6 +320,12 @@
   </url>
   <url>
     <loc>https://bridgerwestern.cc/items/silver-dagger/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bridgerwestern.cc/items/stand-discs/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -470,7 +494,7 @@
   </url>
   <url>
     <loc>https://bridgerwestern.cc/locations/npcs/pucci/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -932,6 +956,12 @@
   </url>
   <url>
     <loc>https://bridgerwestern.cc/stands/stand-abilities/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://bridgerwestern.cc/stands/stand-arrows/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>

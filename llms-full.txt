@@ -157,7 +157,7 @@ Direct Answer: to start in Bridger Western, create a character with an alignment
 
 **Bridger Western Bosses 2026 - Moe Wolff, Events &amp; Raids**
 URL: https://bridgerwestern.cc/guides/bosses/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Bridger Western Bosses 2026 – Moe Wolff, Events &amp; Raids Home → Guides → Bosses Bridger Western Guide Bosses &amp; Events Moe Wolff, Robberies &amp; Server Events Bridger Western bosses and events from official Trello: Moe Wolff, Brulaques, Thriller Night, Train Robbery, It Blooms, True Man, and Bank Robberies. On This Page ▾ On This Page Quick Answer Moe Wolff is one of three Update 2.0 event encounters and is linked to Vampire obtainment. Using a Meteor Shard in Moe’s arena can also spawn B...
 
@@ -324,6 +324,14 @@ Wildlife Bridger Western 2026 – Hunting &amp; Logging Home → Guides → Wild
 
 ### Items Section
 
+**Bridger Western Arrow Pack – Price, 5 Arrows &amp; Locations 2026**
+URL: https://bridgerwestern.cc/items/arrow-pack/
+Last Updated: 2026-12-23
+
+Direct Answer: The Arrow Pack “Gives 5 arrows, costs 5 Moola” and is “For all your bow shooting needs.” It is found inside the Gun Store on a shelf and in other certain locations around the map. The Arrow Pack card does not name those other locations, print a crafting recipe, or give a respawn timer. Last verified 2026-12-23 against official Trello.
+
+---
+
 **Clockwork Arm Bridger Western 2026 - Craft, Buffs &amp; Paint**
 URL: https://bridgerwestern.cc/items/clockwork-arm/
 Last Updated: 2026-12-22
@@ -356,6 +364,14 @@ Direct Answer: The Coin tosses for 10 Moola, and shooting or meleeing it while i
 
 ---
 
+**Bridger Western Flame Arrow Pack – 10 Flame Arrows, Crafting &amp; Sources 2026**
+URL: https://bridgerwestern.cc/items/flame-arrow-pack/
+Last Updated: 2026-12-23
+
+Direct Answer: The Flame Arrow Pack gives 10 flame arrows. Its card lists it in chests (rare drop) and purchasable at Moe’s Guns / Gun Store. The Crafting Station card adds the recipe: 1x Arrow Pack + 1x Molotov. The Flame Arrow Pack card does not print a Moola price or a chest drop percentage. Last verified 2026-12-23 against official Trello.
+
+---
+
 **Items & Utilities - Bridger Western Complete Guide 2026**
 URL: https://bridgerwestern.cc/items/
 Last Updated: 2026-12-23
@@ -369,6 +385,14 @@ URL: https://bridgerwestern.cc/items/lasso/
 Last Updated: 2026-12-23
 
 Direct Answer: The Lasso costs $150 at the General Store. Hold to throw it farther. Using M2 with the Lasso over a knocked body grabs them for 30 seconds or until you get ragdolled. If you take a grabbed player to the Jailer NPC, they are put in jail and you receive 2x the rewards attached to their bounty poster. On the Jailer card, bounties require a Bounty Poster, are Inlaw-only, and target outlaws with a bounty of 100 Moola or more. Last verified 2026-12-23 against official Trello.
+
+---
+
+**Bridger Western Meteor Shard – Meteor Shower, Boss Summon &amp; Uses 2026**
+URL: https://bridgerwestern.cc/items/meteor-shard/
+Last Updated: 2026-12-23
+
+Direct Answer: The Meteor Shard is obtainable from the chest and mini-safe loot pool at the same rate as Dogbanes, and from Meteor Showers. Using it either restores missing limbs while fully healing you, or it explodes in your face and ragdolls you briefly; the card prints no probability for either outcome and does not say whether the shard is consumed. Click while holding a shard out at night in Moe Wolff’s dwelling behind Ridge B. County to summon Moe Wolff, Brulaques or Thriller Night. Moe Wolff is the most common; Brulaques and Thriller Night list 33% spawn chances on their cards, and the Bosses & Events header says all meteor shard encounters have a 33% chance that increases every time a Thriller Night isn’t spawned. The shard shines red when a summon is available, and there is a 5-minute cooldown between spawning events. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -402,6 +426,14 @@ Last Updated: 2026-12-23
 
 Silver Dagger Guide – Bridger Western Anti-Vampire Weapon 2026 The last line of defense against vampires... Bridger Western Items Guide 🗡️ Silver Dagger Guide Anti-Vampire Melee Weapon 8 base damage (16 vs vampires), silver fire effect, and devastating grab attack. The ultimate anti-vampire melee weapon in Bridger Western. Home → Items → Silver Dagger ⚔️ Quick Stats 🗡️ Basic Attack Base Damage: 8 per swing vs Vampires: 16 damage (double) Effect: Leaves silver fire on vampires Cost: Consumes st...
 
+
+**Bridger Western Stand Discs – Pucci Free Disc &amp; 500 Robux Storage Guide 2026**
+URL: https://bridgerwestern.cc/items/stand-discs/
+Last Updated: 2026-12-23
+
+Direct Answer: The Stand Discs card says stand storage discs are permanent and transcend character wipes, becoming empty discs; the Stand stored in a disc is wiped if your character wipes. Using a disc transfers or swaps your current Stand alongside its skin into the disc. You can obtain one free Stand Storage Disc from Pucci in exchange for three Arrow Shards, or buy one for 500 Robux. Pucci requires Tier 3 and a Stand. The card strikes through the old “refresh your character” and return-to-spawn text, so that line is not an active rule. Last verified 2026-12-23 against official Trello.
+
+---
 
 **Bridger Western Steel Wireset – Recipe, Controls &amp; Cards 2026**
 URL: https://bridgerwestern.cc/items/steel-wireset/
@@ -1044,6 +1076,14 @@ URL: https://bridgerwestern.cc/stands/soft-and-wet/
 Last Updated: 2026-12-22
 
 Soft &amp; Wet Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → Soft &amp; Wet I died a long time ago... drowning in the ocean on that summer day... Bridger Western Stand Soft &amp; Wet Collection Block, Collection Bubble, Bubble Release Soft &amp; Wet in Bridger Western. Official Trello lists the kit, damage, and cooldowns on this page. On This Page ▾ Quick Answer Soft &amp; Wet is a HUMANOID Stand in Bridger Western. Official Trello lists Collection Block, Collection Bubble, Bub...
+
+---
+
+**Bridger Western Stand Arrows – 4 Arrow Shard Recipe &amp; Odds 2026**
+URL: https://bridgerwestern.cc/stands/stand-arrows/
+Last Updated: 2026-12-23
+
+Direct Answer: Stand Arrows are “the full arrow”, not to be confused with Arrow Shards. They are obtained via the Crafting Station from 4x Arrow Shard. The Stand Arrows card says the arrow has equal odds and can grant any common or rare Stand regardless of rarity — with the exception of those that are unobtainable or have specific obtainment methods — and it is guaranteed to do so. Last verified 2026-12-23 against official Trello.
 
 ---
 
