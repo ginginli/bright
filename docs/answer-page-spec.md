@@ -190,6 +190,15 @@ rg -n "15-20%|Not yet implemented|permanent" path/index.html   # 抽查常见错
 
 之后：Batch 3 长尾页面；全站审计重复的 FAQPage（例如 `locations/faq/` 有 3 个）和 `search-index.json` 里失效的 `#title-N` 子条目。
 
+### 2026-12-25 缺口补齐 · 第一批：独立商店/服务地点页（`ebcb684`）
+- 新增 8 个独立答案页：`locations/gun-store/`、`locations/general-store/`、`locations/bank/`、`locations/tailor/`、`locations/barbershop/`、`locations/outlaw-camp-dealer/`、`locations/sheriff-department/`、`locations/bounty-board/`；每页含 Direct Answer（唯一 `id="main-content"`）、Quick Answer（4 问）、正文事实表、FAQ、Verification 固定 6 行、📌 Sources &amp; Last Verified、Related Questions（6 卡），以及 Article / BreadcrumbList / FAQPage 三块 JSON-LD（FAQPage 由脚本重建，7 问）。
+- 事实全部回查 2026-12-23 快照并逐卡引用：Gun Store `yIoWmISm`、Series 1 Blueprint `tJs76HvI`、M1911 `gFKMGCXy`、Nagant M1895 `VRgYSjPw`、Sharps Rifle `NrYFJBco`、Coin Gun `vwfv7Z4q`、Arrow Pack `HtEDRt7L`；General Store `nLlRDpGo`、Seamstress `HJHBVvR1`、Poncho Blueprint `5Xu13WXY`、Hat Vendor `Nx1Kp0Qj`；Bank `xyiRGHxR`、Character Slots `518gs3g5`；Tailor `9h8PHjrD`；Barbershop `Cxsio4JS`；Outlaw Camp Dealer `rcjeoShe`、Steel Wireset `wV5JsEkW`；Sheriff's Department `3gLk1fCi`、Jailer `jApL82PZ`、Wesley `Ezh6U6q3`、Gangs `bDlxgKkX`；Bounty Board `bDmMvahX`。
+- 未验证说法的处理：4 把 SERIES-1 枪中快照只有 M1911 / Nagant M1895 / Sharps Rifle 明确写由 Series 1 Blueprint 解锁，页面写明“卡片说共 4 把”但不编第 4 把名称，也不编材料清单；Bank 页明确“当前卡片没有 wipe 规则”，不沿用旧站“wipe 后不保留”说法；Outlaw Camp Dealer 页明确卡片未写阵营限制；Barbershop 页明确卡片未写发型有 gameplay 效果；General Store 卡片未写城镇名，页面说明 Hat Vendor 称其 Coyote General Store、hub 归为 Main Town。
+- 补全 Seamstress 相关已核实事实：General Store / Tailor 页加入“在 Coyote General Store 用 1000 Moola + 蓝图也可制作 advanced poncho”；Poncho Blueprint 来源写明 fishing / safes / chest loot pool，且不可丢弃。
+- `locations/index.html`：把 8 张商店/服务卡改为指向新独立页的链接（Gun Store / General Store / Bank / Sheriff’s Department / Bounty Board / Tailor | Seamster / Barbershop / Outlaw Camp Dealer），补 “View … Guide →”，删除 Tailor 卡上未经 Trello 支持的 “Clothing changes are purely visual and don't affect gameplay” 说法，改为 Seamstress 说明；Barbershop 的 Shave 一项原本已存在，补注 “removes the beard”。
+- 索引同步：`llms.txt` 8 行、`llms-full.txt` 8 个 Direct Answer 块、`search-index.json` 8 主页 + 56 个真实锚点（`#quick-answer`、正文 section、`#faq`、`#verification`、`#sources`、`#related`）、`sitemap.xml` 8 URL、`data/site-meta.json` 全部更新为 2026-12-23。
+- 验证：8 页 JSON-LD 均为 Article / BreadcrumbList / FAQPage，FAQPage 7 问，`id="main-content"` / `id="quick-answer"` / `id="verification"` 各 1；4 列 Throwable 表加 `data-table prob-wide`；`page-meta.js check` 通过（9 页）；`validate-links.py` OK 157 / MISS 0；`search-index.json` 652 条、469 个带锚点 URL 全部解析到现有 id（MISS 0）；`git diff --check` 通过。无头 Chrome 对 8 页 + `locations/index.html` 在 390px 与 1280px 实测 `innerWidth == root.scrollWidth`，除屏幕外 skip link 外无元素溢出（Throwable 表仅在 `.data-table-wrapper` 内横滚），截图检查正常。未修改 `ru/`。
+
 ## 9. 工作流程建议（每页）
 
 1. 读整页，列出所有数字、技能名、获取方式、名单。
