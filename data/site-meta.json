@@ -18,7 +18,7 @@
       "updated": "2026-12-23"
     },
     "/best-guns/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/best-stand-tier-list/": {
       "updated": "2026-12-23"
@@ -27,7 +27,7 @@
       "updated": "2026-12-22"
     },
     "/cards/all-cards/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/cards/card-builds/": {
       "updated": "2026-11-03"
@@ -96,7 +96,7 @@
       "updated": "2026-12-22"
     },
     "/guides/crafting/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/guides/enemies/": {
       "updated": "2026-12-22"
@@ -108,7 +108,7 @@
       "updated": "2026-12-22"
     },
     "/guides/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/guides/mechanics/": {
       "updated": "2026-12-22"
@@ -159,7 +159,7 @@
       "updated": "2026-12-22"
     },
     "/locations/faq/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/locations/gyro/": {
       "updated": "2026-12-22"
@@ -174,7 +174,7 @@
       "updated": "2026-12-22"
     },
     "/locations/map/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/locations/npcs/": {
       "updated": "2026-12-22"
@@ -192,7 +192,7 @@
       "updated": "2026-12-23"
     },
     "/ru/locations/map/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/ru/stands/stand-abilities/": {
       "updated": "2026-12-23"
@@ -363,7 +363,7 @@
       "updated": "2026-12-23"
     },
     "/tools/dps-calculator/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/tools/farming-calculator/arrow-shard/": {
       "updated": "2026-12-22"
@@ -387,25 +387,25 @@
       "updated": "2026-12-22"
     },
     "/weapons/faq/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/weapons/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "/weapons/mares-leg/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/weapons/primary-weapons/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/weapons/secondary-weapons/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/weapons/specialty/": {
       "updated": "2026-12-22"
     },
     "/weapons/weapon-mechanics/": {
-      "updated": "2026-11-03"
+      "updated": "2026-12-23"
     },
     "/alignments/faq/": {
       "updated": "2026-12-23"
@@ -423,6 +423,39 @@
       "updated": "2026-12-23"
     },
     "/alignments/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/bridgmas-2026/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/halloween-2026/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/can-questline/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/hunt-the-vampire/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/wrecking-ball-quest/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/salt-quest/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/hunt-5-outlaws/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/shabon-quest/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/deliver-mail-to-the-old-church/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/npcs/priest/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/npcs/priest-2/": {
       "updated": "2026-12-23"
     }
   }

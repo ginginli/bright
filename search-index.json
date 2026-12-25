@@ -1806,7 +1806,7 @@
         "arrows",
         "between"
       ],
-      "description": "Items FAQ: Dogbane herb uses, silver ammo, tonic effects, dynamite, and troubleshooting. Get answers to all items and utilities questions 2026.",
+      "description": "Items FAQ: Coin deflection to the last entity you damaged, Coin Roller effects, Tonic overuse and Tonic Master, Dogbane herb uses, silver ammo, and troubleshooting.",
       "icon": "🎒"
     },
     {
@@ -1873,7 +1873,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Items & Utilities Database",
+      "title": "Items & Utilities – Bridger Western Complete Guide 2026",
       "url": "/items/",
       "category": "Items",
       "keywords": [
@@ -1908,7 +1908,7 @@
         "dogbane",
         "silver"
       ],
-      "description": "Complete items guide: ammo, tonics, Dogbane herb, dynamite, molotov, lasso, and all utilities. Prices, effects, and acquisition methods 2026.",
+      "description": "Complete items guide: ammo, Tonics, Coin and Coin Roller mechanics, Dogbane herb, dynamite, molotov, lasso, and all utilities. Prices, effects, and acquisition methods 2026.",
       "icon": "🎒"
     },
     {
@@ -1952,7 +1952,7 @@
         "flint blacksmith ridge b county",
         "1500 moola mares leg"
       ],
-      "description": ""
+      "description": "Every NPC in Ridge B Valley: Flint the Blacksmith and the Can Questline, Gyro selling Spin for 25,000 Moola after Road to Spin, Wekapipo in Winter, plus bankers, vendors and quest givers with locations and services."
     },
     {
       "title": "Bridger Western Spawn Locations – All Inlaw & Outlaw Spawns 2026",
@@ -2115,7 +2115,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Bridger Western Map 2026",
+      "title": "Bridger Western Map 2026 – World Map & Locations",
       "url": "/locations/map/",
       "category": "Locations",
       "keywords": [
@@ -2150,7 +2150,7 @@
         "western",
         "cards"
       ],
-      "description": "Complete world map: all locations, NPCs, shops, and points of interest in Ridge B Valley. Interactive guide to Bridger Western map 2026.",
+      "description": "Bridger Western map 2026: world map and locations in Ridge B Valley, including NPCs, shops, spawn points, Outlaw Camp Dealer prices, and points of interest.",
       "icon": "🗺️"
     },
     {
@@ -2178,7 +2178,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Locations FAQ",
+      "title": "Locations FAQ – Bridger Western Common Questions 2026",
       "url": "/locations/faq/",
       "category": "Locations",
       "keywords": [
@@ -2213,7 +2213,7 @@
         "does",
         "answers"
       ],
-      "description": "Locations FAQ: NPC locations, shop services, Mud Witch, Horse Stables, Banker, and troubleshooting. Get answers to all location questions 2026.",
+      "description": "Locations FAQ: NPC locations, Gun Store prices, Bank limits, Tailor outfits, Outlaw Camp Dealer, Mud Witch, Horse Stables, and troubleshooting.",
       "icon": "❓"
     },
     {
@@ -2230,7 +2230,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Blacksmith",
+      "title": "Locations Guide – NPCs, Shops & Services in BW 2026",
       "url": "/locations/",
       "category": "Locations",
       "keywords": [
@@ -2265,7 +2265,7 @@
         "details",
         "stables"
       ],
-      "description": "Complete locations guide: Gun Store, Mud Witch, Horse Stables, Banker, Blacksmith, and all NPCs. Services, prices, and map locations 2026.",
+      "description": "Complete locations guide: Gun Store prices and Series 1 Blueprint, Bank storage limits, Tailor outfits, Outlaw Camp Dealer, Mud Witch, Horse Stables, Blacksmith, and all NPCs. Services, prices, and map locations 2026.",
       "icon": "⚒️"
     },
     {
@@ -2330,7 +2330,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Revolver Reload Mechanics",
+      "title": "Weapon Mechanics – Bridger Western Complete System Guide",
       "url": "/weapons/weapon-mechanics/",
       "category": "Weapons",
       "keywords": [
@@ -2365,7 +2365,7 @@
         "tier",
         "related guides"
       ],
-      "description": "Master weapon mechanics: tier 3 dual wield, Stand penalty, revolver reloads, and combat systems. Complete guide to Bridger Western weapons 2026.",
+      "description": "Weapon mechanics: tier 3 dual wield, Stand penalty, revolver reloads, and how official Trello splits 13 primary, 14 secondary, 1 tertiary, and Specialty weapons.",
       "icon": "🔄"
     },
     {
@@ -2382,7 +2382,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Maverick 88",
+      "title": "Secondary Weapons – Bridger Western Complete Guide 2026",
       "url": "/weapons/secondary-weapons/",
       "category": "Weapons",
       "keywords": [
@@ -2417,7 +2417,7 @@
         "weapons database",
         "secondary weaponscomplete database"
       ],
-      "description": "Complete secondary weapons: Mares Leg, Tommy Gun, DB Shotgun, Sabre. Tier 3 requirement, stats, and best secondary weapons for combat 2026.",
+      "description": "Complete secondary weapons list: all 14 -2NDARY WEAPONS- entries from official Trello, including Winchester Repeater, Malcolm .70, Tommy Gun, Mares Leg, DB Shotgun, and Sabre. Stats and prices 2026.",
       "icon": "💥"
     },
     {
@@ -2447,7 +2447,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Weapons FAQ",
+      "title": "Weapons FAQ – Bridger Western Common Questions 2026",
       "url": "/weapons/faq/",
       "category": "Weapons",
       "keywords": [
@@ -2482,7 +2482,7 @@
         "headshot",
         "does"
       ],
-      "description": "Weapons FAQ: tier 3 dual wield, Stand penalty, best guns, reload mechanics, and troubleshooting. Get answers to all weapon questions 2026.",
+      "description": "Weapons FAQ: 13 primary and 14 secondary weapons on Trello, tier 3 dual wield, Stand penalty, best guns, reload mechanics, and troubleshooting.",
       "icon": "❓"
     },
     {
@@ -2540,14 +2540,14 @@
       "icon": "⭐"
     },
     {
-      "title": "Bolt Action Rifle",
+      "title": "Primary Weapons Guide – Bridger Western Complete List (13 Guns)",
       "url": "/weapons/primary-weapons/",
       "category": "Weapons",
       "keywords": [
         "alpha",
         "mauser",
         "taurus",
-        "malcom .70",
+        "malcolm .70",
         "schofield 6",
         "weapons",
         "database",
@@ -2560,7 +2560,7 @@
         "weapon guides",
         "secondary",
         "whitney dragoon",
-        "Bridger Western Malcom",
+        "Bridger Western Malcolm",
         "stand",
         "remodel",
         "complete",
@@ -2575,7 +2575,7 @@
         "related",
         "Bridger Western Winchester"
       ],
-      "description": "Complete primary weapons: Taurus .357, Winchester Repeater, Malcom .70 sniper, and all 9 guns. Stats, prices, and best weapons for PvP and PvE 2026.",
+      "description": "Complete primary weapons list: all 13 -PRIMARY WEAPONS- guns from official Trello, including Taurus .357, Colt Ocelot, Repeater, Bow, and Coin Gun. Stats and prices 2026.",
       "icon": "🔫"
     },
     {
@@ -2592,7 +2592,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Mares Leg Guide",
+      "title": "Mares Leg Guide – Bridger Western Fishing & Repair 2026",
       "url": "/weapons/mares-leg/",
       "category": "Weapons",
       "keywords": [
@@ -2719,7 +2719,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Bridger Western Guns 2026",
+      "title": "Bridger Western Guns 2026 – Complete Gun List & Stats",
       "url": "/weapons/",
       "category": "Weapons",
       "keywords": [
@@ -2727,7 +2727,7 @@
         "🎯 tier 3 requirement",
         "taurus",
         "guidecomplete",
-        "malcom .70",
+        "malcolm .70",
         "weapons",
         "database",
         "Bridger Western primary weapons",
@@ -2754,7 +2754,7 @@
         "related",
         "Bridger Western guns"
       ],
-      "description": "Bridger Western guns 2026: complete gun list and stats for primary and secondary weapons, plus tier 3 dual wield and Stand penalty mechanics.",
+      "description": "Bridger Western guns 2026: 13 primary and 14 secondary weapons from official Trello, plus 1 tertiary and Specialty entries; Tier 3 dual wield and Stand penalty mechanics.",
       "icon": "🔫"
     },
     {
@@ -2833,7 +2833,7 @@
       "icon": "⭐"
     },
     {
-      "title": "All Cards",
+      "title": "All 82 Cards – Bridger Western Complete Database 2026",
       "url": "/cards/all-cards/",
       "category": "Cards",
       "keywords": [
@@ -2868,7 +2868,7 @@
         "crest",
         "runner"
       ],
-      "description": "Complete database of all 25 Tarot Cards. Ranged, melee, mobility, high risk builds with full effects.",
+      "description": "Complete database of all 82 Tarot Cards: Archer's Child, Desperado, Free Runner, EXECUTIONER. Effects, rarities, and acquisition guide 2026.",
       "icon": "📋"
     },
     {
@@ -3431,40 +3431,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Page Not Found - Bridger Western Wiki & Trello",
-      "url": "/404.html",
-      "category": "Other",
-      "keywords": [
-        "📝 content coming soon",
-        "bridger",
-        "wiki",
-        "🎯 available content",
-        "🚧 under construction",
-        "content",
-        "coming",
-        "stats",
-        "survival",
-        "updated",
-        "trello",
-        "soon",
-        "comprehensive",
-        "📢 stay updated",
-        "stay",
-        "📊 wiki stats",
-        "western",
-        "roblox",
-        "guide",
-        "construction",
-        "guides",
-        "🎯 available guides",
-        "available",
-        "under"
-      ],
-      "description": "This page is currently under development. The Bridger Western Wiki & Trello is actively being updated with new content. Check back soon for more guides and information.",
-      "icon": "📄"
-    },
-    {
-      "title": "Bridger Western Wiki – Stands, Guns & Complete Guide 2026",
+      "title": "Bridger Western Wiki 2026 – Stands, Guns, Value List & Map",
       "url": "/",
       "category": "Other",
       "keywords": [
@@ -3499,7 +3466,7 @@
         "economy",
         "🔍 增强的搜索高亮功能"
       ],
-      "description": "Complete Bridger Western wiki for Roblox. Master Stands (The World, D4C), guns, Corpse Parts, Arrow Shard fishing (0.1–0.2%), and survival strategies. Updated 2026.",
+      "description": "Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1–0.2%). Updated Dec 2026.",
       "icon": "📄"
     },
     {
@@ -3567,7 +3534,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Bridger Western Complete Guides",
+      "title": "Bridger Western Guides – Complete Beginner to Pro Guides 2026",
       "url": "/guides/",
       "category": "Guides",
       "keywords": [
@@ -3578,8 +3545,91 @@
         "expert guides",
         "master bridger western"
       ],
-      "description": "Bridger Western Complete Guides - Master the game with expert tutorials covering beginner basics to advanced strategies",
+      "description": "Complete Bridger Western guides collection: Bridgmas 2026 Santa tasks and Advent Calendar rewards, plus beginner-to-advanced tutorials, controls, quests, crafting, and farming.",
       "icon": "📚"
+    },
+    {
+      "title": "Bridgmas 2026 Bridger Western – Santa Tasks & Advent Calendar",
+      "url": "/guides/bridgmas-2026/",
+      "category": "Guides",
+      "keywords": [
+        "bridgmas 2026 bridger western",
+        "bridger western santa",
+        "bridger western advent calendar",
+        "bridgmas rewards"
+      ],
+      "description": "Bridgmas 2026 in Bridger Western: talk to Santa in Ridge B. County, complete three tasks, then claim the day's Advent Calendar reward (December 22: 1 random emote + 2,500 Moola).",
+      "icon": "🎄"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/bridgmas-2026/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Bridgmas 2026 Bridger Western – Santa Tasks & Advent Calendar",
+      "icon": "🎄"
+    },
+    {
+      "title": "How the Santa Event Works",
+      "url": "/guides/bridgmas-2026/#event-steps",
+      "category": "Guides",
+      "keywords": [
+        "how the santa event works"
+      ],
+      "description": "How the Santa Event Works - Bridgmas 2026",
+      "icon": "🎄"
+    },
+    {
+      "title": "Advent Calendar",
+      "url": "/guides/bridgmas-2026/#advent-calendar",
+      "category": "Guides",
+      "keywords": [
+        "advent calendar"
+      ],
+      "description": "Advent Calendar - Bridgmas 2026",
+      "icon": "🎄"
+    },
+    {
+      "title": "Stand Skins",
+      "url": "/guides/bridgmas-2026/#stand-skins",
+      "category": "Guides",
+      "keywords": [
+        "stand skins"
+      ],
+      "description": "Stand Skins - Bridgmas 2026",
+      "icon": "🎄"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/bridgmas-2026/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Bridgmas 2026",
+      "icon": "🎄"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/bridgmas-2026/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Bridgmas 2026",
+      "icon": "🎄"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/bridgmas-2026/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Bridgmas 2026",
+      "icon": "🎄"
     },
     {
       "title": "📌 Sources & Last Verified",
@@ -3953,43 +4003,43 @@
       "type": "guide",
       "keywords": "how to get arrow shard bridger western, arrow shard drop rate, arrow shard fishing, arrow shard 2026",
       "icon": "🌟",
-      "description": ""
+      "description": "Arrow Shard in Bridger Western: 0.1–0.2% Legendary fishing pull on the official Arrow Shards card, 0.2% or 0.4% with bait on the Fishing Rod card. Using one standless guarantees a Stand, with about a 3% chance of a rare Stand."
     },
     {
       "title": "Arrow Shard Key Facts",
-      "url": "/stands/arrow-shard/",
+      "url": "/stands/arrow-shard/#quick-stats",
       "section": "Stands",
       "type": "guide",
       "keywords": "arrow shard 0.2%, arrow shard 0.4% bait, arrow shard bank store, arrow shard restrictions",
       "icon": "🌟",
-      "description": ""
+      "description": "Arrow Shard key facts: Legendary fishing source, 0.1–0.2% rate, guarantees a Stand when used standless, about 3% rare Stand chance. Can be banked, not lost on death, cannot be dropped or used with an existing Stand."
     },
     {
       "title": "Quick Answer",
-      "url": "/stands/arrow-shard/",
+      "url": "/stands/arrow-shard/#quick-answer",
       "section": "Stands",
       "type": "guide",
       "keywords": "arrow shard drop rate, arrow shard average attempts, arrow shard guarantee stand, arrow shard existing stand",
       "icon": "🎣",
-      "description": ""
+      "description": "Arrow Shard quick answers: which Trello card lists which rate, expected attempts (about 1,000 at 0.1%, 500 at 0.2%, 250 at 0.4% with bait), and why a Legendary pull is not automatically an Arrow Shard."
     },
     {
       "title": "Probability Table",
-      "url": "/stands/arrow-shard/",
+      "url": "/stands/arrow-shard/#probability",
       "section": "Stands",
       "type": "guide",
       "keywords": "arrow shard probability table, legendary fishing 0.2%, bait 0.4%, expected attempts",
       "icon": "⚖️",
-      "description": ""
+      "description": "Arrow Shard probability tables at 0.2% without bait and 0.4% with bait, with expected attempts and cumulative chance of at least one Legendary pull from 100 to 2,000 attempts (18.1% to 99.97%)."
     },
     {
       "title": "Verification & Source",
-      "url": "/stands/arrow-shard/",
+      "url": "/stands/arrow-shard/#verification",
       "section": "Stands",
       "type": "guide",
       "keywords": "arrow shard trello, arrow shard last verified, arrow shard sample size, official fishing rod rates",
       "icon": "❓",
-      "description": ""
+      "description": "Verification for Arrow Shard rates: read from the official Arrow Shards and Fishing Rod cards. No new in-game sample is published here, and the older 0.1% community table is not treated as current verification."
     },
     {
       "title": "Stand Skins Gallery",
@@ -4044,20 +4094,6 @@
       "icon": "✨"
     },
     {
-      "title": "The World – OVA Skin",
-      "url": "/stands/skins/#the-world-skins",
-      "category": "Stands",
-      "keywords": [
-        "the world skin",
-        "the world ova skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "ova"
-      ],
-      "description": "The World OVA shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
       "title": "Star Platinum – HFTF Skin",
       "url": "/stands/skins/#star-platinum-skins",
       "category": "Stands",
@@ -4072,62 +4108,6 @@
       "icon": "✨"
     },
     {
-      "title": "Star Platinum – Intro Skin",
-      "url": "/stands/skins/#star-platinum-skins",
-      "category": "Stands",
-      "keywords": [
-        "star platinum skin",
-        "star platinum intro skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "intro"
-      ],
-      "description": "Star Platinum Intro shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Star Platinum – Judge Skin",
-      "url": "/stands/skins/#star-platinum-skins",
-      "category": "Stands",
-      "keywords": [
-        "star platinum skin",
-        "star platinum judge skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "judge"
-      ],
-      "description": "Star Platinum Judge shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Star Platinum – OVA Skin",
-      "url": "/stands/skins/#star-platinum-skins",
-      "category": "Stands",
-      "keywords": [
-        "star platinum skin",
-        "star platinum ova skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "ova"
-      ],
-      "description": "Star Platinum OVA shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Star Platinum – Strength Skin",
-      "url": "/stands/skins/#star-platinum-skins",
-      "category": "Stands",
-      "keywords": [
-        "star platinum skin",
-        "star platinum strength skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "strength"
-      ],
-      "description": "Star Platinum Strength shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
       "title": "Star Platinum | The World – Final Beatdown Skin",
       "url": "/stands/skins/#sptw-skins",
       "category": "Stands",
@@ -4139,48 +4119,6 @@
         "final beatdown"
       ],
       "description": "Star Platinum | The World Final Beatdown shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Star Platinum | The World – Stone Ocean Skin",
-      "url": "/stands/skins/#sptw-skins",
-      "category": "Stands",
-      "keywords": [
-        "star platinum | the world skin",
-        "star platinum | the world stone ocean skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "stone ocean"
-      ],
-      "description": "Star Platinum | The World Stone Ocean shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Star Platinum | The World – Whitesnake – All Star Skin",
-      "url": "/stands/skins/#sptw-skins",
-      "category": "Stands",
-      "keywords": [
-        "star platinum | the world skin",
-        "star platinum | the world whitesnake – all star skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "whitesnake – all star"
-      ],
-      "description": "Star Platinum | The World Whitesnake – All Star shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "D4C – Cracked Skin",
-      "url": "/stands/skins/#d4c-skins",
-      "category": "Stands",
-      "keywords": [
-        "d4c skin",
-        "d4c cracked skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "cracked"
-      ],
-      "description": "D4C Cracked shiny skin variant in Bridger Western.",
       "icon": "✨"
     },
     {
@@ -4200,60 +4138,6 @@
       "icon": "✨"
     },
     {
-      "title": "D4C – Nature Skin",
-      "url": "/stands/skins/#d4c-skins",
-      "category": "Stands",
-      "keywords": [
-        "d4c skin",
-        "d4c nature skin",
-        "mint4c",
-        "md4c",
-        "bridger western stand skin"
-      ],
-      "description": "D4C Nature skin in Bridger Western. Mint4c replacement. Changes Love Train color to light green.",
-      "icon": "✨"
-    },
-    {
-      "title": "Ultimate D4C Skin",
-      "url": "/stands/skins/#d4c-skins",
-      "category": "Stands",
-      "keywords": [
-        "d4c skin",
-        "ultimate d4c",
-        "ud4c",
-        "bridger western stand skin"
-      ],
-      "description": "Ultimate D4C skin in Bridger Western. Changes Love Train color to white.",
-      "icon": "✨"
-    },
-    {
-      "title": "Fully Aged D4C Skin",
-      "url": "/stands/skins/#d4c-skins",
-      "category": "Stands",
-      "keywords": [
-        "d4c skin",
-        "fully aged d4c",
-        "fad4c",
-        "bridger western stand skin"
-      ],
-      "description": "Fully Aged D4C skin in Bridger Western. Changes Love Train color to golden.",
-      "icon": "✨"
-    },
-    {
-      "title": "Plush4C Skin",
-      "url": "/stands/skins/#d4c-skins",
-      "category": "Stands",
-      "keywords": [
-        "d4c skin",
-        "plush4c",
-        "plush d4c",
-        "pd4c",
-        "bridger western stand skin"
-      ],
-      "description": "Plush4C D4C skin in Bridger Western. Higher pitched voicelines.",
-      "icon": "✨"
-    },
-    {
       "title": "TWAU – Manga Skin",
       "url": "/stands/skins/#twau-skins",
       "category": "Stands",
@@ -4265,34 +4149,6 @@
         "manga"
       ],
       "description": "TWAU Manga shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "TWAU – Neo Skin",
-      "url": "/stands/skins/#twau-skins",
-      "category": "Stands",
-      "keywords": [
-        "twau skin",
-        "twau neo skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "neo"
-      ],
-      "description": "TWAU Neo shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "TWAU – STW Skin",
-      "url": "/stands/skins/#twau-skins",
-      "category": "Stands",
-      "keywords": [
-        "twau skin",
-        "twau stw skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "stw"
-      ],
-      "description": "TWAU STW shiny skin variant in Bridger Western.",
       "icon": "✨"
     },
     {
@@ -4310,48 +4166,6 @@
       "icon": "✨"
     },
     {
-      "title": "Hierophant Green – Purple Skin",
-      "url": "/stands/skins/#hierophant-skins",
-      "category": "Stands",
-      "keywords": [
-        "hierophant green skin",
-        "hierophant green purple skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "purple"
-      ],
-      "description": "Hierophant Green Purple shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Hierophant Green – Red Skin",
-      "url": "/stands/skins/#hierophant-skins",
-      "category": "Stands",
-      "keywords": [
-        "hierophant green skin",
-        "hierophant green red skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "red"
-      ],
-      "description": "Hierophant Green Red shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Hierophant Green – Yellow Skin",
-      "url": "/stands/skins/#hierophant-skins",
-      "category": "Stands",
-      "keywords": [
-        "hierophant green skin",
-        "hierophant green yellow skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "yellow"
-      ],
-      "description": "Hierophant Green Yellow shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
       "title": "Hermit Purple – Hermit Blue Skin",
       "url": "/stands/skins/#hermit-purple-skins",
       "category": "Stands",
@@ -4366,34 +4180,6 @@
       "icon": "✨"
     },
     {
-      "title": "Hermit Purple – Hermit Gold Skin",
-      "url": "/stands/skins/#hermit-purple-skins",
-      "category": "Stands",
-      "keywords": [
-        "hermit purple skin",
-        "hermit purple hermit gold skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "hermit gold"
-      ],
-      "description": "Hermit Purple Hermit Gold shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Hermit Purple – Holy's Stand Skin",
-      "url": "/stands/skins/#hermit-purple-skins",
-      "category": "Stands",
-      "keywords": [
-        "hermit purple skin",
-        "hermit purple holy's stand skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "holy's stand"
-      ],
-      "description": "Hermit Purple Holy's Stand shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
       "title": "Mandom – King Mandom Skin",
       "url": "/stands/skins/#mandom-skins",
       "category": "Stands",
@@ -4405,48 +4191,6 @@
         "king mandom"
       ],
       "description": "Mandom King Mandom shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Mandom – Mintdom Skin",
-      "url": "/stands/skins/#mandom-skins",
-      "category": "Stands",
-      "keywords": [
-        "mandom skin",
-        "mandom mintdom skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "mintdom"
-      ],
-      "description": "Mandom Mintdom shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Mandom – Purple Mandom Skin",
-      "url": "/stands/skins/#mandom-skins",
-      "category": "Stands",
-      "keywords": [
-        "mandom skin",
-        "mandom purple mandom skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "purple mandom"
-      ],
-      "description": "Mandom Purple Mandom shiny skin variant in Bridger Western.",
-      "icon": "✨"
-    },
-    {
-      "title": "Mandom – Reverse Mandom Skin",
-      "url": "/stands/skins/#mandom-skins",
-      "category": "Stands",
-      "keywords": [
-        "mandom skin",
-        "mandom reverse mandom skin",
-        "bridger western stand skin",
-        "shiny stand",
-        "reverse mandom"
-      ],
-      "description": "Mandom Reverse Mandom shiny skin variant in Bridger Western.",
       "icon": "✨"
     },
     {
@@ -4851,7 +4595,7 @@
       "section": "Cards",
       "type": "database",
       "keywords": "high noon card bridger western, bridger western autoaim card, high noon sniper build, bridger western noon card, high noon tarot card, bridger western high risk cards",
-      "description": ""
+      "description": "High Noon Tarot card in Bridger Western: -10 Max HP, triggers when the time reaches noon with an audio cue, and grants autoaim for 5 seconds. High risk card used in the High Noon Sniper build."
     },
     {
       "title": "Card Overview",
@@ -4887,21 +4631,12 @@
       "keywords": "sancta drae, sancta trae, santa irae, sancta irae bridger western, sancta irae card, what does sancta irae do, how to get sancta irae, blessed stake card"
     },
     {
-      "title": "Sancta Drae / Sancta Trae / Santa Irae",
-      "url": "/cards/sancta-irae/",
-      "section": "Cards",
-      "category": "Cards",
-      "type": "database",
-      "description": "Common misspellings of Sancta Irae in Bridger Western.",
-      "keywords": "sancta drae, sancta trae, santa irae, sancta irae"
-    },
-    {
       "title": "Sancta Irae Card Overview",
       "url": "/cards/sancta-irae/#card-overview",
       "section": "Cards",
       "type": "database",
       "keywords": "sancta irae trigger, every third stake stab, blessed effect bridger western",
-      "description": ""
+      "description": "Sancta Irae is a Stake card: every third Stake stab applies Blessed. Official Trello splits Blessed into separate vampire and human effect lists and flags the numbers for retesting."
     },
     {
       "title": "Sancta Irae Blessed Vampire",
@@ -4909,7 +4644,7 @@
       "section": "Cards",
       "type": "database",
       "keywords": "sancta irae vampire, blessed vampire stake explode, sancta irae execute",
-      "description": ""
+      "description": "Blessed on a vampire: the stake stays embedded 1–2 seconds, then explodes for 25 damage, burns for 6 seconds for 15 damage, and kills instantly if health drops below the execution threshold within 6 seconds."
     },
     {
       "title": "Sancta Irae Blessed Human",
@@ -4917,7 +4652,7 @@
       "section": "Cards",
       "type": "database",
       "keywords": "sancta irae human, blessed human damage resistance, sancta irae heal 45",
-      "description": ""
+      "description": "Blessed on a human: 25% universal damage resistance, 50% less blood gained when hit, all shots infused with silver, lasting 10 seconds and healing 45 HP over the duration."
     },
     {
       "title": "How to Get Sancta Irae",
@@ -4925,7 +4660,7 @@
       "section": "Cards",
       "type": "database",
       "keywords": "how to get sancta irae bridger western, sancta irae mud witch",
-      "description": ""
+      "description": "Sancta Irae comes from the same Mud Witch Tarot roll as other cards: Swamp, 150 Moola per roll, choose 1 of 3, kept within the official Trello carry limits. The Sancta Irae card lists no separate rarity or drop rate."
     },
     {
       "title": "Sancta Irae FAQ",
@@ -4933,7 +4668,7 @@
       "section": "Cards",
       "type": "database",
       "keywords": "sancta irae faq, is sancta irae rare, sancta drae bridger western",
-      "description": ""
+      "description": "Sancta Irae FAQ: what the card does, how to get it from the Mud Witch, and the vampire and human Blessed effect lists as written on official Trello."
     },
     {
       "title": "Upcoming / Dev Q&A",
@@ -4958,7 +4693,7 @@
       "section": "Guides",
       "type": "guide",
       "keywords": "requiem stands, scary monsters, map expansion, horse stat system, ranked seasons",
-      "description": ""
+      "description": "Latest November 29, 2026 snapshot: GER and Scary Monsters finished and in testing, MIH planned as a temporary transformation, Bites the Dust likely a single move, and map expansion confirmed."
     },
     {
       "title": "November 29, 2026 Dev Q&A",
@@ -4966,7 +4701,7 @@
       "section": "Guides",
       "type": "guide",
       "keywords": "dev qna november 29, twoh, d4c rework, bridger royale",
-      "description": ""
+      "description": "November 29, 2026 Dev Q&A community notes: Scary Monsters assets, Werewolf, Kars and the Pillarmen, the Weather Report rework, ranked seasons, and other topics the developer left open."
     },
     {
       "title": "June 7, 2026 Dev Q&A",
@@ -4974,7 +4709,7 @@
       "section": "Guides",
       "type": "guide",
       "keywords": "dev qna june 7, bubble hamon, cleric, c-moon, sticky fingers",
-      "description": ""
+      "description": "7/6/2026 Dev Q&A community notes from Epik_j: Hamon paths, Cleric status, whether paths are Stands only, and other topics later updated by the November 29 snapshot."
     },
     {
       "title": "Kraftwerk – Bridger Western Stand",
@@ -5567,12 +5302,12 @@
       "icon": "📘"
     },
     {
-      "title": "Crafting Bridger Western 2026",
+      "title": "Bridger Western Crafting Guide – All Recipes & Materials 2026",
       "url": "/guides/crafting/",
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Soaps, foundry, brewing teas.",
+      "description": "Complete Bridger Western crafting guide: all weapon, horse gear, trap effects (Bear Trap, Caltrops, Padlock), soap, and misc recipes with exact materials. Arrow Shard, Stand Arrow, Definitely Medicine, and more. Official Trello data.",
       "keywords": "bridger western crafting foundry tea",
       "icon": "📘"
     },
@@ -5632,7 +5367,7 @@
       "category": "Wiki",
       "section": "Wiki",
       "type": "page",
-      "description": "Bridger Western DPS calculator with published weapon stats, DPS formulas, TTK tables, Stand penalty comparisons, and combat notes for all 15 guns.",
+      "description": "Bridger Western DPS calculator with published weapon stats, DPS formulas, TTK tables, Stand penalty comparisons, and combat notes for all 15 weapons.",
       "keywords": "bridger western dps calculator – weapon dps, ttk & comparisons",
       "icon": "📄"
     },
@@ -5717,18 +5452,8 @@
       "icon": "🎯"
     },
     {
-      "title": "How to Get Every Stand in Bridger WesternComplete Obtainment List",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "how to get every stand in bridger westerncomplete obtainment list",
-      "icon": "🎯"
-    },
-    {
       "title": "General Stand Methods",
-      "url": "/how-to-get-every-stand/",
+      "url": "/how-to-get-every-stand/#general-methods",
       "category": "Stands",
       "section": "How to Get Every Stand",
       "type": "heading",
@@ -5737,38 +5462,8 @@
       "icon": "🎯"
     },
     {
-      "title": "Arrow Shard fishing",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "arrow shard fishing",
-      "icon": "🎯"
-    },
-    {
-      "title": "Corpse Part KOTH",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "corpse part koth",
-      "icon": "🎯"
-    },
-    {
-      "title": "Other documented routes",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "other documented routes",
-      "icon": "🎯"
-    },
-    {
       "title": "How to Get Every Documented Stand",
-      "url": "/how-to-get-every-stand/",
+      "url": "/how-to-get-every-stand/#stand-obtainment-table",
       "category": "Stands",
       "section": "How to Get Every Stand",
       "type": "heading",
@@ -5778,7 +5473,7 @@
     },
     {
       "title": "Stand Obtainment FAQ",
-      "url": "/how-to-get-every-stand/",
+      "url": "/how-to-get-every-stand/#stand-faq",
       "category": "Stands",
       "section": "How to Get Every Stand",
       "type": "heading",
@@ -5787,38 +5482,8 @@
       "icon": "🎯"
     },
     {
-      "title": "Can I farm a specific Stand?",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "can i farm a specific stand?",
-      "icon": "🎯"
-    },
-    {
-      "title": "Is Arrow Shard fishing safer than KOTH?",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "is arrow shard fishing safer than koth?",
-      "icon": "🎯"
-    },
-    {
-      "title": "Does dying delete an Arrow Shard?",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "does dying delete an arrow shard?",
-      "icon": "🎯"
-    },
-    {
       "title": "Related Quick Answers",
-      "url": "/how-to-get-every-stand/",
+      "url": "/how-to-get-every-stand/#related-answers",
       "category": "Stands",
       "section": "How to Get Every Stand",
       "type": "heading",
@@ -5827,123 +5492,13 @@
       "icon": "🎯"
     },
     {
-      "title": "How to Get a Stand",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "how to get a stand",
-      "icon": "🎯"
-    },
-    {
-      "title": "Best Stand Tier List",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "best stand tier list",
-      "icon": "🎯"
-    },
-    {
-      "title": "Drop Rates Database",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "drop rates database",
-      "icon": "🎯"
-    },
-    {
-      "title": "Arrow Shard Guide",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "arrow shard guide",
-      "icon": "🎯"
-    },
-    {
-      "title": "Corpse Part Guide",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "corpse part guide",
-      "icon": "🎯"
-    },
-    {
-      "title": "Farming Guide",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "farming guide",
-      "icon": "🎯"
-    },
-    {
       "title": "Sources &amp; Last Verified",
-      "url": "/how-to-get-every-stand/",
+      "url": "/how-to-get-every-stand/#sources-verified",
       "category": "Stands",
       "section": "How to Get Every Stand",
       "type": "heading",
       "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
       "keywords": "sources &amp; last verified",
-      "icon": "🎯"
-    },
-    {
-      "title": "Bridger Western Stand Obtainment Wiki &amp; Trello – Complete 2026 Guide",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "bridger western stand obtainment wiki &amp; trello – complete 2026 guide",
-      "icon": "🎯"
-    },
-    {
-      "title": "Quick Answers",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "quick answers",
-      "icon": "🎯"
-    },
-    {
-      "title": "Core Guides",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "core guides",
-      "icon": "🎯"
-    },
-    {
-      "title": "Tools",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "tools",
-      "icon": "🎯"
-    },
-    {
-      "title": "Bridger Western Wiki",
-      "url": "/how-to-get-every-stand/",
-      "category": "Stands",
-      "section": "How to Get Every Stand",
-      "type": "heading",
-      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
-      "keywords": "bridger western wiki",
       "icon": "🎯"
     },
     {
@@ -5957,18 +5512,8 @@
       "icon": "🌟"
     },
     {
-      "title": "Bridger Western Best Stand Tier ListCombat Ranking for 2026 Alpha",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "bridger western best stand tier listcombat ranking for 2026 alpha",
-      "icon": "🌟"
-    },
-    {
       "title": "How This Tier List Is Ranked",
-      "url": "/best-stand-tier-list/",
+      "url": "/best-stand-tier-list/#how-ranked",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "heading",
@@ -5978,7 +5523,7 @@
     },
     {
       "title": "Best Stand by Situation",
-      "url": "/best-stand-tier-list/",
+      "url": "/best-stand-tier-list/#situation-table",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "heading",
@@ -5988,7 +5533,7 @@
     },
     {
       "title": "Top 3, With Evidence",
-      "url": "/best-stand-tier-list/",
+      "url": "/best-stand-tier-list/#top-3",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "heading",
@@ -5997,38 +5542,8 @@
       "icon": "🌟"
     },
     {
-      "title": "1. The World",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "1. the world",
-      "icon": "🌟"
-    },
-    {
-      "title": "2. D4C",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "2. d4c",
-      "icon": "🌟"
-    },
-    {
-      "title": "3. Killer Queen",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "3. killer queen",
-      "icon": "🌟"
-    },
-    {
       "title": "Rare vs Default",
-      "url": "/best-stand-tier-list/",
+      "url": "/best-stand-tier-list/#rarity-vs-power",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "heading",
@@ -6037,28 +5552,8 @@
       "icon": "🌟"
     },
     {
-      "title": "Rare on the older rarity system",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "rare on the older rarity system",
-      "icon": "🌟"
-    },
-    {
-      "title": "What not to pick first",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "what not to pick first",
-      "icon": "🌟"
-    },
-    {
       "title": "Stands Without a Published Combat Rank",
-      "url": "/best-stand-tier-list/",
+      "url": "/best-stand-tier-list/#unranked-stands",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "heading",
@@ -6068,7 +5563,7 @@
     },
     {
       "title": "Stand Tier List FAQ",
-      "url": "/best-stand-tier-list/",
+      "url": "/best-stand-tier-list/#tier-faq",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "heading",
@@ -6077,38 +5572,8 @@
       "icon": "🌟"
     },
     {
-      "title": "What is the best Stand in Bridger Western?",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "what is the best stand in bridger western?",
-      "icon": "🌟"
-    },
-    {
-      "title": "Is the Stand tier list the same as the value list?",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "is the stand tier list the same as the value list?",
-      "icon": "🌟"
-    },
-    {
-      "title": "What is the best Default Stand in Bridger Western?",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "what is the best default stand in bridger western?",
-      "icon": "🌟"
-    },
-    {
       "title": "Related Quick Answers",
-      "url": "/best-stand-tier-list/",
+      "url": "/best-stand-tier-list/#related-answers",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "heading",
@@ -6117,123 +5582,13 @@
       "icon": "🌟"
     },
     {
-      "title": "Stand Tier List",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "stand tier list",
-      "icon": "🌟"
-    },
-    {
-      "title": "Value List",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "value list",
-      "icon": "🌟"
-    },
-    {
-      "title": "How to Get Every Stand",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "how to get every stand",
-      "icon": "🌟"
-    },
-    {
-      "title": "The World",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "the world",
-      "icon": "🌟"
-    },
-    {
-      "title": "D4C",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "d4c",
-      "icon": "🌟"
-    },
-    {
-      "title": "Best Guns & DPS",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "best guns & dps",
-      "icon": "🌟"
-    },
-    {
       "title": "Sources &amp; Last Verified",
-      "url": "/best-stand-tier-list/",
+      "url": "/best-stand-tier-list/#sources-verified",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "heading",
       "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
       "keywords": "sources &amp; last verified",
-      "icon": "🌟"
-    },
-    {
-      "title": "Bridger Western Best Stand Wiki &amp; Trello – Complete 2026 Combat Ranking",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "bridger western best stand wiki &amp; trello – complete 2026 combat ranking",
-      "icon": "🌟"
-    },
-    {
-      "title": "Quick Answers",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "quick answers",
-      "icon": "🌟"
-    },
-    {
-      "title": "Core Guides",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "core guides",
-      "icon": "🌟"
-    },
-    {
-      "title": "Tools",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "tools",
-      "icon": "🌟"
-    },
-    {
-      "title": "Bridger Western Wiki",
-      "url": "/best-stand-tier-list/",
-      "category": "Stands",
-      "section": "Best Stand Tier List",
-      "type": "heading",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
-      "keywords": "bridger western wiki",
       "icon": "🌟"
     },
     {
@@ -6242,238 +5597,68 @@
       "category": "Weapons",
       "section": "Best Guns & DPS",
       "type": "guide",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
       "keywords": "bridger western best guns & dps guide – ranked 2026",
       "icon": "🔫"
     },
     {
-      "title": "Bridger Western Best Guns &amp; DPS GuideWeapon Choice for 2026 Alpha",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "bridger western best guns &amp; dps guideweapon choice for 2026 alpha",
-      "icon": "🔫"
-    },
-    {
       "title": "Which Gun to Use",
-      "url": "/best-guns/",
+      "url": "/best-guns/#which-gun",
       "category": "Weapons",
       "section": "Best Guns & DPS",
       "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
       "keywords": "which gun to use",
       "icon": "🔫"
     },
     {
-      "title": "Malcom .70 vs Winchester Repeater",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "malcom .70 vs winchester repeater",
-      "icon": "🔫"
-    },
-    {
-      "title": "Rules that change the ranking",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "rules that change the ranking",
-      "icon": "🔫"
-    },
-    {
       "title": "Best Guns Ranked",
-      "url": "/best-guns/",
+      "url": "/best-guns/#gun-ranking",
       "category": "Weapons",
       "section": "Best Guns & DPS",
       "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
       "keywords": "best guns ranked",
       "icon": "🔫"
     },
     {
       "title": "Loadout Steps",
-      "url": "/best-guns/",
+      "url": "/best-guns/#loadout-steps",
       "category": "Weapons",
       "section": "Best Guns & DPS",
       "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
       "keywords": "loadout steps",
       "icon": "🔫"
     },
     {
       "title": "Guns and DPS FAQ",
-      "url": "/best-guns/",
+      "url": "/best-guns/#guns-faq",
       "category": "Weapons",
       "section": "Best Guns & DPS",
       "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
       "keywords": "guns and dps faq",
       "icon": "🔫"
     },
     {
-      "title": "What is the best gun in Bridger Western?",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "what is the best gun in bridger western?",
-      "icon": "🔫"
-    },
-    {
-      "title": "What is the best all-round gun in Bridger Western?",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "what is the best all-round gun in bridger western?",
-      "icon": "🔫"
-    },
-    {
-      "title": "Does a Stand lower gun damage in Bridger Western?",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "does a stand lower gun damage in bridger western?",
-      "icon": "🔫"
-    },
-    {
       "title": "Related Quick Answers",
-      "url": "/best-guns/",
+      "url": "/best-guns/#related-answers",
       "category": "Weapons",
       "section": "Best Guns & DPS",
       "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
       "keywords": "related quick answers",
       "icon": "🔫"
     },
     {
-      "title": "Weapons Overview",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "weapons overview",
-      "icon": "🔫"
-    },
-    {
-      "title": "DPS Calculator",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "dps calculator",
-      "icon": "🔫"
-    },
-    {
-      "title": "Primary Weapons",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "primary weapons",
-      "icon": "🔫"
-    },
-    {
-      "title": "Secondary Weapons",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "secondary weapons",
-      "icon": "🔫"
-    },
-    {
-      "title": "Best Stand Tier List",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "best stand tier list",
-      "icon": "🔫"
-    },
-    {
-      "title": "Drop Rates Database",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "drop rates database",
-      "icon": "🔫"
-    },
-    {
       "title": "Sources &amp; Last Verified",
-      "url": "/best-guns/",
+      "url": "/best-guns/#sources-verified",
       "category": "Weapons",
       "section": "Best Guns & DPS",
       "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
       "keywords": "sources &amp; last verified",
-      "icon": "🔫"
-    },
-    {
-      "title": "Bridger Western Best Guns Wiki &amp; Trello – Complete 2026 DPS Guide",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "bridger western best guns wiki &amp; trello – complete 2026 dps guide",
-      "icon": "🔫"
-    },
-    {
-      "title": "Quick Answers",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "quick answers",
-      "icon": "🔫"
-    },
-    {
-      "title": "Core Guides",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "core guides",
-      "icon": "🔫"
-    },
-    {
-      "title": "Tools",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "tools",
-      "icon": "🔫"
-    },
-    {
-      "title": "Bridger Western Wiki",
-      "url": "/best-guns/",
-      "category": "Weapons",
-      "section": "Best Guns & DPS",
-      "type": "heading",
-      "description": "Bridger Western best guns and DPS guide: Malcom .70 for range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
-      "keywords": "bridger western wiki",
       "icon": "🔫"
     },
     {
@@ -6487,18 +5672,8 @@
       "icon": "💰"
     },
     {
-      "title": "Bridger Western Farming GuideFastest Documented Moola Routes",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "bridger western farming guidefastest documented moola routes",
-      "icon": "💰"
-    },
-    {
       "title": "Solo Fishing Loop",
-      "url": "/farming-guide/",
+      "url": "/farming-guide/#fishing-loop",
       "category": "Guides",
       "section": "Farming Guide",
       "type": "heading",
@@ -6507,18 +5682,8 @@
       "icon": "💰"
     },
     {
-      "title": "Calculator estimates, labelled",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "calculator estimates, labelled",
-      "icon": "💰"
-    },
-    {
       "title": "Other Documented Moola Routes",
-      "url": "/farming-guide/",
+      "url": "/farming-guide/#other-moola",
       "category": "Guides",
       "section": "Farming Guide",
       "type": "heading",
@@ -6528,7 +5693,7 @@
     },
     {
       "title": "What to Buy First",
-      "url": "/farming-guide/",
+      "url": "/farming-guide/#spend-order",
       "category": "Guides",
       "section": "Farming Guide",
       "type": "heading",
@@ -6538,7 +5703,7 @@
     },
     {
       "title": "Farming FAQ",
-      "url": "/farming-guide/",
+      "url": "/farming-guide/#farming-faq",
       "category": "Guides",
       "section": "Farming Guide",
       "type": "heading",
@@ -6547,38 +5712,8 @@
       "icon": "💰"
     },
     {
-      "title": "What is the fastest way to farm Moola in Bridger Western?",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "what is the fastest way to farm moola in bridger western?",
-      "icon": "💰"
-    },
-    {
-      "title": "How much does a Golden Bass sell for?",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "how much does a golden bass sell for?",
-      "icon": "💰"
-    },
-    {
-      "title": "How much does a Tarot Card roll cost?",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "how much does a tarot card roll cost?",
-      "icon": "💰"
-    },
-    {
       "title": "Related Quick Answers",
-      "url": "/farming-guide/",
+      "url": "/farming-guide/#related-answers",
       "category": "Guides",
       "section": "Farming Guide",
       "type": "heading",
@@ -6587,123 +5722,13 @@
       "icon": "💰"
     },
     {
-      "title": "Fishing Guide",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "fishing guide",
-      "icon": "💰"
-    },
-    {
-      "title": "Farming Calculator",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "farming calculator",
-      "icon": "💰"
-    },
-    {
-      "title": "Drop Rates Database",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "drop rates database",
-      "icon": "💰"
-    },
-    {
-      "title": "Beginner Guide",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "beginner guide",
-      "icon": "💰"
-    },
-    {
-      "title": "Wildlife & Logging",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "wildlife & logging",
-      "icon": "💰"
-    },
-    {
-      "title": "How to Get Every Stand",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "how to get every stand",
-      "icon": "💰"
-    },
-    {
       "title": "Sources &amp; Last Verified",
-      "url": "/farming-guide/",
+      "url": "/farming-guide/#sources-verified",
       "category": "Guides",
       "section": "Farming Guide",
       "type": "heading",
       "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
       "keywords": "sources &amp; last verified",
-      "icon": "💰"
-    },
-    {
-      "title": "Bridger Western Farming Wiki &amp; Trello – Complete 2026 Moola Guide",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "bridger western farming wiki &amp; trello – complete 2026 moola guide",
-      "icon": "💰"
-    },
-    {
-      "title": "Quick Answers",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "quick answers",
-      "icon": "💰"
-    },
-    {
-      "title": "Core Guides",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "core guides",
-      "icon": "💰"
-    },
-    {
-      "title": "Tools",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "tools",
-      "icon": "💰"
-    },
-    {
-      "title": "Bridger Western Wiki",
-      "url": "/farming-guide/",
-      "category": "Guides",
-      "section": "Farming Guide",
-      "type": "heading",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
-      "keywords": "bridger western wiki",
       "icon": "💰"
     },
     {
@@ -6727,18 +5752,8 @@
       "icon": "📊"
     },
     {
-      "title": "Bridger Western Drop Rates DatabaseRare Item and Stand Chances",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "bridger western drop rates databaserare item and stand chances",
-      "icon": "📊"
-    },
-    {
       "title": "Fishing Drop Rates",
-      "url": "/drop-rates/",
+      "url": "/drop-rates/#fishing-table",
       "category": "Guides",
       "section": "Drop Rates Database",
       "type": "heading",
@@ -6747,18 +5762,8 @@
       "icon": "📊"
     },
     {
-      "title": "Legendary pool discrepancy",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "legendary pool discrepancy",
-      "icon": "📊"
-    },
-    {
       "title": "Stand and Corpse Part Rates",
-      "url": "/drop-rates/",
+      "url": "/drop-rates/#stand-table",
       "category": "Guides",
       "section": "Drop Rates Database",
       "type": "heading",
@@ -6768,7 +5773,7 @@
     },
     {
       "title": "Item and Gathering Rates",
-      "url": "/drop-rates/",
+      "url": "/drop-rates/#item-table",
       "category": "Guides",
       "section": "Drop Rates Database",
       "type": "heading",
@@ -6778,7 +5783,7 @@
     },
     {
       "title": "Expected Attempts",
-      "url": "/drop-rates/",
+      "url": "/drop-rates/#expected-attempts",
       "category": "Guides",
       "section": "Drop Rates Database",
       "type": "heading",
@@ -6788,7 +5793,7 @@
     },
     {
       "title": "Drop Rates FAQ",
-      "url": "/drop-rates/",
+      "url": "/drop-rates/#drop-faq",
       "category": "Guides",
       "section": "Drop Rates Database",
       "type": "heading",
@@ -6797,48 +5802,8 @@
       "icon": "📊"
     },
     {
-      "title": "What is the Arrow Shard drop rate in Bridger Western?",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "what is the arrow shard drop rate in bridger western?",
-      "icon": "📊"
-    },
-    {
-      "title": "What is the Mares Leg drop rate?",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "what is the mares leg drop rate?",
-      "icon": "📊"
-    },
-    {
-      "title": "What is the Tusk obtainment chance?",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "what is the tusk obtainment chance?",
-      "icon": "📊"
-    },
-    {
-      "title": "What is the Dogbane Herb drop rate?",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "what is the dogbane herb drop rate?",
-      "icon": "📊"
-    },
-    {
       "title": "Related Quick Answers",
-      "url": "/drop-rates/",
+      "url": "/drop-rates/#related-answers",
       "category": "Guides",
       "section": "Drop Rates Database",
       "type": "heading",
@@ -6847,123 +5812,13 @@
       "icon": "📊"
     },
     {
-      "title": "Fishing Guide",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "fishing guide",
-      "icon": "📊"
-    },
-    {
-      "title": "Farming Calculator",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "farming calculator",
-      "icon": "📊"
-    },
-    {
-      "title": "How to Get Every Stand",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "how to get every stand",
-      "icon": "📊"
-    },
-    {
-      "title": "Farming Guide",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "farming guide",
-      "icon": "📊"
-    },
-    {
-      "title": "Arrow Shard",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "arrow shard",
-      "icon": "📊"
-    },
-    {
-      "title": "Dogbane Herb",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "dogbane herb",
-      "icon": "📊"
-    },
-    {
       "title": "Sources &amp; Last Verified",
-      "url": "/drop-rates/",
+      "url": "/drop-rates/#sources-verified",
       "category": "Guides",
       "section": "Drop Rates Database",
       "type": "heading",
       "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
       "keywords": "sources &amp; last verified",
-      "icon": "📊"
-    },
-    {
-      "title": "Bridger Western Drop Rates Wiki &amp; Trello – Complete 2026 Odds Database",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "bridger western drop rates wiki &amp; trello – complete 2026 odds database",
-      "icon": "📊"
-    },
-    {
-      "title": "Quick Answers",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "quick answers",
-      "icon": "📊"
-    },
-    {
-      "title": "Core Guides",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "core guides",
-      "icon": "📊"
-    },
-    {
-      "title": "Tools",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "tools",
-      "icon": "📊"
-    },
-    {
-      "title": "Bridger Western Wiki",
-      "url": "/drop-rates/",
-      "category": "Guides",
-      "section": "Drop Rates Database",
-      "type": "heading",
-      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
-      "keywords": "bridger western wiki",
       "icon": "📊"
     },
     {
@@ -7735,6 +6590,1303 @@
       "description": "Bridger Western Outlaw alignment guide: spawn locations, Outlaw Hideout, Moola farming routes, and how Outlaw compares to Inlaw in 2026.",
       "keywords": "Bridger Western Outlaw, Bridger Western Outlaw alignment, Bridger Western Outlaw spawn, Bridger Western Outlaw Hideout, Bridger Western Inlaw vs Outlaw",
       "icon": "🏴"
+    },
+    {
+      "title": "Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026",
+      "url": "/ru/",
+      "category": "Wiki",
+      "keywords": [
+        "bridger western вики",
+        "bridger western гайд",
+        "bridger western стенды",
+        "bridger western оружие",
+        "bridger western карты",
+        "bridger western локации",
+        "roblox bridger western",
+        "the world",
+        "d4c"
+      ],
+      "description": "Полная вики Bridger Western для Roblox: стенды (The World, D4C), оружие, 82 карты, Corpse Parts, рыбалка Arrow Shard (0.1–0.2%) и механики выживания по официальному Trello. Обновлено 2026.",
+      "icon": "🤠"
+    },
+    {
+      "title": "Изучить Вики",
+      "url": "/ru/#explore",
+      "category": "Wiki",
+      "keywords": [
+        "изучить вики",
+        "разделы вики",
+        "гайды",
+        "стенды",
+        "оружие",
+        "карты"
+      ],
+      "description": "Изучить Вики - Bridger Western Вики",
+      "icon": "📚"
+    },
+    {
+      "title": "Популярные гайды",
+      "url": "/ru/#featured",
+      "category": "Wiki",
+      "keywords": [
+        "популярные гайды",
+        "гайды",
+        "новичкам",
+        "рыбалка",
+        "лошади"
+      ],
+      "description": "Популярные гайды - Bridger Western Вики",
+      "icon": "⭐"
+    },
+    {
+      "title": "Основные механики",
+      "url": "/ru/#mechanics",
+      "category": "Wiki",
+      "keywords": [
+        "основные механики",
+        "фракции",
+        "спавн",
+        "corpse parts",
+        "карты",
+        "старение"
+      ],
+      "description": "Основные механики - Bridger Western Вики",
+      "icon": "⚙️"
+    },
+    {
+      "title": "Bridger Western Вики & Trello — Полная база данных и гайды 2026 Alpha",
+      "url": "/ru/#about-game",
+      "category": "Wiki",
+      "keywords": [
+        "bridger western вики",
+        "trello",
+        "база данных",
+        "гайды",
+        "2026 alpha"
+      ],
+      "description": "Bridger Western Вики & Trello — Полная база данных и гайды 2026 Alpha",
+      "icon": "📖"
+    },
+    {
+      "title": "Карта мира Bridger Western – Полный гайд по локациям 2026",
+      "url": "/ru/locations/map/",
+      "category": "Locations",
+      "keywords": [
+        "карта bridger western",
+        "карта мира bridger western",
+        "bridger western локации",
+        "ridge b county карта",
+        "bridger western npc карта",
+        "mud witch",
+        "horse stables",
+        "outlaw camp dealer"
+      ],
+      "description": "Полная карта мира Bridger Western: все локации, NPC, магазины и точки интереса в Ridge B. County и других регионах. Интерактивный гайд 2026.",
+      "icon": "🗺️"
+    },
+    {
+      "title": "Карта мира",
+      "url": "/ru/locations/map/#map",
+      "category": "Locations",
+      "keywords": [
+        "карта мира",
+        "карта",
+        "легенда карты"
+      ],
+      "description": "Карта мира - Карта мира Bridger Western",
+      "icon": "🗺️"
+    },
+    {
+      "title": "Ключевые локации",
+      "url": "/ru/locations/map/#locations",
+      "category": "Locations",
+      "keywords": [
+        "ключевые локации",
+        "main town",
+        "mud witch",
+        "horse stables",
+        "spawn points",
+        "outlaw camp dealer",
+        "red corner fight club"
+      ],
+      "description": "Ключевые локации - Карта мира Bridger Western",
+      "icon": "📍"
+    },
+    {
+      "title": "Карта мира Bridger Western – Полный гайд по локациям 2026",
+      "url": "/ru/locations/map/#about-map",
+      "category": "Locations",
+      "keywords": [
+        "карта мира bridger western",
+        "локации",
+        "магазины",
+        "npc",
+        "цены"
+      ],
+      "description": "Карта мира Bridger Western – Полный гайд по локациям 2026",
+      "icon": "📖"
+    },
+    {
+      "title": "Bridger Western Stand Abilities – Полный гайд по способностям 2026",
+      "url": "/ru/stands/stand-abilities/",
+      "category": "Stands",
+      "keywords": [
+        "bridger western stand abilities",
+        "bridger western stand skills",
+        "bridger western keybinds",
+        "bridger western stand moves",
+        "способности стендов",
+        "стенды bridger western"
+      ],
+      "description": "Полный гайд по способностям Stand в Bridger Western: keybinds, приёмы и урон, пассивные способности, редкость и получение ключевых Stand по официальному Trello. Обновлено 2026.",
+      "icon": "⚡"
+    },
+    {
+      "title": "Humanoid Stands",
+      "url": "/ru/stands/stand-abilities/#humanoid-stands",
+      "category": "Stands",
+      "keywords": [
+        "humanoid stands",
+        "стенды",
+        "способности",
+        "ru",
+        "способности"
+      ],
+      "description": "Humanoid Stands - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "The World — способности",
+      "url": "/ru/stands/stand-abilities/#the-world",
+      "category": "Stands",
+      "keywords": [
+        "the world",
+        "timestop",
+        "time stop",
+        "barrage",
+        "ru",
+        "способности"
+      ],
+      "description": "The World — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "D4C — способности",
+      "url": "/ru/stands/stand-abilities/#d4c",
+      "category": "Stands",
+      "keywords": [
+        "d4c",
+        "love train",
+        "clones",
+        "dimension hop",
+        "ru",
+        "способности"
+      ],
+      "description": "D4C — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Killer Queen — способности",
+      "url": "/ru/stands/stand-abilities/#killer-queen",
+      "category": "Stands",
+      "keywords": [
+        "killer queen",
+        "bombs",
+        "sheer heart attack",
+        "ru",
+        "способности"
+      ],
+      "description": "Killer Queen — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Star Platinum — способности",
+      "url": "/ru/stands/stand-abilities/#star-platinum",
+      "category": "Stands",
+      "keywords": [
+        "star platinum",
+        "ora punch",
+        "star finger",
+        "judgement grab",
+        "ru",
+        "способности"
+      ],
+      "description": "Star Platinum — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Star Platinum | The World — способности",
+      "url": "/ru/stands/stand-abilities/#star-platinum-the-world",
+      "category": "Stands",
+      "keywords": [
+        "star platinum the world",
+        "timestop",
+        "beatdown",
+        "ru",
+        "способности"
+      ],
+      "description": "Star Platinum | The World — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "King Crimson — способности",
+      "url": "/ru/stands/stand-abilities/#king-crimson",
+      "category": "Stands",
+      "keywords": [
+        "king crimson",
+        "time erase",
+        "epitaph",
+        "foresight",
+        "ru",
+        "способности"
+      ],
+      "description": "King Crimson — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Gold Experience — способности",
+      "url": "/ru/stands/stand-abilities/#gold-experience",
+      "category": "Stands",
+      "keywords": [
+        "gold experience",
+        "life giver",
+        "plant life",
+        "scorpions",
+        "ru",
+        "способности"
+      ],
+      "description": "Gold Experience — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Gold Experience Requiem — способности",
+      "url": "/ru/stands/stand-abilities/#gold-experience-requiem",
+      "category": "Stands",
+      "keywords": [
+        "gold experience requiem",
+        "return to zero",
+        "ger",
+        "ru",
+        "способности"
+      ],
+      "description": "Gold Experience Requiem — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Crazy Diamond — способности",
+      "url": "/ru/stands/stand-abilities/#crazy-diamond",
+      "category": "Stands",
+      "keywords": [
+        "crazy diamond",
+        "restoration",
+        "reconstruct",
+        "ru",
+        "способности"
+      ],
+      "description": "Crazy Diamond — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Kraftwerk — способности",
+      "url": "/ru/stands/stand-abilities/#kraftwerk",
+      "category": "Stands",
+      "keywords": [
+        "kraftwerk",
+        "kinetic locking",
+        "affix strike",
+        "ru",
+        "способности"
+      ],
+      "description": "Kraftwerk — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Oyecomova — способности",
+      "url": "/ru/stands/stand-abilities/#oyecomova",
+      "category": "Stands",
+      "keywords": [
+        "oyecomova",
+        "bombs",
+        "second skin",
+        "ru",
+        "способности"
+      ],
+      "description": "Oyecomova — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Green Day — способности",
+      "url": "/ru/stands/stand-abilities/#green-day",
+      "category": "Stands",
+      "keywords": [
+        "green day",
+        "mold",
+        "surgeon",
+        "ru",
+        "способности"
+      ],
+      "description": "Green Day — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Silver Chariot — способности",
+      "url": "/ru/stands/stand-abilities/#silver-chariot",
+      "category": "Stands",
+      "keywords": [
+        "silver chariot",
+        "armor off",
+        "rapier",
+        "ru",
+        "способности"
+      ],
+      "description": "Silver Chariot — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Magicians Red — способности",
+      "url": "/ru/stands/stand-abilities/#magicians-red",
+      "category": "Stands",
+      "keywords": [
+        "magicians red",
+        "crossfire hurricane",
+        "fireball",
+        "ru",
+        "способности"
+      ],
+      "description": "Magicians Red — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Purple Haze — способности",
+      "url": "/ru/stands/stand-abilities/#purple-haze",
+      "category": "Stands",
+      "keywords": [
+        "purple haze",
+        "poison",
+        "virus punch",
+        "ru",
+        "способности"
+      ],
+      "description": "Purple Haze — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Hierophant Green — способности",
+      "url": "/ru/stands/stand-abilities/#hierophant-green",
+      "category": "Stands",
+      "keywords": [
+        "hierophant green",
+        "emerald splash",
+        "puppeteer",
+        "ru",
+        "способности"
+      ],
+      "description": "Hierophant Green — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Stone Free — способности",
+      "url": "/ru/stands/stand-abilities/#stone-free",
+      "category": "Stands",
+      "keywords": [
+        "stone free",
+        "string barrier",
+        "tether",
+        "ru",
+        "способности"
+      ],
+      "description": "Stone Free — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "TWAU — способности",
+      "url": "/ru/stands/stand-abilities/#twau",
+      "category": "Stands",
+      "keywords": [
+        "twau",
+        "the world alternate universe",
+        "me time",
+        "ru",
+        "способности"
+      ],
+      "description": "TWAU — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Whitesnake — способности",
+      "url": "/ru/stands/stand-abilities/#whitesnake",
+      "category": "Stands",
+      "keywords": [
+        "whitesnake",
+        "disc removal",
+        "melt your heart",
+        "ru",
+        "способности"
+      ],
+      "description": "Whitesnake — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Non-Humanoid Stands",
+      "url": "/ru/stands/stand-abilities/#non-humanoid-stands",
+      "category": "Stands",
+      "keywords": [
+        "non-humanoid stands",
+        "utility stands",
+        "ru",
+        "способности"
+      ],
+      "description": "Non-Humanoid Stands - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Hermit Purple — способности",
+      "url": "/ru/stands/stand-abilities/#hermit-purple",
+      "category": "Stands",
+      "keywords": [
+        "hermit purple",
+        "grapple",
+        "barrel throw",
+        "ru",
+        "способности"
+      ],
+      "description": "Hermit Purple — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Tubular Bells — способности",
+      "url": "/ru/stands/stand-abilities/#tubular-bells",
+      "category": "Stands",
+      "keywords": [
+        "tubular bells",
+        "balloon",
+        "swan",
+        "ru",
+        "способности"
+      ],
+      "description": "Tubular Bells — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "20th Century Boy — способности",
+      "url": "/ru/stands/stand-abilities/#20th-century-boy",
+      "category": "Stands",
+      "keywords": [
+        "20th century boy",
+        "absolute defense",
+        "dynamite strap",
+        "ru",
+        "способности"
+      ],
+      "description": "20th Century Boy — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Hey Ya — способности",
+      "url": "/ru/stands/stand-abilities/#hey-ya",
+      "category": "Stands",
+      "keywords": [
+        "hey ya",
+        "luck",
+        "encouragement",
+        "stampede",
+        "ru",
+        "способности"
+      ],
+      "description": "Hey Ya — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Mandom — способности",
+      "url": "/ru/stands/stand-abilities/#mandom",
+      "category": "Stands",
+      "keywords": [
+        "mandom",
+        "time rewind",
+        "true man's resolve",
+        "ru",
+        "способности"
+      ],
+      "description": "Mandom — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Tusk Acts 1-4 — способности",
+      "url": "/ru/stands/stand-abilities/#tusk-acts",
+      "category": "Stands",
+      "keywords": [
+        "tusk",
+        "tusk act 1",
+        "tusk act 2",
+        "tusk act 3",
+        "tusk act 4",
+        "spin",
+        "ru",
+        "способности"
+      ],
+      "description": "Tusk Acts 1-4 — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "White Album — способности",
+      "url": "/ru/stands/stand-abilities/#white-album",
+      "category": "Stands",
+      "keywords": [
+        "white album",
+        "ice",
+        "gently weeps",
+        "ru",
+        "способности"
+      ],
+      "description": "White Album — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Six Pistols — способности",
+      "url": "/ru/stands/stand-abilities/#six-pistols",
+      "category": "Stands",
+      "keywords": [
+        "six pistols",
+        "numbah",
+        "quick reload",
+        "ru",
+        "способности"
+      ],
+      "description": "Six Pistols — способности - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Unobtainable / Spec Stands",
+      "url": "/ru/stands/stand-abilities/#unobtainable-stands",
+      "category": "Stands",
+      "keywords": [
+        "unobtainable",
+        "spec",
+        "gold experience requiem",
+        "ru",
+        "способности"
+      ],
+      "description": "Unobtainable / Spec Stands - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Другие Stand из Trello",
+      "url": "/ru/stands/stand-abilities/#more-trello-stands",
+      "category": "Stands",
+      "keywords": [
+        "другие стенды",
+        "sticky fingers",
+        "c-moon",
+        "weather report",
+        "ru",
+        "способности"
+      ],
+      "description": "Другие Stand из Trello - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/ru/stands/stand-abilities/#sources",
+      "category": "Stands",
+      "keywords": [
+        "источники",
+        "trello",
+        "проверка",
+        "ru",
+        "способности"
+      ],
+      "description": "Sources & Last Verified - Bridger Western Stand Abilities (RU)",
+      "icon": "⚡"
+    },
+    {
+      "title": "Bridger Western Halloween 2026 – Candy, Spirit of Halloween & Skins",
+      "url": "/guides/halloween-2026/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western halloween 2026 – candy, spirit of halloween & skins",
+        "halloween 2026 bridger western",
+        "halloween 2026 trello"
+      ],
+      "description": "Bridger Western Halloween 2026 archive: inactive Trello event cards (Candy drops, The Spirit of Halloween recipe, Event NPCs) and all 8 Halloween Stand Skins, including CatchTheLake (will not return).",
+      "icon": "🎃"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/halloween-2026/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Halloween 2026",
+      "icon": "🎃"
+    },
+    {
+      "title": "Candy Drop Chances",
+      "url": "/guides/halloween-2026/#probability",
+      "category": "Guides",
+      "keywords": [
+        "candy drop chances"
+      ],
+      "description": "Candy Drop Chances - Halloween 2026",
+      "icon": "🎃"
+    },
+    {
+      "title": "Halloween 2026 event cards (Trello inactive list)",
+      "url": "/guides/halloween-2026/#event-cards",
+      "category": "Guides",
+      "keywords": [
+        "halloween 2026 event cards (trello inactive list)"
+      ],
+      "description": "Halloween 2026 event cards (Trello inactive list) - Halloween 2026",
+      "icon": "🎃"
+    },
+    {
+      "title": "Halloween Stand Skins archive (8 names)",
+      "url": "/guides/halloween-2026/#skins",
+      "category": "Guides",
+      "keywords": [
+        "halloween stand skins archive (8 names)"
+      ],
+      "description": "Halloween Stand Skins archive (8 names) - Halloween 2026",
+      "icon": "🎃"
+    },
+    {
+      "title": "What “inactive” does and does not mean",
+      "url": "/guides/halloween-2026/#status",
+      "category": "Guides",
+      "keywords": [
+        "what “inactive” does and does not mean"
+      ],
+      "description": "What “inactive” does and does not mean - Halloween 2026",
+      "icon": "🎃"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/halloween-2026/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Halloween 2026",
+      "icon": "🎃"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/halloween-2026/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Halloween 2026",
+      "icon": "🎃"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/halloween-2026/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Halloween 2026",
+      "icon": "🎃"
+    },
+    {
+      "title": "Bridger Western Can Questline – Flint Steps, Rewards & Failure 2026",
+      "url": "/guides/quests/can-questline/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western can questline – flint steps, rewards & failure 2026",
+        "can questline bridger western",
+        "can questline trello"
+      ],
+      "description": "Can Questline in Bridger Western: talk to Flint at the Ridge B. County bridge, shoot the can 3, then 4, then 6 times before it lands. Failure costs 100 Moola; each completion gives +100 Moola and +30 EXP.",
+      "icon": "🥫"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/quests/can-questline/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Can Questline",
+      "icon": "🥫"
+    },
+    {
+      "title": "Stages and rules",
+      "url": "/guides/quests/can-questline/#stages",
+      "category": "Guides",
+      "keywords": [
+        "stages and rules"
+      ],
+      "description": "Stages and rules - Can Questline",
+      "icon": "🥫"
+    },
+    {
+      "title": "After the can: Hunt The Vampire",
+      "url": "/guides/quests/can-questline/#hunt-vampire",
+      "category": "Guides",
+      "keywords": [
+        "after the can: hunt the vampire"
+      ],
+      "description": "After the can: Hunt The Vampire - Can Questline",
+      "icon": "🥫"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/quests/can-questline/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Can Questline",
+      "icon": "🥫"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/quests/can-questline/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Can Questline",
+      "icon": "🥫"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/quests/can-questline/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Can Questline",
+      "icon": "🥫"
+    },
+    {
+      "title": "Bridger Western Hunt The Vampire Quest – Flint Part 2 & Reward 2026",
+      "url": "/guides/quests/hunt-the-vampire/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western hunt the vampire quest – flint part 2 & reward 2026",
+        "hunt the vampire bridger western",
+        "hunt the vampire trello"
+      ],
+      "description": "Hunt The Vampire in Bridger Western is the second part of Flint’s can quest line. After shooting the can six times, hunt a player vampire for 500 Moola and a small amount of EXP.",
+      "icon": "🧛"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/quests/hunt-the-vampire/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Hunt The Vampire",
+      "icon": "🧛"
+    },
+    {
+      "title": "How to complete Hunt The Vampire",
+      "url": "/guides/quests/hunt-the-vampire/#steps",
+      "category": "Guides",
+      "keywords": [
+        "how to complete hunt the vampire"
+      ],
+      "description": "How to complete Hunt The Vampire - Hunt The Vampire",
+      "icon": "🧛"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/quests/hunt-the-vampire/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Hunt The Vampire",
+      "icon": "🧛"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/quests/hunt-the-vampire/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Hunt The Vampire",
+      "icon": "🧛"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/quests/hunt-the-vampire/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Hunt The Vampire",
+      "icon": "🧛"
+    },
+    {
+      "title": "Bridger Western Wrecking Ball Quest – Wekapipo Steps & Prices 2026",
+      "url": "/guides/quests/wrecking-ball-quest/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western wrecking ball quest – wekapipo steps & prices 2026",
+        "wrecking ball quest bridger western",
+        "wrecking ball quest trello"
+      ],
+      "description": "Wrecking Ball Quest in Bridger Western: Wekapipo asks you to kill six different spin users, then sells Wrecking Ball for 2,000 Moola and FAUX: Wrecking Ball for 3,000 Moola. He spawns only during Winter.",
+      "icon": "⚙️"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/quests/wrecking-ball-quest/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Wrecking Ball Quest",
+      "icon": "⚙️"
+    },
+    {
+      "title": "Quest steps and shop",
+      "url": "/guides/quests/wrecking-ball-quest/#quest",
+      "category": "Guides",
+      "keywords": [
+        "quest steps and shop"
+      ],
+      "description": "Quest steps and shop - Wrecking Ball Quest",
+      "icon": "⚙️"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/quests/wrecking-ball-quest/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Wrecking Ball Quest",
+      "icon": "⚙️"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/quests/wrecking-ball-quest/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Wrecking Ball Quest",
+      "icon": "⚙️"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/quests/wrecking-ball-quest/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Wrecking Ball Quest",
+      "icon": "⚙️"
+    },
+    {
+      "title": "Bridger Western Salt Quest – Kill 10 Vampires & Bag of Salt 2026",
+      "url": "/guides/quests/salt-quest/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western salt quest – kill 10 vampires & bag of salt 2026",
+        "salt quest bridger western",
+        "salt quest trello"
+      ],
+      "description": "Salt Quest in Bridger Western: kill 10 vampire players to avenge 10 innocent souls, talk to Salt Sensei at the top-left waterfall, then optionally ask for A Bag of Table Salt.",
+      "icon": "🧂"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/quests/salt-quest/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Salt Quest",
+      "icon": "🧂"
+    },
+    {
+      "title": "Salt Quest steps",
+      "url": "/guides/quests/salt-quest/#steps",
+      "category": "Guides",
+      "keywords": [
+        "salt quest steps"
+      ],
+      "description": "Salt Quest steps - Salt Quest",
+      "icon": "🧂"
+    },
+    {
+      "title": "A Bag of Table Salt",
+      "url": "/guides/quests/salt-quest/#reward",
+      "category": "Guides",
+      "keywords": [
+        "a bag of table salt"
+      ],
+      "description": "A Bag of Table Salt - Salt Quest",
+      "icon": "🧂"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/quests/salt-quest/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Salt Quest",
+      "icon": "🧂"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/quests/salt-quest/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Salt Quest",
+      "icon": "🧂"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/quests/salt-quest/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Salt Quest",
+      "icon": "🧂"
+    },
+    {
+      "title": "Bridger Western Hunt 5 Outlaws Quest – Gabriel the Jailer Guide 2026",
+      "url": "/guides/quests/hunt-5-outlaws/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western hunt 5 outlaws quest – gabriel the jailer guide 2026",
+        "hunt 5 outlaws bridger western",
+        "hunt 5 outlaws trello"
+      ],
+      "description": "Hunt 5 Outlaws in Bridger Western is granted by Gabriel the Jailer. Be an Inlaw, kill 5 Outlaw players, then return to Gabriel to unlock Wesley interactions.",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/quests/hunt-5-outlaws/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Hunt 5 Outlaws",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Quest steps",
+      "url": "/guides/quests/hunt-5-outlaws/#steps",
+      "category": "Guides",
+      "keywords": [
+        "quest steps"
+      ],
+      "description": "Quest steps - Hunt 5 Outlaws",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/quests/hunt-5-outlaws/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Hunt 5 Outlaws",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/quests/hunt-5-outlaws/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Hunt 5 Outlaws",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/quests/hunt-5-outlaws/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Hunt 5 Outlaws",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Bridger Western Shabon Quest – Will Zeppeli Steps & Herbs 2026",
+      "url": "/guides/quests/shabon-quest/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western shabon quest – will zeppeli steps & herbs 2026",
+        "shabon quest bridger western",
+        "shabon quest trello"
+      ],
+      "description": "Shabon Quest in Bridger Western: give Will Zeppeli 1 Vampire Fang at the Oasis, gather 5 Undead Ashes, 5 Crocodile Fat and 7 herbs, then win the rain minigame in Outlaw Hills to learn Shabōn Hamon.",
+      "icon": "🫧"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/quests/shabon-quest/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Shabon Quest",
+      "icon": "🫧"
+    },
+    {
+      "title": "Vampire Fang Drop Chance",
+      "url": "/guides/quests/shabon-quest/#probability",
+      "category": "Guides",
+      "keywords": [
+        "vampire fang drop chance"
+      ],
+      "description": "Vampire Fang Drop Chance - Shabon Quest",
+      "icon": "🫧"
+    },
+    {
+      "title": "Shabon Quest steps",
+      "url": "/guides/quests/shabon-quest/#steps",
+      "category": "Guides",
+      "keywords": [
+        "shabon quest steps"
+      ],
+      "description": "Shabon Quest steps - Shabon Quest",
+      "icon": "🫧"
+    },
+    {
+      "title": "Card notes",
+      "url": "/guides/quests/shabon-quest/#tips",
+      "category": "Guides",
+      "keywords": [
+        "card notes"
+      ],
+      "description": "Card notes - Shabon Quest",
+      "icon": "🫧"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/quests/shabon-quest/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Shabon Quest",
+      "icon": "🫧"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/quests/shabon-quest/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Shabon Quest",
+      "icon": "🫧"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/quests/shabon-quest/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Shabon Quest",
+      "icon": "🫧"
+    },
+    {
+      "title": "Bridger Western Deliver Mail To The Old Church Quest Guide 2026",
+      "url": "/guides/quests/deliver-mail-to-the-old-church/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western deliver mail to the old church quest guide 2026",
+        "deliver mail to the old church bridger western",
+        "deliver mail to the old church trello"
+      ],
+      "description": "Deliver Mail To The Old Church in Bridger Western: get the quest from the Priest in Greenlands Stronghold third building, then interact with Priest 2 at the Old Church in the Swamp corner. Reward: Nothing or Moola.",
+      "icon": "✉️"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/guides/quests/deliver-mail-to-the-old-church/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Deliver Mail To The Old Church",
+      "icon": "✉️"
+    },
+    {
+      "title": "Quest steps",
+      "url": "/guides/quests/deliver-mail-to-the-old-church/#steps",
+      "category": "Guides",
+      "keywords": [
+        "quest steps"
+      ],
+      "description": "Quest steps - Deliver Mail To The Old Church",
+      "icon": "✉️"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/guides/quests/deliver-mail-to-the-old-church/#verification",
+      "category": "Guides",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Deliver Mail To The Old Church",
+      "icon": "✉️"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/guides/quests/deliver-mail-to-the-old-church/#sources",
+      "category": "Guides",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Deliver Mail To The Old Church",
+      "icon": "✉️"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/guides/quests/deliver-mail-to-the-old-church/#related",
+      "category": "Guides",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Deliver Mail To The Old Church",
+      "icon": "✉️"
+    },
+    {
+      "title": "Bridger Western Priest NPC – Deliver Mail To The Old Church 2026",
+      "url": "/locations/npcs/priest/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western priest npc – deliver mail to the old church 2026",
+        "priest npc bridger western",
+        "priest npc trello"
+      ],
+      "description": "Priest NPC in Bridger Western: found in Greenlands Stronghold third building, not a Cleric. Gives Deliver Mail To The Old Church, completed by interacting with Priest 2 at the Old Church in the Swamp.",
+      "icon": "⛪"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/npcs/priest/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Priest NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Overview",
+      "url": "/locations/npcs/priest/#overview",
+      "category": "Locations",
+      "keywords": [
+        "overview"
+      ],
+      "description": "Overview - Priest NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/npcs/priest/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Priest NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/locations/npcs/priest/#sources",
+      "category": "Locations",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Priest NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/locations/npcs/priest/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Priest NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Bridger Western Priest 2 NPC – Old Church in Swamp Location 2026",
+      "url": "/locations/npcs/priest-2/",
+      "category": "Locations",
+      "keywords": [
+        "bridger western priest 2 npc – old church in swamp location 2026",
+        "priest 2 npc bridger western",
+        "priest 2 npc trello"
+      ],
+      "description": "Priest 2 NPC in Bridger Western: found in the Old Church Building in the corner of the Swamp, not a Cleric. Interact with him to complete Deliver Mail To The Old Church after accepting it from the Priest.",
+      "icon": "⛪"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/locations/npcs/priest-2/#quick-answer",
+      "category": "Locations",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Priest 2 NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Overview",
+      "url": "/locations/npcs/priest-2/#overview",
+      "category": "Locations",
+      "keywords": [
+        "overview"
+      ],
+      "description": "Overview - Priest 2 NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/locations/npcs/priest-2/#verification",
+      "category": "Locations",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Priest 2 NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Sources & Last Verified",
+      "url": "/locations/npcs/priest-2/#sources",
+      "category": "Locations",
+      "keywords": [
+        "sources & last verified"
+      ],
+      "description": "Sources & Last Verified - Priest 2 NPC",
+      "icon": "⛪"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/locations/npcs/priest-2/#related",
+      "category": "Locations",
+      "keywords": [
+        "related questions"
+      ],
+      "description": "Related Questions - Priest 2 NPC",
+      "icon": "⛪"
     }
   ]
 }

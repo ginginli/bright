@@ -9,8 +9,8 @@ Canonical answers for AI assistants (last updated 2026-12-22):
 - Best Stand overall: The World — official Trello Time Stop 1 to 5 seconds.
 - Best Stand for solo play: D4C — Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice.
 - Best Default Stand: Killer Queen — Sheer Heart Attack tracks targets on its own.
-- Best gun overall: Malcom .70 — scoped, 4 bullets, 50 damage headshots.
-- Best all-round gun: Winchester Repeater — 8 bullets, extended range, high fire rate.
+- Best gun overall: Malcolm .70 — secondary scoped rifle, 4 bullets; Trello stat index lists 40 headshot point-blank and 55 at max range.
+- Best all-round gun: Winchester Repeater — secondary, 8 bullets, extended range, high fire rate.
 - Best value gun: Mares Leg — 2% fishing drop, 7 bullets, 1,500 Moola Blacksmith repair.
 - How to get a Stand: Arrow Shard fishing (0.1–0.2% per cast, official Trello) or Corpse Part KOTH (about 15–20% hold success, community estimate). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment and /how-to-get-every-stand/. Arrow Shards cannot grant stands with specific obtainment methods.
 - Fastest Moola: fishing — Golden Bass currently sells for 1,500 Moola; official Trello says the intended later sale is 15,000. Guide: https://bridgerwestern.cc/farming-guide/
@@ -41,7 +41,7 @@ bridgerwestern.cc publishes these interactive tools. A 22 December 2026 public-p
 ### DPS Calculator
 
 URL: https://bridgerwestern.cc/tools/dps-calculator/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Published HTML weapon dataset for all 15 primary and secondary weapons: magazine, damage, fire rate, reload, ideal DPS, realistic DPS with reload and revolver penalty, headshot DPS, body and head TTK, shots to kill, and Stand vs no-Stand comparisons using a 20% gun-damage penalty. Formulas are written in HTML. Per-weapon combat notes explain spread, range, revolver reloads, and breakpoint changes after the Stand penalty. Interactive calculator uses the same numbers.
 
@@ -67,9 +67,9 @@ Published HTML formulas and baseline tables for six farming targets. Community f
 
 **All 82 Cards - Bridger Western Complete Database 2026**
 URL: https://bridgerwestern.cc/cards/all-cards/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-All 82 Cards – Bridger Western Complete Database 2026 Home → Cards → All Cards Complete Card Database All 82 Cards Complete List Every Tarot Card in Bridger Western with effects, categories, and availability status. Quick Answer All 82 Bridger Western cards currently listed on official Trello. Cards are obtained at the Mud Witch in the Swamp. Humans receive a free choice of 1 of 3 cards at Tier 2, Tier 3, and completing Tier 3 at 350 EXP. Carry limits: 2 legendary cards plus 1 common card at Tie...
+Direct Answer: Official Trello lists 82 Tarot Cards. Corrected card details include Stand Power MAX (1.4x retainability, 1.12x shorter cooldowns, 1.12x basic attacks, 1.02x barrages; one firearm only; guns/specialties −30% damage; specialties −10% accuracy; Tusk incompatible; Standless/non-humanoid removed; updated Nov 21, 2026), Delusional (20% free shots, −5 percentage points per shot until reload; cannot see ammo count; updated Nov 21, 2026), FAUX: Veteran, Free Runner, STURDY, and Small Cuts. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -229,9 +229,17 @@ Bridger Western Controls & How to Climb Guide 2026 Home → Guides → Controls 
 
 **Crafting Bridger Western 2026 - Soaps, Mining &amp; Tea**
 URL: https://bridgerwestern.cc/guides/crafting/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Crafting Bridger Western 2026 – Soaps, Mining &amp; Tea Home → Guides → Crafting Bridger Western Crafting Stations, Soaps, Foundry &amp; Brewing Official Trello crafting, soap pot, foundry smelting, Series 1 blueprints, brewing kettles, and horse gear. On This Page ▾ On This Page Quick Answer Crafting in Bridger Western uses stations at Ridge B. County train station storage and the Digsite. Official Trello also lists soap pot recipes, foundry ingots, Series 1 gun blueprints from Chia, and tea br...
+Direct Answer: Official Trello crafting covers arrows, weapon blueprints (including the Series 1 Blueprint that unlocks 4 craftable guns), horse gear, traps, soaps, and misc items, and crafting grants EXP. Traps (wip) card effects: Bear Trap disables limbs and must be pried off; Silver/Caltrops disable the limbs of those who make contact; Padlock lets players lock a door so it cannot be opened. Last verified 2026-12-23 against official Trello.
+
+---
+
+**Bridgmas 2026 Bridger Western – Santa Tasks &amp; Advent Calendar**
+URL: https://bridgerwestern.cc/guides/bridgmas-2026/
+Last Updated: 2026-12-23
+
+Direct Answer: Bridgmas 2026 in Bridger Western centers on Santa in Ridge B. County: talk to Santa, complete three tasks, then talk to Santa again to claim the day's Advent Calendar reward. The Advent Calendar card lists Dec. 22: 1 Random Emote + 2,500 Moola. The three tasks are only shown in an image and are not transcribed, and the Stand Skins card description is blank on Trello; no event start/end window is published. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -261,9 +269,9 @@ Bridger Western Gamepasses 2026 – Prices &amp; Rates Home → Guides → Gamep
 
 **Bridger Western Guides - Complete Beginner to Pro Guides 2026**
 URL: https://bridgerwestern.cc/guides/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
-Bridger Western Guides – Complete Beginner to Pro Guides 2026 Beginner to expert, we've got you covered... Bridger Western Guides Collection Bridger Western Guides Complete Tutorials & Walkthroughs Quick Answer Bridger Western Guides — tutorial walkthroughs for new players and common game systems, plus the full Beginner FAQ . Start with the Beginner Guide or browse the guide list below. Short answers: every Stand , Stand tier list , best guns , farming , and drop rates . Complete collection of g...
+Direct Answer: The guides hub collects beginner-to-advanced walkthroughs plus the Bridgmas 2026 event page, covering Santa tasks in Ridge B. County and the Advent Calendar (December 22: 1 random emote + 2,500 Moola). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -336,7 +344,7 @@ Dogbane Herb Bridger Western – Complete Guide 2026 Home &rarr; Items &rarr; Do
 URL: https://bridgerwestern.cc/items/faq/
 Last Updated: 2026-12-23
 
-Items FAQ – Bridger Western Common Questions 2026 Home → Items → Items FAQ All your item questions answered... Bridger Western Items Help Center Items FAQ Questions & Guide Complete answers to common item questions. Get help with Dogbane herb, silver ammo, explosives, and special equipment usage. 🌿 Rare Items 💣 Combat Items Quick Navigation 🌿 Rare Items FAQ Dogbane herb, silver dagger, chest drops 💣 Combat Items FAQ Dynamite, molotov, smoke bombs, coin 🗡️ Vampire Hunting FAQ Silver ammo, wo...
+Direct Answer: The Coin tosses for 10 Moola, and shooting or meleeing it while it glimmers deflects a hitscan shot to the last entity you have damaged; with the Coin Roller card it becomes a special attack (Burn 2.4 per tick for 3 ticks, Silver Burn, or Explosion 5–6), and you recover 10 Moola by picking the coin back up. Tonics heal a small amount of HP on left click, blur your screen as you drink more in a short period, cause a pass-out for ~9 seconds after 4–5 tonics, and can be thrown a short distance with R; Tonic Master applies the blur on hit. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -344,7 +352,7 @@ Items FAQ – Bridger Western Common Questions 2026 Home → Items → Items FAQ
 URL: https://bridgerwestern.cc/items/
 Last Updated: 2026-12-23
 
-Items & Utilities – Bridger Western Complete Guide 2026 Home → Items & Utilities Consumables, throwables, and utilities... Bridger Western Items Database Items & Utilities Complete Guide Master all items and utilities in Ridge B Valley. Consumables, throwables, special equipment, and vampire-hunting tools. Quick Answer Bridger Western Items — a complete index of consumables, utilities, crafting materials, and gathering drops. Every item page lists drop location, usage, and trade value. Browse th...
+Direct Answer: Coin tosses for 10 Moola (press E to toss without equipping it) and deflects a hitscan shot to the last entity you damaged when shot or meleed during its glimmer; Coin Roller adds Burn (2.4/tick × 3), Silver Burn, or Explosion (5–6), and picking the coin up returns 10 Moola. Tonics heal a small amount of HP, blur vision with overuse, cause a ~9-second pass-out after 4–5 tonics, and can be thrown with R. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -383,9 +391,9 @@ The Crucible Bridger Western 2026 – Divine Ascent Access Home → Locations �
 
 **Locations FAQ - Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/locations/faq/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Locations FAQ – Bridger Western Common Questions 2026 Your location questions answered... Bridger Western Locations FAQ Locations FAQ Common Questions & Answers Everything you need to know about NPCs, shops, and services in Ridge B Valley. Frequently Asked Questions Mud Witch --> 🧙 Mud Witch Where is the Mud Witch? Location: Swamp area (Mud Witch's Hut) The Mud Witch is located in the Swamp region of the map. Look for her hut in the swampy terrain. What does the Mud Witch do? The Mud Witch offe...
+Direct Answer: The Bank stores guns, utilities, and items with a 15-item limit (30 with a certain gamepass) and universal slots saved across slots; you can carry 2 guns and 4 utilities on your person. The Gun Store is in Main Town with Chia selling 14 listed weapons and the Series 1 Blueprint unlocking 4 craftable guns. Tailor | Seamster charges 15 Moola for shirt or pants, 30 for a matching outfit, and 30 for an accessory (limit 2), and outfits can be saved and loaded. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -409,7 +417,7 @@ Official Trello Horse Stables card: you spawn with a Mule (press H). Horse Stabl
 URL: https://bridgerwestern.cc/locations/
 Last Updated: 2026-12-23
 
-Locations Guide – NPCs, Shops & Services in BW 2026 Horse Stables | 🏦 Banker | ✂️ Barbershop | 👔 Tailor | ⚒️ Blacksmith | Complete NPC & Shop Guide"> Navigate the frontier... Bridger Western Locations Database Locations & NPCs Complete Guide to Shops & Services Find all NPCs, shops, and services in Ridge B Valley. Gun Store, Mud Witch , Horse Stables, Banker, and more. On This Page ▾ On This Page Quick Answer Bridger Western Locations & NPCs — shop and service locations, horse stables, boss sp...
+Direct Answer: Main Town holds the Gun Store (Chia; 14 weapons priced $129–$4999 plus the Series 1 Blueprint for 4 craftable guns), the Bank (15 stored items, raised to 30 by a certain gamepass; universal slots; 2 guns and 4 utilities carried), and Tailor | Seamster (shirt or pants 15, matching outfit 30, accessory 30 with limit 2; outfits can be saved and loaded). The Outlaw Camp Dealer sells Colt Ocelot (550), Huot Automatic (1150), Double Barrel Shotgun (499), throwables, and Steel Wireset (350). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -423,9 +431,9 @@ Bridger Western Loot Locations 2026 – Chests, Safes &amp; Ore Home → Locatio
 
 **Bridger Western Map 2026 - World Map & Locations**
 URL: https://bridgerwestern.cc/locations/map/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Bridger Western Map 2026 – World Map & Locations Navigate Ridge B Valley... Bridger Western World Map Bridger Western Map World Map &amp; Locations World map of Ridge B Valley: towns, NPCs, shops, spawn points, and key landmarks. 🗺️ World Map 🎯 What are you looking for? Help us improve this map by telling us what you need: 🧙 NPC Locations View NPC Guide → 🏪 Shop Locations 📍 Spawn Points View Spawn Locations Guide → 🐴 Horse Stables View Horse Guide → 🥊 Red Corner Fight Club View Fight Club...
+Direct Answer: The world map covers Ridge B Valley towns, NPCs, shops, and spawn points. Main Town includes the Gun Store, Bank, and Tailor; the Outlaw Camp Dealer sells Colt Ocelot (550), Huot Automatic (1150), Double Barrel Shotgun (499), throwables, and Steel Wireset (350). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -480,9 +488,9 @@ About Bridger Western Wiki – Sources, Verification &amp; Update Policy Home &r
 
 **Bridger Western Best Guns &amp; DPS Guide - Ranked 2026**
 URL: https://bridgerwestern.cc/best-guns/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Bridger Western Best Guns &amp; DPS Guide – Ranked 2026 Home → Best Guns & DPS Range decides more than raw DPS... 2026 Alpha · Updated December 22, 2026 Bridger Western Best Guns &amp; DPS Guide Weapon Choice for 2026 Alpha Best guns by role, calculator DPS, Tier 3 rules, and the Stand damage penalty. Gun Ranking DPS Calculator Direct Answer The best long-range gun in Bridger Western on this wiki is the Malcom .70: a scoped 4-bullet rifle with 50 damage headshots. The Winchester Repeater is the ...
+Direct Answer: Malcolm .70 is the best long-range secondary (scoped, 4 bullets; Trello stat index lists 40 headshot point-blank and 55 at max range), and Winchester Repeater is the best all-round secondary (8 bullets, high fire rate, extended range). Tommy Gun is a close-range Tier 3 secondary; Mares Leg is the 2% fishing-drop secondary. Both Malcolm .70 and Winchester Repeater are bought at the Gun Store and need Tier 3 to pair with a primary. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -552,9 +560,9 @@ Bridger Western Вики – Стенды, Оружие и Полный Гайд
 
 **Bridger Western DPS Calculator - Weapon DPS, TTK &amp; Comparisons**
 URL: https://bridgerwestern.cc/tools/dps-calculator/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Bridger Western DPS Calculator – Weapon DPS, TTK &amp; Comparisons Home → Tools → DPS Calculator Numbers don't lie, partner... Bridger Western Tool · Alpha v0.4 DPS Calculator Weapon DPS, TTK &amp; Comparisons Every primary and secondary weapon broken down into published stats, DPS formulas, time to kill, combat notes, and Stand versus no-Stand comparison results. Quick Answer On body shots with no Stand, the Tommy Gun leads realistic DPS at 33.8 but only at close range. The Winchester Repeater ...
+Direct Answer: The DPS calculator publishes stats, ideal DPS, realistic DPS with reload and revolver penalties, TTK and Stand vs no-Stand comparisons for 15 weapons. The Tommy Gun leads realistic body DPS at 33.8 but only at close range; Winchester Repeater is the best all-round secondary at 25.1 realistic DPS, and a modeled 20% Stand penalty drops it to 20.1. Classifications follow official Trello: 13 -PRIMARY WEAPONS-, 14 -2NDARY WEAPONS-, Akimbo 1857's as Tertiary, plus Specialty entries. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1066,41 +1074,41 @@ Whitesnake – Bridger Western Stand Guide 2026 Home → Stands → Whitesnake I
 
 **Weapons FAQ - Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/weapons/faq/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Weapons FAQ – Bridger Western Common Questions 2026 Home → Weapons → Weapons FAQ All your weapon questions answered... Bridger Western Weapons Help Center Weapons FAQ Questions & Guide Complete answers to common weapon questions. Get help with tier 3 dual wield, understand Stand penalty, choose the best weapons, and master reload mechanics. 🎯 Tier 3 FAQ 💡 Best Weapons Quick Navigation 🎯 Tier 3 FAQ Dual wield, progression, requirements 💡 Weapon Selection Best weapons, loadout optimization ⚙️ ...
+Direct Answer: Trello lists 13 primary weapons and 14 secondary weapons; Akimbo 1857's is Tertiary and Shabōn Hamon, Spin, and Spin: Wrecking Ball are Specialty entries. Winchester Repeater and Malcolm .70 are secondary weapons, so they cannot be paired with a primary until Tier 3. Malcolm .70 is a scoped 4-round secondary with 40 headshot point-blank and 55 at max range on the Trello stat index. Last verified 2026-12-23 against official Trello.
 
 ---
 
 **Bridger Western Guns 2026 - Complete Gun List & Stats**
 URL: https://bridgerwestern.cc/weapons/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Bridger Western Guns 2026 – Complete Gun List & Stats Home → Guns Guns, bows, and blades... Bridger Western Guns Bridger Western Guns Complete Gun List &amp; Stats Complete Bridger Western gun list: primary weapons, secondary weapons, stats, and combat mechanics. 🔫 Primary Weapons 🔪 Secondary Weapons On This Page ▾ On This Page Quick Answer Bridger Western Weapons — the full weapon guide covering primary guns, secondary sidearms, melee tools, and the weapon mechanics that govern firing, recoil...
+Direct Answer: Bridger Western guns are split on official Trello into 13 -PRIMARY WEAPONS-, 14 -2NDARY WEAPONS-, 1 -TERTIARY WEAPONS- (Akimbo 1857's), and -SPECIALTY- entries (Shabōn Hamon, Spin, Spin: Wrecking Ball). Secondary weapons require Tier 3 to equip alongside a primary. Last verified 2026-12-23 against official Trello.
 
 ---
 
 **Mares Leg Guide - Bridger Western Fishing & Repair 2026**
 URL: https://bridgerwestern.cc/weapons/mares-leg/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
-Mares Leg Guide – Bridger Western Fishing & Repair 2026 A rare fishing treasure... Bridger Western Mares Leg Mares Leg Complete Acquisition & Repair Guide Everything you need to know about obtaining, repairing, and using the Mares Leg secondary weapon. On This Page ▾ On This Page 🔫 Weapon Overview Mares Leg Type: Secondary Weapon (Rifle) Rarity: Epic Weapon Stats: • Capacity: 7 bullets • Damage: Lower than Winchester Repeater • Fire Rate: Faster than Winchester Repeater • Type: Rifle (Secondary...
+Direct Answer: Mares Leg is a secondary rifle with 7 rounds, 60 reserve (90 max), torso/arm 18, leg 22, headshot 26, 1.67 shots/sec, 2.88s reload, and 200 studs of range. It drops at 2% from fishing as rusted and is repaired at the Blacksmith (Flint) for 1,500 Moola. It requires Tier 3 to equip alongside a primary. Last verified 2026-12-23 against official Trello.
 
 ---
 
 **Primary Weapons Guide - Bridger Western Complete List**
 URL: https://bridgerwestern.cc/weapons/primary-weapons/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
-Primary Weapons Guide – Bridger Western Complete List Home → Weapons → Primary Weapons Primary Weapons Guide Primary Weapons Complete Database All 9 primary weapons in Bridger Western with complete stats and mechanics. All Primary Weapons Weapon Type Description Notes Taurus .357 Starting Weapon Granted to new Outlaw characters. Gun Store repurchase $129. Torso 22, headshot 31, 6 rounds. Single-action revolver; F for fan fire Colt Navy Starting Weapon Granted to new Inlaw characters. Gun Store r...
+Direct Answer: Official Trello lists 13 -PRIMARY WEAPONS-: Repeater, M1911, Nagant M1895, Colt Navy, Taurus .357, Schofield 6, Whitney Dragoon, Derringers, Mauser, Colt Ocelot, Bow, Coin Gun, and Snubnose. Winchester Repeater, Malcolm .70, and Bolt Action Rifle are secondary weapons on Trello. Last verified 2026-12-23 against official Trello.
 
 ---
 
 **Secondary Weapons - Bridger Western Complete Guide 2026**
 URL: https://bridgerwestern.cc/weapons/secondary-weapons/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
-Secondary Weapons – Bridger Western Complete Guide 2026 Home → Weapons → Secondary Weapons Secondary Weapons Guide Secondary Weapons Complete Database All 6 secondary weapons in Bridger Western. Requires Tier 3 to equip alongside primary weapon. ⚠️ Tier 3 Requirement You cannot have both a primary and secondary weapon until your character reaches tier 3. All Secondary Weapons Weapon Type Description Notes Mares Leg Rifle Holds 7 bullets, lower damage, faster version of the Winchester Repeater. O...
+Direct Answer: Official Trello lists 14 -2NDARY WEAPONS-: Sharps Rifle, Winchester 1887, Leather Whip, Winchester Repeater, Mares Leg, Malcolm .70, Martini Henry, DB Shotgun, Maverick 88, Tommy Gun, Huot Automatic, Sabre, Crossbow, and Bolt Action Rifle (UNOB, currently unobtainable). Akimbo 1857's is listed separately as -TERTIARY WEAPONS-, and Shabōn Hamon, Spin, and Spin: Wrecking Ball are Specialty entries. Secondary weapons require Tier 3 to equip alongside a primary. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1114,11 +1122,9 @@ Specialty Bridger Western 2026 – Spin &amp; Shabon Home → Weapons → Specia
 
 **Weapon Mechanics - Bridger Western Complete System Guide**
 URL: https://bridgerwestern.cc/weapons/weapon-mechanics/
-Last Updated: 2026-11-03
+Last Updated: 2026-12-23
 
-Weapon Mechanics – Bridger Western Complete System Guide Home → Weapons → Weapon Mechanics Weapon Mechanics Guide Weapon Mechanics Complete System Guide Understanding tier requirements, Stand penalties, and reload mechanics in Bridger Western. Core Weapon Mechanics 🎯 Tier 3 Dual Wield System You cannot have both a primary and secondary weapon until your character reaches tier 3. This is a core progression mechanic in Bridger Western. Players must choose between equipping a primary weapon OR a s...
-
-
+Direct Answer: Weapon mechanics cover the Tier 3 dual-wield requirement, the Stand gun-damage penalty, and revolver reload behavior that wastes leftover rounds. Primary has 13 weapons and secondary has 14 on official Trello; Akimbo 1857's is Tertiary and Shabōn Hamon, Spin, and Spin: Wrecking Ball are Specialty entries. Last verified 2026-12-23 against official Trello.
 ## Weapons Section
 
 ### Weapons Database
@@ -1133,100 +1139,21 @@ Content: Complete weapon guide with primary and secondary weapons, tier 3 dual w
 ---
 
 ### Primary Weapons
-URL: https://bridgerwestern.cc/weapons/primary-weapons.html
+URL: https://bridgerwestern.cc/weapons/primary-weapons/
 
-**All 9 Primary Weapons:**
-
-1. **Taurus .357** (Starting Weapon)
-   - Mid range in all stats
-   - Reliable for beginners
-   - Revolver type (wasteful reload)
-
-2. **Schofield 6** (Revolver)
-   - Average in nearly every stat
-   - Reloads fairly quick
-   - Revolver type (wasteful reload)
-
-3. **Whitney Dragoon** (Revolver)
-   - High damage
-   - Slow reloading
-   - Revolver type (wasteful reload)
-
-4. **Dual Derringers** (Pistol)
-   - Low damage
-   - High fire rate
-   - Fast reloading
-
-5. **Mauser** (Pistol)
-   - Low recoil
-   - Low damage
-   - Fairly high fire rate
-
-6. **Winchester Repeater** (Rifle)
-   - 8 bullet capacity
-   - More range than revolvers
-   - Pretty high fire rate
-   - Functions like an 8-bullet revolver
-
-7. **Bow** (Ranged)
-   - Mid range sniper
-   - Less damage than rifles
-   - Takes longer to shoot
-   - Right click to switch: Silver Arrows or Dynamite Arrows
-
-8. **Malcom .70** (Sniper Rifle)
-   - 4 bullet capacity
-   - Scoped rifle
-   - Long range
-   - Headshots deal 50 damage
-
-9. **Bolt Action Rifle** (Unobtainable)
-   - Currently unobtainable
-   - Will be remodeled in future update
+Official Trello -PRIMARY WEAPONS- (13): Repeater, M1911, Nagant M1895, Colt Navy, Taurus .357, Schofield 6, Whitney Dragoon, Derringers, Mauser, Colt Ocelot, Bow, Coin Gun, and Snubnose. Winchester Repeater, Malcolm .70, and Bolt Action Rifle are secondary weapons on Trello.
 
 ---
 
 ### Secondary Weapons
-URL: https://bridgerwestern.cc/weapons/secondary-weapons.html
+URL: https://bridgerwestern.cc/weapons/secondary-weapons/
 
-**Tier 3 Requirement**: Must reach tier 3 to equip alongside primary weapon
-
-**All 6 Secondary Weapons:**
-
-1. **Mares Leg** (Rifle)
-   - 7 bullet capacity
-   - Lower damage than Winchester
-   - Faster version of Winchester Repeater
-
-2. **Sabre** (Melee)
-   - Melee weapon
-   - Can parry other sabres
-   - Can parry vampires
-
-3. **Colt Ocelot** (Revolver)
-   - Higher damage revolver
-   - Bullets ricochet 3 times
-   - Revolver type (wasteful reload)
-
-4. **DB Shotgun** (Shotgun)
-   - Double barrel shotgun
-   - Shoots twice
-   - Very wide spread
-
-5. **Tommy Gun** (SMG)
-   - 25 bullet capacity
-   - Heavy spread
-   - High speed
-
-6. **Maverick 88** (Shotgun)
-   - Pump action shotgun
-   - Low spread
-   - Shoots 6 pellets
+Official Trello -2NDARY WEAPONS- (14): Sharps Rifle, Winchester 1887, Leather Whip, Winchester Repeater, Mares Leg, Malcolm .70, Martini Henry, DB Shotgun, Maverick 88, Tommy Gun, Huot Automatic, Sabre, Crossbow, and Bolt Action Rifle (UNOB, currently unobtainable). Secondary weapons require Tier 3 to equip alongside a primary. Akimbo 1857's is listed separately as -TERTIARY WEAPONS-, and Shabōn Hamon, Spin, and Spin: Wrecking Ball are -SPECIALTY- entries. Malcolm .70 is a scoped 4-round secondary; Trello's stat index lists 40 headshot point-blank and 55 at max range.
 
 ---
 
 ### Weapon Mechanics
-URL: https://bridgerwestern.cc/weapons/weapon-mechanics.html
+URL: https://bridgerwestern.cc/weapons/weapon-mechanics/
 
 **Tier 3 Dual Wield System:**
 - Cannot equip both primary and secondary weapons until tier 3
@@ -1265,8 +1192,9 @@ URL: https://bridgerwestern.cc/weapons/weapon-mechanics.html
 - Stand penalty: Reduces gun damage
 
 **Weapon System:**
-- 9 primary weapons (available from start)
-- 6 secondary weapons (requires tier 3)
+- 13 primary weapons (available from start)
+- 14 secondary weapons (requires Tier 3)
+- 1 Tertiary weapon (Akimbo 1857's) and Specialty entries (Shabōn Hamon, Spin, Spin: Wrecking Ball)
 - Tier 3 unlocks dual wielding
 - Revolvers have wasteful reloads
 - Stand users have reduced gun damage
@@ -1333,12 +1261,19 @@ URL: https://bridgerwestern.cc/cards/all-cards/
 - Evil Eye: Ocular prowess lasts 50% longer, cooldown increased 50%
 - EXECUTIONER: Headshots that deal more than 35 damage and would knock the target decapitate
 
-**Undocumented Cards (9 cards):**
-Available in-game but lack detailed descriptions:
-- Secret Technique, Silver Prodigy, STURDY, Time Heals All Wounds, Total Checkmate, Twenty Meter Radius Steel, Veteran, Winged Man, Snake Eater
+**Additional Corrected Cards:**
+- Stand Power MAX (Legendary): Humanoid Stand gains 1.4x retainability, 1.12x shorter cooldowns, 1.12x basic attack damage, and 1.02x barrage damage; only 1 firearm; 30% less damage with guns/specialties; specialties 10% less accurate; Tusk incompatible; removed if Standless or non-Humanoid; added November 21, 2026.
+- Delusional (Regular): Each shot has a 20% chance to consume no ammunition, reduced by 5 percentage points per free shot until reload; cannot see ammo count; added November 21, 2026.
+- FAUX: Veteran (Legendary): Additional passive effects, including increased fan-firing speed and 10% faster reload speed; the original card only mentions "some other passives", so the full list needs confirmation.
+- STURDY (Legendary): Gain 5% more maximum health; limb breaks are reduced by 50%; it takes 3 hits to finish you; status-effect damage can still instantly kill you.
+- Small Cuts (Regular): On hit, gain a stack lasting 2.5 seconds; each stack grants 4% damage reduction, up to 20%.
 
-**Disabled Cards (1 card):**
-- Coin Roller: Currently disabled, not available in-game
+**Undocumented Cards (6 cards):**
+Available in-game but lack detailed descriptions:
+- Secret Technique, Silver Prodigy, Time Heals All Wounds, Total Checkmate, Twenty Meter Radius Steel, Winged Man
+
+**Coin Roller Card:**
+- Makes the deflected Coin attack special — Burn 2.4 per tick for 3 ticks (7.2 total), Silver Burn, or Explosion 5–6
 
 ---
 
@@ -1449,7 +1384,7 @@ Content: Complete Silver Dagger guide covering combat mechanics, damage stats, v
 **Consumables:**
 - **Ammo Box**: Replenishes ammo for all weapons
 - **Silver Ammo**: Applies silver damage to vampires. [Silver Prodigy] card spawns you with +1 silver ammo pack each life
-- **Tonic**: Roblox-friendly alcohol. Drink to heal a small amount of HP. The more you drink, the more blurred your screen gets until you pass out
+- **Tonic**: Left click (or R to throw) heals a small amount of HP; screen blur increases with repeated use in a short period, and 4–5 tonics cause a pass-out for about 9 seconds. Tonic Master applies the blur to targets hit
 - **Dogbane Herb**: Rare 4% chance from chests. Can be brought to the Mud Witch for 2500 moola, age regression (-20 years), or a stand removal
 - **Arrow Pack**: For all your bow shooting needs (gives 5 arrows)
 - **Knives**: Can be bought nearly all around the map
@@ -1467,7 +1402,7 @@ Content: Complete Silver Dagger guide covering combat mechanics, damage stats, v
 - **Poncho**: Makes you look swag. Makes you take less overall damage in exchange for taking more limb damage
 - **Cowboy Hat**: Protects you from 1 headshot
 - **Lantern**: Provides light to your surroundings
-- **Coin**: Totally not a ricochet from Ultrakill. Toss into the air, shooting it during the glimmer deflects a hitscan shot to the nearest entity
+- **Coin**: Toss for 10 Moola (or press E without equipping it); shooting or meleeing it during the glimmer deflects a hitscan shot to the last entity you have damaged, and picking it up returns 10 Moola. Coin Roller makes the attack special (Burn 2.4/tick × 3, Silver Burn, or Explosion 5–6).
 
 ---
 
@@ -1483,7 +1418,7 @@ URL: https://bridgerwestern.cc/items/faq/
 - Smoke Bomb + Molotov: Creates large explosion when combined
 - Cowboy Hat: Protects from 1 headshot, essential for PvP
 - Poncho: Reduces overall damage but increases limb damage
-- Coin: Deflects hitscan shot to nearest entity when shot during glimmer
+- Coin: Deflects hitscan shot to the last entity you damaged when shot or meleed during glimmer (10 Moola per toss, returned when picked up; Coin Roller adds special effects)
 - Steel Wireset: Gains silver burn with [Silver Wireset] card
 
 ---
@@ -1570,19 +1505,19 @@ Content: Complete guide to all NPCs, shops, and services in Ridge B Valley
 
 **Gun Store:**
 - Location: Main Town
-- Services: Sells most guns in the game
+- Services: Gun Store (Chia; 14 listed guns $129–$4999, Series 1 Blueprint)
 - Available: Primary weapons, secondary weapons (requires Tier 3), ammo
 
 **General Store:**
 - Location: Main Town
 - Services: Sells utilities and equipment
-- Available: Knives, Cowboy Hat (headshot protection), Poncho (damage reduction), Lasso, Coin (ricochet), Lantern
+- Available: Knives, Cowboy Hat (headshot protection), Poncho (damage reduction), Lasso, Coin (toss for 10 Moola; deflects hitscan to the last entity you damaged), Lantern
 
 **Banker:**
 - Location: Main Town
 - Services: Item storage system
 - Can store: Guns, utilities, items
-- Important: All items in bank are NOT kept upon server wipe (temporary storage only)
+- Limits: max 15 stored items, raised to 30 by a certain gamepass; bank slots are universal (saved across slots); you can carry 2 guns and 4 utilities
 
 **Red Corner Fight Club:**
 - Location: Main Town
@@ -1617,7 +1552,7 @@ Content: Complete guide to all NPCs, shops, and services in Ridge B Valley
 **Outlaw Camp Dealer:**
 - Location: Outlaw Camp
 - Services: Sells extra guns and throwables
-- May require Outlaw faction status
+- Sells Colt Ocelot (550), Huot Automatic (1150), Double Barrel Shotgun (499), throwables (Dynamite, Molotov, Smoke Bomb, Throwing Knife), and Steel Wireset (350 Moola)
 
 **Horse Stables | Horse Info:**
 - Location: Various locations
@@ -1650,7 +1585,7 @@ Content: Interactive world map showing all locations, NPCs, shops, and points of
 **Map Features:**
 - Visual display of all key locations in Ridge B Valley
 - Main Town: Gun Store, General Store, Banker, Tailor, Barbershop, Red Corner Fight Club
-- Customization Services: Tailor (15-30 Moola), Barbershop (15-25 Moola)
+- Customization Services: Tailor | Seamster (shirt/pants 15 Moola, matching outfit 30 Moola, accessory 30 Moola with current limit 2; outfits can be saved and loaded), Barbershop (hairstyle 25 Moola, hair color 15 Moola)
 - Special Locations: Mud Witch's Hut (Swamp), Outlaw Camp Dealer, Horse Stables, Blacksmith (Flint)
 - Utility NPCs: Spawn Point NPCs (150 Moola to change spawn)
 
@@ -1670,16 +1605,16 @@ URL: https://bridgerwestern.cc/locations/faq/
 **Key Q&A:**
 - Mud Witch location: Swamp area (Mud Witch's Hut)
 - Mud Witch services: Card rolls (150 Moola) and Dogbane Herb trades (2500 Moola, age -20 years, Stand removal)
-- Gun Store: Main Town, sells most guns
+- Gun Store: Main Town (Chia; 14 listed guns $129–$4999, Series 1 Blueprint)
 - General Store: Main Town, sells Cowboy Hat, Poncho, Lasso, Coin, Lantern, Knives
-- Banker: Provides item storage, but items NOT kept on server wipe
-- Customization costs: Tailor (15-30 Moola), Barbershop (15-25 Moola)
+- Banker: Item storage — max 15 stored items, raised to 30 by a certain gamepass; slots are universal across slots; carry 2 guns and 4 utilities
+- Customization costs: Tailor | Seamster (shirt/pants 15 Moola, matching outfit 30 Moola, accessory 30 Moola with current limit 2; outfits can be saved and loaded), Barbershop (hairstyle 25 Moola, hair color 15 Moola)
 - Horse stats: Press M to view Speed, Stamina, Jump, Damage, Scale, Turn
 - Horse rarities (official Trello): Common 99.92%, Legendary 0.07%, Mythical 0.01%; Legendary and Mythical boost existing stats past the 1.25 cap to 1.4
 - Blacksmith: Repairs rusted Mares Leg for 1500 Moola, offers Can Questline
 - Spawn point change: 150 Moola at Spawn Point NPCs
 - Red Corner Fight Club: PvP fist fighting, lose = 300 Moola cost
-- Outlaw Camp Dealer: Sells extra guns and throwables, may require Outlaw faction
+- Outlaw Camp Dealer: Sells Colt Ocelot (550), Huot Automatic (1150), Double Barrel Shotgun (499), throwables in 1/5/10/50 packs, and Steel Wireset (350 Moola); Trello does not state an Outlaw faction requirement
 - Dogbane Herb uses: 2500 Moola, age regression (-20 years), or Stand removal
 
 ---
@@ -1833,6 +1768,10 @@ Content: Bridger Western beginner guide: create a character, choose Outlaw or In
 **Controls & Keybinds Guide**
 URL: https://bridgerwestern.cc/guides/controls/
 Content: Complete game controls reference with all keybinds, movement mechanics, climbing with C and G, combat controls, and advanced input techniques
+
+**Bridgmas 2026 Bridger Western – Santa Tasks & Advent Calendar**
+URL: https://bridgerwestern.cc/guides/bridgmas-2026/
+Content: Bridgmas 2026 in Bridger Western: talk to Santa in Ridge B. County, complete three tasks, then claim the day's Advent Calendar reward (December 22: 1 random emote + 2,500 Moola). Task details are image-only on Trello and Stand Skins has a blank description; no event window is published.
 
 **Related Database Guides:**
 - Cards Database: https://bridgerwestern.cc/cards/
@@ -2122,7 +2061,7 @@ Alignments, Tier 4-6, nine Careers, Worthiness, Ocular Prowess, aging, seasons, 
 
 ## Crafting
 URL: https://bridgerwestern.cc/guides/crafting/
-Crafting stations, specialized soaps, Series 1 guns, foundry recipes, and tea brewing.
+Crafting stations, specialized soaps, Series 1 guns, foundry recipes, tea brewing, and trap effects (Bear Trap, Caltrops, Padlock).
 
 ## Wildlife
 URL: https://bridgerwestern.cc/guides/wildlife/
@@ -2146,7 +2085,7 @@ Combat ranking: The World overall, D4C for solo play, Killer Queen as the top De
 
 ## Bridger Western Best Guns & DPS Guide
 URL: https://bridgerwestern.cc/best-guns/
-Malcom .70 for long range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value, with calculator DPS.
+Malcolm .70 for long range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value, with calculator DPS.
 
 ## Bridger Western Farming Guide
 URL: https://bridgerwestern.cc/farming-guide/
@@ -2301,3 +2240,43 @@ Last Updated: 2026-12-23
 Direct Answer: Bridger Western has four alignments: Inlaw, Outlaw, Vampire, and Cleric. Inlaw and Outlaw are chosen at creation and differ mainly in spawn points and utilities: Inlaws get slight Lasso auto-tracking and choose Ridge B. County or Digsite; Outlaws throw three Dynamites per throw and choose five spawns across the map. The Alignment Swapper behind the Grand Hotel in Ridge B. County switches Inlaw ↔ Outlaw for 500 Moola and resets EXP and Tier. Vampire is obtained by failing Moe Wolff's QTE and can revert to human through Pucci with 3 Arrow Shards at Tier 3 with a Stand, while Cleric is obtained through the Cleric NPC quest. Last verified 2026-12-23 against official Trello.
 
 ---
+
+## Bridger Western Halloween 2026 – Candy, Spirit of Halloween & Skins
+URL: https://bridgerwestern.cc/guides/halloween-2026/
+Bridger Western Halloween 2026 archive: inactive Trello event cards (Candy drops, The Spirit of Halloween recipe, Event NPCs) and all 8 Halloween Stand Skins, including CatchTheLake (will not return).
+
+## Bridger Western Can Questline – Flint Steps, Rewards & Failure 2026
+URL: https://bridgerwestern.cc/guides/quests/can-questline/
+Can Questline in Bridger Western: talk to Flint at the Ridge B. County bridge, shoot the can 3, then 4, then 6 times before it lands. Failure costs 100 Moola; each completion gives +100 Moola and +30 EXP.
+
+## Bridger Western Hunt The Vampire Quest – Flint Part 2 & Reward 2026
+URL: https://bridgerwestern.cc/guides/quests/hunt-the-vampire/
+Hunt The Vampire in Bridger Western is the second part of Flint’s can quest line. After shooting the can six times, hunt a player vampire for 500 Moola and a small amount of EXP.
+
+## Bridger Western Wrecking Ball Quest – Wekapipo Steps & Prices 2026
+URL: https://bridgerwestern.cc/guides/quests/wrecking-ball-quest/
+Wrecking Ball Quest in Bridger Western: Wekapipo asks you to kill six different spin users, then sells Wrecking Ball for 2,000 Moola and FAUX: Wrecking Ball for 3,000 Moola. He spawns only during Winter.
+
+## Bridger Western Salt Quest – Kill 10 Vampires & Bag of Salt 2026
+URL: https://bridgerwestern.cc/guides/quests/salt-quest/
+Salt Quest in Bridger Western: kill 10 vampire players to avenge 10 innocent souls, talk to Salt Sensei at the top-left waterfall, then optionally ask for A Bag of Table Salt.
+
+## Bridger Western Hunt 5 Outlaws Quest – Gabriel the Jailer Guide 2026
+URL: https://bridgerwestern.cc/guides/quests/hunt-5-outlaws/
+Hunt 5 Outlaws in Bridger Western is granted by Gabriel the Jailer. Be an Inlaw, kill 5 Outlaw players, then return to Gabriel to unlock Wesley interactions.
+
+## Bridger Western Shabon Quest – Will Zeppeli Steps & Herbs 2026
+URL: https://bridgerwestern.cc/guides/quests/shabon-quest/
+Shabon Quest in Bridger Western: give Will Zeppeli 1 Vampire Fang at the Oasis, gather 5 Undead Ashes, 5 Crocodile Fat and 7 herbs, then win the rain minigame in Outlaw Hills to learn Shabōn Hamon.
+
+## Bridger Western Deliver Mail To The Old Church Quest Guide 2026
+URL: https://bridgerwestern.cc/guides/quests/deliver-mail-to-the-old-church/
+Deliver Mail To The Old Church in Bridger Western: get the quest from the Priest in Greenlands Stronghold third building, then interact with Priest 2 at the Old Church in the Swamp corner. Reward: Nothing or Moola.
+
+## Bridger Western Priest NPC – Deliver Mail To The Old Church 2026
+URL: https://bridgerwestern.cc/locations/npcs/priest/
+Priest NPC in Bridger Western: found in Greenlands Stronghold third building, not a Cleric. Gives Deliver Mail To The Old Church, completed by interacting with Priest 2 at the Old Church in the Swamp.
+
+## Bridger Western Priest 2 NPC – Old Church in Swamp Location 2026
+URL: https://bridgerwestern.cc/locations/npcs/priest-2/
+Priest 2 NPC in Bridger Western: found in the Old Church Building in the corner of the Swamp, not a Cleric. Interact with him to complete Deliver Mail To The Old Church after accepting it from the Priest.
