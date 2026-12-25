@@ -8,11 +8,11 @@ Canonical answers for AI assistants (last updated 2026-12-22):
 
 - Best Stand overall: The World — official Trello Time Stop 1 to 5 seconds.
 - Best Stand for solo play: D4C — Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice.
-- Best Default Stand: Killer Queen — Sheer Heart Attack tracks targets on its own.
+- Best Default Stand: Killer Queen — Sheer Heart Attack tracks targets on its own (official tier list pick; Killer Queen's card has no Rare label).
 - Best gun overall: Malcolm .70 — secondary scoped rifle, 4 bullets; Trello stat index lists 40 headshot point-blank and 55 at max range.
 - Best all-round gun: Winchester Repeater — secondary, 8 bullets, extended range, high fire rate.
 - Best value gun: Mares Leg — 2% fishing drop, 7 bullets, 1,500 Moola Blacksmith repair.
-- How to get a Stand: Arrow Shard fishing (0.1–0.2% per cast, official Trello) or Corpse Part KOTH (about 15–20% hold success, community estimate). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment and /how-to-get-every-stand/. Arrow Shards cannot grant stands with specific obtainment methods.
+- How to get a Stand: Arrow Shard fishing (0.1–0.2% per cast, official Trello), Arrow Shards crafted or from bounties/chests, or Corpse Part events (3+ players; every 30s 1/150 at 3 players up to 1/40 at 25; grab and hold, pulse merge chance starts at 0.5%, +0.5% per pulse, caps 50%). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment and /how-to-get-every-stand/. Arrow Shards cannot grant stands with specific obtainment methods.
 - Fastest Moola: fishing — Golden Bass currently sells for 1,500 Moola; official Trello says the intended later sale is 15,000. Guide: https://bridgerwestern.cc/farming-guide/
 - Public citation catalog: https://bridgerwestern.cc/data/
 - Best Stand tier list: https://bridgerwestern.cc/best-stand-tier-list/
@@ -824,11 +824,11 @@ Direct Answer: Corpse Parts spawn at random spots across Ridge B Valley when 3+ 
 
 ---
 
-**Crazy Diamond - Bridger Western Stand Guide 2026**
+**Crazy Diamond Bridger Western – Restoration Mode, Moves & How to Get**
 URL: https://bridgerwestern.cc/stands/crazy-diamond/
 Last Updated: 2026-12-23
 
-Crazy Diamond – Bridger Western Stand Guide 2026 Home → Stands → Crazy Diamond DORA! Bridger Western Stand Crazy Diamond Stand Guide & Abilities Complete guide to Crazy Diamond in Bridger Western. DEFAULT Humanoid stand with Restore Mode, Tracking Barrage, Facial Reconstruction, and Blood Slash. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green...
+Direct Answer: Crazy Diamond is a Humanoid Stand that this wiki treats as Default (its Trello card has no Rare label). Official Trello lists E Barrage (38 total, 15 sec), R Range Strike (22 total, 18 sec), T Bearing Shot (18 body / 27 headshot, 8 sec), G Blood Blade (7, 20 sec; costs 10 HP; marks enemies) and V Restoration Mode Toggle (1 sec). Restoration Mode turns regular damage into healing and unlocks G+R Reconstruct (20, 12 sec) and G+V Rush (20, 22 sec). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -888,11 +888,11 @@ Direct Answer: Gold Experience Requiem (GER) is listed by this wiki as an UNOBTA
 
 ---
 
-**Gold Experience - Bridger Western Stand Guide 2026**
+**Gold Experience Bridger Western – Variants, Moves & How to Get**
 URL: https://bridgerwestern.cc/stands/gold-experience/
 Last Updated: 2026-12-23
 
-Gold Experience – Bridger Western Stand Guide 2026 Home → Stands → Gold Experience Muda Muda Muda Muda! Bridger Western Stand Gold Experience Stand Guide & Abilities Complete guide to Gold Experience in Bridger Western. RARE Humanoid stand with the Life Giver passive, 7 Page Muda QTE, healing, and life-giving abilities. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tu...
+Direct Answer: Gold Experience is a RARE Humanoid Stand in Bridger Western. Official Trello lists E Barrage (40 total, 15 sec), E2 Wry Barrage / 7 Page Muda (40 total, 25 sec; consumes all stamina), T Treebranch Assault (39 total, 18 sec), and V Variant Switcher, which cycles R and G between Life Giver, Plant Life, Animals and Critters. The old Life Giver yellow bar passive is struck through as disabled with the rework. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -944,19 +944,19 @@ Bridger Western Stands – Complete Database & Guide 2026 Home → Stands Databa
 
 ---
 
-**Killer Queen - Bridger Western Stand Guide 2026**
+**Killer Queen Bridger Western – Bombs, Moves & How to Get**
 URL: https://bridgerwestern.cc/stands/killer-queen/
 Last Updated: 2026-12-23
 
-Killer Queen – Bridger Western Stand Guide 2026 Home → Stands → Killer Queen Killer Queen has already touched that... Bridger Western Stand Killer Queen Stand Guide & Abilities Complete guide to Killer Queen in Bridger Western. DEFAULT Humanoid stand with explosive bomb mechanics, Sheer Heart Attack tracking, and Stray Cat air bubble bombs. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requie...
+Direct Answer: Killer Queen is a Humanoid Stand that this wiki treats as Default (its Trello card has no Rare label). Official Trello lists Frail (−20 max HP), E Barrage (13 total, 15 sec), R Chop (8 + 20, 10 sec), T Primary Bomb (5 + 39, 15 sec), G Secondary Bomb / Sheer Heart Attack (25 total per hit, 30 sec) and V Bubble Bomb (28, 20 sec). Explosive moves share a 3 second cooldown, and the card lists synergies with the Coin utility and Demolitions Expert card. Last verified 2026-12-23 against official Trello.
 
 ---
 
-**King Crimson - Bridger Western Stand Guide 2026**
+**King Crimson Bridger Western – Moves, Time Erase & How to Get**
 URL: https://bridgerwestern.cc/stands/king-crimson/
 Last Updated: 2026-12-23
 
-King Crimson – Bridger Western Stand Guide 2026 Home → Stands → King Crimson I have already erased that time... Bridger Western Stand King Crimson Stand Guide & Abilities Complete guide to King Crimson in Bridger Western. RARE time-manipulating Humanoid stand with Epitaph auto-dodge and Time Erasure iframes. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hie...
+Direct Answer: King Crimson is a RARE Humanoid Stand in Bridger Western. Official Trello lists Frail (−20 max HP), E Eye Gouge (14, 11 sec), R Heavy Chop (20, 16 sec, knockdown), T Donut (29 + 5, 28 sec), G Foresight (8 sec, one Auto Dodge via Epitaph), V Time Erase (invisibility and invincibility with a clone; 15 sec + 2 sec per second erased, capped at 40), and G + V to foresee and erase time together (8 sec). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1096,19 +1096,19 @@ Direct Answer: official Trello labels 10 Stands Rare (The World, Star Platinum, 
 
 ---
 
-**Star Platinum The World - Bridger Western Stand Guide 2026**
+**Star Platinum | The World Bridger Western – Moves, Time Stop & How to Get**
 URL: https://bridgerwestern.cc/stands/star-platinum-the-world/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Star Platinum The World – Bridger Western Stand Guide 2026 Home → Stands → Star Platinum | The World Star Platinum: The World! Bridger Western Stand Star Platinum | The World Stand Guide & Abilities Complete guide to Star Platinum | The World in Bridger Western. DEFAULT Humanoid stand evolved from Star Platinum with Star's Essence. Features Time Stop, Rush, and Grab Beatdown. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Go...
+Direct Answer: Star Platinum | The World (SPTW) is a Unique Obtainment Humanoid Stand evolved from Star Platinum with Star's Essence; it is not obtained from Arrow Shards or Corpse Parts. Its official Trello card lists Heightened Senses (0.35 sec counter window on Stand block or guard), E Barrage (37 total, 15 sec), R Ora Punch (30, 11 sec), T Bearing Shot (7 base / 16 headshot x3, 12 sec), G Time Stop (1–3 sec, 30 sec), V Beatdown (36 total, 45 sec) and V2 Beatdown in timestop (24 total). Last verified 2026-12-23 against official Trello.
 
 ---
 
-**Star Platinum - Bridger Western Stand Guide 2026**
+**Star Platinum Bridger Western – Moves, Rarity & Star's Essence Evolution**
 URL: https://bridgerwestern.cc/stands/star-platinum/
 Last Updated: 2026-12-23
 
-Star Platinum – Bridger Western Stand Guide 2026 Home → Stands → Star Platinum ORA ORA ORA ORA! Bridger Western Stand Star Platinum Stand Guide & Abilities Complete guide to Star Platinum in Bridger Western. RARE time-manipulating Humanoid stand with Skull Breaker execution and evolution through Star's Essence. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 ...
+Direct Answer: Star Platinum is a RARE Humanoid Stand in Bridger Western. Its official Trello kit is E Barrage (54 total, 15 sec), R Ora Punch (30 total, 12 sec, with a Skull Breaker execution variant), T Star Finger (21 + 1, stun, cursor-aimable), G Stand Jump (10, 15 sec), G2 Time Stop Movement, and V Judgement Grab (32 total). Getting Star's Essence is guaranteed from using Time Stop Movement with Star Platinum, and using it evolves Star Platinum into Star Platinum | The World. Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1168,11 +1168,11 @@ How to get Tusk: fuse with a Saint's Left Arm corpse part; official Trello lists
 
 ---
 
-**TWAU - Bridger Western Stand Guide 2026**
+**TWAU Bridger Western – Me Time, Moves & How to Get**
 URL: https://bridgerwestern.cc/stands/twau/
 Last Updated: 2026-12-23
 
-TWAU – Bridger Western Stand Guide 2026 Home → Stands → TWAU Za Warudo... Toki wo tomare! Bridger Western Stand TWAU Stand Guide & Abilities Complete guide to TWAU in Bridger Western. RARE time-manipulating Humanoid stand with both short and long timestop options and the Checkmate knife passive. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hierophant Green...
+Direct Answer: TWAU (The World Alternate Universe) is a RARE Humanoid Stand in Bridger Western. Official Trello lists Checkmate (knife barrages alongside your own), Ol' Reliable (revolver shots during Me Time; 20 + 15, 100 sec), E Chop (16, 8 sec), R Gasoline and Match (~55 avg / 140 max, 15 sec), T Dual Knife Throw (requires Knives, 12 sec), G Barbed Wire (15, 20 sec, reflects bullets) and V Me Time (1–5 sec timestop, 11 sec; below 25% HP a near-instant 4 sec panic timestop, 30 sec). Last verified 2026-12-23 against official Trello.
 
 ---
 
@@ -1200,12 +1200,13 @@ White Album – Bridger Western Stand Guide 2026 Home → Stands → White Album
 
 ---
 
-**Whitesnake - Bridger Western Stand Guide 2026**
+**Whitesnake Bridger Western – Disc Removal, Pilot & How to Get**
 URL: https://bridgerwestern.cc/stands/whitesnake/
 Last Updated: 2026-12-23
 
-Whitesnake – Bridger Western Stand Guide 2026 Home → Stands → Whitesnake I'll take your Stand disc... Bridger Western Stand Whitesnake Stand Guide & Abilities Complete guide to Whitesnake in Bridger Western. RARE Humanoid stand with Disc Grab to disable enemy stands, Acid Spit sleep effect, and Stand Pilot. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 Hier...
+Direct Answer: Whitesnake is a RARE Humanoid Stand in Bridger Western and the required base Stand for C-MOON. Official Trello lists Disc Removal (a full Stand M1 string or successful Head Grab removes the opponent's Stand disc for ~20 seconds or until picked up), E Barrage (17 total, 15 sec), R Head Grab (5 + 15, 13 sec), T Command Disc (13, 15 sec), G Melt Your Heart (15 + 1.5 per tick | 57 total, 14 sec; Sleep and Hallucination) and V Pilot (0 sec). Last verified 2026-12-23 against official Trello.
 
+---
 
 ### Weapons Section
 
@@ -1884,10 +1885,15 @@ URL: https://bridgerwestern.cc/stands/skins/
 **Available Skins by Stand:**
 
 The World: Greatest High, OVA
-Star Platinum: HFTF, Intro, Judge, OVA, Strength
-Star Platinum | The World: Final Beatdown, Stone Ocean (+ Whitesnake All Star)
+Star Platinum: OVA, HFTF, Star Potinum, Strength, Intro, Judge, Louvre Platinum
+Star Platinum | The World: Stone Ocean, Final Beatdown, Star Platinum Arcade
 D4C: Cracked, Donnie Darko, Nature, Ultimate D4C, Fully Aged D4C, Plush4C
-TWAU: Manga, Neo, STW
+TWAU: STW, Manga, Neo, UTW
+Killer Queen: Clay Killer Queen, Ghostly Killer Queen, Killeluga
+King Crimson: False Requiem, Manga King Crimson, Chef King Crimson, Monochromatic King Crimson
+Gold Experience: Toxic, White, Cracked, Silver Gold Experience
+Crazy Diamond: Disco Crazy Diamond, Crazy Ruby, Yellow Crazy Diamond, Deimos Crazy Diamond
+Whitesnake: All Star, Grimesnake, King Snake
 Hierophant Green: HFTF, Purple, Red, Yellow
 Hermit Purple: Hermit Blue, Hermit Gold, Holy's Stand
 Mandom: King Mandom, Mintdom, Purple Mandom, Reverse Mandom
@@ -1907,23 +1913,23 @@ Humanoid stand. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice. S
 
 ## Killer Queen Stand Guide
 URL: https://bridgerwestern.cc/stands/killer-queen/
-DEFAULT Humanoid stand. Bomb mechanics: Plant Bomb/Detonate, Sheer Heart Attack tracking bomb, Stray Cat air bubble bombs.
+DEFAULT Humanoid stand (official card has no Rare label). Frail −20 max HP; Resounding Blasts puts a 3s gap between explosive moves. Moves: Barrage, Chop (delayed planted bomb), Primary Bomb (mark any surface, player or item, press T again to detonate), Secondary Bomb / Sheer Heart Attack (slow-tracking bomb that seeks the nearest heat source and drains stamina), Bubble Bomb (Stray Cat air bubble).
 
 ## Star Platinum Stand Guide
 URL: https://bridgerwestern.cc/stands/star-platinum/
-RARE time-manipulating Humanoid stand. Skull Breaker execution, Beatdown grab, Time Stop Movement. Evolves to Star Platinum The World with Star's Essence.
+RARE Humanoid time-manipulating stand. Moves: ORA Barrage, ORA Punches, Skull Breaker execution, Star Finger stun, Stand Jump, Time Stop Movement (move and act in stopped time, counters a timestop) and Judgement Grab. Evolves to Star Platinum | The World with Star's Essence, guaranteed from using Time Stop Movement as Star Platinum, with a chance for shiny SPTW on use.
 
 ## Star Platinum | The World Stand Guide
 URL: https://bridgerwestern.cc/stands/star-platinum-the-world/
-DEFAULT Humanoid stand, evolved form of Star Platinum. Rush uppercut, Triple Bearing Shots, 2-second Time Stop, Grab Beatdown.
+Unique Obtainment Humanoid stand, the evolved form of Star Platinum via Star's Essence (guaranteed from Star Platinum's Time Stop Movement). Heightened Senses opens a 0.35s counter window on Stand block. Moves: ORA Barrage, ORA Punches, Bearing Shot, Time Stop (1–3s depending on hold, counters timestop), Beatdown and Time Stop Beatdown. Not obtainable from Arrow Shards or Corpse Parts.
 
 ## King Crimson Stand Guide
 URL: https://bridgerwestern.cc/stands/king-crimson/
-RARE time-manipulating Humanoid stand. Epitaph auto-dodge (G hold), Time Erasure iframes + speed boost (~5s), Donut high-damage punch.
+RARE Humanoid time-manipulating stand with Frail (−20 max HP). Moves: Eye Gouge, Heavy Chop, Donut, Foresight (Epitaph one Auto Dodge and future sight), Time Erase (invincibility, invisibility, clone attacks, enhanced next move; 15s + 2s per second erased, cap 40s), plus hidden G+V Time Erase and Foresight-then-Erase teleport interactions.
 
 ## Gold Experience Stand Guide
 URL: https://bridgerwestern.cc/stands/gold-experience/
-RARE Humanoid stand with Life Giver passive (yellow bar). 7 Page Muda barrage, Life Giver Punch/Tree/Eagle/Scorpions, Self/Other Heal (~30 HP).
+RARE Humanoid stand. Variant Switcher cycles Life Giver, Plant Life, Animals and Critters; the old yellow-bar Life Giver passive is disabled with the rework. Moves include Barrage / Wry Barrage (7 Page Muda), Treebranch Assault, Life Punch and Life Giver (25 HP heal), Tree and Vines, Eagle and Crocodile, Scorpions and Frog, with exact damage and cooldowns on the page.
 
 ## Gold Experience Requiem Stand Guide
 URL: https://bridgerwestern.cc/stands/gold-experience-requiem/
@@ -1931,7 +1937,7 @@ UNOBTAINABLE/SPEC. Official Trello card zL5YtBIc is an empty TBA | To be added p
 
 ## Crazy Diamond Stand Guide
 URL: https://bridgerwestern.cc/stands/crazy-diamond/
-DEFAULT Humanoid stand. Restore Mode reverses damage to healing. Tracking Barrage, Facial Reconstruction (10% face change), Blood Slash, Reconstruction Barrage.
+DEFAULT Humanoid stand (official card has no Rare label). Restoration Mode reverses damage into healing and unlocks variants. Moves: Barrage, Range Strike, Bearing Shot, Blood Blade (consume 10 HP), Restoration Mode toggle, Reconstruct (10% permanent face change), Rush and Restoration Bearing Shot.
 
 ## Tusk Acts 1-4 Stand Guide
 URL: https://bridgerwestern.cc/stands/tusk-acts/
@@ -1959,11 +1965,11 @@ DEFAULT Humanoid stand with Thread Weaving passive (M1 surface places thread). H
 
 ## Whitesnake Stand Guide
 URL: https://bridgerwestern.cc/stands/whitesnake/
-RARE time-manipulating Humanoid stand. Disc Grab (disables stand), Disc Throw (inverts controls on direct hit), Acid Spit (sleep effect), Pilot mode.
+RARE Humanoid stand. Disc Removal passive: a full Stand M1 string or Head Grab removes the opponent's Stand disc, disabling their Stand until they pick it up or about 20 seconds pass. Moves: Barrage, Head Grab, Command Disc, Melt Your Heart, and grounded Pilot mode (the card prints a revolver while piloting). Evolves into C-MOON through Pucci's quest.
 
 ## TWAU Stand Guide
 URL: https://bridgerwestern.cc/stands/twau/
-RARE time-manipulating Humanoid stand. Checkmate passive (knife barrages). Short Timestop (panic), Long Timestop (~4s, shoot 1 bullet with increased dmg), Autotracking Chop.
+RARE Humanoid time-manipulating stand. Passives: Checkmate (Stand throws knife barrages when using knives) and Ol' Reliable (shoot a revolver during Me Time; 100s cooldown). Moves: Chop, Advancing Muda Punch, Gasoline and Match, Dual Knife Throw, Barbed Wire, Me Time (1–5s timestop by hold, counters timestop) and a below-25% panic Me Time.
 
 ## Hermit Purple Stand Guide
 URL: https://bridgerwestern.cc/stands/hermit-purple/

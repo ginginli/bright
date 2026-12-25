@@ -4527,69 +4527,529 @@
       "icon": "🌟"
     },
     {
-      "title": "Killer Queen – Bridger Western Stand",
+      "title": "Killer Queen Bridger Western – Bombs, Moves & How to Get",
       "url": "/stands/killer-queen/",
       "category": "Stands",
       "keywords": [
-        "killer queen",
-        "bridger western killer queen",
-        "stand guide",
-        "stand abilities"
+        "Killer Queen Bridger Western",
+        "Killer Queen moves",
+        "Sheer Heart Attack Bridger Western",
+        "Primary Bomb",
+        "Bubble Bomb",
+        "Bridger Western default stand"
       ],
-      "description": "DEFAULT Humanoid stand. Bomb mechanics, Sheer Heart Attack tracking, Stray Cat air bubble bombs.",
-      "icon": "🌟"
+      "description": "Killer Queen in Bridger Western: Default Humanoid Stand with Frail (-20 max HP), Primary Bomb, Secondary Bomb (Sheer Heart Attack) and Bubble Bomb. Official Trello moves, damage, cooldowns and obtainment.",
+      "icon": "💣"
     },
     {
-      "title": "Star Platinum – Bridger Western Stand",
+      "title": "Quick Answer",
+      "url": "/stands/killer-queen/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "💀 What Is Killer Queen?",
+      "url": "/stands/killer-queen/#what-is",
+      "category": "Stands",
+      "keywords": [
+        "💀 what is killer queen?"
+      ],
+      "description": "💀 What Is Killer Queen? - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "⚡ Abilities & Stats",
+      "url": "/stands/killer-queen/#abilities",
+      "category": "Stands",
+      "keywords": [
+        "⚡ abilities & stats"
+      ],
+      "description": "⚡ Abilities & Stats - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "🎯 How to Obtain Killer Queen",
+      "url": "/stands/killer-queen/#obtainment",
+      "category": "Stands",
+      "keywords": [
+        "🎯 how to obtain killer queen"
+      ],
+      "description": "🎯 How to Obtain Killer Queen - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "✨ Skins",
+      "url": "/stands/killer-queen/#skins",
+      "category": "Stands",
+      "keywords": [
+        "✨ skins"
+      ],
+      "description": "✨ Skins - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "FAQ",
+      "url": "/stands/killer-queen/#faq",
+      "category": "Stands",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/killer-queen/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/stands/killer-queen/#sources",
+      "category": "Stands",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/stands/killer-queen/#related",
+      "category": "Stands",
+      "keywords": [
+        "📚 related questions"
+      ],
+      "description": "📚 Related Questions - Killer Queen",
+      "icon": "💣"
+    },
+    {
+      "title": "Star Platinum Bridger Western – Moves, Rarity & Star's Essence Evolution",
       "url": "/stands/star-platinum/",
       "category": "Stands",
       "keywords": [
-        "star platinum",
-        "bridger western star platinum",
-        "stand guide",
-        "stand abilities"
+        "Bridger Western Star Platinum",
+        "Star Platinum Bridger Western",
+        "Bridger Western rare stand",
+        "Star Platinum moves",
+        "Star's Essence",
+        "Star Platinum The World evolution"
       ],
-      "description": "RARE time-manipulating Humanoid stand. Evolves to Star Platinum The World with Star's Essence.",
-      "icon": "🌟"
+      "description": "Star Platinum in Bridger Western is a RARE Humanoid Stand. Official Trello moves, damage and cooldowns, how Arrow Shards and Corpse Parts roll it, shiny chance, and Star's Essence evolution.",
+      "icon": "⭐"
     },
     {
-      "title": "Star Platinum | The World – Bridger Western Stand",
+      "title": "Quick Answer",
+      "url": "/stands/star-platinum/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "⭐ What Is Star Platinum?",
+      "url": "/stands/star-platinum/#what-is",
+      "category": "Stands",
+      "keywords": [
+        "⭐ what is star platinum?"
+      ],
+      "description": "⭐ What Is Star Platinum? - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "⚡ Abilities & Stats",
+      "url": "/stands/star-platinum/#abilities",
+      "category": "Stands",
+      "keywords": [
+        "⚡ abilities & stats"
+      ],
+      "description": "⚡ Abilities & Stats - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "🎯 How to Obtain Star Platinum",
+      "url": "/stands/star-platinum/#obtainment",
+      "category": "Stands",
+      "keywords": [
+        "🎯 how to obtain star platinum"
+      ],
+      "description": "🎯 How to Obtain Star Platinum - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "✨ Skins",
+      "url": "/stands/star-platinum/#skins",
+      "category": "Stands",
+      "keywords": [
+        "✨ skins"
+      ],
+      "description": "✨ Skins - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "FAQ",
+      "url": "/stands/star-platinum/#faq",
+      "category": "Stands",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/star-platinum/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/stands/star-platinum/#sources",
+      "category": "Stands",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/stands/star-platinum/#related",
+      "category": "Stands",
+      "keywords": [
+        "📚 related questions"
+      ],
+      "description": "📚 Related Questions - Star Platinum",
+      "icon": "⭐"
+    },
+    {
+      "title": "Star Platinum | The World Bridger Western – Moves, Time Stop & How to Get",
       "url": "/stands/star-platinum-the-world/",
       "category": "Stands",
       "keywords": [
-        "star platinum | the world",
-        "bridger western star platinum | the world",
-        "stand guide",
-        "stand abilities"
+        "Star Platinum The World Bridger Western",
+        "SPTW Bridger Western",
+        "Star Platinum The World moves",
+        "Star's Essence evolution",
+        "SPTW time stop",
+        "SPTW skins"
       ],
-      "description": "DEFAULT Humanoid stand, evolved form of Star Platinum. 2-second Time Stop.",
+      "description": "Star Platinum | The World in Bridger Western: Unique Obtainment Humanoid Stand evolved from Star Platinum with Star's Essence. Official Trello moves, damage, Time Stop, Beatdown and skins.",
       "icon": "🌟"
     },
     {
-      "title": "King Crimson – Bridger Western Stand",
+      "title": "Quick Answer",
+      "url": "/stands/star-platinum-the-world/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "⭐ What Is Star Platinum | The World?",
+      "url": "/stands/star-platinum-the-world/#what-is",
+      "category": "Stands",
+      "keywords": [
+        "⭐ what is star platinum | the world?"
+      ],
+      "description": "⭐ What Is Star Platinum | The World? - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "⚡ Abilities & Stats",
+      "url": "/stands/star-platinum-the-world/#abilities",
+      "category": "Stands",
+      "keywords": [
+        "⚡ abilities & stats"
+      ],
+      "description": "⚡ Abilities & Stats - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "🎯 How to Obtain Star Platinum | The World",
+      "url": "/stands/star-platinum-the-world/#obtainment",
+      "category": "Stands",
+      "keywords": [
+        "🎯 how to obtain star platinum | the world"
+      ],
+      "description": "🎯 How to Obtain Star Platinum | The World - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "✨ Skins",
+      "url": "/stands/star-platinum-the-world/#skins",
+      "category": "Stands",
+      "keywords": [
+        "✨ skins"
+      ],
+      "description": "✨ Skins - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "FAQ",
+      "url": "/stands/star-platinum-the-world/#faq",
+      "category": "Stands",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/star-platinum-the-world/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/stands/star-platinum-the-world/#sources",
+      "category": "Stands",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/stands/star-platinum-the-world/#related",
+      "category": "Stands",
+      "keywords": [
+        "📚 related questions"
+      ],
+      "description": "📚 Related Questions - Star Platinum | The World",
+      "icon": "🌟"
+    },
+    {
+      "title": "King Crimson Bridger Western – Moves, Time Erase & How to Get",
       "url": "/stands/king-crimson/",
       "category": "Stands",
       "keywords": [
-        "king crimson",
-        "bridger western king crimson",
-        "stand guide",
-        "stand abilities"
+        "King Crimson Bridger Western",
+        "King Crimson moves",
+        "King Crimson Time Erase",
+        "Foresight Epitaph",
+        "Bridger Western rare stand",
+        "King Crimson skins"
       ],
-      "description": "RARE time-manipulating Humanoid stand. Epitaph auto-dodge, Time Erasure iframes.",
-      "icon": "🌟"
+      "description": "King Crimson in Bridger Western is a RARE Humanoid Stand with Frail (-20 max HP), Eye Gouge, Heavy Chop, Donut, Foresight and Time Erase. Official Trello moves, damage, cooldowns and obtainment.",
+      "icon": "👑"
     },
     {
-      "title": "Gold Experience – Bridger Western Stand",
+      "title": "Quick Answer",
+      "url": "/stands/king-crimson/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "👑 What Is King Crimson?",
+      "url": "/stands/king-crimson/#what-is",
+      "category": "Stands",
+      "keywords": [
+        "👑 what is king crimson?"
+      ],
+      "description": "👑 What Is King Crimson? - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "⚡ Abilities & Stats",
+      "url": "/stands/king-crimson/#abilities",
+      "category": "Stands",
+      "keywords": [
+        "⚡ abilities & stats"
+      ],
+      "description": "⚡ Abilities & Stats - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "🎯 How to Obtain King Crimson",
+      "url": "/stands/king-crimson/#obtainment",
+      "category": "Stands",
+      "keywords": [
+        "🎯 how to obtain king crimson"
+      ],
+      "description": "🎯 How to Obtain King Crimson - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "✨ Skins",
+      "url": "/stands/king-crimson/#skins",
+      "category": "Stands",
+      "keywords": [
+        "✨ skins"
+      ],
+      "description": "✨ Skins - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "FAQ",
+      "url": "/stands/king-crimson/#faq",
+      "category": "Stands",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/king-crimson/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/stands/king-crimson/#sources",
+      "category": "Stands",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/stands/king-crimson/#related",
+      "category": "Stands",
+      "keywords": [
+        "📚 related questions"
+      ],
+      "description": "📚 Related Questions - King Crimson",
+      "icon": "👑"
+    },
+    {
+      "title": "Gold Experience Bridger Western – Variants, Moves & How to Get",
       "url": "/stands/gold-experience/",
       "category": "Stands",
       "keywords": [
-        "gold experience",
-        "bridger western gold experience",
-        "stand guide",
-        "stand abilities"
+        "Gold Experience Bridger Western",
+        "Gold Experience moves",
+        "Gold Experience variants",
+        "7 Page Muda",
+        "Gold Experience skins",
+        "Bridger Western Rare stand"
       ],
-      "description": "RARE Humanoid stand with Life Giver passive. 7 Page Muda, healing, life-giving abilities.",
-      "icon": "🌟"
+      "description": "Gold Experience in Bridger Western is a RARE Humanoid Stand with Barrage, 7 Page Muda, Treebranch Assault and Variant Switcher (Life Giver, Plant Life, Animals, Critters). Official Trello values and skins.",
+      "icon": "🌱"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/stands/gold-experience/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Gold Experience",
+      "icon": "🌱"
+    },
+    {
+      "title": "🌟 What Is Gold Experience?",
+      "url": "/stands/gold-experience/#what-is",
+      "category": "Stands",
+      "keywords": [
+        "🌟 what is gold experience?"
+      ],
+      "description": "🌟 What Is Gold Experience? - Gold Experience",
+      "icon": "🌱"
+    },
+    {
+      "title": "⚡ Abilities & Stats",
+      "url": "/stands/gold-experience/#abilities",
+      "category": "Stands",
+      "keywords": [
+        "⚡ abilities & stats"
+      ],
+      "description": "⚡ Abilities & Stats - Gold Experience",
+      "icon": "🌱"
+    },
+    {
+      "title": "🎯 How to Obtain Gold Experience",
+      "url": "/stands/gold-experience/#obtainment",
+      "category": "Stands",
+      "keywords": [
+        "🎯 how to obtain gold experience"
+      ],
+      "description": "🎯 How to Obtain Gold Experience - Gold Experience",
+      "icon": "🌱"
+    },
+    {
+      "title": "✨ Skins",
+      "url": "/stands/gold-experience/#skins",
+      "category": "Stands",
+      "keywords": [
+        "✨ skins"
+      ],
+      "description": "✨ Skins - Gold Experience",
+      "icon": "🌱"
+    },
+    {
+      "title": "FAQ",
+      "url": "/stands/gold-experience/#faq",
+      "category": "Stands",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Gold Experience",
+      "icon": "🌱"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/gold-experience/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Gold Experience",
+      "icon": "🌱"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/stands/gold-experience/#sources",
+      "category": "Stands",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Gold Experience",
+      "icon": "🌱"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/stands/gold-experience/#related",
+      "category": "Stands",
+      "keywords": [
+        "📚 related questions"
+      ],
+      "description": "📚 Related Questions - Gold Experience",
+      "icon": "🌱"
     },
     {
       "title": "Gold Experience Requiem – Bridger Western Stand Guide 2026",
@@ -4696,17 +5156,109 @@
       "icon": "🌟"
     },
     {
-      "title": "Crazy Diamond – Bridger Western Stand",
+      "title": "Crazy Diamond Bridger Western – Restoration Mode, Moves & How to Get",
       "url": "/stands/crazy-diamond/",
       "category": "Stands",
       "keywords": [
-        "crazy diamond",
-        "bridger western crazy diamond",
-        "stand guide",
-        "stand abilities"
+        "Crazy Diamond Bridger Western",
+        "Crazy Diamond moves",
+        "Restoration Mode",
+        "Crazy Diamond skins",
+        "Bridger Western default stand",
+        "Reconstruct"
       ],
-      "description": "DEFAULT Humanoid stand with Restore Mode. Tracking Barrage, Facial Reconstruction, Blood Slash.",
-      "icon": "🌟"
+      "description": "Crazy Diamond in Bridger Western: Default Humanoid Stand with Restoration Mode, Bearing Shot, Blood Blade, Reconstruct, Rush and a rock finisher. Official Trello moves, damage, cooldowns and skins.",
+      "icon": "💎"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/stands/crazy-diamond/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Crazy Diamond",
+      "icon": "💎"
+    },
+    {
+      "title": "💎 What Is Crazy Diamond?",
+      "url": "/stands/crazy-diamond/#what-is",
+      "category": "Stands",
+      "keywords": [
+        "💎 what is crazy diamond?"
+      ],
+      "description": "💎 What Is Crazy Diamond? - Crazy Diamond",
+      "icon": "💎"
+    },
+    {
+      "title": "⚡ Abilities & Stats",
+      "url": "/stands/crazy-diamond/#abilities",
+      "category": "Stands",
+      "keywords": [
+        "⚡ abilities & stats"
+      ],
+      "description": "⚡ Abilities & Stats - Crazy Diamond",
+      "icon": "💎"
+    },
+    {
+      "title": "🎯 How to Obtain Crazy Diamond",
+      "url": "/stands/crazy-diamond/#obtainment",
+      "category": "Stands",
+      "keywords": [
+        "🎯 how to obtain crazy diamond"
+      ],
+      "description": "🎯 How to Obtain Crazy Diamond - Crazy Diamond",
+      "icon": "💎"
+    },
+    {
+      "title": "✨ Skins",
+      "url": "/stands/crazy-diamond/#skins",
+      "category": "Stands",
+      "keywords": [
+        "✨ skins"
+      ],
+      "description": "✨ Skins - Crazy Diamond",
+      "icon": "💎"
+    },
+    {
+      "title": "FAQ",
+      "url": "/stands/crazy-diamond/#faq",
+      "category": "Stands",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Crazy Diamond",
+      "icon": "💎"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/crazy-diamond/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Crazy Diamond",
+      "icon": "💎"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/stands/crazy-diamond/#sources",
+      "category": "Stands",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Crazy Diamond",
+      "icon": "💎"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/stands/crazy-diamond/#related",
+      "category": "Stands",
+      "keywords": [
+        "📚 related questions"
+      ],
+      "description": "📚 Related Questions - Crazy Diamond",
+      "icon": "💎"
     },
     {
       "title": "Tusk Bridger Western 2026 – Acts, Left Arm & How to Get",
@@ -4787,30 +5339,214 @@
       "icon": "🌟"
     },
     {
-      "title": "Whitesnake – Bridger Western Stand",
+      "title": "Whitesnake Bridger Western – Disc Removal, Pilot & How to Get",
       "url": "/stands/whitesnake/",
       "category": "Stands",
       "keywords": [
-        "whitesnake",
-        "bridger western whitesnake",
-        "stand guide",
-        "stand abilities"
+        "Whitesnake Bridger Western",
+        "Whitesnake moves",
+        "Disc Removal",
+        "Whitesnake Pilot",
+        "C-MOON quest",
+        "Whitesnake skins"
       ],
-      "description": "RARE time-manipulating Humanoid stand. Disc Grab disables stands, Acid Spit sleep effect.",
-      "icon": "🌟"
+      "description": "Whitesnake in Bridger Western is a RARE Humanoid Stand with Disc Removal, Head Grab, Command Disc, Melt Your Heart and Pilot. Official Trello moves, damage, cooldowns, skins and C-MOON link.",
+      "icon": "🐍"
     },
     {
-      "title": "TWAU – Bridger Western Stand",
+      "title": "Quick Answer",
+      "url": "/stands/whitesnake/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "🐍 What Is Whitesnake?",
+      "url": "/stands/whitesnake/#what-is",
+      "category": "Stands",
+      "keywords": [
+        "🐍 what is whitesnake?"
+      ],
+      "description": "🐍 What Is Whitesnake? - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "⚡ Abilities & Stats",
+      "url": "/stands/whitesnake/#abilities",
+      "category": "Stands",
+      "keywords": [
+        "⚡ abilities & stats"
+      ],
+      "description": "⚡ Abilities & Stats - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "🎯 How to Obtain Whitesnake",
+      "url": "/stands/whitesnake/#obtainment",
+      "category": "Stands",
+      "keywords": [
+        "🎯 how to obtain whitesnake"
+      ],
+      "description": "🎯 How to Obtain Whitesnake - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "✨ Skins",
+      "url": "/stands/whitesnake/#skins",
+      "category": "Stands",
+      "keywords": [
+        "✨ skins"
+      ],
+      "description": "✨ Skins - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "FAQ",
+      "url": "/stands/whitesnake/#faq",
+      "category": "Stands",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/whitesnake/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/stands/whitesnake/#sources",
+      "category": "Stands",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/stands/whitesnake/#related",
+      "category": "Stands",
+      "keywords": [
+        "📚 related questions"
+      ],
+      "description": "📚 Related Questions - Whitesnake",
+      "icon": "🐍"
+    },
+    {
+      "title": "TWAU Bridger Western – Me Time, Moves & How to Get",
       "url": "/stands/twau/",
       "category": "Stands",
       "keywords": [
-        "twau",
-        "bridger western twau",
-        "stand guide",
-        "stand abilities"
+        "TWAU Bridger Western",
+        "The World Alternate Universe Bridger Western",
+        "TWAU moves",
+        "Me Time",
+        "TWAU skins",
+        "Bridger Western rare stand"
       ],
-      "description": "RARE time-manipulating Humanoid stand. Short and long timestop, Checkmate knife passive.",
-      "icon": "🌟"
+      "description": "TWAU in Bridger Western is a RARE Humanoid Stand with Checkmate, Ol' Reliable, Chop, Gasoline and Match, Dual Knife Throw, Barbed Wire and Me Time. Official Trello moves, damage, cooldowns and skins.",
+      "icon": "🕒"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/stands/twau/#quick-answer",
+      "category": "Stands",
+      "keywords": [
+        "quick answer"
+      ],
+      "description": "Quick Answer - TWAU",
+      "icon": "🕒"
+    },
+    {
+      "title": "🌍 What Is TWAU?",
+      "url": "/stands/twau/#what-is",
+      "category": "Stands",
+      "keywords": [
+        "🌍 what is twau?"
+      ],
+      "description": "🌍 What Is TWAU? - TWAU",
+      "icon": "🕒"
+    },
+    {
+      "title": "⚡ Abilities & Stats",
+      "url": "/stands/twau/#abilities",
+      "category": "Stands",
+      "keywords": [
+        "⚡ abilities & stats"
+      ],
+      "description": "⚡ Abilities & Stats - TWAU",
+      "icon": "🕒"
+    },
+    {
+      "title": "🎯 How to Obtain TWAU",
+      "url": "/stands/twau/#obtainment",
+      "category": "Stands",
+      "keywords": [
+        "🎯 how to obtain twau"
+      ],
+      "description": "🎯 How to Obtain TWAU - TWAU",
+      "icon": "🕒"
+    },
+    {
+      "title": "✨ Skins",
+      "url": "/stands/twau/#skins",
+      "category": "Stands",
+      "keywords": [
+        "✨ skins"
+      ],
+      "description": "✨ Skins - TWAU",
+      "icon": "🕒"
+    },
+    {
+      "title": "FAQ",
+      "url": "/stands/twau/#faq",
+      "category": "Stands",
+      "keywords": [
+        "faq"
+      ],
+      "description": "FAQ - TWAU",
+      "icon": "🕒"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/twau/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification & source"
+      ],
+      "description": "Verification & Source - TWAU",
+      "icon": "🕒"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/stands/twau/#sources",
+      "category": "Stands",
+      "keywords": [
+        "📌 sources & last verified"
+      ],
+      "description": "📌 Sources & Last Verified - TWAU",
+      "icon": "🕒"
+    },
+    {
+      "title": "📚 Related Questions",
+      "url": "/stands/twau/#related",
+      "category": "Stands",
+      "keywords": [
+        "📚 related questions"
+      ],
+      "description": "📚 Related Questions - TWAU",
+      "icon": "🕒"
     },
     {
       "title": "Hermit Purple – Bridger Western Stand",
