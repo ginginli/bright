@@ -63,6 +63,16 @@
       "permanent": true
     },
     {
+      "source": "/arrow-shard",
+      "destination": "/stands/arrow-shard/",
+      "permanent": true
+    },
+    {
+      "source": "/arrow-shard/",
+      "destination": "/stands/arrow-shard/",
+      "permanent": true
+    },
+    {
       "source": "/stands/how-to-get-stand.html",
       "destination": "/stands/how-to-get-stand/",
       "permanent": true
