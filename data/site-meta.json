@@ -481,6 +481,21 @@
     },
     "/locations/bounty-board/": {
       "updated": "2026-12-23"
+    },
+    "/items/coin/": {
+      "updated": "2026-12-23"
+    },
+    "/items/lasso/": {
+      "updated": "2026-12-23"
+    },
+    "/items/salt/": {
+      "updated": "2026-12-23"
+    },
+    "/items/steel-wireset/": {
+      "updated": "2026-12-23"
+    },
+    "/items/wooden-stake/": {
+      "updated": "2026-12-23"
     }
   }
 }

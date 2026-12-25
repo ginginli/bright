@@ -332,6 +332,14 @@ Clockwork Arm Bridger Western 2026 – Craft, Buffs &amp; Paint Home → Items �
 
 ---
 
+**Bridger Western Coin – Toss, Deflect &amp; Coin Roller Guide 2026**
+URL: https://bridgerwestern.cc/items/coin/
+Last Updated: 2026-12-23
+
+Direct Answer: The Coin is obtained through the “Can you teach me that coin trick?” purchase at the General Store for $125. Click with the Coin equipped, or press E without equipping it, to toss it into the air at the cost of 10 Moola. Shooting or meleeing the Coin during the brief period while it glimmers deflects a hitscan shot to the last entity you have damaged. Picking up the dropped Coin returns 10 Moola. The Coin Roller card adds Burn, Silver Burn or Explosion to the special attack; without it, only one Coin can be used before going on cooldown. Last verified 2026-12-23 against official Trello.
+
+---
+
 **Dogbane Herb Bridger Western - Complete Guide 2026**
 URL: https://bridgerwestern.cc/items/dogbane-herb/
 Last Updated: 2026-12-23
@@ -356,6 +364,14 @@ Direct Answer: Coin tosses for 10 Moola (press E to toss without equipping it) a
 
 ---
 
+**Bridger Western Lasso – Price, Grab &amp; 2x Bounty Arrest Guide 2026**
+URL: https://bridgerwestern.cc/items/lasso/
+Last Updated: 2026-12-23
+
+Direct Answer: The Lasso costs $150 at the General Store. Hold to throw it farther. Using M2 with the Lasso over a knocked body grabs them for 30 seconds or until you get ragdolled. If you take a grabbed player to the Jailer NPC, they are put in jail and you receive 2x the rewards attached to their bounty poster. On the Jailer card, bounties require a Bounty Poster, are Inlaw-only, and target outlaws with a bounty of 100 Moola or more. Last verified 2026-12-23 against official Trello.
+
+---
+
 **Bridger Western Pickaxe 2026 - How to Get & Mining Guide**
 URL: https://bridgerwestern.cc/items/pickaxe/
 Last Updated: 2026-12-23
@@ -372,12 +388,36 @@ Rokakaka Fruit – Bridger Western Stand Trade & Age Guide 2026 Home → Items �
 
 ---
 
+**Bridger Western Salt &amp; Bag of Table Salt – Pile, Splash &amp; Refill Guide 2026**
+URL: https://bridgerwestern.cc/items/salt/
+Last Updated: 2026-12-23
+
+Direct Answer: Salt costs $25 at the General Store, refills 1/4 of the salt gauge for A Bag of Table Salt, and you can carry 8 Salt in your inventory. A Bag of Table Salt is granted by Salt Sensei after the Salt Quest (kill 10 vampire players, talk to Salt Sensei, optional “Ask for a bag of salt”). M1 pours a salt pile at your cursor; shooting the pile with a silver bullet twice explodes it and adjacent piles, dealing moderate damage with bonus damage to vampires and covering them in salt. M2 performs a salt splash: little damage, but each swipe covers vampires in salt, and an affected vampire explodes when hit with silver while suffering blurred vision and blood drain. Last verified 2026-12-23 against official Trello.
+
+---
+
 **Silver Dagger Guide - Bridger Western Anti-Vampire Weapon 2026**
 URL: https://bridgerwestern.cc/items/silver-dagger/
 Last Updated: 2026-12-23
 
 Silver Dagger Guide – Bridger Western Anti-Vampire Weapon 2026 The last line of defense against vampires... Bridger Western Items Guide 🗡️ Silver Dagger Guide Anti-Vampire Melee Weapon 8 base damage (16 vs vampires), silver fire effect, and devastating grab attack. The ultimate anti-vampire melee weapon in Bridger Western. Home → Items → Silver Dagger ⚔️ Quick Stats 🗡️ Basic Attack Base Damage: 8 per swing vs Vampires: 16 damage (double) Effect: Leaves silver fire on vampires Cost: Consumes st...
 
+
+**Bridger Western Steel Wireset – Recipe, Controls &amp; Cards 2026**
+URL: https://bridgerwestern.cc/items/steel-wireset/
+Last Updated: 2026-12-23
+
+Direct Answer: The Steel Wireset is obtained via crafting: 2x Steel Rod, 2x Steel Spring and 1x Copper Wire, per the Crafting Station card. The Outlaw Camp Dealer also sells it for 350 Moola. Click to place the wire’s origin, then click again to send it toward your cursor. The Silver Wireset card gives the Steel Wireset the ability to apply silver burn / silver damage to vampires, and its note says the 15 to 7.5 damage reduction downside was removed in the November 21, 2026 update. Right-clicking is tied to the Twenty Meter Radius Steel card. Last verified 2026-12-23 against official Trello.
+
+---
+
+**Bridger Western Wooden Stake – Crafting, Drop Rates &amp; Effect 2026**
+URL: https://bridgerwestern.cc/items/wooden-stake/
+Last Updated: 2026-12-23
+
+Direct Answer: The Wooden Stake has four listed sources: crafting (1x Wood + a Silver Dagger or Poaching Blade, not consumed), buying from The Vampire Insider for 100 Moola, a 5% chance from pine trees, or spawning in with one via the Seasoned Hunter card. A stabbed vampire keeps the stake in them for ~10 seconds or until they pull it out, and it burns them while it is in them. The card says it can hit humans for abysmal damage. Last verified 2026-12-23 against official Trello.
+
+---
 
 ### Locations Section
 
