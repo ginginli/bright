@@ -51,7 +51,7 @@ How to get a Stand: (1) Arrow Shard fishing — 0.1% drop rate, guarantees a Sta
 The World: Time Stop 1-5s, Teleport, Knife Throw, Kick Barrage. RARE.
 D4C: Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice. DEFAULT.
 Killer Queen: Plant Bomb/Detonate, Sheer Heart Attack, Stray Cat air bubble. DEFAULT.
-Star Platinum: Skull Breaker, Star Finger, Timestop Movement. Star's Essence is guaranteed from using timestop movement; use Star's Essence to evolve to SPTW. RARE.
+Star Platinum: Skull Breaker, Star Finger, Timestop Movement. Star's Essence is has a 1/50 chance to be obtained from using timestop movement; use Star's Essence to evolve to SPTW. RARE.
 Star Platinum The World: Barrage, Ora Punch, Bearing Shot, Time Stop 1-3s, Beatdown. DEFAULT.
 King Crimson: Epitaph auto-dodge, Time Erasure (iframes+speed), Donut impale. RARE.
 Tusk Acts 1-4: Crippled passive (greatly slowed, no sprint, dash, or guns until Super Spin). Left Arm only (official Trello 6%). Nail Bullets, Nail Glide, Golden Rotation Bullet.

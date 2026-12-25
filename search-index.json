@@ -3454,43 +3454,90 @@
       "icon": "⭐"
     },
     {
-      "title": "Bridger Western Wiki 2026 – Stands, Guns, Value List & Map",
+      "title": "Bridger Western Roblox Wiki 2026 – Stands, Guns, Value List & Map",
       "url": "/",
       "category": "Other",
       "keywords": [
-        "westernwiki",
-        "alpha",
-        "parts",
-        "moola",
-        "tools",
-        "Bridger Western Killer Queen",
-        "weapons",
-        "Bridger Western cards",
-        "database",
-        "core mechanics",
-        "locations",
-        "bridger",
-        "Bridger Western tier list",
-        "aging",
-        "bridger western stands database",
-        "wiki",
-        "Bridger Western trello",
-        "most searched guides",
-        "stand",
-        "stands",
-        "list",
-        "farming",
-        "🔍 跨页搜索",
-        "complete",
-        "fishing & locations",
-        "posture",
-        "partners",
-        "how",
-        "economy",
-        "🔍 增强的搜索高亮功能"
+        "bridger western roblox",
+        "roblox bridger western",
+        "bridger western wiki",
+        "bridger western trello",
+        "bridger western stands",
+        "bridger western guns",
+        "bridger western value list",
+        "bridger western map",
+        "bridger western cleric",
+        "bridger western tusk"
       ],
-      "description": "Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1–0.2%). Updated Dec 2026.",
+      "description": "Bridger Western is a Roblox game set in Ridge B Valley. Community-verified Roblox wiki covering Stands, gun stats, value list, world map, cards, the official Trello board, Cleric, and Tusk Acts 1–4.",
       "icon": "📄"
+    },
+    {
+      "category": "Other",
+      "icon": "📋",
+      "title": "Bridger Western Trello – Official Board, Lists & Latest Updates (2026)",
+      "url": "/bridger-western-trello/",
+      "description": "Official Bridger: Western II Trello board link, all 29 lists, December 23–25, 2026 changes (Ranked, Trading, Bears, Star's Essence 1/50), and links to answer pages.",
+      "keywords": [
+        "bridger western trello",
+        "bridger western trello board",
+        "bridger western trello link",
+        "bridger western update log",
+        "bridger western ranked",
+        "bridger western trading"
+      ]
+    },
+    {
+      "category": "Other",
+      "icon": "📋",
+      "title": "Board at a Glance",
+      "url": "/bridger-western-trello/#board",
+      "description": "Board name, link, snapshot counts (29 lists, 517 open cards on December 25, 2026) and last activity.",
+      "keywords": [
+        "bridger western trello lists",
+        "bridger western trello cards"
+      ]
+    },
+    {
+      "category": "Other",
+      "icon": "📋",
+      "title": "All 29 Trello Lists",
+      "url": "/bridger-western-trello/#lists",
+      "description": "Every list on the official board with card counts and what it covers.",
+      "keywords": [
+        "bridger western trello lists"
+      ]
+    },
+    {
+      "category": "Other",
+      "icon": "📋",
+      "title": "Latest Changes (December 23–25, 2026)",
+      "url": "/bridger-western-trello/#latest-changes",
+      "description": "Cards added and changed between the December 23 and December 25, 2026 snapshots: Ranked, Loyalty Card, Trader's Rokakaka, Bears, Star's Essence 1/50.",
+      "keywords": [
+        "bridger western update",
+        "bridger western latest update"
+      ]
+    },
+    {
+      "category": "Other",
+      "icon": "📋",
+      "title": "How to Use the Trello Board",
+      "url": "/bridger-western-trello/#how-to-use",
+      "description": "Search the board with Ctrl+F, check cards rather than list names, and report errors.",
+      "keywords": [
+        "bridger western trello search"
+      ]
+    },
+    {
+      "category": "Other",
+      "icon": "📋",
+      "title": "Is the Trello Board Always Right?",
+      "url": "/bridger-western-trello/#faq",
+      "description": "Board operators, where drop rates are listed, and how often the board updates.",
+      "keywords": [
+        "bridger western trello faq"
+      ]
     },
     {
       "title": "Explore the Wiki",
@@ -5261,16 +5308,20 @@
       "icon": "💎"
     },
     {
-      "title": "Tusk Bridger Western 2026 – Acts, Left Arm & How to Get",
+      "title": "Tusk Bridger Western 2026 – Acts 1–4 Moves, How to Get & Super Spin",
       "url": "/stands/tusk-acts/",
       "category": "Stands",
       "keywords": [
-        "tusk acts 1-3",
-        "bridger western tusk acts 1-3",
-        "stand guide",
-        "stand abilities"
+        "tusk bridger western",
+        "tusk acts 1-4",
+        "tusk act 4 bridger western",
+        "tusk super spin",
+        "saint's left arm tusk",
+        "tusk moveset bridger western",
+        "road to spin",
+        "super spin quest"
       ],
-      "description": "How to get Tusk in Bridger Western: fuse Saint's Left Arm. Tusk Acts, Crippled passive (slowed, no sprint, dash, or guns), and Left Arm obtainment.",
+      "description": "Tusk Bridger Western guide (December 25, 2026): Saint's Left Arm 6% obtainment, every Tusk Act 1–4 move, Crippled and Super Spin passives, and the Road to Spin → Super Spin quest chain.",
       "icon": "🌟"
     },
     {
@@ -6534,13 +6585,13 @@
       "icon": "🌀"
     },
     {
-      "title": "Cleric Bridger Western – Alchemy Alignment Guide",
+      "title": "Cleric Bridger Western 2026 – Alchemy Alignment Guide & Updates",
       "url": "/guides/cleric/",
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Cleric alignment: one weapon, no specialties, array casting, Terra/Ignis/Nihil/Hymnal, imbuing, and Alchemy Shield.",
-      "keywords": "cleric bridger western, how to become a cleric, cleric alchemy, terra ignis nihil hymnal",
+      "description": "Cleric Bridger Western guide (December 25, 2026): how to become a Cleric, rules, four schools, December 2026 updates, Cleric Ranked, and anti-vampire tools.",
+      "keywords": "cleric bridger western, how to become a cleric, cleric alchemy, cleric december 2026 update, cleric ranked, terra ignis nihil hymnal",
       "icon": "⚗️"
     },
     {

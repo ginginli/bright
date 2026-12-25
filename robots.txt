@@ -99,6 +99,7 @@ Allow: /locations/spawn-locations/
 Allow: /ru/locations/map/
 Allow: /about/
 Allow: /bridger-western-wiki/
+Allow: /bridger-western-trello/
 Allow: /ru/
 Allow: /ru/stands/stand-abilities/
 Allow: /stands/20th-century-boy/

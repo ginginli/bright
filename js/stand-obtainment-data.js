@@ -44,7 +44,7 @@
             '/stands/star-platinum-the-world/',
             false,
             false,
-            "Evolve Star Platinum with Star's Essence. Official Trello: Star's Essence is guaranteed from using timestop movement with Star Platinum."
+            "Evolve Star Platinum with Star's Essence. Official Trello: Star's Essence has a 1/50 chance to be obtained from using timestop movement with Star Platinum."
         ),
         randomStand('king-crimson', 'King Crimson', '/stands/king-crimson/'),
         randomStand('gold-experience', 'Gold Experience', '/stands/gold-experience/'),

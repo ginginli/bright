@@ -2,7 +2,7 @@
   "wikiVersion": "2026.12.23",
   "gameVersion": "2026 Alpha",
   "siteUpdated": "2026-12-23",
-  "pageCount": 131,
+  "pageCount": 132,
   "priorityPages": [
     "/",
     "/fishing/faq/",
@@ -15,7 +15,7 @@
   ],
   "pages": {
     "/about/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/best-guns/": {
       "updated": "2026-12-23"
@@ -33,7 +33,7 @@
       "updated": "2026-12-23"
     },
     "/cards/faq/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     "/cards/high-noon/": {
       "updated": "2026-12-23"
@@ -51,7 +51,7 @@
       "updated": "2026-12-22"
     },
     "/drop-rates/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     "/farming-guide/": {
       "updated": "2026-12-22"
@@ -78,7 +78,7 @@
       "updated": "2026-12-22"
     },
     "/guides/cleric/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     "/guides/cleric/nihil/": {
       "updated": "2026-12-22"
@@ -129,10 +129,10 @@
       "updated": "2026-12-22"
     },
     "/how-to-get-every-stand/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/items/clockwork-arm/": {
       "updated": "2026-12-23"
@@ -144,7 +144,7 @@
       "updated": "2026-12-23"
     },
     "/items/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/items/pickaxe/": {
       "updated": "2026-12-23"
@@ -201,7 +201,7 @@
       "updated": "2026-12-23"
     },
     "/stands/arrow-shard/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/ball-breaker/": {
       "updated": "2026-12-22"
@@ -240,7 +240,7 @@
       "updated": "2026-12-22"
     },
     "/stands/faq/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/gold-experience-requiem/": {
       "updated": "2026-12-23"
@@ -261,10 +261,10 @@
       "updated": "2026-12-23"
     },
     "/stands/how-to-get-stand/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/killer-queen/": {
       "updated": "2026-12-23"
@@ -315,16 +315,16 @@
       "updated": "2026-12-22"
     },
     "/stands/stand-abilities/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/stand-tier-list/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/star-platinum-the-world/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/star-platinum/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/sticky-fingers/": {
       "updated": "2026-12-22"
@@ -345,7 +345,7 @@
       "updated": "2026-12-23"
     },
     "/stands/tusk-acts/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/stands/twau/": {
       "updated": "2026-12-23"
@@ -387,7 +387,7 @@
       "updated": "2026-12-22"
     },
     "/weapons/faq/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/weapons/": {
       "updated": "2026-12-23"
@@ -514,6 +514,9 @@
     },
     "/locations/npcs/pucci/": {
       "updated": "2026-12-23"
+    },
+    "/bridger-western-trello/": {
+      "updated": "2026-12-25"
     }
   }
 }
