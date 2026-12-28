@@ -444,11 +444,11 @@ Bridger Western Upcoming & TBA – Trello TBA List & Dev Q&A Notes 2026 Home →
 
 ---
 
-**Vampire Bridger Western 2026 – Alignment, Tiers & Sins**
+**Vampire Bridger Western 2026 – How to Become, Tiers & Sins**
 URL: https://bridgerwestern.cc/guides/vampire/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
-Vampire Bridger Western 2026 – Alignment, Tiers & Sins Home → Guides → Vampire Bridger Western Guide Vampire Alignment, Core Progression & Sins Vampire alignment in Bridger Western: Moe Wolff obtainment, Core progression, blood vials, tiers, sins, cloak, and Day Walker Tonic. On This Page ▾ On This Page Direct Answer Vampire is a Bridger Western alignment gained through Moe Wolff: hold a Meteor Shard at night in his dwelling behind Ridge B. County, help defeat Moe while dealing at least ...
+Vampire Bridger Western 2026 – How to Become, Tiers &amp; Sins Home → Guides → Vampire Vampire Bridger Western: you keep only your Stand, throwables and money... 2026 Alpha · Updated December 28, 2026 What Is the Vampire Bridger Western Alignment? Vampire Bridger Western: How to Become a Vampire, Tiers, Sins & Moves for 2026 Alpha Vampire Bridger Western guide: obtainment through Moe Wolff, Core blood vial costs, four tiers at 135–160 HP, the Seven Sins, moves, and sunlight protection — separated into official Trello card text and this wiki's situational pi...
 
 ---
 
@@ -937,17 +937,17 @@ About Bridger Western Wiki – Sources, Verification & Update Policy Home &rarr;
 
 **Bridger Western Alignments FAQ – Inlaw, Outlaw, Vampire & Cleric 2026**
 URL: https://bridgerwestern.cc/alignments/faq/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
-Bridger Western Alignments FAQ – Inlaw, Outlaw, Vampire & Cleric 2026 Home → Alignments → FAQ Bridger Western Guide Alignments FAQ Inlaw, Outlaw, Vampire & Cleric Questions Answers to the most common questions about alignments in Bridger Western — switching factions, spawn points, Vampire and Cleric obtainment, and NPC access. On This Page ▾ On This Page Direct Answer Bridger Western has four alignments : Inlaw , Outlaw , Vampire , and Cleric . Inlaw and Outlaw are chosen at creation and...
+Bridger Western Alignments FAQ – Inlaw, Outlaw, Vampire & Cleric 2026 Home → Alignments → FAQ Bridger Western Guide Alignments FAQ Inlaw, Outlaw, Vampire & Cleric Questions Answers to the most common questions about alignments in Bridger Western — switching factions, spawn points, Vampire and Cleric rules, and NPC access. On This Page ▾ On This Page Direct Answer Bridger Western has four alignments : Inlaw , Outlaw , Vampire , and Cleric . Inlaw and Outlaw are chosen at creation and diff...
 
 ---
 
 **Bridger Western Alignments – All Four Factions Guide 2026**
 URL: https://bridgerwestern.cc/alignments/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
-Bridger Western Alignments – All Four Factions Guide 2026 Home → Alignments Bridger Western Guide Alignments All Four Factions Explained Every alignment in Bridger Western — Inlaw, Outlaw, Vampire, and Cleric — with spawn locations, playstyle differences, obtainment quests, and how to switch factions. On This Page ▾ On This Page Direct Answer Bridger Western has four alignments : Inlaw , Outlaw , Vampire , and Cleric . Inlaw and Outlaw are chosen at character creation and are fundamentally the s...
+Bridger Western Alignments – All Four Factions Guide 2026 Home → Alignments Bridger Western Guide Alignments All Four Factions Explained Every alignment in Bridger Western — Inlaw, Outlaw, Vampire, and Cleric — with spawn locations, playstyle differences, gun and NPC rules, and how to switch factions. On This Page ▾ On This Page Direct Answer Bridger Western has four alignments : Inlaw , Outlaw , Vampire , and Cleric . Inlaw and Outlaw are chosen at character creation and are fundamentally the s...
 
 ---
 
@@ -2504,7 +2504,7 @@ Oh Lonesome Me in Bridger Western. 100% corpse part while holding a lasso. Moves
 
 ## Vampire Alignment
 URL: https://bridgerwestern.cc/guides/vampire/
-Moe Wolff vampire obtainment, Core quests at 3/6/9 vials and tiers at 135/143/152/160 HP. Listed quest fees sum to 96 vials, conflicting with Trello’s around-40 minimum; the full in-game budget remains unverified.
+How to become a Vampire via Moe Wolff, Core blood vial costs, tiers at 135/143/152/160 HP, Seven Sins and editorial situational picks. Listed quest fees sum to 96 vials, conflicting with Trello’s around-40 minimum; the full in-game budget remains unverified.
 
 ## Quests
 URL: https://bridgerwestern.cc/guides/quests/
@@ -2678,9 +2678,9 @@ Tree chopping guide for Bridger Western: Lumberjack NPC location, Axe (250 Moola
 
 ## Alignments
 URL: https://bridgerwestern.cc/alignments/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
-Direct Answer: Bridger Western has four alignments: Inlaw, Outlaw, Vampire, and Cleric. Inlaw and Outlaw are chosen at character creation: Inlaws get slight Lasso auto-tracking and choose Ridge B. County or Digsite, while Outlaws throw three Dynamites per throw instead of one and choose five spawns across the map (Campsite, Outlaw Hideout, Outlaw Hills, Red Corner, Sandtown). Vampire (Vampire Ruins / Ominous Cave) and Cleric (The Crucible) are unlocked through quests. The Alignment Swapper behind the Grand Hotel in Ridge B. County switches Inlaw ↔ Outlaw for 500 Moola and resets EXP and Tier; it does not handle Vampire or Cleric. Last verified 2026-12-23 against official Trello.
+Direct Answer: Bridger Western has four alignments: Inlaw, Outlaw, Vampire, and Cleric. Inlaw and Outlaw are chosen at character creation and are fundamentally the same, with slight changes: Inlaws gain slight Lasso auto-tracking and choose Ridge B. County or Digsite, while Outlaws throw three Dynamites per throw instead of one and choose from five spawns across the map. Vampire (Vampire Ruins / Ominous Cave) and Cleric (The Crucible) are unlocked through quests rather than character creation. To switch Inlaw ↔ Outlaw, pay 500 Moola to the Alignment Swapper behind the Grand Hotel in Ridge B. County; official Trello says this resets your EXP and Tier, and the NPC does not switch to or from Vampire or Cleric. Last verified 2026-12-28 against the December 25, 2026 Trello snapshot.
 
 ---
 
@@ -2694,9 +2694,9 @@ Bridger Western Outlaw alignment guide: spawn locations, Outlaw Hideout, Moola f
 
 ## Alignments FAQ
 URL: https://bridgerwestern.cc/alignments/faq/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
-Direct Answer: Bridger Western has four alignments: Inlaw, Outlaw, Vampire, and Cleric. Inlaw and Outlaw are chosen at creation and differ mainly in spawn points and utilities: Inlaws get slight Lasso auto-tracking and choose Ridge B. County or Digsite; Outlaws throw three Dynamites per throw and choose five spawns across the map. The Alignment Swapper behind the Grand Hotel in Ridge B. County switches Inlaw ↔ Outlaw for 500 Moola and resets EXP and Tier. Vampire is obtained by failing Moe Wolff's QTE and can revert to human through Pucci with 3 Arrow Shards at Tier 3 with a Stand, while Cleric is obtained through the Cleric NPC quest. Last verified 2026-12-23 against official Trello.
+Direct Answer: Bridger Western has four alignments: Inlaw, Outlaw, Vampire, and Cleric. Inlaw and Outlaw are chosen at creation and differ mainly in spawn points and utilities: Inlaws get slight Lasso auto-tracking and spawn at Ridge B. County or Digsite, while Outlaws throw three Dynamites per throw and have five spawns across the map. The Alignment Swapper behind the Grand Hotel in Ridge B. County switches Inlaw ↔ Outlaw for 500 Moola and resets EXP and Tier, and does not handle Vampire or Cleric. Vampire and Cleric are unlocked through their own in-game quests — see the Vampire guide and Cleric obtainment guide — and Vampire can revert to human through Pucci with 3 Arrow Shards at Tier 3 with a Stand. Last verified 2026-12-28 against the December 25, 2026 Trello snapshot.
 
 ---
 

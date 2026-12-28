@@ -7247,13 +7247,13 @@
       "icon": "⭐"
     },
     {
-      "title": "Vampire Bridger Western 2026 – Alignment, Tiers & Sins",
+      "title": "Vampire Bridger Western 2026 – How to Become, Tiers & Sins",
       "url": "/guides/vampire/",
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Moe Wolff vampire obtainment, Core quests at 3/6/9 vials and tiers at 135/143/152/160 HP. Listed quest fees sum to 96 vials, conflicting with Trello’s around-40 minimum; the full in-game budget remains unverified.",
-      "keywords": "vampire bridger western, how to become a vampire bridger western, moe wolff vampire, core vampire progression, blood vials, vampire tiers, vampire sins, vampire cloak, day walker tonic",
+      "description": "Vampire Bridger Western alignment: how to become a Vampire via Moe Wolff, Core blood vial costs, 135–160 HP tiers, Seven Sins, moves, cloak and Day Walker Tonic.",
+      "keywords": "vampire bridger western, bridger western vampire, how to become a vampire bridger western, bridger western vampire how to get, vampire sins bridger western, vampire tiers bridger western, vampire moves bridger western",
       "icon": "📘"
     },
     {
@@ -7267,14 +7267,104 @@
       "icon": "⚡"
     },
     {
+      "title": "Vampire by Situation",
+      "url": "/guides/vampire/#situation-table",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Editorial picks by situation from Trello card values: Wrath sin for PvP, Stingy Eyes for burst, Bat Swarm for escape, Blood Pierce for crowd control, Tier 1 for vial farming, Cloak and Tonic for sunlight, Moe Wolff for the Tier 3 to 4 trial.",
+      "keywords": "vampire by situation, best vampire sin, vampire pvp, vampire moves by situation",
+      "icon": "🎯"
+    },
+    {
+      "title": "How to become a Vampire",
+      "url": "/guides/vampire/#obtainment",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Moe Wolff obtainment steps: Meteor Shard at night behind Ridge B. County, deal 10% or most damage in the last 30 seconds, fail the QTE struggle; keep only Stand, throwables and money.",
+      "keywords": "how to become a vampire bridger western, moe wolff qte, meteor shard",
+      "icon": "📘"
+    },
+    {
+      "title": "Core progression and vials",
+      "url": "/guides/vampire/#progression",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Core quest offerings at 3/6/9 vials, trials, timed tasks, reroll and move-card costs, 96-vial fee sum vs around-40 conflict, 100–150 contributor tip, and tier HP 135/143/152/160.",
+      "keywords": "core progression, blood vials, vampire quests, vampire tier hp",
+      "icon": "📘"
+    },
+    {
+      "title": "Vampire moves",
+      "url": "/guides/vampire/#moves",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Vampire moves per tier with damage and cooldowns, from Tier 1 Siphon, Prowl and Uppercut to Tier 4 Space Ripper Stingy Eyes and Lotus Kick.",
+      "keywords": "vampire moves, vampire abilities, space ripper stingy eyes, bat swarm",
+      "icon": "📘"
+    },
+    {
+      "title": "Seven Sins",
+      "url": "/guides/vampire/#sins",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Seven vampire Sins: Pride, Greed, Lust, Envy, Gluttony, Wrath and Sloth effects; first pick free, replace for 10 vials.",
+      "keywords": "vampire sins, seven sins bridger western, pride sin, wrath sin",
+      "icon": "📘"
+    },
+    {
+      "title": "Cloak, Day Walker Tonic, silver",
+      "url": "/guides/vampire/#items",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Vampire Cloak (2,000 Moola, blocks sunlight, breaks after 1–2 hits, 70s cooldown) and Day Walker Tonic (halves fire and silver burn for 5 minutes).",
+      "keywords": "vampire cloak, day walker tonic, silver burn, sunlight protection",
+      "icon": "📘"
+    },
+    {
+      "title": "FAQ",
+      "url": "/guides/vampire/#faq",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Vampire FAQ: what you keep and lose when becoming a vampire, and how changing a Sin works.",
+      "keywords": "vampire faq, vampire keep lose, change vampire sin",
+      "icon": "❓"
+    },
+    {
       "title": "Verification & Source",
       "url": "/guides/vampire/#verification",
       "category": "Guides",
       "section": "Guides",
       "type": "guide",
-      "description": "Vampire page sources: Trello card links for tiers, vials, sins and items, why there is no drop rate, and the last verified date.",
+      "description": "Vampire page sources: official Trello card links for obtainment, Moe Wolff, tiers, vials, sins and items, why there is no drop rate, snapshot December 25, 2026 and last verified December 28, 2026.",
       "keywords": "vampire source, vampire trello cards, last verified",
       "icon": "❓"
+    },
+    {
+      "title": "Related Resources",
+      "url": "/guides/vampire/#related",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Related Vampire resources: all alignments, Cleric guide, bosses, Inconspicuous and Conspicuous Vampire NPCs, and Vampire Insider.",
+      "keywords": "related vampire guides, inconspicuous vampire, conspicuous vampire, vampire insider",
+      "icon": "📚"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/guides/vampire/#sources",
+      "category": "Guides",
+      "section": "Guides",
+      "type": "guide",
+      "description": "Vampire sources and last verified date against the official Trello snapshot of December 25, 2026.",
+      "keywords": "vampire sources, last verified",
+      "icon": "📌"
     },
     {
       "title": "Bridger Western Quests 2026",
