@@ -126,7 +126,7 @@ Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects Home → Cards �
 URL: https://bridgerwestern.cc/fishing/faq/
 Last Updated: 2026-12-23
 
-Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions answered... Bridger Western Fishing FAQ Fishing FAQ Common Questions & Answers Everything you need to know about fishing, Arrow Shards, Golden Bass, and Moola farming in Ridge B Valley. Frequently Asked Questions 📊 Drop Rates & Probabilities What is the Arrow Shard drop rate? The official Trello lists Arrow Shards at 0.1–0.2% per fishing cast (Legendary rarity). This means approximately 1 in 1000 fishing attempts will yi...
+Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions answered... Bridger Western Fishing FAQ Fishing FAQ Common Questions & Answers Everything you need to know about fishing, Arrow Shards, Golden Bass, and Moola farming in Ridge B Valley. Frequently Asked Questions 📊 Drop Rates & Probabilities What is the Arrow Shard drop rate? Official Trello labels the Legendary fishing result at 0.1–0.2% on the Arrow Shards card. At 0.1% that is roughly 1 in 1,000 casts; at 0.2%, 1 in 5...
 
 ---
 
@@ -1895,6 +1895,7 @@ Content: Complete fishing guide with drop rates, mechanics, and Moola farming st
 
 **Golden Bass:**
 - Currently sells for 1,500 Moola. Official Trello says this sale is not intended and will be increased to 15,000 later.
+- The Golden Bass card is headed “Unobtainable”; the Fishing Rod card marks it “unobtainable rn??”, so treat current cast estimates as planning figures.
 
 **Arrow Shard:**
 - Function: Guarantees a random Stand when used
@@ -1913,7 +1914,7 @@ Content: Complete fishing guide with drop rates, mechanics, and Moola farming st
 - Fishing is one of the safest Moola farming methods
 - No PvP risk
 - Consistent income from common fish
-- Chance at Golden Bass jackpot (15k Moola)
+- Chance at Golden Bass jackpot (currently 1,500 Moola; 15,000 intended later)
 - Can fish for Arrow Shards simultaneously
 
 **Best Fishing Strategy:**
@@ -1933,9 +1934,9 @@ URL: https://bridgerwestern.cc/fishing/faq/
 - Fishing gear location: Tackle Bait shop (follow train tracks)
 - Fishing Rod cost: 150 Moola
 - Bait cost: 10 Moola (makes fishing 2x faster)
-- Arrow Shard restrictions: Cannot be stored, traded, or used if you have a Stand
+- Arrow Shard restrictions: can be banked or stored (not lost on death or leave); cannot be dropped or traded; cannot be used if you already have a Stand
 - Best fishing spot: All water sources have same drop rates
-- Moola per fish: Cod $35, Snapper $25, Bass $45, Golden Bass $15,000
+- Moola per fish: Cod $35, Snapper $25, Bass $45; Golden Bass 1,500 currently (15,000 intended later)
 - Average time for Arrow Shard: Many hours (expected 1,000 fishing attempts; 50% chance ~693; 90% chance ~2,302)
 - Fish cooking: Place in campfire for buffs and healing effects
 
@@ -2397,7 +2398,7 @@ URL: https://bridgerwestern.cc/guides/faq/
 - Stand abilities: E, R, T, Y, F, G, H (varies by Stand)
 
 **Progression:**
-- Fastest Moola: Fishing (Golden Bass = 15,000 Moola)
+- Fastest Moola: Fishing (Golden Bass = 1,500 Moola currently; 15,000 intended later)
 - Aging system: Character ages over time. Dogbane Herb (5% swamp trees, 4% any chest, 3% safes) → Mud Witch for -20 years (floor 18) or other options
 - How to get a Stand: Arrow Shard fishing (0.1–0.2%) or Corpse Part KOTH. A Stand Arrow is crafted from four Arrow Shards.
 

@@ -20,9 +20,9 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - Best Default Stand: Killer Queen (Sheer Heart Attack tracking bomb).
 - Best gun overall: Malcolm .70 (secondary scoped rifle, 4 bullets; Trello stat index lists 40 headshot point-blank and 55 at max range).
 - Best all-round gun: Winchester Repeater (secondary, 8 bullets, extended range, high fire rate).
-- Best value gun: Mares Leg (2% fishing drop, 7 bullets, 1,500 Moola repair).
+- Best value gun: Mares Leg (2% Epic on the Mares Leg card, 7 bullets, 1,500 Moola repair).
 - How to get a Stand: Arrow Shard fishing (0.1–0.2% per cast, official Trello) or Corpse Part KOTH (hold merge odds start at 0.5% on the first pulse, +0.5% per pulse, 50% cap — official Trello; 15–20% solo hold is a community estimate). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment. Arrow Shards cannot grant stands with specific obtainment methods (Tusk, D4C, White Album, Emperor, Ball Breaker, Oh Lonesome Me, C-MOON, SPTW).
-- Fastest Moola: fishing; Golden Bass currently sells for 1,500 Moola; official Trello says the intended later sale is 15,000.
+- Fastest Moola: fishing; Golden Bass currently sells for 1,500 Moola; official Trello says the intended later sale is 15,000. Trello's Golden Bass card is headed Unobtainable right now.
 - Who runs this site: an independent community team; not affiliated with BRIDGER INC. or Roblox.
 - How to become a Cleric: Cleric NPC quest — 8 undead or vampire players, three Order shrines, Order’s Rosary, Order arena. NPC location is listed as ??? on official Trello. Guide: /guides/cleric/obtainment/.
 - Bridger Western Trello: official board trello.com/b/ap00ZcZb (Bridger: Western II, short link ap00ZcZb). This wiki's 25 December 2026 snapshot lists 29 lists and 517 open cards. Board guide: https://bridgerwestern.cc/bridger-western-trello/.
