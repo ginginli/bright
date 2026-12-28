@@ -1,7 +1,7 @@
 {
-  "wikiVersion": "2026.12.23",
+  "wikiVersion": "2026.12.25",
   "gameVersion": "2026 Alpha",
-  "siteUpdated": "2026-12-23",
+  "siteUpdated": "2026-12-25",
   "pageCount": 132,
   "priorityPages": [
     "/",
@@ -72,25 +72,25 @@
       "updated": "2026-12-23"
     },
     "/guides/cleric/cantus/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     "/guides/cleric/ignis/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     "/guides/cleric/": {
       "updated": "2026-12-25"
     },
     "/guides/cleric/nihil/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     "/guides/cleric/obtainment/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     "/guides/cleric/progression/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     "/guides/cleric/terra/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     "/guides/controls/": {
       "updated": "2026-12-22"

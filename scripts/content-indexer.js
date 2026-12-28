@@ -182,16 +182,29 @@ class ContentIndexer {
         // Extract title from <title> tag
         const titleMatch = content.match(/<title>(.*?)<\/title>/i);
         if (titleMatch && titleMatch[1]) {
-            title = titleMatch[1].replace('–', '-').trim();
+            title = this.decodeHtmlEntities(titleMatch[1]).trim();
         }
         
         // Extract description from meta tag
         const descMatch = content.match(/<meta name="description" content="(.*?)"/i);
         if (descMatch && descMatch[1]) {
-            description = descMatch[1].trim();
+            description = this.decodeHtmlEntities(descMatch[1]).trim();
         }
         
         return { title, description };
+    }
+    
+    /**
+     * Decode the HTML entities that show up in <title> and meta description
+     */
+    decodeHtmlEntities(text) {
+        return text
+            .replace(/&amp;/g, '&')
+            .replace(/&lt;/g, '<')
+            .replace(/&gt;/g, '>')
+            .replace(/&quot;/g, '"')
+            .replace(/&#0?39;|&apos;/g, "'")
+            .replace(/&nbsp;/g, ' ');
     }
     
     /**
@@ -418,7 +431,9 @@ class ContentIndexer {
         
         // Add new pages to allow list (if not already there)
         pagesData.forEach(page => {
-            const allowLine = `Allow: ${page.url}\n`;
+            // robots.txt matches on path only, so drop the origin from the absolute URL
+            const allowPath = new URL(page.url).pathname;
+            const allowLine = `Allow: ${allowPath}\n`;
             if (!robotsContent.includes(allowLine)) {
                 // Find the last "Allow:" line and insert after it
                 const lines = robotsContent.split('\n');

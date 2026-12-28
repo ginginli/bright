@@ -65,11 +65,11 @@ Published HTML formulas and baseline tables for six farming targets. Community f
 
 ### Cards Section
 
-**All 82 Cards - Bridger Western Complete Database 2026**
+**All 82 Cards – Bridger Western Complete Database 2026**
 URL: https://bridgerwestern.cc/cards/all-cards/
 Last Updated: 2026-12-23
 
-Direct Answer: Official Trello lists 82 Tarot Cards. Corrected card details include Stand Power MAX (1.4x retainability, 1.12x shorter cooldowns, 1.12x basic attacks, 1.02x barrages; one firearm only; guns/specialties −30% damage; specialties −10% accuracy; Tusk incompatible; Standless/non-humanoid removed; updated Nov 21, 2026), Delusional (20% free shots, −5 percentage points per shot until reload; cannot see ammo count; updated Nov 21, 2026), FAUX: Veteran, Free Runner, STURDY, and Small Cuts. Last verified 2026-12-23 against official Trello.
+All 82 Cards – Bridger Western Complete Database 2026 Home → Cards → All Cards Complete Card Database All 82 Cards Complete List Every Tarot Card in Bridger Western with effects, categories, and availability status. Quick Answer All 82 Bridger Western cards currently listed on official Trello. Cards are obtained at the Mud Witch in the Swamp. Humans receive a free choice of 1 of 3 cards at Tier 2, Tier 3, and completing Tier 3 at 350 EXP. Carry limits: 2 legendary cards plus 1 common card at Tie...
 
 ---
 
@@ -77,11 +77,11 @@ Direct Answer: Official Trello lists 82 Tarot Cards. Corrected card details incl
 URL: https://bridgerwestern.cc/cards/card-builds/
 Last Updated: 2026-12-23
 
-Direct Answer: Card builds in Bridger Western are player-chosen combinations of cards. Official Trello lists the current max as 6 cards, with a limit of 2 legendary cards plus 1 common card at Tier 3 or 3 common cards at Tier 6. The build examples on this page are this wiki's editorial suggestions, not official loadouts or measured win-rate rankings. Every card effect shown is quoted from the official Trello snapshot taken December 23, 2026; cards are obtained at the Mud Witch in the Swamp. Last verified 2026-12-23 against official Trello.
+Bridger Western Card Builds – Best Combinations &amp; Verified Effects 2026 Home → Cards → Card Builds Bridger Western Cards Guide Bridger Western Card Builds Best Combinations &amp; Verified Effects Editorial card combinations for different playstyles. Every card effect below is quoted from the official Trello snapshot taken December 23, 2026. Official Trello lists the current max as 6 cards; each example below is a 3-card core this wiki suggests, not an official loadout or tier list. On This P...
 
 ---
 
-**Cards FAQ - Bridger Western Common Questions 2026**
+**Cards FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/cards/faq/
 Last Updated: 2026-12-25
 
@@ -93,7 +93,7 @@ Cards FAQ – Bridger Western Common Questions 2026 Home → Cards → Cards FAQ
 URL: https://bridgerwestern.cc/cards/high-noon/
 Last Updated: 2026-12-23
 
-Direct Answer: High Noon is a card obtained at the Mud Witch in the Swamp. It reduces your maximum HP by 10; when the in-game time reaches noon it plays an audio cue and grants auto-aim for 5 seconds. FAUX: High Noon also reduces maximum HP by 10, and if you have the High Noon card it grants auto-aim during Ocular Prowess in exchange for significantly reducing its duration. Official Trello's High Noon and FAUX: High Noon cards do not print a rarity, roll price or drop rate. Last verified 2026-12-23 against official Trello.
+High Noon &amp; FAUX: High Noon – Bridger Western Cards 2026 Home → Cards → High Noon Bridger Western Cards Guide High Noon &amp; FAUX: High Noon Effects, Requirements &amp; Build Notes High Noon reduces maximum HP by 10 and, when the in-game time reaches noon, plays an audio cue and grants auto-aim for 5 seconds. FAUX: High Noon also reduces maximum HP by 10, and if you have High Noon it grants auto-aim during Ocular Prowess at the cost of significantly reducing its duration. On This Page ▾ On ...
 
 ---
 
@@ -101,11 +101,11 @@ Direct Answer: High Noon is a card obtained at the Mud Witch in the Swamp. It re
 URL: https://bridgerwestern.cc/cards/how-to-get-cards/
 Last Updated: 2026-12-23
 
-Direct Answer: To get cards in Bridger Western, visit the Mud Witch in the Swamp and have her read your fortune. Official Trello's Cards card says cards are mostly passive abilities and buffs; humans get a free choice of 1 of 3 cards at Tier 2, Tier 3 and on completing Tier 3 at 350 EXP; the current max is 6 cards; and you may carry 2 legendary cards plus 1 common card at Tier 3 or 3 common cards at Tier 6. Specialty-related cards cannot be rolled at the Mud Witch without the required specialty. This wiki's earlier copy lists 150 Moola per roll and a pick-one-of-three selection, but the current Trello cards do not publish the roll price or the number of cards offered. Last verified 2026-12-23 against official Trello.
+How to Get Cards – Bridger Western Mud Witch Guide 2026 Home → Cards → How to Get Cards Bridger Western Cards Guide How to Get Cards in Bridger Western Mud Witch, Free Choices &amp; Carry Limits Cards are obtained from the Mud Witch in the Swamp by having her read your fortune. Official Trello says humans get a free choice of 1 of 3 cards at Tier 2, Tier 3 and on completing Tier 3 at 350 EXP, and lists the current max as 6 cards. This guide covers those official facts, the Dogbane Herb options, ...
 
 ---
 
-**Bridger Western Cards - All 82 Tarot Cards Guide 2026**
+**Bridger Western Cards – All 82 Tarot Cards Guide 2026**
 URL: https://bridgerwestern.cc/cards/
 Last Updated: 2026-12-22
 
@@ -113,7 +113,7 @@ Bridger Western Cards – All 82 Tarot Cards Guide 2026 Home → Cards Bridger W
 
 ---
 
-**Sancta Irae Bridger Western 2026 - Blessed Stake Card Effects**
+**Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects**
 URL: https://bridgerwestern.cc/cards/sancta-irae/
 Last Updated: 2026-12-22
 
@@ -122,24 +122,24 @@ Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects Home → Cards �
 
 ### Fishing Section
 
-**Fishing FAQ - Bridger Western Common Questions 2026**
+**Fishing FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/fishing/faq/
 Last Updated: 2026-12-23
 
-Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions answered... Bridger Western Fishing FAQ Fishing FAQ Common Questions & Answers Everything you need to know about fishing, Arrow Shards, Golden Bass, and Moola farming in Ridge B Valley. Frequently Asked Questions 📊 Drop Rates & Probabilities What is the Arrow Shard drop rate? The official Trello lists Arrow Shards at 0.1–0.2% per fishing cast (Legendary rarity). That is roughly 1 in 500 to 1 in 1,000 casts on average at ...
+Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions answered... Bridger Western Fishing FAQ Fishing FAQ Common Questions & Answers Everything you need to know about fishing, Arrow Shards, Golden Bass, and Moola farming in Ridge B Valley. Frequently Asked Questions 📊 Drop Rates & Probabilities What is the Arrow Shard drop rate? The official Trello lists Arrow Shards at 0.1–0.2% per fishing cast (Legendary rarity). This means approximately 1 in 1000 fishing attempts will yi...
 
 ---
 
-**Fishing Guide - Arrow Shards, Golden Bass & Drops 2026**
+**Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards**
 URL: https://bridgerwestern.cc/fishing/
 Last Updated: 2026-12-22
 
-Fishing Guide – Arrow Shards, Golden Bass & Drops 2026 Cast your line, reel in fortune... Bridger Western Fishing Database Bridger Western Fishing Complete Guide & Drop Rates Master fishing mechanics, Arrow Shard farming (0.1–0.2%), Golden Bass hunting (currently 1,500 Moola; intended 15,000 later), and all drop rates for Ridge B Valley. On This Page ▾ On This Page Fishing Basics 🎣 Getting Started Location: Tackle Bait | Fishing Goods • Fishing Rod: 150 Moola • Bait: 10 Moola How to Fish: Equip fishing rod near water Click and hold ...
+Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards Cast your line, reel in fortune... Bridger Western Fishing Database Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass &amp; Arrow Shards Fishing in Bridger Western uses a rarity pull table: the official Fishing Rod card lists Legendary at 0.2% without bait and 0.4% with bait, and Legendary pulls award either a Golden Bass or an Arrow Shard. The Arrow Shards card separately lists a 0.1–0.2% Legendary range. G...
 
 
 ### Guides Section
 
-**Bridger Western Appearance 2026 - Names, Faces &amp; Hats**
+**Bridger Western Appearance 2026 – Names, Faces & Hats**
 URL: https://bridgerwestern.cc/guides/appearance/
 Last Updated: 2026-12-22
 
@@ -151,7 +151,7 @@ Bridger Western Appearance 2026 – Names, Faces &amp; Hats Home → Guides → 
 URL: https://bridgerwestern.cc/guides/beginner-guide/
 Last Updated: 2026-12-23
 
-Direct Answer: to start in Bridger Western, create a character with an alignment and spawn point — gender, alignment and spawn are chosen at creation, while name and appearance are random. This wiki's editorial pick is Outlaw with the Red Corner spawn: Outlaws can choose five spawns across the map and throw three Dynamites per throw, while Inlaws choose Ridge B. County or Digsite and get slight Lasso auto-tracking. Buy a Fishing Rod (150 Moola) and Bait (10 Moola) at Tackle Bait, fish at any water source (0.2% Legendary, 0.4% with bait), and sell common fish. At Horse Stables (Main Town or Outlaw Camp), horses cost 150 to around 1,500 Moola with a 20 Moola reroll and 800+ Moola as Trello's ideal range; in the Swamp the Mud Witch handles cards, and humans get a free choice of 1 of 3 at Tier 2, Tier 3 and completing Tier 3 at 350 EXP, with a current max of 6 cards. Last verified 2026-12-23 against official Trello.
+Bridger Western Beginner Guide – Start Here 2026 Home → Guides → Beginner Guide Bridger Western Beginner Guide Complete Beginner Guide Start Here – Step by Step Bridger Western beginner guide: create a character, choose Outlaw or Inlaw, pick a spawn, buy a rod (150 Moola) and bait (10 Moola), fish (Legendary 0.2%, 0.4% with bait), upgrade a horse (150–1,500 Moola), and get free cards at Tier 2 and Tier 3. ⌨️ Controls Guide → On This Page ▾ On This Page Direct Answer To start in Bridger Western ,...
 
 ---
 
@@ -159,61 +159,77 @@ Direct Answer: to start in Bridger Western, create a character with an alignment
 URL: https://bridgerwestern.cc/guides/bosses/
 Last Updated: 2026-12-23
 
-Direct Answer: Moe Wolff is one of three Update 2.0 event encounters and is linked to Vampire obtainment. Using a Meteor Shard in Moe's arena adjacent to Ridge B. County can also spawn Brulaques or Thriller Night at a listed 33% chance. Other Trello events include Train Robbery, It Blooms, True Man and Bank Robberies. Meteor Shard bosses reward everyone present with their own chest containing 1–2 Roka seeds (max 3 across all chests combined). Last verified 2026-12-23 against official Trello.
+Bridger Western Bosses 2026 – Moe Wolff, Events &amp; Raids Home → Guides → Bosses & Events Bridger Western Guide Bosses &amp; Events Moe Wolff, Robberies &amp; Server Events Bridger Western bosses and events from official Trello: Moe Wolff, Brulaques, Thriller Night, Train Robbery, It Blooms, True Man and Bank Robberies. On This Page ▾ On This Page Direct Answer Moe Wolff is one of three Update 2.0 event encounters and is linked to Vampire obtainment . Using a Meteor Shard in Moe's arena adjace...
 
 ---
 
-**Cantus Cleric Bridger Western 2026 - Hymnal School Notes**
-URL: https://bridgerwestern.cc/guides/cleric/cantus/
+**Bridger Western Brewing Guide – Tea Recipes & All Leaves 2026**
+URL: https://bridgerwestern.cc/guides/brewing/
 Last Updated: 2026-12-22
+
+Bridger Western Brewing Guide – Tea Recipes &amp; All Leaves 2026 Home → Guides → Brewing Bridger Western Guide Brewing Tea Recipes &amp; All Leaf Locations Complete Bridger Western brewing guide: all 6 tea recipes, 6 tea leaf locations, kettle locations, and Portable Tea Kettle from FAUX: Tea Time card. Official Trello data 2026. On This Page ▾ On This Page Quick Answer Brewing in Bridger Western lets you make 6 types of tea using plants found across the map. Find a campsite kettle, hold a tea ...
+
+---
+
+**Bridgmas 2026 Bridger Western – Santa Tasks & Advent Calendar**
+URL: https://bridgerwestern.cc/guides/bridgmas-2026/
+Last Updated: 2026-12-23
+
+Bridgmas 2026 Bridger Western – Santa Tasks &amp; Advent Calendar Home → Guides → Bridgmas 2026 Bridger Western Event Guide Bridgmas 2026 Santa Tasks &amp; Advent Calendar Bridgmas 2026 in Bridger Western: talk to Santa in Ridge B. County, complete three tasks, then claim the day's Advent Calendar reward (December 22: 1 random emote + 2,500 Moola). On This Page ▾ On This Page Direct Answer Bridgmas 2026 is Bridger Western’s December event, listed on the official Trello in three cards: Santa , Ad...
+
+---
+
+**Cantus Cleric Bridger Western 2026 – Hymnal School Notes**
+URL: https://bridgerwestern.cc/guides/cleric/cantus/
+Last Updated: 2026-12-25
 
 Cantus Cleric Bridger Western 2026 – Hymnal School Notes Home → Guides → Cleric → Cantus The Hymnal card is still blank. Bridger Western Cleric School Cantus Hymnal What Official Trello Currently Lists The Hymnal | Cantus Trello card currently has an empty description. This page records only Cantus facts written on the other Cleric Alignment cards. Known notes Cleric hub On This Page ▾ On This Page Quick Answer The official Hymnal | Cantus card has no written spell list. Other Cleric Trello card...
 
 ---
 
-**Ignis Cleric Bridger Western 2026 - Fire Alchemy Guide**
+**Ignis Cleric Bridger Western 2026 – Fire Alchemy Guide**
 URL: https://bridgerwestern.cc/guides/cleric/ignis/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-25
 
 Ignis Cleric Bridger Western 2026 – Fire Alchemy Guide Home → Guides → Cleric → Ignis No fire array in the rain. Bridger Western Cleric School Ignis Fire Glove N’ Lighter Flames &amp; Gas Fire is cast with Glove N’ Lighter. No fire array can be cast in the rain, and some spells only take hold of someone already burning. Sparks Wrath On This Page ▾ On This Page Quick Answer Ignis is the Cleric Fire school, cast with Glove N’ Lighter . Fire arrays cannot be cast in the rain. Ore changes flame colo...
 
 ---
 
-**Cleric Bridger Western 2026 – Alchemy Alignment Guide & Updates**
+**How to Get Cleric in Bridger Western (2026) – Alchemy Alignment Guide**
 URL: https://bridgerwestern.cc/guides/cleric/
 Last Updated: 2026-12-25
 
-Cleric Bridger Western 2026 – Alchemy Alignment Guide Home → Guides → Cleric For the sake of the Clergy. Bridger Western Alignment Cleric Alchemy Alignment, Casting &amp; Schools Cleric is a Bridger Western alignment that casts alchemy by drawing array patterns. Official Trello lists one carried weapon, no specialties, and four schools. Cleric rules How to join On This Page ▾ On This Page Quick Answer Cleric is a Bridger Western alignment. You carry only one weapon, take no specialties, and keep...
+How to Get Cleric in Bridger Western (2026) – Alchemy Alignment Guide Home → Guides → Cleric For the sake of the Clergy. Bridger Western Alignment Cleric How to Get &amp; Alchemy Casting Guide How to become a Cleric in Bridger Western: win the Cleric NPC quest, then cast alchemy by drawing array patterns. One carried weapon, no specialties, four schools (Terra, Ignis, Nihil, Cantus). Official Trello. Updated December 25, 2026 with the latest Cleric Alignment board activity and Ranked ranks. Cler...
 
 ---
 
-**Nihil Cleric Bridger Western 2026 - Deconstruction Guide**
+**Nihil Cleric Bridger Western 2026 – Deconstruction Guide**
 URL: https://bridgerwestern.cc/guides/cleric/nihil/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-25
 
 Nihil Cleric Bridger Western 2026 – Deconstruction Guide Home → Guides → Cleric → Nihil Take apart what they fight with. Bridger Western Cleric School Nihil Deconstruction Taboo Counters &amp; Equipment Breaks Deconstruction is cast with Taboo. It takes apart what enemies fight with for a while, even another Cleric’s Clockwork Arm. Duration depends on the array. Counter Flash Kick On This Page ▾ On This Page Quick Answer Nihil is the Cleric Deconstruction school, cast with Taboo . Official Trell...
 
 ---
 
-**Cleric Obtainment Bridger Western 2026 - Order Quest**
+**Cleric Obtainment Bridger Western 2026 – Order Quest**
 URL: https://bridgerwestern.cc/guides/cleric/obtainment/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-25
 
-Direct Answer: to become a Cleric in Bridger Western, speak to the Cleric NPC and return after each instruction — put down 8 undead or vampire players, pray at the 3 Order shrines, craft the Order’s Rosary (1x Gold Leaf, 2x Silver Wire, 1x Wood), then beat one of the Order in the arena. The shrines are the Hymnal Shrine in Death Valley, the Ignis Shrine in Ghost Town and the Terra Shrine in Greenlands; dialogue teleports you into the arena and a loss can be retried. Official Trello lists the Cleric NPC’s location as ???. Joining grants Tier 1 and the first card, with Devotion and Mastery driving everything after that. Last verified 2026-12-23 against official Trello.
+Cleric Obtainment Bridger Western 2026 – Order Quest Home → Guides → Cleric → Obtainment Speak to the Cleric NPC. Bridger Western Cleric How to Become a Cleric Order Quest, Shrines &amp; Rosary Official Trello lists the Cleric NPC quest: undead or vampire players, three Order shrines, the Order’s Rosary, and an Order arena fight. Quest steps Shrine locations On This Page ▾ On This Page Direct Answer To become a Cleric , speak to the Cleric NPC and return to him after each instruction: put down 8...
 
 ---
 
-**Cleric Progression Bridger Western 2026 - Cards &amp; Devotion**
+**Cleric Progression Bridger Western 2026 – Cards & Devotion**
 URL: https://bridgerwestern.cc/guides/cleric/progression/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-25
 
 Cleric Progression Bridger Western 2026 – Cards &amp; Devotion Home → Guides → Cleric → Progression Card Earned. Kneel with meaning. Bridger Western Cleric Cleric Progression Cards, Mastery, Devotion &amp; Truth Use Meaning to kneel before the Gate of Truth in The Boundary. Cards unlock moves, Mastery makes them stronger, and Devotion is what lets you obtain both. Card unlocks Devotion farms On This Page ▾ On This Page Quick Answer Fledgling Clerics start at Tier 1 with every move locked except ...
 
 ---
 
-**Terra Cleric Bridger Western 2026 - Construction Spells**
+**Terra Cleric Bridger Western 2026 – Construction Spells**
 URL: https://bridgerwestern.cc/guides/cleric/terra/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-25
 
 Terra Cleric Bridger Western 2026 – Construction Spells Home → Guides → Cleric → Terra Walls, pillars, steel. Bridger Western Cleric School Terra Construction Transmutation Walls, Pillars &amp; Blades Construction is cast with Transmutation. It raises walls and pillars and shapes metal into weapons. INFO Trello lists Terra’s rumination as Nothing. Wall The Cube On This Page ▾ On This Page Quick Answer Terra is the Cleric Construction school, cast with Transmutation . Official Trello lists Wall, ...
 
@@ -227,23 +243,15 @@ Bridger Western Controls & How to Climb Guide 2026 Home → Guides → Controls 
 
 ---
 
-**Crafting Bridger Western 2026 - Soaps, Mining &amp; Tea**
+**Bridger Western Crafting Guide – All Recipes & Materials 2026**
 URL: https://bridgerwestern.cc/guides/crafting/
 Last Updated: 2026-12-23
 
-Direct Answer: Official Trello crafting covers arrows, weapon blueprints (including the Series 1 Blueprint that unlocks 4 craftable guns), horse gear, traps, soaps, and misc items, and crafting grants EXP. Traps (wip) card effects: Bear Trap disables limbs and must be pried off; Silver/Caltrops disable the limbs of those who make contact; Padlock lets players lock a door so it cannot be opened. Last verified 2026-12-23 against official Trello.
+Bridger Western Crafting Guide – All Recipes &amp; Materials 2026 Home → Guides → Crafting Bridger Western Guide Crafting All Recipes &amp; Materials Complete crafting guide with every recipe from the official Trello: arrows, weapons, horse gear, traps, soaps, and misc items. On This Page ▾ On This Page Direct Answer Crafting in Bridger Western lets players create items from materials and grants EXP. Stations are found in several locations including the storage building beside the Ridge B. Count...
 
 ---
 
-**Bridgmas 2026 Bridger Western – Santa Tasks &amp; Advent Calendar**
-URL: https://bridgerwestern.cc/guides/bridgmas-2026/
-Last Updated: 2026-12-23
-
-Direct Answer: Bridgmas 2026 in Bridger Western centers on Santa in Ridge B. County: talk to Santa, complete three tasks, then talk to Santa again to claim the day's Advent Calendar reward. The Advent Calendar card lists Dec. 22: 1 Random Emote + 2,500 Moola. The three tasks are only shown in an image and are not transcribed, and the Stand Skins card description is blank on Trello; no event start/end window is published. Last verified 2026-12-23 against official Trello.
-
----
-
-**Enemies Bridger Western 2026 - Bandits &amp; Zombies**
+**Enemies Bridger Western 2026 – Bandits & Zombies**
 URL: https://bridgerwestern.cc/guides/enemies/
 Last Updated: 2026-12-22
 
@@ -251,7 +259,7 @@ Enemies Bridger Western 2026 – Bandits &amp; Zombies Home → Guides → Enemi
 
 ---
 
-**Bridger Western Guides FAQ - Beginner Questions 2026**
+**Bridger Western Guides FAQ – Beginner Questions 2026**
 URL: https://bridgerwestern.cc/guides/faq/
 Last Updated: 2026-12-23
 
@@ -259,7 +267,7 @@ Bridger Western Guides FAQ – Beginner Questions 2026 Home → Guides → Guide
 
 ---
 
-**Bridger Western Gamepasses 2026 - Prices &amp; Rates**
+**Bridger Western Gamepasses 2026 – Prices & Rates**
 URL: https://bridgerwestern.cc/guides/gamepasses/
 Last Updated: 2026-12-22
 
@@ -267,15 +275,23 @@ Bridger Western Gamepasses 2026 – Prices &amp; Rates Home → Guides → Gamep
 
 ---
 
-**Bridger Western Guides - Complete Beginner to Pro Guides 2026**
-URL: https://bridgerwestern.cc/guides/
+**Bridger Western Halloween 2026 – Candy, Spirit of Halloween & Skins**
+URL: https://bridgerwestern.cc/guides/halloween-2026/
 Last Updated: 2026-12-23
 
-Direct Answer: The guides hub collects beginner-to-advanced walkthroughs plus the Bridgmas 2026 event page (Santa tasks in Ridge B. County; December 22 Advent Calendar reward: 1 random emote + 2,500 Moola) and the inactive Halloween 2026 archive (Candy drops, The Spirit of Halloween recipe, Event NPCs, and all 8 Halloween Stand Skins). Last verified 2026-12-23 against official Trello.
+Bridger Western Halloween 2026 – Candy, Spirit of Halloween &amp; Skins Home → Guides → Halloween 2026 Bridger Western Event Archive Halloween 2026 Candy, Spirit of Halloween &amp; Skin Archive What the official Trello snapshot records for Halloween 2026: three cards on the inactive Halloween list, Candy drop chances, The Spirit of Halloween recipe, and all eight Halloween Stand Skins. On This Page ▾ On This Page Direct Answer Halloween 2026 is recorded on the official Trello as the inactive lis...
 
 ---
 
-**Mechanics Bridger Western 2026 - Tiers &amp; Careers**
+**Bridger Western Guides – Complete Beginner to Pro Guides 2026**
+URL: https://bridgerwestern.cc/guides/
+Last Updated: 2026-12-23
+
+Bridger Western Guides – Complete Beginner to Pro Guides 2026 Beginner to expert, we've got you covered... Bridger Western Guides Collection Bridger Western Guides Complete Tutorials & Walkthroughs Quick Answer Bridger Western Guides — tutorial walkthroughs for new players and common game systems, plus the full Beginner FAQ . Start with the Beginner Guide or browse the guide list below. Short answers: every Stand , Stand tier list , best guns , farming , and drop rates . Complete collection of g...
+
+---
+
+**Mechanics Bridger Western 2026 – Tiers & Careers**
 URL: https://bridgerwestern.cc/guides/mechanics/
 Last Updated: 2026-12-22
 
@@ -283,7 +299,63 @@ Mechanics Bridger Western 2026 – Tiers &amp; Careers Home → Guides → Mecha
 
 ---
 
-**Bridger Western Quests 2026 - Spin, C-MOON &amp; NPC Quests**
+**Bridger Western Mining Guide – Ores, Foundry & Pickaxe 2026**
+URL: https://bridgerwestern.cc/guides/mining/
+Last Updated: 2026-12-22
+
+Bridger Western Mining Guide – Ores, Foundry &amp; Pickaxe 2026 Home → Guides → Mining &amp; Metallurgy Bridger Western Guide Mining &amp; Metallurgy Pickaxe, Ores, Foundry &amp; Ore Vein Locations Complete mining guide: buy the Pickaxe at the Digsite, mine 13 resource types with the QTE mechanic, and smelt ingots and components at the Foundry. On This Page ▾ On This Page Quick Answer Mining in Bridger Western requires a Pickaxe (250 Moola from Pickaxe Girl at the Digsite). It uses a timing-base...
+
+---
+
+**Bridger Western C-MOON Quest Guide – All Steps & Requirements 2026**
+URL: https://bridgerwestern.cc/guides/quests/c-moon-quest/
+Last Updated: 2026-12-22
+
+Bridger Western C-MOON Quest Guide – All Steps &amp; Requirements 2026 Home → Guides → Quests → C-MOON Quest Bridger Western Quest Guide C-MOON Quest All Steps &amp; Requirements Complete C-MOON quest guide for Bridger Western: Whitesnake required, give Pucci 7 items, get Dio's Bone, bury it, kill 3 players nearby, survive the Green Baby. Official Trello steps. On This Page ▾ On This Page Quick Answer C-MOON Quest is granted by Pucci. You need Whitesnake, the right reputation, and Pucci's Disc. ...
+
+---
+
+**Bridger Western Can Questline – Flint Steps, Rewards & Failure 2026**
+URL: https://bridgerwestern.cc/guides/quests/can-questline/
+Last Updated: 2026-12-23
+
+Bridger Western Can Questline – Flint Steps, Rewards &amp; Failure 2026 Home → Guides → Quests → Can Questline Bridger Western Quest Guide Can Questline Flint’s Three Can Stages Flint at the Ridge B. County bridge throws a can; shoot it the required number of times before it lands. Complete stages of 3, 4 and 6 hits for +100 Moola and +30 EXP each. On This Page ▾ On This Page Direct Answer The Can Questline is given by Flint in front of the bridge at Ridge B. County . He throws a can and you mus...
+
+---
+
+**Bridger Western Deliver 10 Letters Quest – All Recipients & Reward 2026**
+URL: https://bridgerwestern.cc/guides/quests/deliver-10-letters/
+Last Updated: 2026-12-23
+
+Bridger Western Deliver 10 Letters Quest – All Recipients &amp; Reward 2026 Home → Guides → Quests → Deliver 10 Letters Bridger Western Quest Guide Deliver 10 Letters Post Boy Quest Accept the Post Boy Quest from the Bridger Post Girl, hand a letter to each of the ten recipients, then return to her for 1,000 Moola and 35 EXP. On This Page ▾ On This Page Quick Answer Deliver 10 Letters (also called the Post Boy Quest) is given by the Bridger Post Girl in the Bridger Post building at Ridge B. Coun...
+
+---
+
+**Bridger Western Deliver Mail To The Old Church Quest Guide 2026**
+URL: https://bridgerwestern.cc/guides/quests/deliver-mail-to-the-old-church/
+Last Updated: 2026-12-23
+
+Bridger Western Deliver Mail To The Old Church Quest Guide 2026 Home → Guides → Quests → Deliver Mail To The Old Church Bridger Western Quest Guide Deliver Mail To The Old Church Priest to Priest 2 Delivery Get the quest from the Priest in Greenlands Stronghold’s third building, then interact with Priest 2 at the Old Church in the Swamp. The card lists the reward as Nothing OR Moola. On This Page ▾ On This Page Direct Answer Deliver Mail To The Old Church is issued by the Priest in the Greenland...
+
+---
+
+**Bridger Western Hunt 5 Outlaws Quest – Gabriel the Jailer Guide 2026**
+URL: https://bridgerwestern.cc/guides/quests/hunt-5-outlaws/
+Last Updated: 2026-12-23
+
+Bridger Western Hunt 5 Outlaws Quest – Gabriel the Jailer Guide 2026 Home → Guides → Quests → Hunt 5 Outlaws Bridger Western Quest Guide Hunt 5 Outlaws Gabriel the Jailer’s Quest Gabriel the Jailer gives Hunt 5 Outlaws. You must be an Inlaw, kill 5 Outlaw players, then return to him. Completing it unlocks interaction with Wesley. On This Page ▾ On This Page Direct Answer Hunt 5 Outlaws is granted by Gabriel the Jailer . The requirement is to be an Inlaw : kill 5 Outlaw players , then return to G...
+
+---
+
+**Bridger Western Hunt The Vampire Quest – Flint Part 2 & Reward 2026**
+URL: https://bridgerwestern.cc/guides/quests/hunt-the-vampire/
+Last Updated: 2026-12-23
+
+Bridger Western Hunt The Vampire Quest – Flint Part 2 &amp; Reward 2026 Home → Guides → Quests → Hunt The Vampire Bridger Western Quest Guide Hunt The Vampire Second Part of Flint’s Can Quest Line After completing the final 6-hit can stage for Flint, hunt a player vampire for 500 Moola and a small amount of EXP. The card points to the ruins inside the mountains behind a little ramp. On This Page ▾ On This Page Direct Answer Hunt The Vampire is the second part of the Can Questline. After successf...
+
+---
+
+**Bridger Western Quests 2026 – Spin, C-MOON & NPC Quests**
 URL: https://bridgerwestern.cc/guides/quests/
 Last Updated: 2026-12-22
 
@@ -291,7 +363,71 @@ Bridger Western Quests 2026 – Spin, C-MOON &amp; NPC Quests Home → Guides �
 
 ---
 
-**Bridger Western Trivia 2026 - HP, Heal &amp; Damage Resist**
+**Bridger Western Road to Spin Quest – Full Guide 2026**
+URL: https://bridgerwestern.cc/guides/quests/road-to-spin/
+Last Updated: 2026-12-23
+
+Bridger Western Road to Spin Quest – Full Guide 2026 Home → Guides → Quests → Road to Spin Bridger Western Quest Guide Road to Spin Quest Full Guide &amp; All Requirements Road to Spin quest in Bridger Western: four requirements, Gyro's Battle Hardened rule (125+ kills, Tier 3), a 1 in 100 spawn roll every 90 seconds, and the Duelist's Mark in a 10-20% rare encounter. Pay 25,000 Moola. On This Page ▾ On This Page Direct Answer Road to Spin is the questline that unlocks Spin in Bridger Western, a...
+
+---
+
+**Bridger Western Salt Quest – Kill 10 Vampires & Bag of Salt 2026**
+URL: https://bridgerwestern.cc/guides/quests/salt-quest/
+Last Updated: 2026-12-23
+
+Bridger Western Salt Quest – Kill 10 Vampires &amp; Bag of Salt 2026 Home → Guides → Quests → Salt Quest Bridger Western Quest Guide Salt Quest Avenge 10 Innocent Souls Kill 10 vampire players, talk to Salt Sensei at the waterfall in the top-left corner of the map, then optionally ask for A Bag of Table Salt. On This Page ▾ On This Page Direct Answer The Salt Quest has three steps on the official card: kill 10 vampire players (“avenge 10 innocent souls by eradicating the slug monsters”), talk to...
+
+---
+
+**Bridger Western Shabon Quest – Will Zeppeli Steps & Herbs 2026**
+URL: https://bridgerwestern.cc/guides/quests/shabon-quest/
+Last Updated: 2026-12-23
+
+Bridger Western Shabon Quest – Will Zeppeli Steps &amp; Herbs 2026 Home → Guides → Quests → Shabon Quest Bridger Western Quest Guide Shabon Quest Will Zeppeli’s Shabōn Hamon Trial Give Will Zeppeli 1 Vampire Fang at the Oasis, gather 5 Undead Ashes, 5 Crocodile Fat and one of each of seven herbs, then complete the rain minigame at the Outlaw Hills pot. On This Page ▾ On This Page Direct Answer Will Zeppeli at the Oasis starts the Shabon Quest when you give him 1 Vampire Fang , obtained by killin...
+
+---
+
+**Bridger Western Sniper Quest Guide – The Professional Steps 2026**
+URL: https://bridgerwestern.cc/guides/quests/sniper-quest/
+Last Updated: 2026-12-23
+
+Bridger Western Sniper Quest Guide – The Professional Steps 2026 Home → Guides → Quests → Sniper Quest Bridger Western Quest Guide Sniper Quest The Professional’s Long-Range Quest The Professional in Greenlands asks for 5 Tonics and 3 long-range player kills from at least 350 studs. Finish the quest to unlock his reward; failing or dying sends you back to step 1. On This Page ▾ On This Page Quick Answer Sniper Quest is given by The Professional at a vantage point in Greenlands. Bring him 5 Tonic...
+
+---
+
+**Bridger Western Super Spin Quest – Ball Breaker & Tusk Act 4 Guide 2026**
+URL: https://bridgerwestern.cc/guides/quests/super-spin/
+Last Updated: 2026-12-22
+
+Bridger Western Super Spin Quest – Ball Breaker &amp; Tusk Act 4 Guide 2026 Home → Guides → Quests → Super Spin Bridger Western Quest Guide Super Spin Quest Ball Breaker &amp; Tusk Act 4 Super Spin quest guide for Bridger Western: requires max Spin mastery, kill 6 stand users, pay 15,000 Moola, complete race quest. Unlocks Ball Breaker and Tusk Act 4. Official Trello data. On This Page ▾ On This Page Quick Answer Super Spin is Gyro's second questline for Ball Breaker and Tusk users. Complete Roa...
+
+---
+
+**Bridger Western Wrecking Ball Quest – Wekapipo Steps & Prices 2026**
+URL: https://bridgerwestern.cc/guides/quests/wrecking-ball-quest/
+Last Updated: 2026-12-23
+
+Bridger Western Wrecking Ball Quest – Wekapipo Steps &amp; Prices 2026 Home → Guides → Quests → Wrecking Ball Quest Bridger Western Quest Guide Wrecking Ball Quest Wekapipo’s Secret Technique Wekapipo offers to teach his secret technique Wrecking Ball in exchange for killing six different spin users. After that you can buy Wrecking Ball for 2,000 Moola or FAUX: Wrecking Ball for 3,000 Moola. On This Page ▾ On This Page Direct Answer Wekapipo offers his “secret technique”, Wrecking Ball , in exch...
+
+---
+
+**Bridger Western Tips & Info – Spawn Locations, Trivia & Map 2026**
+URL: https://bridgerwestern.cc/guides/tips/
+Last Updated: 2026-12-22
+
+Bridger Western Tips &amp; Info – Spawn Locations, Trivia &amp; Map 2026 Home → Guides → Tips &amp; Info Bridger Western Guide Tips &amp; Info Spawn Locations, Trivia &amp; Map All spawn locations for Inlaw and Outlaw, game trivia, mini safe locations, and more. Official Trello data only. On This Page ▾ On This Page Map Labeled Map 4 (8/25/26) — displays the current map layout. Vampire Insider shares the same spawns as Wekapipo. Spawn Locations You can change your spawn point by interacting with...
+
+---
+
+**Bridger Western Tree Chopping Guide – Axe, Wood & Rokakaka 2026**
+URL: https://bridgerwestern.cc/guides/tree-chopping/
+Last Updated: 2026-12-22
+
+Bridger Western Tree Chopping Guide – Axe, Wood &amp; Rokakaka 2026 Home → Guides → Tree Chopping Bridger Western Guide Tree Chopping Axe, Wood Drops &amp; Rokakaka Tree chopping guide for Bridger Western: Lumberjack NPC location, Axe (250 Moola), wood drops, Rokakaka Seeds (2%), Wooden Stakes (5%), and Dogbane Herb from swamp trees (5%). On This Page ▾ On This Page Quick Answer Tree Chopping is a Bridger Western gathering activity. Buy an Axe from the Lumberjack NPC (behind Anthill Island, 250 ...
+
+---
+
+**Bridger Western Trivia 2026 – HP, Heal & Damage Resist**
 URL: https://bridgerwestern.cc/guides/trivia/
 Last Updated: 2026-12-22
 
@@ -299,11 +435,11 @@ Bridger Western Trivia 2026 – HP, Heal &amp; Damage Resist Home → Guides →
 
 ---
 
-**Upcoming Updates &amp; Dev Q&amp;A Notes 2026 - Bridger Western**
+**Bridger Western Upcoming & TBA – Trello TBA List & Dev Q&A Notes 2026**
 URL: https://bridgerwestern.cc/guides/upcoming/
 Last Updated: 2026-12-22
 
-Upcoming Updates &amp; Dev Q&amp;A Notes 2026 – Bridger Western Home → Guides → Upcoming / Dev Q&amp;A What was said, and on which date... Bridger Western Upcoming Notes Upcoming / Dev Q&amp;A Community Notes, Not Patch Notes Dated community transcriptions of Bridger Western developer Q&amp;As from June 7, 2026 and November 29, 2026. Use this page for planned or discussed updates. Live mechanics stay on the stand, horse, and guide pages. Latest snapshot GER page On This Page ▾ On This Page Quick...
+Bridger Western Upcoming &amp; TBA – Trello TBA List &amp; Dev Q&amp;A Notes 2026 Home → Guides → Upcoming / Dev Q&amp;A What was said, and on which date... Bridger Western Upcoming Notes Upcoming / Dev Q&amp;A Community Notes, Not Patch Notes Two dated sources kept separate: the official Trello TBA | To be added list (11 cards, no release dates) and community-transcribed Dev Q&amp;A notes from November 29, 2026 and 7/6/2026. Neither is a live patch note. Latest snapshot GER page On This Page ▾ ...
 
 ---
 
@@ -311,11 +447,11 @@ Upcoming Updates &amp; Dev Q&amp;A Notes 2026 – Bridger Western Home → Guide
 URL: https://bridgerwestern.cc/guides/vampire/
 Last Updated: 2026-12-23
 
-Direct Answer: Vampire is a Bridger Western alignment gained through Moe Wolff: hold a Meteor Shard at night in his dwelling behind Ridge B. County, help defeat Moe while dealing at least 10% or the most damage in the last 30 seconds, then interact with him again and fail the QTE struggle. You keep your Stand, throwables and money, but lose the ability to interact with most NPCs. Progression runs through the Core in the nether realm, paid for with blood vials: 3 quests at 3 vials each take you to Tier 2, 4 quests at 6 vials each to Tier 3, and 7 quests at 9 vials each to Tier 4, which totals 96 vials by arithmetic from those fees. The Blood Vials card also says "around 40 minimum", so the source conflicts and the actual full-progression budget remains unverified. Each tier-up needs a trial first, and HP climbs from 135 at Tier 1 to 160 at Tier 4 while one more move slot opens per tier. Last verified 2026-12-23 against official Trello.
+Vampire Bridger Western 2026 – Alignment, Tiers &amp; Sins Home → Guides → Vampire Bridger Western Guide Vampire Alignment, Core Progression &amp; Sins Vampire alignment in Bridger Western: Moe Wolff obtainment, Core progression, blood vials, tiers, sins, cloak, and Day Walker Tonic. On This Page ▾ On This Page Direct Answer Vampire is a Bridger Western alignment gained through Moe Wolff: hold a Meteor Shard at night in his dwelling behind Ridge B. County, help defeat Moe while dealing at least ...
 
 ---
 
-**Wildlife Bridger Western 2026 - Hunting &amp; Logging**
+**Wildlife Bridger Western 2026 – Hunting & Logging**
 URL: https://bridgerwestern.cc/guides/wildlife/
 Last Updated: 2026-12-22
 
@@ -324,11 +460,11 @@ Wildlife Bridger Western 2026 – Hunting &amp; Logging Home → Guides → Wild
 
 ### Items Section
 
-**Bridger Western Arrow Pack – Price, 5 Arrows &amp; Locations 2026**
+**Bridger Western Arrow Pack – Price, 5 Arrows & Locations 2026**
 URL: https://bridgerwestern.cc/items/arrow-pack/
 Last Updated: 2026-12-23
 
-Direct Answer: The Arrow Pack “Gives 5 arrows, costs 5 Moola” and is “For all your bow shooting needs.” It is found inside the Gun Store on a shelf and in other certain locations around the map. The Arrow Pack card does not name those other locations, print a crafting recipe, or give a respawn timer. Last verified 2026-12-23 against official Trello.
+Bridger Western Arrow Pack – Price, 5 Arrows &amp; Locations 2026 Home → Items → Arrow Pack Bridger Western Item 🏹 Arrow Pack Price, 5 Arrows &amp; Locations The Arrow Pack gives 5 arrows and costs 5 Moola. It is found inside the Gun Store on a shelf and in other certain locations around the map; the card does not name those other locations. On This Page ▾ On This Page Direct Answer The Arrow Pack “Gives 5 arrows, costs 5 Moola” and is “For all your bow shooting needs.” It is found inside the G...
 
 ---
 
@@ -336,15 +472,15 @@ Direct Answer: The Arrow Pack “Gives 5 arrows, costs 5 Moola” and is “For 
 URL: https://bridgerwestern.cc/items/clockwork-arm/
 Last Updated: 2026-12-23
 
-Direct Answer: Craft a Clockwork Arm from 2 Steel Plate, 2 Steel Spring, 3 Copper Wire, 2 Brass Ingot and 1 Zinc Ingot. It unlocks Weapon Transmutation for Terra, Ignis and Nihil (same C-shaped cast pattern), or Metronome for Hymnal. It stays on through death, slows movement 8%, and can be painted for 300 Moola in The Crucible. Last verified 2026-12-23 against official Trello.
+Clockwork Arm Bridger Western 2026 – Craft, Buffs &amp; Paint Home → Items → Clockwork Arm Bridger Western Cleric Item Clockwork Arm Craft Recipe, Buffs, Costs &amp; Paint The Clockwork Arm is Cleric equipment. Craft it at a crafting bench, keep it through death, and paint it in The Crucible for 300 Moola. On This Page ▾ On This Page Direct Answer Craft a Clockwork Arm from 2 Steel Plate, 2 Steel Spring, 3 Copper Wire, 2 Brass Ingot and 1 Zinc Ingot . It unlocks Weapon Transmutation for Terra, I...
 
 ---
 
-**Bridger Western Coin – Toss, Deflect &amp; Coin Roller Guide 2026**
+**Bridger Western Coin – Toss, Deflect & Coin Roller Guide 2026**
 URL: https://bridgerwestern.cc/items/coin/
 Last Updated: 2026-12-23
 
-Direct Answer: The Coin is obtained through the “Can you teach me that coin trick?” purchase at the General Store for $125. Click with the Coin equipped, or press E without equipping it, to toss it into the air at the cost of 10 Moola. Shooting or meleeing the Coin during the brief period while it glimmers deflects a hitscan shot to the last entity you have damaged. Picking up the dropped Coin returns 10 Moola. The Coin Roller card adds Burn, Silver Burn or Explosion to the special attack; without it, only one Coin can be used before going on cooldown. Last verified 2026-12-23 against official Trello.
+Bridger Western Coin – Toss, Deflect &amp; Coin Roller Guide 2026 Home → Items → Coin Bridger Western Item 🪙 Coin Toss, Deflect & Coin Roller Guide The General Store coin trick costs $125. Toss the Coin for 10 Moola, shoot or melee it while it glimmers to deflect a hitscan shot to the last entity you damaged, and pick it back up to recover the 10 Moola. On This Page ▾ On This Page Direct Answer The Coin is obtained through the “Can you teach me that coin trick?” purchase at the General Store fo...
 
 ---
 
@@ -352,47 +488,47 @@ Direct Answer: The Coin is obtained through the “Can you teach me that coin tr
 URL: https://bridgerwestern.cc/items/dogbane-herb/
 Last Updated: 2026-12-23
 
-Direct Answer: Dogbane Herb is a drop from swamp trees (5%), any chest (4%) and safes (3%), and the It Blooms event awards around 6–9 per bloom. Bring it to the Mud Witch in the Swamp to choose one of five offers: Wipe your Path (Stand, only if you have one), age −20 years (floor 18), 2500 Moola, Wipe your Specialty (Spin) with EXP/Tier/Mastery, or Purchase/Swap your Vessel. You can carry 20; Dogbanes can be dropped, are kept on death/leave and can be banked. Last verified 2026-12-23 against official Trello.
+Dogbane Herb Bridger Western – Drops, Mud Witch Uses &amp; Carry Limit Home → Items → Dogbane Herb Bridger Western Items Guide Dogbane Herb Drops, Mud Witch Uses &amp; Carry Limit Dogbane Herb drops from swamp trees, chests and safes, and from the It Blooms event. Bring it to the Mud Witch in the Swamp for one of five options. Official Trello lists a 20-herb carry limit and an age-regression floor of 18. On This Page ▾ On This Page Direct Answer Dogbane Herb is a drop from swamp trees (5%) , any...
 
 ---
 
-**Items FAQ - Bridger Western Common Questions 2026**
+**Items FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/items/faq/
 Last Updated: 2026-12-23
 
-Direct Answer: The Coin tosses for 10 Moola, and shooting or meleeing it while it glimmers deflects a hitscan shot to the last entity you have damaged; with the Coin Roller card it becomes a special attack (Burn 2.4 per tick for 3 ticks, Silver Burn, or Explosion 5–6), and you recover 10 Moola by picking the coin back up. Tonics heal a small amount of HP on left click, blur your screen as you drink more in a short period, cause a pass-out for ~9 seconds after 4–5 tonics, and can be thrown a short distance with R; Tonic Master applies the blur on hit. Last verified 2026-12-23 against official Trello.
+Items FAQ – Bridger Western Common Questions 2026 Home → Items → Items FAQ All your item questions answered... Bridger Western Items Help Center Items FAQ Questions & Guide Complete answers to common item questions. Get help with Dogbane herb, silver ammo, explosives, and special equipment usage. 🌿 Rare Items 💣 Combat Items Quick Navigation 🌿 Rare Items FAQ Dogbane herb, silver dagger, chest drops 💣 Combat Items FAQ Dynamite, molotov, smoke bombs, coin 🗡️ Vampire Hunting FAQ Silver ammo, wo...
 
 ---
 
-**Bridger Western Flame Arrow Pack – 10 Flame Arrows, Crafting &amp; Sources 2026**
+**Bridger Western Flame Arrow Pack – 10 Flame Arrows, Crafting & Sources 2026**
 URL: https://bridgerwestern.cc/items/flame-arrow-pack/
 Last Updated: 2026-12-23
 
-Direct Answer: The Flame Arrow Pack gives 10 flame arrows. Its card lists it in chests (rare drop) and purchasable at Moe’s Guns / Gun Store. The Crafting Station card adds the recipe: 1x Arrow Pack + 1x Molotov. The Flame Arrow Pack card does not print a Moola price or a chest drop percentage. Last verified 2026-12-23 against official Trello.
+Bridger Western Flame Arrow Pack – 10 Flame Arrows, Crafting &amp; Sources 2026 Home → Items → Flame Arrow Pack Bridger Western Item 🔥 Flame Arrow Pack 10 Flame Arrows, Crafting &amp; Sources The Flame Arrow Pack gives 10 flame arrows. It is found in chests as a rare drop, purchasable at Moe’s Guns / Gun Store, or crafted at a Crafting Station from 1x Arrow Pack + 1x Molotov. On This Page ▾ On This Page Direct Answer The Flame Arrow Pack gives 10 flame arrows . Its card lists it in chests (rare...
 
 ---
 
-**Items & Utilities - Bridger Western Complete Guide 2026**
+**Items & Utilities – Bridger Western Complete Guide 2026**
 URL: https://bridgerwestern.cc/items/
 Last Updated: 2026-12-25
 
-Direct Answer: Coin tosses for 10 Moola (press E to toss without equipping it) and deflects a hitscan shot to the last entity you damaged when shot or meleed during its glimmer; Coin Roller adds Burn (2.4/tick × 3), Silver Burn, or Explosion (5–6), and picking the coin up returns 10 Moola. Tonics heal a small amount of HP, blur vision with overuse, cause a ~9-second pass-out after 4–5 tonics, and can be thrown with R. Last verified 2026-12-23 against official Trello.
+Items & Utilities – Bridger Western Complete Guide 2026 Home → Items & Utilities Consumables, throwables, and utilities... Bridger Western Items Database Items & Utilities Complete Guide Master all items and utilities in Ridge B Valley. Consumables, throwables, special equipment, and vampire-hunting tools. Quick Answer Bridger Western Items — a complete index of consumables, utilities, crafting materials, and gathering drops. Every item page lists drop location, usage, and trade value. Browse th...
 
 ---
 
-**Bridger Western Lasso – Price, Grab &amp; 2x Bounty Arrest Guide 2026**
+**Bridger Western Lasso – Price, Grab & 2x Bounty Arrest Guide 2026**
 URL: https://bridgerwestern.cc/items/lasso/
 Last Updated: 2026-12-23
 
-Direct Answer: The Lasso costs $150 at the General Store. Hold to throw it farther. Using M2 with the Lasso over a knocked body grabs them for 30 seconds or until you get ragdolled. If you take a grabbed player to the Jailer NPC, they are put in jail and you receive 2x the rewards attached to their bounty poster. On the Jailer card, bounties require a Bounty Poster, are Inlaw-only, and target outlaws with a bounty of 100 Moola or more. Last verified 2026-12-23 against official Trello.
+Bridger Western Lasso – Price, Grab &amp; 2x Bounty Arrest Guide 2026 Home → Items → Lasso Bridger Western Item 🪢 Lasso Price, Grab & 2x Bounty Arrest Guide The Lasso costs $150 at the General Store. Hold to throw farther, grab a knocked body with M2 for 30 seconds or until you are ragdolled, and deliver them to the Jailer to jail them and receive 2x the bounty poster reward. On This Page ▾ On This Page Direct Answer The Lasso costs $150 at the General Store . Hold to throw it farther. Using M2...
 
 ---
 
-**Bridger Western Meteor Shard – Meteor Shower, Boss Summon &amp; Uses 2026**
+**Bridger Western Meteor Shard – Meteor Shower, Boss Summon & Uses 2026**
 URL: https://bridgerwestern.cc/items/meteor-shard/
 Last Updated: 2026-12-23
 
-Direct Answer: The Meteor Shard is obtainable from the chest and mini-safe loot pool at the same rate as Dogbanes, and from Meteor Showers. Using it either restores missing limbs while fully healing you, or it explodes in your face and ragdolls you briefly; the card prints no probability for either outcome and does not say whether the shard is consumed. Click while holding a shard out at night in Moe Wolff’s dwelling behind Ridge B. County to summon Moe Wolff, Brulaques or Thriller Night. Moe Wolff is the most common; Brulaques and Thriller Night list 33% spawn chances on their cards, and the Bosses & Events header says all meteor shard encounters have a 33% chance that increases every time a Thriller Night isn’t spawned. The shard shines red when a summon is available, and there is a 5-minute cooldown between spawning events. Last verified 2026-12-23 against official Trello.
+Bridger Western Meteor Shard – Meteor Shower, Boss Summon &amp; Uses 2026 Home → Items → Meteor Shard Bridger Western Item ☄️ Meteor Shard Meteor Shower, Boss Summon &amp; Uses Get Meteor Shards from chests, mini-safes at the Dogbane rate, and Meteor Showers. Use one for either a full heal with missing limbs restored or an explosion and brief ragdoll, or hold it at night in Moe Wolff’s dwelling to summon Moe Wolff, Brulaques or Thriller Night. On This Page ▾ On This Page Direct Answer The Meteor...
 
 ---
 
@@ -400,7 +536,7 @@ Direct Answer: The Meteor Shard is obtainable from the chest and mini-safe loot 
 URL: https://bridgerwestern.cc/items/pickaxe/
 Last Updated: 2026-12-23
 
-Direct Answer: To get the Pickaxe in Bridger Western, buy it from Pickaxe Girl at the Digsite for 250 Moola. Official Trello says mining uses a timing-based QTE: hit the small green area 3 times in a row to mine the entire vein perfectly; otherwise you get only 1 ore. The Pickaxe card lists 13 mineable resources — Rock, Sandstone, Coal, Copper Ore, Iron Ore, Zinc Ore, Sulfur, Silver Ore (sort of rare), Cobalt Ore, Palladium Ore (really rare), Gold Ore, Zicardite (0.02%) and Meteor during Meteor Showers. Smelting is done at the Foundry, not at Flint the Blacksmith; Flint is in front of Ridge B. County near the bridge by the train stop and handles repairs and the Can Questline. Last verified 2026-12-23 against official Trello.
+Bridger Western Pickaxe – Price, 13 Ores, QTE &amp; Smelting Guide 2026 Home → Items → Pickaxe Bridger Western Items Guide Bridger Western Pickaxe Price, QTE Mining, Ores &amp; Smelting Buy the Pickaxe from Pickaxe Girl at the Digsite for 250 Moola. Official Trello says hitting the small green area 3 times in a row mines an entire vein perfectly; otherwise you get only 1 ore. The card lists 13 mineable resources, from Rock to Zicardite (0.02%) and a Meteor during Meteor Showers, and smelting is ...
 
 ---
 
@@ -408,15 +544,15 @@ Direct Answer: To get the Pickaxe in Bridger Western, buy it from Pickaxe Girl a
 URL: https://bridgerwestern.cc/items/rokakaka-fruit/
 Last Updated: 2026-12-23
 
-Direct Answer: Rokakaka Fruit is a two-player Split item. Click another player to prompt them to optionally Split the Rokakaka with you, which performs all at once: equalize your ages, swap 1–2 cards, trade Stands, and a 3% chance to turn base Stands into a random shiny variant when trading. Both players must be Tier 3 and possess a Stand. Rokakakas cannot be dropped, are kept on death/leave, can be banked, and you can carry 10 (only 10 will save). Last verified 2026-12-23 against official Trello.
+Rokakaka Fruit Bridger Western – Split, Stand Trade &amp; Seeds Guide Home → Items → Rokakaka Fruit Bridger Western Special Item Rokakaka Fruit Split, Stand Trade &amp; Seeds Guide Rokakaka Fruit lets two Tier 3 players who both have a Stand Split it to equalize ages, swap 1–2 cards and trade Stands, with a 3% chance to turn a base Stand into a random shiny variant when trading. Grow more from Rokakaka Seeds planted in Grasslands. On This Page ▾ On This Page Direct Answer Rokakaka Fruit is a two...
 
 ---
 
-**Bridger Western Salt &amp; Bag of Table Salt – Pile, Splash &amp; Refill Guide 2026**
+**Bridger Western Salt & Bag of Table Salt – Pile, Splash & Refill Guide 2026**
 URL: https://bridgerwestern.cc/items/salt/
 Last Updated: 2026-12-23
 
-Direct Answer: Salt costs $25 at the General Store, refills 1/4 of the salt gauge for A Bag of Table Salt, and you can carry 8 Salt in your inventory. A Bag of Table Salt is granted by Salt Sensei after the Salt Quest (kill 10 vampire players, talk to Salt Sensei, optional “Ask for a bag of salt”). M1 pours a salt pile at your cursor; shooting the pile with a silver bullet twice explodes it and adjacent piles, dealing moderate damage with bonus damage to vampires and covering them in salt. M2 performs a salt splash: little damage, but each swipe covers vampires in salt, and an affected vampire explodes when hit with silver while suffering blurred vision and blood drain. Last verified 2026-12-23 against official Trello.
+Bridger Western Salt &amp; Bag of Table Salt – Pile, Splash &amp; Refill Guide 2026 Home → Items → Salt & Bag of Table Salt Bridger Western Item 🧂 Salt &amp; A Bag of Table Salt Pile, Splash & Refill Guide Salt costs $25 at the General Store, refills 1/4 of the Bag of Table Salt gauge, and you can carry 8. Get the bag from Salt Sensei after the Salt Quest, pour piles with M1, and cover vampires with M2 salt splash. On This Page ▾ On This Page Direct Answer Salt costs $25 at the General Store , ...
 
 ---
 
@@ -424,49 +560,56 @@ Direct Answer: Salt costs $25 at the General Store, refills 1/4 of the salt gaug
 URL: https://bridgerwestern.cc/items/silver-dagger/
 Last Updated: 2026-12-23
 
-Direct Answer: The Silver Dagger drops from chests with an unknown current rate and from safes with a 1% chance. It slashes forward, takes stamina, deals 8 base damage and already does double damage to vampires (16 per swing). It leaves silver fire on vampires but only damages humans; pressing M2 performs a forward grab and shank before kicking the target away, listed as 28 damage total. The official card says it deals no damage in timestop. Last verified 2026-12-23 against official Trello.
+Bridger Western Silver Dagger – Drop Rate, 8/16 Damage &amp; Grab Guide 2026 Home → Items → Silver Dagger Bridger Western Items Guide Bridger Western Silver Dagger Drop Rate, Damage &amp; Grab Guide The Silver Dagger drops from chests at an unknown rate and from safes at 1%. It deals 8 base damage, already does double damage to vampires, leaves silver fire on vampires, and its M2 grab deals 28 damage in total. Official Trello says it deals no damage in timestop. On This Page ▾ On This Page Direc...
 
 ---
 
-**Bridger Western Steel Wireset – Recipe, Controls &amp; Cards 2026**
+**Bridger Western Stand Discs – Pucci Free Disc & 500 Robux Storage Guide 2026**
+URL: https://bridgerwestern.cc/items/stand-discs/
+Last Updated: 2026-12-23
+
+Bridger Western Stand Discs – Pucci Free Disc &amp; 500 Robux Storage Guide 2026 Home → Items → Stand Discs Bridger Western Item 💿 Stand Discs Pucci Free Disc &amp; 500 Robux Storage Guide Stand storage discs are permanent and become empty after a character wipe. Obtain one free from Pucci in exchange for three Arrow Shards, or buy one for 500 Robux. Use a disc to transfer or swap your current Stand and its skin into the disc. On This Page ▾ On This Page Direct Answer The Stand Discs card says ...
+
+---
+
+**Bridger Western Steel Wireset – Recipe, Controls & Cards 2026**
 URL: https://bridgerwestern.cc/items/steel-wireset/
 Last Updated: 2026-12-23
 
-Direct Answer: The Steel Wireset is obtained via crafting: 2x Steel Rod, 2x Steel Spring and 1x Copper Wire, per the Crafting Station card. The Outlaw Camp Dealer also sells it for 350 Moola. Click to place the wire’s origin, then click again to send it toward your cursor. The Silver Wireset card gives the Steel Wireset the ability to apply silver burn / silver damage to vampires, and its note says the 15 to 7.5 damage reduction downside was removed in the November 21, 2026 update. Right-clicking is tied to the Twenty Meter Radius Steel card. Last verified 2026-12-23 against official Trello.
+Bridger Western Steel Wireset – Recipe, Controls &amp; Cards 2026 Home → Items → Steel Wireset Bridger Western Item 🧵 Steel Wireset Recipe, Controls &amp; Cards Craft the Steel Wireset with 2 Steel Rod, 2 Steel Spring and 1 Copper Wire, or buy it from the Outlaw Camp Dealer for 350 Moola. Click once for the origin, click again toward your cursor; Silver Wireset adds silver burn and Twenty Meter Radius Steel enables right-click. On This Page ▾ On This Page Direct Answer The Steel Wireset is obta...
 
 ---
 
-**Bridger Western Wooden Stake – Crafting, Drop Rates &amp; Effect 2026**
+**Bridger Western Wooden Stake – Crafting, Drop Rates & Effect 2026**
 URL: https://bridgerwestern.cc/items/wooden-stake/
 Last Updated: 2026-12-23
 
-Direct Answer: The Wooden Stake has four listed sources: crafting (1x Wood + a Silver Dagger or Poaching Blade, not consumed), buying from The Vampire Insider for 100 Moola, a 5% chance from pine trees, or spawning in with one via the Seasoned Hunter card. A stabbed vampire keeps the stake in them for ~10 seconds or until they pull it out, and it burns them while it is in them. The card says it can hit humans for abysmal damage. Last verified 2026-12-23 against official Trello.
+Bridger Western Wooden Stake – Crafting, Drop Rates &amp; Effect 2026 Home → Items → Wooden Stake Bridger Western Item 🪵 Wooden Stake Crafting, Drop Rates &amp; Effect Craft a Wooden Stake with 1 Wood and a Silver Dagger or Poaching Blade (not consumed), buy one from The Vampire Insider for 100 Moola, get a 5% chance from pine trees, or spawn with one using the Seasoned Hunter card. On This Page ▾ On This Page Direct Answer The Wooden Stake has four listed sources: crafting ( 1x Wood + a Silver...
 
----
 
 ### Locations Section
 
-**Bridger Western Bank – Storage Limit 15 &amp; 30, Universal Slots 2026**
+**Bridger Western Bank – Storage Limit 15 & 30, Universal Slots 2026**
 URL: https://bridgerwestern.cc/locations/bank/
 Last Updated: 2026-12-23
 
-Direct Answer: The Bank lets you store guns, utilities, items, etc. in the bank’s storage, which helps you alternate between gear instead of repurchasing because you can carry at most 2 guns and 4 utilities on your person. The storage limit is 15 items, and the card says it can be increased to 30 by buying a certain gamepass. Bank slots are universal and save across character slots; the Character Slots card also says bank storage is universal across all slots. Last verified 2026-12-23 against official Trello.
+Bridger Western Bank – Storage Limit 15 &amp; 30, Universal Slots 2026 Home → Locations → Bank Bridger Western Location Bank Storage Limits &amp; Universal Slots Official Trello Bank facts: hold guns, utilities and items; max 15 stored items, increased to 30 by buying a certain gamepass; bank slots are universal and save across character slots. On This Page ▾ On This Page Direct Answer The Bank lets you store guns, utilities, items, etc. in the bank’s storage, which helps you alternate between g...
 
 ---
 
-**Bridger Western Barbershop – Hair, Beard &amp; Shave Prices 2026**
+**Bridger Western Barbershop – Hair, Beard & Shave Prices 2026**
 URL: https://bridgerwestern.cc/locations/barbershop/
 Last Updated: 2026-12-23
 
-Direct Answer: The Barbershop lets you select your character’s hair. Official Trello prices are Style $25, Color $15, Beard $30 and Shave $15; the card notes that shave removes the beard. Last verified 2026-12-23 against official Trello.
+Bridger Western Barbershop – Hair, Beard &amp; Shave Prices 2026 Home → Locations → Barbershop Bridger Western Location Barbershop Hair, Beard &amp; Shave Prices Official Trello Barbershop facts: Style $25, Color $15, Beard $30, Shave $15; shave removes the beard. On This Page ▾ On This Page Direct Answer The Barbershop lets you select your character’s hair. Official Trello prices are Style $25 , Color $15 , Beard $30 and Shave $15 ; the card notes that shave removes the beard . Quick Answer Wha...
 
 ---
 
-**Bridger Western Bounty Board – Location, Refresh &amp; Tracking 2026**
+**Bridger Western Bounty Board – Location, Refresh & Tracking 2026**
 URL: https://bridgerwestern.cc/locations/bounty-board/
 Last Updated: 2026-12-23
 
-Direct Answer: The Bounty Board is found by the train station of Ridge B. County and refreshes occasionally. Accept Outlaw bounties by clicking on their respective posters; those posters also double as trackers that tell you the location of your bounty every 10 or so seconds. The Jailer card connects the board to arrests: you need a Bounty Poster from a Bounty Board, only Inlaws can do bounties, and targets need a bounty of at least 100 Moola. Last verified 2026-12-23 against official Trello.
+Bridger Western Bounty Board – Location, Refresh &amp; Tracking 2026 Home → Locations → Bounty Board Bridger Western Location Bounty Board Bounty Posters &amp; Tracking Official Trello Bounty Board facts: found by the Ridge B. County train station, refreshes occasionally, click posters to accept Outlaw bounties, and accepted posters track the bounty every 10 or so seconds. On This Page ▾ On This Page Direct Answer The Bounty Board is found by the train station of Ridge B. County and refreshes oc...
 
 ---
 
@@ -474,31 +617,31 @@ Direct Answer: The Bounty Board is found by the train station of Ridge B. County
 URL: https://bridgerwestern.cc/locations/crucible/
 Last Updated: 2026-12-23
 
-Direct Answer: The Crucible is the Cleric location reached with Divine Ascent. The Crucible Trello card only says "Accessed by using divine ascension"; the Cleric INFO card says Divine Ascent carries you to The Crucible. Current public cards confirm two uses there: Clockwork Arm colour customisation and painting the arm for 300 Moola. Specialty Quests lists Deacon Hollis, Vesper, Cantor Aurelio and The Arbiter, but does not say which of them are in The Crucible. Last verified 2026-12-23 against official Trello.
+The Crucible Bridger Western 2026 – Divine Ascent Access Home → Locations → The Crucible Bridger Western Cleric Location The Crucible Divine Ascent &amp; Clockwork Arm Paint The Crucible Trello card says it is accessed by using Divine Ascent. INFO Trello calls the same travel Divine Ascent and says it carries you to The Crucible. On This Page ▾ On This Page Direct Answer The Crucible is the Cleric location reached with Divine Ascent . The Crucible Trello card only says "Accessed by using divine ...
 
 ---
 
-**Locations FAQ - Bridger Western Common Questions 2026**
+**Locations FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/locations/faq/
 Last Updated: 2026-12-23
 
-Direct Answer: The Bank stores guns, utilities, and items with a 15-item limit (30 with a certain gamepass) and universal slots saved across slots; you can carry 2 guns and 4 utilities on your person. The Gun Store is in Main Town with Chia selling 14 listed weapons and the Series 1 Blueprint unlocking 4 craftable guns. Tailor | Seamster charges 15 Moola for shirt or pants, 30 for a matching outfit, and 30 for an accessory (limit 2), and outfits can be saved and loaded. Last verified 2026-12-23 against official Trello.
+Locations FAQ – Bridger Western Common Questions 2026 Your location questions answered... Bridger Western Locations FAQ Locations FAQ Common Questions & Answers Everything you need to know about NPCs, shops, and services in Ridge B Valley. Frequently Asked Questions Mud Witch --> 🧙 Mud Witch Where is the Mud Witch? Location: Swamp area (Mud Witch's Hut) The Mud Witch is located in the Swamp region of the map. Look for her hut in the swampy terrain. What does the Mud Witch do? The Mud Witch offe...
 
 ---
 
-**Bridger Western General Store – Prices, Coin Trick &amp; Advanced Poncho 2026**
+**Bridger Western General Store – Prices, Coin Trick & Advanced Poncho 2026**
 URL: https://bridgerwestern.cc/locations/general-store/
 Last Updated: 2026-12-23
 
-Direct Answer: The General Store sells gear and utility items for fixed Moola prices: Lasso $150, Poncho $250, Advanced Poncho (Blueprint), Cowboy Hat $125, Lantern $80, Banjo $150 and a Coin trick for $125. Sold around the interior of the store are Knives x15 for $8 and Salt for $25. The Hat Vendor card calls it Coyote General Store and says the Hat Vendor stands outside it, rolling hat appearance for 150 Moola; the Seamstress inside the Tailor Shop handles Advanced Ponchos. Last verified 2026-12-23 against official Trello.
+Bridger Western General Store – Prices, Coin Trick &amp; Advanced Poncho 2026 Home → Locations → General Store Bridger Western Location General Store Gear, Stock &amp; Coin Trick Prices Official Trello General Store facts: Lasso $150, Poncho $250, Cowboy Hat $125, Lantern $80, Banjo $150, Coin trick $125, Knives x15 $8 and Salt $25 around the interior, with Advanced Poncho listed under Blueprint. On This Page ▾ On This Page Direct Answer The General Store sells gear and utility items for fixed M...
 
 ---
 
-**Bridger Western Gun Store – Chia, Weapon Prices &amp; Series 1 Blueprint 2026**
+**Bridger Western Gun Store – Chia, Weapon Prices & Series 1 Blueprint 2026**
 URL: https://bridgerwestern.cc/locations/gun-store/
 Last Updated: 2026-12-23
 
-Direct Answer: The Gun Store is found at the main town and sells most of the guns currently in the game; speak to Chia to discuss purchases. Official Trello lists 14 weapons with fixed prices from Taurus .357 and Colt Navy at $129 each up to the Coin Gun at $4999. Chia also hands over the Series 1 Blueprint: talk to him, select the top option, and fetch materials for him to be granted the item, which unlocks the four SERIES-1 gun blueprints. The card does not publish the exact material quantities. Last verified 2026-12-23 against official Trello.
+Bridger Western Gun Store – Chia, Weapon Prices &amp; Series 1 Blueprint 2026 Home → Locations → Gun Store Bridger Western Location Gun Store Chia, Weapon Prices &amp; Series 1 Blueprint Official Trello Gun Store facts: found at the main town, speak to Chia, 14 listed weapons from $129 to $4999, and the Series 1 Blueprint exchange that unlocks four SERIES-1 gun blueprints. On This Page ▾ On This Page Direct Answer The Gun Store is found at the main town and sells most of the guns currently in th...
 
 ---
 
@@ -506,7 +649,7 @@ Direct Answer: The Gun Store is found at the main town and sells most of the gun
 URL: https://bridgerwestern.cc/locations/gyro/
 Last Updated: 2026-12-23
 
-Direct Answer: Gyro is a spawning NPC in Bridger Western. After you finish Road to Spin, he sells Spin for 25,000 Moola. Only one Gyro exists per server. Official Trello lists a 1/100 spawn chance every 90 seconds, a server-wide message, and a 5 minute despawn. He refuses the quest if you are above 40 years old or are not Battle Hardened (at least 125 kills, Tier 3, 15+ highest killstreak). Last verified 2026-12-23 against official Trello.
+Gyro Bridger Western 2026 – Spin NPC Spawn &amp; Quest Home → Locations → Gyro Bridger Western NPC Gyro Spin NPC Spawn &amp; Road to Spin Gyro is the spawning NPC who sells Spin for 25,000 Moola after you finish his Road to Spin requirements. Official Trello lists one Gyro per server and a 5 minute despawn. On This Page ▾ On This Page Direct Answer Gyro is a spawning NPC in Bridger Western. After you finish Road to Spin , he sells Spin for 25,000 Moola . Only one Gyro exists per server. Official...
 
 ---
 
@@ -514,19 +657,19 @@ Direct Answer: Gyro is a spawning NPC in Bridger Western. After you finish Road 
 URL: https://bridgerwestern.cc/locations/horses/
 Last Updated: 2026-12-23
 
-Official Trello Horse Stables card: you spawn with a Mule (press H). Horse Stables NPCs at Main Town and Outlaw Camp offer horses for 150 to around 1,500 Moola; a reroll costs 20 Moola. Rarity per horse: Common 99.92%, LEGENDARY 0.07%, MYTHICAL 0.01% (about 1,250 rerolls on average for Legendary or better). Legendary gets 1 stat boost, Mythical 2, raising a stat past the 1.25 cap to 1.4; boosts apply to existing stats. Stats (press M): Speed, Stamina, Jump, Damage, Scale, Turn, from 0.85 to 1.25. There are no Rare or Epic horse tiers. A True Cowboy card: lasso auto-targets players on horseback, 17% more gun damage on horseback.
+Horse Guide – Legendary Odds, Stats & Stables in BW 2026 Ride across the frontier... Bridger Western Horse Database Horse Guide Legendary Odds, Stats & Stables Everything about horses in Ridge B Valley: how to get one, what each stat does, the official Legendary and Mythical odds, and where the two Horse Stables are. On This Page ▾ Direct Answer You spawn in with a Mule (press H to summon it). To get a better horse, talk to a Horse Stables NPC — official Trello shows stables at Main Town and Out...
 
 ---
 
-**Locations Guide - NPCs, Shops & Services in BW 2026**
+**Locations Guide – NPCs, Shops & Services in BW 2026**
 URL: https://bridgerwestern.cc/locations/
 Last Updated: 2026-12-23
 
-Direct Answer: Main Town holds the Gun Store (Chia; 14 weapons priced $129–$4999 plus the Series 1 Blueprint for 4 craftable guns), the Bank (15 stored items, raised to 30 by a certain gamepass; universal slots; 2 guns and 4 utilities carried), and Tailor | Seamster (shirt or pants 15, matching outfit 30, accessory 30 with limit 2; outfits can be saved and loaded). The Outlaw Camp Dealer sells Colt Ocelot (550), Huot Automatic (1150), Double Barrel Shotgun (499), throwables, and Steel Wireset (350). Last verified 2026-12-23 against official Trello.
+Locations Guide – NPCs, Shops & Services in BW 2026 Horse Stables | 🏦 Banker | ✂️ Barbershop | 👔 Tailor | ⚒️ Blacksmith | Complete NPC & Shop Guide"> Navigate the frontier... Bridger Western Locations Database Locations & NPCs Complete Guide to Shops & Services Find all NPCs, shops, and services in Ridge B Valley. Gun Store, Mud Witch , Horse Stables, Banker, and more. On This Page ▾ On This Page Quick Answer Bridger Western Locations & NPCs — shop and service locations, horse stables, boss sp...
 
 ---
 
-**Bridger Western Loot Locations 2026 - Chests, Safes &amp; Ore**
+**Bridger Western Loot Locations 2026 – Chests, Safes & Ore**
 URL: https://bridgerwestern.cc/locations/loot/
 Last Updated: 2026-12-22
 
@@ -534,15 +677,87 @@ Bridger Western Loot Locations 2026 – Chests, Safes &amp; Ore Home → Locatio
 
 ---
 
-**Bridger Western Map 2026 - World Map & Locations**
+**Bridger Western Map 2026 – World Map & Locations**
 URL: https://bridgerwestern.cc/locations/map/
 Last Updated: 2026-12-23
 
-Direct Answer: The world map covers Ridge B Valley towns, NPCs, shops, and spawn points. Main Town includes the Gun Store, Bank, and Tailor; the Outlaw Camp Dealer sells Colt Ocelot (550), Huot Automatic (1150), Double Barrel Shotgun (499), throwables, and Steel Wireset (350). Last verified 2026-12-23 against official Trello.
+Bridger Western Map 2026 – World Map & Locations Navigate Ridge B Valley... Bridger Western World Map Bridger Western Map World Map &amp; Locations World map of Ridge B Valley: towns, NPCs, shops, spawn points, and key landmarks. 🗺️ World Map 🎯 What are you looking for? Help us improve this map by telling us what you need: 🧙 NPC Locations View NPC Guide → 🏪 Shop Locations 📍 Spawn Points View Spawn Locations Guide → 🐴 Horse Stables View Horse Guide → 🥊 Red Corner Fight Club View Fight Club...
 
 ---
 
-**NPCs Guide - Bridger Western All Characters & Quests 2026**
+**Bridger Western Alignment Swapper NPC – 500 Moola Switch Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/alignment-swapper/
+Last Updated: 2026-12-23
+
+Bridger Western Alignment Swapper NPC – 500 Moola Switch Guide 2026 Home → Locations → NPCs → Alignment Swapper Bridger Western NPC Alignment Swapper Inlaw ⇄ Outlaw for 500 Moola The Alignment Swapper sits behind the Grand Hotel at Ridge B. County. Paying 500 Moola moves you from Inlaw to Outlaw or from Outlaw to Inlaw, but it resets your EXP and Tier. On This Page ▾ On This Page Overview Service: changes alignment — Inlaw to Outlaw, or Outlaw to Inlaw. Cost: 500 Moola . Penalty: resets your EXP...
+
+---
+
+**Bridger Western Arms Dealer NPC – Bank & Train Robbery Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/arms-dealer/
+Last Updated: 2026-12-22
+
+Bridger Western Arms Dealer NPC – Bank &amp; Train Robbery Guide 2026 Home → Locations → NPCs → Arms Dealer Bridger Western NPC Arms Dealer Bank &amp; Train Robbery The Arms Dealer inside the Outlaw Hideout sells Makeshift Explosives for 1,000 Moola, redeems bank robbery earnings, and unlocks train robbery missions. On This Page ▾ On This Page Overview The Arms Dealer is found inside the Outlaw Hideout . He provides the following services: Purchase Makeshift Explosives for 1,000 Moola Redeem ban...
+
+---
+
+**Bridger Western Astronomer NPC – Meteor Shard Info Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/astronomer/
+Last Updated: 2026-12-22
+
+Bridger Western Astronomer NPC – Meteor Shard Info Guide 2026 Home → Locations → NPCs → Astronomer Bridger Western NPC Astronomer Meteor Shard Info &amp; Night-Only NPC The Astronomer only appears at night on a cliff in Outlaw Hills. He informs you about Meteor Shards and their properties. Despawns at dawn. On This Page ▾ On This Page Overview Only appears at night (despawns during day). Informs you about the existence and properties of Meteor Shards . Found on a cliff in Outlaw Hills . FAQ When...
+
+---
+
+**Bridger Western Bridger Post Girl – Deliver 10 Letters Quest 2026**
+URL: https://bridgerwestern.cc/locations/npcs/bridger-post-girl/
+Last Updated: 2026-12-22
+
+Bridger Western Bridger Post Girl – Deliver 10 Letters Quest 2026 Home → Locations → NPCs → Bridger Post Girl Bridger Western NPC Bridger Post Girl Deliver 10 Letters Quest The Bridger Post Girl assigns the Post Boy Quest (Deliver 10 Letters), rewarding 1,000 Moola and 35 EXP. Found in the Bridger Post building at Ridge B. County. On This Page ▾ On This Page Overview Quest: Post Boy Quest (also called Deliver 10 Letters quest) Rewards: 1000 Moola and 35 EXP Location: Found in Bridger Post buildi...
+
+---
+
+**Bridger Western Conspicuous Vampire NPC – Vampire Cloak 2026**
+URL: https://bridgerwestern.cc/locations/npcs/conspicuous-vampire/
+Last Updated: 2026-12-23
+
+Bridger Western Conspicuous Vampire NPC – Vampire Cloak 2026 Home → Locations → NPCs → Conspicuous Vampire Bridger Western NPC Conspicuous Vampire Vampire Cloak Seller Found in the Nether Realm under the start of the bridge at spawn, the Conspicuous Vampire sells the Vampire Cloak for 2,000 Moola. On This Page ▾ On This Page Direct Answer The Conspicuous Vampire sells the Vampire Cloak (vampire poncho) for 2,000 Moola in the Nether Realm, under the start of the bridge at the spawn area reached w...
+
+---
+
+**Bridger Western Doctor NPC – Heal, Limb Repair & Definitely Medicine 2026**
+URL: https://bridgerwestern.cc/locations/npcs/doctor/
+Last Updated: 2026-12-22
+
+Bridger Western Doctor NPC – Heal, Limb Repair &amp; Definitely Medicine 2026 Home → Locations → NPCs → Doctor Bridger Western NPC Doctor Healing, Limb Repair &amp; Definitely Medicine The Doctor NPC at L.P. Haris Medical Help heals ~35 HP and repairs all lost limbs for 80 Moola (cannot be used in combat), and teaches the Definitely Medicine recipe for 750 Moola. On This Page ▾ On This Page Overview The Doctor NPC is found inside the L.P. Haris Medical Help building. He offers two services: Pay ...
+
+---
+
+**Bridger Western Flint Blacksmith NPC – Can Quest & Weapon Repair 2026**
+URL: https://bridgerwestern.cc/locations/npcs/flint/
+Last Updated: 2026-12-22
+
+Bridger Western Flint Blacksmith NPC – Can Quest &amp; Weapon Repair 2026 Home → Locations → NPCs → Flint Bridger Western NPC Flint Blacksmith &amp; Can Questline Flint the Blacksmith repairs rusted weapons for 1,500 Moola each and runs the Can Questline at the bridge in Ridge B. County. Complete all three stages to unlock the Hunt The Vampire quest. On This Page ▾ On This Page Overview Flint is the Blacksmith NPC found in front of Ridge B. County, specifically in front of the bridge near the tr...
+
+---
+
+**Bridger Western Hat Vendor NPC – Hat Reroll, Cost & Location 2026**
+URL: https://bridgerwestern.cc/locations/npcs/hat-vendor/
+Last Updated: 2026-12-23
+
+Bridger Western Hat Vendor NPC – Hat Reroll, Cost & Location 2026 Home → Locations → NPCs → Hat Vendor Bridger Western NPC Hat Vendor Hat Appearance Rerolls The Hat Vendor stands outside Coyote General Store and rolls your hat appearance for 150 Moola per roll. He is also one of the ten stops in the Deliver 10 Letters quest. On This Page ▾ On This Page Overview Service: rolls hat appearance for 150 Moola per roll. Location: outside Coyote General Store . Quest use: one of the ten letter recipien...
+
+---
+
+**Bridger Western Inconspicuous Vampire NPC – Blood Vials 2026**
+URL: https://bridgerwestern.cc/locations/npcs/inconspicuous-vampire/
+Last Updated: 2026-12-23
+
+Bridger Western Inconspicuous Vampire NPC – Blood Vials 2026 Home → Locations → NPCs → Inconspicuous Vampire Bridger Western NPC Inconspicuous Vampire Blood Vial Creation Vampires talk to the Inconspicuous Vampire in the Nether Realm to turn a full blood bar into Blood Vials for Core progression. On This Page ▾ On This Page Direct Answer The Inconspicuous Vampire creates Blood Vials for vampires in the Nether Realm, reached with the Travel tool. Your blood bar must be full or a little less , and...
+
+---
+
+**NPCs Guide – Bridger Western All Characters & Quests 2026**
 URL: https://bridgerwestern.cc/locations/npcs/
 Last Updated: 2026-12-22
 
@@ -550,11 +765,115 @@ NPCs Guide – Bridger Western All Characters & Quests 2026 Home → Locations �
 
 ---
 
-**Bridger Western Outlaw Camp Dealer – Gun &amp; Throwable Prices 2026**
+**Bridger Western Jailer NPC – Bounties, Arrests & Hunt 5 Outlaws 2026**
+URL: https://bridgerwestern.cc/locations/npcs/jailer/
+Last Updated: 2026-12-22
+
+Bridger Western Jailer NPC – Bounties, Arrests &amp; Hunt 5 Outlaws 2026 Home → Locations → NPCs → Jailer Bridger Western NPC Jailer (Gabriel) Bounties, Arrests &amp; Hunt 5 Outlaws The Jailer NPC runs the Inlaw-only bounty system. Bring in outlaws with a lasso for 2x the bounty plus a chest. Gabriel also grants the Hunt 5 Outlaws quest, which unlocks the Wesley NPC. On This Page ▾ On This Page Overview Only Inlaws can do bounties. To use the bounty system, obtain a Bounty Poster from a Bounty B...
+
+---
+
+**Bridger Western Jim Bridga NPC – Old Verse Travel & TWAU 2026**
+URL: https://bridgerwestern.cc/locations/npcs/jim-bridga/
+Last Updated: 2026-12-23
+
+Bridger Western Jim Bridga NPC – Old Verse Travel &amp; TWAU 2026 Home → Locations → NPCs → Jim Bridga Bridger Western NPC Jim Bridga Old Verse Travel Jim Bridga takes you to the old Bridger Western verse. You can only see him while TWAU is equipped. On This Page ▾ On This Page Overview Service: travel to the old Bridger Western verse. Visibility: you must have TWAU equipped to see him. How to Find Jim Bridga Equip the TWAU stand first; without it the NPC stays invisible. Once he is visible, tal...
+
+---
+
+**Bridger Western Mystic NPC – Card Shop & Worthiness Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/mystic/
+Last Updated: 2026-12-22
+
+Bridger Western Mystic NPC – Card Shop &amp; Worthiness Guide 2026 Home → Locations → NPCs → Mystic Bridger Western NPC Mystic Card Shop &amp; Vessel Worthiness The Mystic NPC lets you buy back previously used cards for 1,500 Moola and check your Vessel's worthiness. Found at N'Cantu Canyons. On This Page ▾ On This Page Overview "One person, a thousand faces. Do you wish to invoke past memories?" The Mystic is an NPC that allows you to purchase any card you've previously used on your account or ...
+
+---
+
+**Bridger Western Priest 2 NPC – Old Church in Swamp Location 2026**
+URL: https://bridgerwestern.cc/locations/npcs/priest-2/
+Last Updated: 2026-12-23
+
+Bridger Western Priest 2 NPC – Old Church in Swamp Location 2026 Home → Locations → NPCs → Priest 2 Bridger Western NPC Priest 2 Old Church Quest Receiver Priest 2 is found in the Old Church Building in the corner of the Swamp. Interact with him to complete Deliver Mail To The Old Church after accepting from the Priest in Greenlands Stronghold. On This Page ▾ On This Page Direct Answer Priest 2 is an NPC found in the Old Church Building in the corner of the Swamp . After accepting Deliver Mail T...
+
+---
+
+**Bridger Western Priest NPC – Deliver Mail To The Old Church 2026**
+URL: https://bridgerwestern.cc/locations/npcs/priest/
+Last Updated: 2026-12-23
+
+Bridger Western Priest NPC – Deliver Mail To The Old Church 2026 Home → Locations → NPCs → Priest Bridger Western NPC Priest Deliver Mail To The Old Church Quest Giver The Priest is found in the Greenlands Stronghold third building and gives Deliver Mail To The Old Church. He is not a Cleric; the quest receiver is Priest 2 at the Old Church in the Swamp. On This Page ▾ On This Page Direct Answer The Priest is an NPC found in the Greenlands Stronghold third building . He issues the quest Deliver ...
+
+---
+
+**Bridger Western Pucci NPC – Stand Disc & C-MOON Evolution 2026**
+URL: https://bridgerwestern.cc/locations/npcs/pucci/
+Last Updated: 2026-12-23
+
+Bridger Western Pucci NPC – Stand Disc &amp; C-MOON Evolution 2026 Home → Locations → NPCs → Pucci Bridger Western NPC Pucci Stand Storage Disc &amp; C-MOON Evolution Trade 3 Arrow Shards for a free Stand Storage Disc, evolve Whitesnake into C-MOON, or revert from Vampire to human. Requires Tier 3 and a stand. Located next to Moe's Guns. On This Page ▾ On This Page Overview Grants you one free Stand Storage Disc in exchange for three arrow shards. Allows you to evolve Whitesnake into C-MOON . If...
+
+---
+
+**Bridger Western Salt Sensei NPC – Salt Quest Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/salt-sensei/
+Last Updated: 2026-12-22
+
+Bridger Western Salt Sensei NPC – Salt Quest Guide 2026 Home → Locations → NPCs → Salt Sensei Bridger Western NPC Salt Sensei Salt Quest &amp; Bag of Table Salt Complete the Salt Quest (avenge 10 innocent souls by killing 10 vampires) to earn A Bag of Table Salt. Located at the waterfall in the top-left corner of the map. On This Page ▾ On This Page Overview Grants you A Bag of Table Salt after completing his assigned quest. Salt Quest: Avenge 10 innocent souls (kill 10 vampire players). Locatio...
+
+---
+
+**Bridger Western Seamstress NPC – Advanced Ponchos & Blueprint Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/seamstress/
+Last Updated: 2026-12-22
+
+Bridger Western Seamstress NPC – Advanced Ponchos &amp; Blueprint Guide 2026 Home → Locations → NPCs → Seamstress Bridger Western NPC Seamstress Advanced Ponchos &amp; Blueprints The Seamstress is inside the Tailor Shop. She rolls Advanced Ponchos using Poncho Blueprints. First poncho costs 800 Moola (no blueprint needed). Legendary Ponchos drop at 10% chance from blueprints. On This Page ▾ On This Page Overview Found inside the Tailor Shop . Allows you to roll advanced ponchos via Poncho Bluepr...
+
+---
+
+**Bridger Western The Professional NPC – Sniper Quest Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/the-professional/
+Last Updated: 2026-12-22
+
+Bridger Western The Professional NPC – Sniper Quest Guide 2026 Home → Locations → NPCs → The Professional Bridger Western NPC The Professional Sniper Quest The Professional is at a vantage point in Greenlands (middle of the right edge of the map). He assigns the Sniper Quest and grants a reward upon completion. On This Page ▾ On This Page Overview Grants you a reward after completing his assigned quest. Quest: Sniper Quest assigned by The Professional. Location: At a vantage point in Greenlands,...
+
+---
+
+**Bridger Western Vampire Insider NPC – Stakes, Silver Ammo & Crossbow 2026**
+URL: https://bridgerwestern.cc/locations/npcs/vampire-insider/
+Last Updated: 2026-12-23
+
+Bridger Western Vampire Insider NPC – Stakes, Silver Ammo &amp; Crossbow 2026 Home → Locations → NPCs → Vampire Insider Bridger Western NPC Vampire Insider Stakes, Silver Ammo &amp; Crossbow Autumn-only spawning NPC at Wekapipo's locations, selling stakes and silver ammo. Bring 4 Sunblessed Leaves to unlock the Crossbow purchase; Trello does not publish the exact despawn time. On This Page ▾ On This Page Direct Answer The Vampire Insider is an Autumn-only spawning NPC who shares Wekapipo's spawn...
+
+---
+
+**Bridger Western Vance NPC – Gang Creation Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/vance/
+Last Updated: 2026-12-22
+
+Bridger Western Vance NPC – Gang Creation Guide 2026 Home → Locations → NPCs → Vance Bridger Western NPC Vance Gang Creation (Outlaw Only) Vance is an Outlaw-exclusive NPC at the Outlaw Hideout who allows you to create a gang. On This Page ▾ On This Page Overview NPC that allows you to create a gang as an Outlaw. Found at Outlaw Hideout . FAQ What does Vance do in Bridger Western? Vance is an NPC that allows you to create a gang as an Outlaw. He is found at the Outlaw Hideout. Where is Vance in ...
+
+---
+
+**Bridger Western Wesley NPC – Akimbo 1857s & Defuse Quests 2026**
+URL: https://bridgerwestern.cc/locations/npcs/wesley/
+Last Updated: 2026-12-22
+
+Bridger Western Wesley NPC – Akimbo 1857s &amp; Defuse Quests 2026 Home → Locations → NPCs → Wesley Bridger Western NPC Wesley Akimbo 1857's &amp; Bank Defense Quests Complete Hunt 5 Outlaws to unlock Wesley. Finish his Defuse, Defense, and Recover quests to buy the Akimbo 1857's for $2,500 and purchase throwables. On This Page ▾ On This Page Overview Requires completion of "Hunt 5 Outlaws" quest to unlock interaction. Grants you the Akimbo 1857's after fulfilling his requests, and allows you to...
+
+---
+
+**Bridger Western Will Zeppeli NPC – Shabon Quest Guide 2026**
+URL: https://bridgerwestern.cc/locations/npcs/will-zeppeli/
+Last Updated: 2026-12-23
+
+Bridger Western Will Zeppeli NPC – Shabon Quest Guide 2026 Home → Locations → NPCs → Will Zeppeli Bridger Western NPC Will Zeppeli Shabōn Hamon Teacher Will Zeppeli waits at the Oasis and teaches Shabōn Hamon once you finish his questline: a Vampire Fang, ash, fat, seven herbs and a rain-only minigame. On This Page ▾ On This Page Overview Location: the Oasis. Teaches: Shabōn Hamon , a specialty class. Unlock: complete his Shabon questline. Shabon Quest Steps Give 1 Vampire Fang to Will Zeppeli a...
+
+---
+
+**Bridger Western Outlaw Camp Dealer – Gun & Throwable Prices 2026**
 URL: https://bridgerwestern.cc/locations/outlaw-camp-dealer/
 Last Updated: 2026-12-23
 
-Direct Answer: The Outlaw Camp Dealer sells extra guns, throwables and a special item. Guns are Colt Ocelot 550 Moola, Huot Automatic 1150 Moola and Double Barrel Shotgun 499 Moola. Throwables come in 1 / 5 / 10 / 50 packs: Dynamite $8/$40/$80/$400, Molotov $25/$125/$250/$1250, Smoke Bomb $15/$75/$150/$750 and Throwing Knife $4/$20/$40/$200. The special item is Steel Wireset for 350 Moola. The official card does not state an Outlaw faction requirement. Last verified 2026-12-23 against official Trello.
+Bridger Western Outlaw Camp Dealer – Gun &amp; Throwable Prices 2026 Home → Locations → Outlaw Camp Dealer Bridger Western Location Outlaw Camp Dealer Guns, Throwables &amp; Steel Wireset Official Trello Outlaw Camp Dealer facts: Colt Ocelot 550, Huot Automatic 1150, Double Barrel Shotgun 499, four throwables in 1/5/10/50 packs, and Steel Wireset 350 Moola. On This Page ▾ On This Page Direct Answer The Outlaw Camp Dealer sells extra guns, throwables and a special item. Guns are Colt Ocelot 550 M...
 
 ---
 
@@ -562,15 +881,15 @@ Direct Answer: The Outlaw Camp Dealer sells extra guns, throwables and a special
 URL: https://bridgerwestern.cc/locations/red-corner-fight-club/
 Last Updated: 2026-12-23
 
-Direct Answer: The Red Corner Fight Club lets you fist fight other players by stepping on either mat in front of the NPC outside of the Red Corner. After interacting, the two mats glow neon green when vacant and neon red when occupied; once both players are initiated, they are teleported to the arena below and fight until the other player reaches 0 HP. Losing costs 300 Moola. Guns, utilities and similar items are disabled inside the arena, but other people can throw things in. The Red Corner itself is an Outlaw spawn in the tunnel according to the official Spawn Locations card. Last verified 2026-12-23 against official Trello.
+Red Corner Fight Club – Bridger Western PvP Fist Arena Guide 2026 Home → Locations → Red Corner Fight Club Bridger Western Locations Guide Red Corner Fight Club PvP Fist Fighting Arena Outside of the Red Corner, the Fight Club NPC lets you fist fight other players by stepping on either mat in front of him. After interacting, mats glow neon green when vacant and neon red when occupied. Once both players are initiated, they are teleported to the arena below to fight until the other reaches 0 HP. L...
 
 ---
 
-**Bridger Western Sheriff's Department – Jailer Gabriel &amp; Wesley 2026**
+**Bridger Western Sheriff's Department – Jailer Gabriel & Wesley 2026**
 URL: https://bridgerwestern.cc/locations/sheriff-department/
 Last Updated: 2026-12-23
 
-Direct Answer: The Sheriff’s Department harbors the Jailer NPC (Gabriel), Wesley and prisoner cells for captured Outlaws. The Jailer requires a Bounty Poster from a Bounty Board, and only Inlaws can do bounties: bring any Outlaw with a bounty of at least 100 Moola using a Lasso to earn 2x the poster reward plus a chest that has a chance to reward a Stand Arrow. Wesley unlocks after completing Hunt 5 Outlaws; after his three requests (Defuse, Defense, Recover) you can return to buy Akimbo 1857’s for $2500 and purchase throwables. Last verified 2026-12-23 against official Trello.
+Bridger Western Sheriff's Department – Jailer Gabriel &amp; Wesley 2026 Home → Locations → Sheriff's Department Bridger Western Location Sheriff's Department Jailer Gabriel, Wesley &amp; Prisoner Cells Official Trello Sheriff's Department facts: harbors Jailer NPC Gabriel, Wesley, and prisoner cells for captured Outlaws. On This Page ▾ On This Page Direct Answer The Sheriff’s Department harbors the Jailer NPC (Gabriel) , Wesley and prisoner cells for captured Outlaws . The Jailer requires a Boun...
 
 ---
 
@@ -578,15 +897,15 @@ Direct Answer: The Sheriff’s Department harbors the Jailer NPC (Gabriel), Wesl
 URL: https://bridgerwestern.cc/locations/spawn-locations/
 Last Updated: 2026-12-23
 
-Direct Answer: Bridger Western has 7 spawn locations split by alignment: Inlaw can spawn at Ridge B. County (1 of 3 buildings) or Digsite (adjacent digsite caravan), while Outlaw can spawn at Campsite (just outside of swamp), Outlaw Hideout (woods fortress), Outlaw Hills (1 of 2 campfires), Red Corner (in the tunnel) or Sandtown (random building). Change your spawn point by paying the location's corresponding NPC 150 Moola; Outlaws cannot set spawn at Inlaw spawns and vice versa, and a Wipe lets you change gender, alignment or spawn location. Dying in your spawn point has a 30% chance to change it to prevent spawn killing or just returning back the moment you spawn, and the Alignment Swapper behind the Grand Hotel at Ridge B. County switches Inlaw and Outlaw for 500 Moola while resetting EXP and Tier. Last verified 2026-12-23 against official Trello.
+Bridger Western Spawn Locations – All Inlaw &amp; Outlaw Spawns 2026 Home → Locations → Spawn Locations Bridger Western Spawn Locations Spawn Locations All Inlaw &amp; Outlaw Spawns Bridger Western spawn locations: Inlaw spawns at Ridge B. County and Digsite; Outlaw spawns at Campsite, Outlaw Hideout, Outlaw Hills, Red Corner and Sandtown. Change spawn at the location NPC for 150 Moola; dying at your spawn has a 30% chance to move it. ⚖️ Inlaw Spawns 🔫 Outlaw Spawns On This Page ▾ On This Page ...
 
 ---
 
-**Bridger Western Tailor (Seamster) – Clothing &amp; Accessory Prices 2026**
+**Bridger Western Tailor (Seamster) – Clothing & Accessory Prices 2026**
 URL: https://bridgerwestern.cc/locations/tailor/
 Last Updated: 2026-12-23
 
-Direct Answer: The Tailor | Seamster lets you select your character’s clothing and adjust accessories for Moola. Official Trello prices are Shirt $15, Pants $15, Matching Outfit $30 and Accessory $30; the current accessory limit is 2, and outfits can be saved and loaded. The Seamstress NPC is found inside the Tailor Shop and rolls advanced ponchos via Poncho Blueprints. Last verified 2026-12-23 against official Trello.
+Bridger Western Tailor (Seamster) – Clothing &amp; Accessory Prices 2026 Home → Locations → Tailor | Seamster Bridger Western Location Tailor | Seamster Clothing &amp; Accessory Prices Official Trello Tailor | Seamster facts: shirt $15, pants $15, matching outfit $30, accessory $30 with a current limit of 2, and outfits that can be saved and loaded. On This Page ▾ On This Page Direct Answer The Tailor | Seamster lets you select your character’s clothing and adjust accessories for Moola. Official...
 
 ---
 
@@ -594,20 +913,20 @@ Direct Answer: The Tailor | Seamster lets you select your character’s clothing
 URL: https://bridgerwestern.cc/locations/wekapipo/
 Last Updated: 2026-12-23
 
-Direct Answer: Wekapipo only appears during Winter. Watch for an orange server-wide message, find him before he despawns in 5 minutes, then complete his request to eliminate 6 different Spin users. After that you can buy Wrecking Ball for 2000 Moola and FAUX: Wrecking Ball for 3000 Moola. Last verified 2026-12-23 against official Trello.
+Wekapipo NPC &amp; Wrecking Ball – Bridger Western 2026 Home → Locations → Wekapipo Bridger Western NPC Wekapipo Winter Spawn &amp; Wrecking Ball Quest Wekapipo is a spawning NPC in Bridger Western. Completing his request unlocks the Wrecking Ball quest reward path, similar to the Spin Quest from Gyro. On This Page ▾ On This Page Direct Answer Wekapipo only appears during Winter . Watch for an orange server-wide message, find him before he despawns in 5 minutes , then complete his request to eli...
 
 ---
 
-**Карта мира Bridger Western - Полный гайд по локациям 2026**
+**Карта мира Bridger Western – Полный гайд по локациям 2026**
 URL: https://bridgerwestern.cc/ru/locations/map/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Карта мира Bridger Western – Полный гайд по локациям 2026 English Русский Навигация по Ridge B Valley... Карта мира Bridger Western Карта Bridger Western Полная карта мира и гайд по локациям Все локации, NPC, магазины и точки интереса в Ridge B Valley. 🗺️ Карта мира 🔍 Легенда карты 🏪 Gun Store — центр главного города 🧙 Mud Witch — болотная зона 🐴 Horse Stables — несколько локаций ⚒️ Blacksmith — главный город 📍 Spawn Points — различные NPC 🏕️ Outlaw Camp — пустынная зона 📍 Ключевые локац...
+Карта мира Bridger Western – Полный гайд по локациям 2026 English Русский Главная → Локации → Карта Навигация по Ridge B. County... Карта мира Bridger Western Карта Bridger Western Полная карта мира и гайд по локациям Все локации, NPC, магазины и точки интереса в Ridge B. County и других регионах. 🗺️ Карта мира 🔍 Легенда карты 🏪 Gun Store — Main Town, NPC Chia 🧙 Mud Witch — в сердце Swamp 🐴 Horse Stables — Main Town и Outlaw Camp ⚒️ Flint (Blacksmith) — Ridge B. County, у моста возле остано...
 
 
 ### Other Section
 
-**About Bridger Western Wiki - Sources, Verification &amp; Update Policy**
+**About Bridger Western Wiki – Sources, Verification & Update Policy**
 URL: https://bridgerwestern.cc/about/
 Last Updated: 2026-12-25
 
@@ -615,23 +934,63 @@ About Bridger Western Wiki – Sources, Verification &amp; Update Policy Home &r
 
 ---
 
-**Bridger Western Best Guns &amp; DPS Guide - Ranked 2026**
+**Bridger Western Alignments FAQ – Inlaw, Outlaw, Vampire & Cleric 2026**
+URL: https://bridgerwestern.cc/alignments/faq/
+Last Updated: 2026-12-23
+
+Bridger Western Alignments FAQ – Inlaw, Outlaw, Vampire &amp; Cleric 2026 Home → Alignments → FAQ Bridger Western Guide Alignments FAQ Inlaw, Outlaw, Vampire &amp; Cleric Questions Answers to the most common questions about alignments in Bridger Western — switching factions, spawn points, Vampire and Cleric obtainment, and NPC access. On This Page ▾ On This Page Direct Answer Bridger Western has four alignments : Inlaw , Outlaw , Vampire , and Cleric . Inlaw and Outlaw are chosen at creation and...
+
+---
+
+**Bridger Western Alignments – All Four Factions Guide 2026**
+URL: https://bridgerwestern.cc/alignments/
+Last Updated: 2026-12-23
+
+Bridger Western Alignments – All Four Factions Guide 2026 Home → Alignments Bridger Western Guide Alignments All Four Factions Explained Every alignment in Bridger Western — Inlaw, Outlaw, Vampire, and Cleric — with spawn locations, playstyle differences, obtainment quests, and how to switch factions. On This Page ▾ On This Page Direct Answer Bridger Western has four alignments : Inlaw , Outlaw , Vampire , and Cleric . Inlaw and Outlaw are chosen at character creation and are fundamentally the s...
+
+---
+
+**Bridger Western Inlaw – Alignment Guide, Spawns & Tips 2026**
+URL: https://bridgerwestern.cc/alignments/inlaw/
+Last Updated: 2026-12-22
+
+Bridger Western Inlaw – Alignment Guide, Spawns &amp; Tips 2026 Home → Alignments → Inlaw Bridger Western Alignment Inlaw Spawn Locations, Playstyle &amp; Tips The Inlaw alignment in Bridger Western explained: where you spawn, what you can do, NPC access, and how it compares to Outlaw. On This Page ▾ On This Page Quick Answer Inlaw is one of the two standard human factions in Bridger Western. Official Trello says Inlaw and Outlaw are fundamentally the same with slight changes in spawn points and...
+
+---
+
+**Bridger Western Outlaw – Alignment Guide, Spawns & Tips 2026**
+URL: https://bridgerwestern.cc/alignments/outlaw/
+Last Updated: 2026-12-22
+
+Bridger Western Outlaw – Alignment Guide, Spawns &amp; Tips 2026 Home → Alignments → Outlaw Bridger Western Alignment Outlaw Spawn Locations, Hideout &amp; Tips The Outlaw alignment in Bridger Western explained: where you spawn, the Outlaw Hideout, Moola farming advantages, and how it compares to Inlaw. On This Page ▾ On This Page Quick Answer Outlaw is one of the two standard human factions in Bridger Western. Official Trello says Inlaw and Outlaw are fundamentally the same with slight changes ...
+
+---
+
+**Bridger Western Best Guns & DPS Guide – Ranked 2026**
 URL: https://bridgerwestern.cc/best-guns/
 Last Updated: 2026-12-23
 
-Direct Answer: Malcolm .70 is the best long-range secondary (scoped, 4 bullets; Trello stat index lists 40 headshot point-blank and 55 at max range), and Winchester Repeater is the best all-round secondary (8 bullets, high fire rate, extended range). Tommy Gun is a close-range Tier 3 secondary; Mares Leg is the 2% fishing-drop secondary. Both Malcolm .70 and Winchester Repeater are bought at the Gun Store and need Tier 3 to pair with a primary. Last verified 2026-12-23 against official Trello.
+Bridger Western Best Guns &amp; DPS Guide – Ranked 2026 Home → Best Guns & DPS Range decides more than raw DPS... 2026 Alpha · Updated December 23, 2026 Bridger Western Best Guns &amp; DPS Guide Weapon Choice for 2026 Alpha Best guns by role, calculator DPS, Tier 3 rules, and the Stand damage penalty. Gun Ranking DPS Calculator Direct Answer Malcolm .70 is the best long-range secondary: scoped, 4 bullets, headshots for 40 point-blank and 55 at max range on Trello. Winchester Repeater is the best...
 
 ---
 
-**Bridger Western Best Stand Tier List - Combat 2026**
+**Bridger Western Best Stand Tier List – Combat 2026**
 URL: https://bridgerwestern.cc/best-stand-tier-list/
 Last Updated: 2026-12-23
 
-Bridger Western Best Stand Tier List – Combat 2026 Home → Best Stand Tier List Combat rank is not trade value... 2026 Alpha · Updated December 22, 2026 Bridger Western Best Stand Tier List Combat Ranking for 2026 Alpha Best Stands ranked for fights, with situation picks, pending ranks, and links to obtainment. Best by Situation Value List Direct Answer The best Stand in Bridger Western on this wiki’s combat ranking is The World, because of roughly 5 seconds of Timestop plus Checkmate. D4C is the...
+Bridger Western Best Stand Tier List – Combat 2026 Home → Best Stand Tier List Combat rank is not trade value... 2026 Alpha · Updated December 22, 2026 Bridger Western Best Stand Tier List Combat Ranking for 2026 Alpha Best Stands ranked for fights, with situation picks, pending ranks, and links to obtainment. Best by Situation Value List Direct Answer The World is the best Stand for PvP: official Trello lists Time Stop at 1 to 5 seconds, which creates free damage windows no other Stand matches....
 
 ---
 
-**Bridger Western Wiki Sites Compared (2026) - Trello, Bridgerpedia, Fandom and Guide Sites**
+**Bridger Western Trello – Official Board, Lists & Latest Updates (2026)**
+URL: https://bridgerwestern.cc/bridger-western-trello/
+Last Updated: 2026-12-25
+
+Bridger Western Trello – Official Board, Lists &amp; Latest Updates (2026) Home → Bridger Western Trello Bridger Western Reference Bridger Western Trello Official Board, Lists &amp; Latest Updates The official Bridger: Western II Trello board: 29 lists and 517 open cards in our December 25, 2026 snapshot. Board link, a list-by-list guide, and the latest Ranked, Trading, Stand, wildlife and item changes. Open the Trello board ↗ Latest changes On This Page ▾ On This Page Direct Answer Bridger West...
+
+---
+
+**Bridger Western Wiki Sites Compared (2026) – Trello, Bridgerpedia, Fandom and Guide Sites**
 URL: https://bridgerwestern.cc/bridger-western-wiki/
 Last Updated: 2026-12-22
 
@@ -639,31 +998,23 @@ Bridger Western Wiki Sites Compared (2026) – Trello, Bridgerpedia, Fandom and 
 
 ---
 
-**Bridger Western Public Data - Cite DPS, Drops &amp; Farms**
+**Bridger Western Public Data – Cite DPS, Drops & Farms**
 URL: https://bridgerwestern.cc/data/
 Last Updated: 2026-12-22
 
-Bridger Western Public Data – Cite DPS, Drops &amp; Farms Home → Public Data If it can be cited, it can travel... 2026 Alpha · Updated December 22, 2026 Bridger Western Public Data Cite DPS, Drop Rates &amp; Farming Math Canonical tables, copy-paste citations, and downloadable CSV/JSON for the unique numbers published on this wiki. Copy a citation Download files Direct Answer Cite Bridger Western DPS, drop rates, and farming math from this catalog. Weapon numbers come from the DPS Calculator : W...
+Bridger Western Public Data – Cite DPS, Drops &amp; Farms Home → Public Data If it can be cited, it can travel... 2026 Alpha · Updated December 22, 2026 Bridger Western Public Data Cite DPS, Drop Rates &amp; Farming Math Canonical tables, copy-paste citations, and downloadable CSV/JSON for the unique numbers published on this wiki. Copy a citation Download files Embed a table Direct Answer Cite Bridger Western DPS, drop rates, and farming math from this catalog. Weapon numbers come from the DPS ...
 
 ---
 
-**Bridger Western Trello Board Guide – Official Board, Lists & Latest Updates (2026)**
-URL: https://bridgerwestern.cc/bridger-western-trello/
-Last Updated: 2026-12-25
-
-Direct Answer: The official Bridger: Western II Trello board is https://trello.com/b/ap00ZcZb/bridger-western-ii (short link ap00ZcZb). This wiki's December 25, 2026 snapshot lists 29 lists and 517 open cards, including Stands, Cards, Stand Skins, Weapons, Items, NPCs, Vampire Alignment, Cleric Alignment, Quests and the Trello Details update log. Between December 23 and December 25, 2026 the board added the Gamemodes and Trading lists and changed cards including Star's Essence (1/50), Star Platinum Stand Jump (25 sec), Bears and the Ranked rules. Last verified December 25, 2026.
-
----
-
-**Bridger Western Drop Rates Database - Full Odds 2026**
+**Bridger Western Drop Rates Database – Full Odds 2026**
 URL: https://bridgerwestern.cc/drop-rates/
 Last Updated: 2026-12-25
 
-Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Database Rates without sources stay unlabeled... 2026 Alpha · Updated December 22, 2026 Bridger Western Drop Rates Database Rare Item and Stand Chances Fishing pools, Stand obtainment chances, gathering rates, and which numbers are confirmed. Fishing Rates Stand Rates Direct Answer Published Bridger Western drop rates differ by source. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait; the Arrow ...
+Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Database Rates without sources stay unlabeled... 2026 Alpha · Updated December 25, 2026 Bridger Western Drop Rates Database Rare Item and Stand Chances Fishing pools, Stand obtainment chances, gathering rates, and which numbers are confirmed. Fishing Rates Stand Rates Direct Answer Published Bridger Western drop rates differ by source. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait; the Arrow ...
 
 ---
 
-**Bridger Western Farming Guide - Fastest Moola 2026**
+**Bridger Western Farming Guide – Fastest Moola 2026**
 URL: https://bridgerwestern.cc/farming-guide/
 Last Updated: 2026-12-22
 
@@ -671,11 +1022,11 @@ Bridger Western Farming Guide – Fastest Moola 2026 Home → Farming Guide Fish
 
 ---
 
-**How to Get Every Stand - Bridger Western Guide 2026**
+**How to Get Every Stand – Bridger Western Guide 2026**
 URL: https://bridgerwestern.cc/how-to-get-every-stand/
 Last Updated: 2026-12-25
 
-How to Get Every Stand – Bridger Western Guide 2026 Home → How to Get Every Stand You cannot pick most Stands... 2026 Alpha · Updated December 22, 2026 How to Get Every Stand in Bridger Western Complete Obtainment List Random Stand rolls, unique obtainment routes, and the evidence behind each method. General Methods Every Stand Table Direct Answer Most Stands in Bridger Western come from a random roll after you use an Arrow Shard or hold a Corpse Part. Official Trello lists Legendary fishing at ...
+How to Get Every Stand – Bridger Western Guide 2026 Home → How to Get Every Stand You cannot pick most Stands... 2026 Alpha · Updated December 25, 2026 How to Get Every Stand in Bridger Western Complete Obtainment List Random Stand rolls, unique obtainment routes, and the evidence behind each method. General Methods Every Stand Table Direct Answer Most Stands in Bridger Western come from a random roll after you use an Arrow Shard or hold a Corpse Part. Official Trello lists Legendary fishing at ...
 
 ---
 
@@ -683,27 +1034,27 @@ How to Get Every Stand – Bridger Western Guide 2026 Home → How to Get Every 
 URL: https://bridgerwestern.cc/
 Last Updated: 2026-12-25
 
-Bridger Western Wiki 2026 – Stands, Guns, Value List & Map Mankind in their expansion west... Bridger Western Wiki · 2026 Alpha Bridger Western Wiki & Guide Community-verified Bridger Western wiki for Ridge B Valley. Stands database, gun stats, value list, world map, cards, D4C, and Corpse Part guides. Built by players, for players. 📜 Beginner Guide 💰 Value List 🗺️ World Map UPDATED · Dec 22, 2026 Homepage title and facts refreshed for December 2026. Jump to the Value List , World Map , DPS C...
+Bridger Western Roblox Wiki 2026 – Stands, Guns, Value List &amp; Map Mankind in their expansion west... Bridger Western Wiki · 2026 Alpha Bridger Western Roblox Wiki &amp; Guide Bridger Western is a Roblox survival game set in Ridge B Valley. This community-verified Roblox wiki covers Stands, gun stats, the value list, world map, cards, D4C, and Corpse Part guides — plus the official Trello board, Cleric, and Tusk Acts 1–4. Built by players, for players. 📜 Beginner Guide 💰 Value List 🗺️ Worl...
 
 ---
 
-**Bridger Western Вики - Стенды, Оружие и Полный Гайд 2026**
+**Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026**
 URL: https://bridgerwestern.cc/ru/
 Last Updated: 2026-12-23
 
-Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026 English Русский Человечество движется на запад... Bridger Western Вики · Обновлено 2026 Alpha Bridger Western Вики & Trello Главный ресурс по Bridger Western для Ridge B Valley. Стенды, оружие, фарм Moola и выживание с перманентной смертью. 📜 Гайд для новичков 🌟 База стендов Изучить Вики 📜 Гайды Советы для новичков, управление, система старения, выбор фракции 8 гайдов 🌟 Стенды Как получить стенд, тир-лист, Corpse Parts, D4C, The World ...
+Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026 English Русский Человечество движется на запад... Bridger Western Вики · Обновлено 2026 Alpha Bridger Western Вики & Trello Главный ресурс по Bridger Western для Roblox. Стенды, оружие, фарм Moola, старение персонажа и выживание в Ridge B. County. 📜 Гайд для новичков 🌟 База стендов Изучить Вики 📜 Гайды Советы для новичков, управление, система старения, выбор фракции 39 гайдов 🌟 Стенды Как получить стенд, тир-лист, Corpse Parts, D4C, Th...
 
 ---
 
-**Bridger Western DPS Calculator - Weapon DPS, TTK &amp; Comparisons**
+**Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons**
 URL: https://bridgerwestern.cc/tools/dps-calculator/
 Last Updated: 2026-12-23
 
-Direct Answer: The DPS calculator publishes stats, ideal DPS, realistic DPS with reload and revolver penalties, TTK and Stand vs no-Stand comparisons for 15 weapons. The Tommy Gun leads realistic body DPS at 33.8 but only at close range; Winchester Repeater is the best all-round secondary at 25.1 realistic DPS, and a modeled 20% Stand penalty drops it to 20.1. Classifications follow official Trello: 13 -PRIMARY WEAPONS-, 14 -2NDARY WEAPONS-, Akimbo 1857's as Tertiary, plus Specialty entries. Last verified 2026-12-23 against official Trello.
+Bridger Western DPS Calculator – Weapon DPS, TTK &amp; Comparisons Home → Tools → DPS Calculator Numbers don't lie, partner... Bridger Western Tool · 2026 Alpha DPS Calculator Weapon DPS, TTK &amp; Comparisons Every primary and secondary weapon broken down into published stats, DPS formulas, time to kill, combat notes, and Stand versus no-Stand comparison results. Quick Answer On body shots with no Stand, the Tommy Gun leads realistic DPS at 33.8 but only at close range. The Winchester Repeater ...
 
 ---
 
-**Arrow Shard Farm Time - Bridger Western 2026**
+**Arrow Shard Farm Time – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/
 Last Updated: 2026-12-22
 
@@ -711,7 +1062,7 @@ Arrow Shard Farm Time – Bridger Western 2026 Home → Farming Calculator → A
 
 ---
 
-**Tarot Card Roll Cost - Bridger Western 2026**
+**Tarot Card Roll Cost – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/card-roll/
 Last Updated: 2026-12-22
 
@@ -719,7 +1070,7 @@ Tarot Card Roll Cost – Bridger Western 2026 Home → Farming Calculator → Ta
 
 ---
 
-**Corpse Part KOTH Farm - Bridger Western 2026**
+**Corpse Part KOTH Farm – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/corpse-part/
 Last Updated: 2026-12-23
 
@@ -727,7 +1078,7 @@ Corpse Part KOTH Farm – Bridger Western 2026 Home → Farming Calculator → C
 
 ---
 
-**Golden Bass Farm Guide - Bridger Western 2026**
+**Golden Bass Farm Guide – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/golden-bass/
 Last Updated: 2026-12-22
 
@@ -735,15 +1086,15 @@ Golden Bass Farm Guide – Bridger Western 2026 Home → Farming Calculator → 
 
 ---
 
-**Bridger Western Farming Calculator - Drop Rates, Time &amp; Yields**
+**Bridger Western Farming Calculator – Drop Rates, Time & Yields**
 URL: https://bridgerwestern.cc/tools/farming-calculator/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
-Bridger Western Farming Calculator – Drop Rates, Time &amp; Yields Home → Tools → Farming Calculator 1 in 1000 isn't a lie, friend... Bridger Western Tool · Alpha v0.4 Farming Calculator Drop Rates, Time &amp; Yields Published drop rates, formulas, expected attempts, farming time, and Moola yield for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, common-fish Moola, and Tarot Card rolls. Quick Answer Legendary fishing is labeled by source: community sample 0.1% (1,000 expected casts, 8.3 ...
+Bridger Western Farming Calculator – Drop Rates, Time &amp; Yields Home → Tools → Farming Calculator 1 in 1000 isn't a lie, friend... Bridger Western Tool · 2026 Alpha Farming Calculator Drop Rates, Time &amp; Yields Published drop rates, formulas, expected attempts, farming time, and Moola yield for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, common-fish Moola, and Tarot Card rolls. Quick Answer Legendary fishing is labeled by source: community sample 0.1% (1,000 expected casts, 8.3 ...
 
 ---
 
-**Mares Leg Drop Rate Farm - Bridger Western 2026**
+**Mares Leg Drop Rate Farm – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/mares-leg/
 Last Updated: 2026-12-22
 
@@ -751,7 +1102,7 @@ Mares Leg Drop Rate Farm – Bridger Western 2026 Home → Farming Calculator �
 
 ---
 
-**Moola Per Hour Fishing - Bridger Western 2026**
+**Moola Per Hour Fishing – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/moola-per-hour/
 Last Updated: 2026-12-22
 
@@ -760,15 +1111,15 @@ Moola Per Hour Fishing – Bridger Western 2026 Home → Farming Calculator → 
 
 ### Stands Section
 
-**Bridger Western Stand Abilities - Полный гайд по способностям 2026**
+**Bridger Western Stand Abilities – Полный гайд по способностям 2026**
 URL: https://bridgerwestern.cc/ru/stands/stand-abilities/
 Last Updated: 2026-12-23
 
-Bridger Western Stand Abilities – Полный гайд по способностям 2026 English Русский Главная → Stands → Stand Abilities Полные keybinds для каждого Stand... Bridger Western Stand Keybinds Stand Keybinds & Abilities Полный гайд по Moveset Освойте каждый Stand с полными keybinds, списками навыков, специальными механиками, пассивными способностями и способами получения для всех Stand в Bridger Western. ⚔️ Humanoid Stands 🛠️ Non-Humanoid Stands На этой странице Stand Obtainment Каждый Stand используе...
+Bridger Western Stand Abilities – Полный гайд по способностям 2026 English Русский Главная → Stands → Stand Abilities Полные keybinds для каждого Stand... Bridger Western Stand Keybinds Stand Keybinds &amp; Abilities Полный гайд по Moveset Освойте ключевые Stand с полными keybinds, списками навыков, специальными механиками, пассивными способностями и способами получения по официальному Trello. ⚔️ Humanoid Stands 🛠️ Non-Humanoid Stands На этой странице Stand Obtainment Основные способы получения...
 
 ---
 
-**20th Century Boy - Bridger Western Stand Guide 2026**
+**20th Century Boy – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/20th-century-boy/
 Last Updated: 2026-12-23
 
@@ -780,11 +1131,11 @@ Last Updated: 2026-12-23
 URL: https://bridgerwestern.cc/stands/arrow-shard/
 Last Updated: 2026-12-25
 
-How to Get an Arrow Shard in Bridger Western (2026) Home &rarr; Stands &rarr; Arrow Shard The prophesized secondary Stand obtainment method... Bridger Western Stands Guide How to Get an Arrow Shard in Bridger Western (2026) An Arrow Shard is a Stand obtainment item in Bridger Western. Official Trello lists it as a Legendary fishing pull at 0.1–0.2%, and the Fishing Rod card lists Legendary pulls at 0.2% without bait or 0.4% with bait. This page covers the current drop rates, expected fishing att...
+How to Get an Arrow Shard in Bridger Western (2026) Home &rarr; Stands &rarr; Arrow Shard The prophesized secondary Stand obtainment method... Bridger Western Stands Guide How to Get an Arrow Shard in Bridger Western (2026) An Arrow Shard is a rare Legendary fishing reward in Bridger Western and a secondary Stand obtainment item. A community sample from the Alpha v0.4 build reported 0.1% per attempt; the current official Trello cards list a 0.1–0.2% Legendary range on the Arrow Shards card, and ...
 
 ---
 
-**Ball Breaker Bridger Western 2026 - Moveset &amp; Obtainment**
+**Ball Breaker Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/ball-breaker/
 Last Updated: 2026-12-22
 
@@ -796,11 +1147,11 @@ Ball Breaker Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands �
 URL: https://bridgerwestern.cc/stands/c-moon/
 Last Updated: 2026-12-23
 
-Direct Answer: C-MOON is a HUMANOID Stand in Bridger Western. Official Trello lists the passives Gravitationalized, Time Acceleration and Gravity Shift, plus moves E Barrage, R Double Arm Strike, T Surface Inversion, G All I Need is One Punch and V I Am The 'Center Of Gravity'. It is obtained through Pucci's C-MOON quest: have Whitesnake, be an Inlaw or Neutral rep (Outlaw with 0 Bounty), complete Pucci's quest with his Disc, hand over the listed items, follow the Dio's Bone and Green Baby steps, then merge the Green Baby with Whitesnake. It is Arrow Shard: No and Corpse Part: No. Last verified 2026-12-23 against official Trello.
+C-MOON Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → C-MOON Bridger Western Stand C-MOON Gravitationalized, Center of Gravity, Surface Inversion C-MOON in Bridger Western. Official Trello lists the kit, damage and cooldowns on this page. On This Page ▾ On This Page Direct Answer C-MOON is a HUMANOID Stand in Bridger Western. Official Trello lists the passives Gravitationalized , Time Acceleration and Gravity Shift , plus moves E Barrage , R Double Arm Strike , T Surface Inversi...
 
 ---
 
-**Catch The Rainbow Bridger Western 2026 - Moveset &amp;…**
+**Catch The Rainbow Bridger Western 2026 – Moveset &…**
 URL: https://bridgerwestern.cc/stands/catch-the-rainbow/
 Last Updated: 2026-12-22
 
@@ -808,7 +1159,7 @@ Catch The Rainbow Bridger Western 2026 – Moveset &amp;… Home → Stands → 
 
 ---
 
-**Chocolate Disco Bridger Western 2026 - Moveset &amp; Obtainment**
+**Chocolate Disco Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/chocolate-disco/
 Last Updated: 2026-12-22
 
@@ -820,15 +1171,15 @@ Chocolate Disco Bridger Western 2026 – Moveset &amp; Obtainment Home → Stand
 URL: https://bridgerwestern.cc/stands/corpse-part-guide/
 Last Updated: 2026-12-23
 
-Official Trello: corpse parts spawn only with 3+ players. Every 30 seconds the chance is 1/150 at 3 players, dropping the denominator by 5 per extra player to 1/40 at 25 players (cap); average wait about 75 minutes at 3 players and 20 minutes at 25. While holding a part you pulse yellow; the first pulse has a 0.5% merge chance and each pulse adds 0.5% up to 50% (about 17 pulses on average; pulse interval not published). The part is lost if you get knocked or the limb holding it is broken or dismembered. Special merges: Tusk 6% (Saint's Left Arm), D4C 16% (Saint's Heart after Sandtown sacrifice), White Album ~8% (Winter), Emperor ~8% (gun out), Ball Breaker 10% (max spin mastery), Oh Lonesome Me 100% (lasso). The 15–20% solo hold success is a community estimate.
+Corpse Part Spawn Rate Bridger Western 2026 Home → Stands → Corpse Part Guide Corpse parts miraculously dispel negative hazards... Bridger Western Corpse Part Events Corpse Part Spawn Rate in Bridger Western (2026) Corpse Parts spawn as server-wide KOTH events once 3+ players are online. Official Trello lists a spawn chance every 30 seconds that rises from 1/150 at 3 players to 1/40 at 25 players, and a merge chance that grows by 0.5% with every pulse while you hold the part, capping at 50%. Thi...
 
 ---
 
-**Corpse Part Spawn Locations - Bridger Western 2026**
+**Corpse Part Spawn Locations – Bridger Western 2026**
 URL: https://bridgerwestern.cc/stands/corpse-part-locations/
 Last Updated: 2026-12-23
 
-Direct Answer: Corpse Parts spawn at random spots across Ridge B Valley when 3+ players are online — official Trello lists a check every 30 seconds, from 1/150 at 3 players to 1/40 at 25 players (cap), marked by a loud sound and a yellow beam for 30 seconds. The 8 locations this wiki lists (Swamp near the Mud Witch, Anthill Island, Red Corner watch tower, Pit of Doom in the Digsite, Mineshaft Entrance and cave near Ridge B. County, the grassy area between the Forest and the Abandoned Town, Death Valley) are community-reported; official Trello publishes no spawn-point list. Merge: 0.5% on the first pulse, +0.5% per pulse, cap 50%. Last verified 2026-12-23 against official Trello.
+Corpse Part Spawn Locations – Bridger Western 2026 Home &rarr; Stands &rarr; Corpse Part Spawn Locations Parts drop at random — the beam marks the spot. Bridger Western Stands Guide Corpse Part Spawn Locations 8 Community-Reported Spots with Map Official Trello confirms Corpse Parts spawn at random once 3+ players are online: every 30 seconds, from 1/150 at 3 players up to 1/40 at 25 players, marked by a loud sound and a yellow beam for 30 seconds. The 8 locations below are the community-reporte...
 
 ---
 
@@ -836,11 +1187,11 @@ Direct Answer: Corpse Parts spawn at random spots across Ridge B Valley when 3+ 
 URL: https://bridgerwestern.cc/stands/crazy-diamond/
 Last Updated: 2026-12-23
 
-Direct Answer: Crazy Diamond is a Humanoid Stand that this wiki treats as Default (its Trello card has no Rare label). Official Trello lists E Barrage (38 total, 15 sec), R Range Strike (22 total, 18 sec), T Bearing Shot (18 body / 27 headshot, 8 sec), G Blood Blade (7, 20 sec; costs 10 HP; marks enemies) and V Restoration Mode Toggle (1 sec). Restoration Mode turns regular damage into healing and unlocks G+R Reconstruct (20, 12 sec) and G+V Rush (20, 22 sec). Last verified 2026-12-23 against official Trello.
+Crazy Diamond Bridger Western – Restoration Mode, Moves &amp; How to Get Home → Stands → Crazy Diamond Bridger Western Stand Crazy Diamond Restoration Mode, Moves &amp; How to Get Crazy Diamond in Bridger Western: Default Humanoid Stand with Barrage, Range Strike, Bearing Shot, Blood Blade and Restoration Mode variants Reconstruct and Rush. Official Trello values. On This Page ▾ On This Page Direct Answer Crazy Diamond is a Humanoid Stand that this wiki treats as Default (its Trello card has no ...
 
 ---
 
-**Cream Starter Bridger Western 2026 - Moveset &amp; Obtainment**
+**Cream Starter Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/cream-starter/
 Last Updated: 2026-12-22
 
@@ -848,7 +1199,7 @@ Cream Starter Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands 
 
 ---
 
-**Cream Bridger Western 2026 - Stand Moveset Guide**
+**Cream Bridger Western 2026 – Stand Moveset Guide**
 URL: https://bridgerwestern.cc/stands/cream/
 Last Updated: 2026-12-22
 
@@ -856,15 +1207,15 @@ Cream Bridger Western 2026 – Stand Moveset Guide Home → Stands → Cream One
 
 ---
 
-**D4C Bridger Western 2026 - Moves, Love Train &amp; Skins**
+**D4C Bridger Western 2026 – Moves, Love Train & Skins**
 URL: https://bridgerwestern.cc/stands/d4c/
 Last Updated: 2026-12-23
 
-How to get D4C: sacrifice 5 Dogbanes, 3 Rokas, or 1 Arrow Shard + 1 Roka or Dogbane to the pit in Sandtown; the next corpse part is a Saint's Heart. Merge while standless with 125+ career kills; with a 15 current killstreak you have a 16% chance (official Trello Stand Info). Otherwise you get another rare or common Stand. Expected qualifying merges 6.25; 50% by merge 4, 90% by merge 14. Arrow Shards cannot give D4C. Humanoid Stand with Dimension Hop, clones, Clone Swap, and Love Train (fuse every corpse part except the Heart).
+D4C Bridger Western 2026 – Moves, Love Train &amp; Skins Home → Stands → D4C My heart and actions are utterly unclouded. Bridger Western Stand D4C – How to Get &amp; Stand Guide (2026) D4C is a Humanoid Stand in Bridger Western with Unique Obtainment : sacrifice items to the pit in Sandtown, win the resulting Saint's Heart KOTH event while standless with 125+ career kills, and you have a 16% chance to receive D4C with a 15 current killstreak. This guide covers every step of the obtainment, Dimen...
 
 ---
 
-**Discord Clan Strategies - Bridger Western Coordination**
+**Discord Clan Strategies – Bridger Western Coordination**
 URL: https://bridgerwestern.cc/stands/discord-coordination/
 Last Updated: 2026-12-23
 
@@ -872,7 +1223,7 @@ Discord Clan Strategies – Bridger Western Coordination Home → Stands → Dis
 
 ---
 
-**Emperor Bridger Western 2026 - Moveset &amp; Obtainment**
+**Emperor Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/emperor/
 Last Updated: 2026-12-22
 
@@ -880,11 +1231,11 @@ Emperor Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → Em
 
 ---
 
-**Bridger Western Stands FAQ - Common Questions 2026**
+**Bridger Western Stands FAQ – Common Questions 2026**
 URL: https://bridgerwestern.cc/stands/faq/
 Last Updated: 2026-12-25
 
-Direct Answer: get a Stand from an Arrow Shard (Legendary fishing pull, 0.1–0.2% per cast, guaranteed Stand when standless) or by holding a Corpse Part until it merges (3+ players; 0.5% per pulse, capped at 50%). Official Trello: around 3% rare Stand from arrows, 5% rare / 95% common from other rolls, 5% Shiny, Tusk 6% from a Saint's Left Arm, D4C 16% from a Saint's Heart. Stands can be removed with Dogbane Herb at the Mud Witch, or traded by splitting a Rokakaka (both players tier 3). Last verified 2026-12-23 against official Trello.
+Bridger Western Stands FAQ – Common Questions 2026 Home → Stands → Stands FAQ All your Stand questions answered... Bridger Western Stands Help Center Stands FAQ Questions & Troubleshooting Complete answers to common Stand questions. Get help with acquisition problems, troubleshoot issues, avoid beginner mistakes, and find solutions to Stand-related challenges. 🎯 Acquisition FAQ 🔧 Troubleshooting Direct Answer In Bridger Western you get a Stand from an Arrow Shard (a Legendary fishing pull at 0...
 
 ---
 
@@ -892,7 +1243,7 @@ Direct Answer: get a Stand from an Arrow Shard (Legendary fishing pull, 0.1–0.
 URL: https://bridgerwestern.cc/stands/gold-experience-requiem/
 Last Updated: 2026-12-23
 
-Direct Answer: Gold Experience Requiem (GER) is listed by this wiki as an UNOBTAINABLE / SPEC Stand. The official Trello card for GER (zL5YtBIc) is an empty placeholder on TBA | To be added, so it does not verify any ability, rarity or obtainment. The values commonly shown for GER — Return To Zero, the True Life Giver passive and the 7 Page Muda QTE — come from this wiki's Stand database / community entries, not official Trello text. The obtainable base form, Gold Experience, is a RARE Stand with a separate official card; do not treat Gold Experience's card as GER's card. Last verified 2026-12-23 against official Trello.
+Gold Experience Requiem – Bridger Western Stand Guide 2026 Home → Stands → Gold Experience Requiem Bridger Western Stands Guide Gold Experience Requiem Status, Wiki Database Abilities &amp; Obtainment This wiki lists Gold Experience Requiem as an UNOBTAINABLE/SPEC Stand. The official Trello card for GER is only an empty TBA | To be added placeholder, so the ability values below are wiki database/community entries rather than official Trello facts. The obtainable base form, Gold Experience, is a ...
 
 ---
 
@@ -900,11 +1251,11 @@ Direct Answer: Gold Experience Requiem (GER) is listed by this wiki as an UNOBTA
 URL: https://bridgerwestern.cc/stands/gold-experience/
 Last Updated: 2026-12-23
 
-Direct Answer: Gold Experience is a RARE Humanoid Stand in Bridger Western. Official Trello lists E Barrage (40 total, 15 sec), E2 Wry Barrage / 7 Page Muda (40 total, 25 sec; consumes all stamina), T Treebranch Assault (39 total, 18 sec), and V Variant Switcher, which cycles R and G between Life Giver, Plant Life, Animals and Critters. The old Life Giver yellow bar passive is struck through as disabled with the rework. Last verified 2026-12-23 against official Trello.
+Gold Experience Bridger Western – Variants, Moves &amp; How to Get Home → Stands → Gold Experience Bridger Western Stand Gold Experience Variants, Moves &amp; How to Get Gold Experience in Bridger Western: RARE Humanoid Stand with E Barrage, E2 Wry Barrage / 7 Page Muda, T Treebranch Assault and V Variant Switcher cycling Life Giver, Plant Life, Animals and Critters. On This Page ▾ On This Page Direct Answer Gold Experience is a RARE Humanoid Stand in Bridger Western. Official Trello lists E Bar...
 
 ---
 
-**Green Day Mold Stand Guide - Bridger Western Wiki 2026**
+**Green Day Mold Stand Guide – Bridger Western Wiki 2026**
 URL: https://bridgerwestern.cc/stands/green-day/
 Last Updated: 2026-12-22
 
@@ -912,7 +1263,7 @@ Green Day Mold Stand Guide – Bridger Western Wiki 2026 Home → Stands → Gre
 
 ---
 
-**Hermit Purple - Bridger Western Stand Guide 2026**
+**Hermit Purple – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/hermit-purple/
 Last Updated: 2026-12-23
 
@@ -920,7 +1271,7 @@ Hermit Purple – Bridger Western Stand Guide 2026 Home → Stands → Hermit Pu
 
 ---
 
-**Hey Ya - Bridger Western Stand Guide 2026**
+**Hey Ya – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/hey-ya/
 Last Updated: 2026-12-23
 
@@ -928,23 +1279,23 @@ Hey Ya – Bridger Western Stand Guide 2026 Home → Stands → Hey Ya You can d
 
 ---
 
-**Hierophant Green - Bridger Western Stand Guide 2026**
+**Hierophant Green – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/hierophant-green/
 Last Updated: 2026-12-23
 
-Hierophant Green – Bridger Western Stand Guide 2026 Home → Stands → Hierophant Green Emerald Splash! Bridger Western Stand Hierophant Green Stand Guide & Abilities Complete guide to Hierophant Green in Bridger Western. DEFAULT Humanoid stand with Emerald Splash, tentacle tripwires, and Stand Pilot aerial mode. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond Tusk Acts 1-4 H...
+Hierophant Green – Bridger Western Stand Guide 2026 Home → Stands → Hierophant Green Emerald Splash! Bridger Western Stand Hierophant Green Stand Guide & Abilities Complete guide to Hierophant Green in Bridger Western. DEFAULT Humanoid stand with Emerald Relay, Emerald Splash, Puppeteer, Barrier, and Stand Pilot aerial mode. ⚡ Abilities 🎯 How to Get All Stands ▾ The World D4C Killer Queen Star Platinum Star Platinum | The World King Crimson Gold Experience Gold Experience Requiem Crazy Diamond ...
 
 ---
 
-**How to Get Stands in Bridger Western - Complete Guide**
+**How to Get a Stand in Bridger Western (2026)**
 URL: https://bridgerwestern.cc/stands/how-to-get-stand/
 Last Updated: 2026-12-25
 
-How to Get Stands in Bridger Western – Complete Guide Home → Stands → How to Get Stands Two methods: Arrow Shards & Corpse Parts... Bridger Western Stand Acquisition Guide How to Get Stands Complete Acquisition Guide Master Arrow Shard fishing, Corpse Part KOTH events, and the shared obtainment fields used by every Stand page: Arrow Shard, Corpse Part, and Special Method. 🎯 Acquisition Methods 🌊 Advanced Tactics 📹 Video Demonstrations On This Page ▾ On This Page Bridger Western Stand Acquisit...
+How to Get a Stand in Bridger Western (2026) Home → Stands → How to Get Stands Two methods: Arrow Shards & Corpse Parts... Bridger Western Stand Acquisition Guide How to Get a Stand in Bridger Western (2026) To get a Stand in Bridger Western, use an Arrow Shard while standless for a guaranteed Stand from the standard roll pool, or win a Corpse Part KOTH hold event. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait; the Arrow Shards card lists a 0.1–0.2% range. This ...
 
 ---
 
-**Bridger Western Stands - Complete Database & Guide 2026**
+**Bridger Western Stands – Complete Database & Guide 2026**
 URL: https://bridgerwestern.cc/stands/
 Last Updated: 2026-12-25
 
@@ -956,7 +1307,7 @@ Bridger Western Stands – Complete Database & Guide 2026 Home → Stands Databa
 URL: https://bridgerwestern.cc/stands/killer-queen/
 Last Updated: 2026-12-23
 
-Direct Answer: Killer Queen is a Humanoid Stand that this wiki treats as Default (its Trello card has no Rare label). Official Trello lists Frail (−20 max HP), E Barrage (13 total, 15 sec), R Chop (8 + 20, 10 sec), T Primary Bomb (5 + 39, 15 sec), G Secondary Bomb / Sheer Heart Attack (25 total per hit, 30 sec) and V Bubble Bomb (28, 20 sec). Explosive moves share a 3 second cooldown, and the card lists synergies with the Coin utility and Demolitions Expert card. Last verified 2026-12-23 against official Trello.
+Killer Queen Bridger Western – Bombs, Moves &amp; How to Get Home → Stands → Killer Queen Bridger Western Stand Killer Queen Bombs, Moves &amp; How to Get Killer Queen in Bridger Western: Default Humanoid Stand with Frail, Resounding Blasts, Primary Bomb, Sheer Heart Attack and Stray Cat Bubble Bomb. Official Trello values. On This Page ▾ On This Page Direct Answer Killer Queen is a Humanoid Stand that this wiki treats as Default (its Trello card has no Rare label). Official Trello lists Frail (...
 
 ---
 
@@ -964,11 +1315,11 @@ Direct Answer: Killer Queen is a Humanoid Stand that this wiki treats as Default
 URL: https://bridgerwestern.cc/stands/king-crimson/
 Last Updated: 2026-12-23
 
-Direct Answer: King Crimson is a RARE Humanoid Stand in Bridger Western. Official Trello lists Frail (−20 max HP), E Eye Gouge (14, 11 sec), R Heavy Chop (20, 16 sec, knockdown), T Donut (29 + 5, 28 sec), G Foresight (8 sec, one Auto Dodge via Epitaph), V Time Erase (invisibility and invincibility with a clone; 15 sec + 2 sec per second erased, capped at 40), and G + V to foresee and erase time together (8 sec). Last verified 2026-12-23 against official Trello.
+King Crimson Bridger Western – Moves, Time Erase &amp; How to Get Home → Stands → King Crimson Bridger Western Stand King Crimson Moves, Time Erase &amp; Foresight King Crimson in Bridger Western: RARE Humanoid Stand with Frail (-20 max HP), Eye Gouge, Heavy Chop, Donut, Foresight (one Auto Dodge) and Time Erase. Official Trello values. On This Page ▾ On This Page Direct Answer King Crimson is a RARE Humanoid Stand in Bridger Western. Official Trello lists Frail (−20 max HP), E Eye Gouge (14, 11...
 
 ---
 
-**Kraftwerk Bridger Western 2026 - Stand Moveset, Kinetic Locking & Affix Strike**
+**Kraftwerk Bridger Western 2026 – Stand Moveset, Kinetic Locking & Affix Strike**
 URL: https://bridgerwestern.cc/stands/kraftwerk/
 Last Updated: 2026-12-23
 
@@ -976,7 +1327,7 @@ Kraftwerk Bridger Western 2026 – Stand Moveset, Kinetic Locking & Affix Strike
 
 ---
 
-**Magicians Red - Bridger Western Stand Guide 2026**
+**Magicians Red – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/magicians-red/
 Last Updated: 2026-12-23
 
@@ -984,7 +1335,7 @@ Magicians Red – Bridger Western Stand Guide 2026 Home → Stands → Magicians
 
 ---
 
-**Mandom - Bridger Western Stand Guide 2026**
+**Mandom – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/mandom/
 Last Updated: 2026-12-23
 
@@ -992,7 +1343,7 @@ Mandom – Bridger Western Stand Guide 2026 Home → Stands → Mandom Time... r
 
 ---
 
-**Metallica Bridger Western 2026 - Moveset &amp; Obtainment**
+**Metallica Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/metallica/
 Last Updated: 2026-12-22
 
@@ -1000,7 +1351,7 @@ Metallica Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → 
 
 ---
 
-**Mr. President Bridger Western 2026 - Moveset &amp; Obtainment**
+**Mr. President Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/mr-president/
 Last Updated: 2026-12-22
 
@@ -1008,7 +1359,7 @@ Mr. President Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands 
 
 ---
 
-**Oasis Bridger Western 2026 - Stand Moveset Guide**
+**Oasis Bridger Western 2026 – Stand Moveset Guide**
 URL: https://bridgerwestern.cc/stands/oasis/
 Last Updated: 2026-12-22
 
@@ -1016,7 +1367,7 @@ Oasis Bridger Western 2026 – Stand Moveset Guide Home → Stands → Oasis OAS
 
 ---
 
-**Oh Lonesome Me Bridger Western 2026 - Moveset &amp; Obtainment**
+**Oh Lonesome Me Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/oh-lonesome-me/
 Last Updated: 2026-12-22
 
@@ -1024,7 +1375,7 @@ Oh Lonesome Me Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands
 
 ---
 
-**Oyecomova Bridger Western 2026 - Pin Bomb Stand Guide**
+**Oyecomova Bridger Western 2026 – Pin Bomb Stand Guide**
 URL: https://bridgerwestern.cc/stands/oyecomova/
 Last Updated: 2026-12-22
 
@@ -1036,11 +1387,11 @@ Oyecomova Bridger Western 2026 – Pin Bomb Stand Guide Home → Stands → Oyec
 URL: https://bridgerwestern.cc/stands/practical-acquisition/
 Last Updated: 2026-12-23
 
-Direct Answer: In practice, getting a Stand in Bridger Western means choosing between two routes. Route 1: buy a Fishing Rod for 150 Moola and Bait for 10 Moola at Tackle Bait, fish with the cast-and-QTE minigame, and land a Legendary pull — the Fishing Rod card lists 0.2% Legendary (0.4% with bait), while the Arrow Shards card lists 0.1–0.2% from Legendary fishing. Use the Arrow Shard while Standless for a guaranteed Stand. Route 2: when 3+ players are online, a Corpse Part can spawn; grab and hold it while pulsing — merge chance starts at 0.5%, rises by 0.5% per pulse and caps at 50%. This page is a written walkthrough; it does not embed gameplay videos. Last verified 2026-12-23 against official Trello.
+Bridger Western Practical Stand Acquisition – Fishing &amp; Corpse Parts 2026 Home → Stands → Practical Stand Acquisition Bridger Western Stands Guide Practical Stand Acquisition Fishing, Corpse Parts &amp; Step-by-Step Tips A written step-by-step walkthrough of the two Stand acquisition routes: fishing for an Arrow Shard or holding a Corpse Part until it merges. Every rate is labelled with its official Trello card; community tactics such as the water method are marked as wiki/community notes. T...
 
 ---
 
-**Purple Haze - Bridger Western Stand Guide 2026**
+**Purple Haze – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/purple-haze/
 Last Updated: 2026-12-23
 
@@ -1048,7 +1399,7 @@ Purple Haze – Bridger Western Stand Guide 2026 Home → Stands → Purple Haze
 
 ---
 
-**Silver Chariot - Bridger Western Stand Guide 2026**
+**Silver Chariot – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/silver-chariot/
 Last Updated: 2026-12-23
 
@@ -1056,7 +1407,7 @@ Silver Chariot – Bridger Western Stand Guide 2026 Home → Stands → Silver C
 
 ---
 
-**Six Pistols Bridger Western 2026 - How to Use, Moves &amp; Skins**
+**Six Pistols Bridger Western 2026 – How to Use, Moves & Skins**
 URL: https://bridgerwestern.cc/stands/six-pistols/
 Last Updated: 2026-12-23
 
@@ -1064,15 +1415,15 @@ Six Pistols Bridger Western 2026 – How to Use, Moves &amp; Skins Home → Stan
 
 ---
 
-**Bridger Western Stand Skins - All Shiny Variants 2026**
+**Bridger Western Stand Skins – All Shiny Variants 2026**
 URL: https://bridgerwestern.cc/stands/skins/
 Last Updated: 2026-12-23
 
-Bridger Western Stand Skins – All Shiny Variants 2026 Home → Stands → Stand Skins 5% chance on every obtainment roll... Bridger Western Stand Skins Stand Skins All Shiny Variants Every Stand skin available in Bridger Western. Any obtainment method that rolls for your Stand has a 5% chance to grant a Shiny skin variant. On This Page ▾ On This Page ✨ How Shiny Skins Work Any obtainment method that rolls for your Stand — Arrow Shard fishing (0.1–0.2%) or Corpse Part KOTH events — has a 5% chance to gra...
+Bridger Western Stand Skins – All Shiny Variants 2026 Home → Stands → Stand Skins 5% chance on every obtainment roll... Bridger Western Stand Skins Stand Skins All Shiny Variants Every Stand skin available in Bridger Western. Any obtainment method that rolls for your Stand has a 5% chance to grant a Shiny skin variant. On This Page ▾ On This Page ✨ How Shiny Skins Work Any obtainment method that rolls for your Stand — Arrow Shard fishing (0.1–0.2%) or Corpse Part KOTH events — has a 5% chance to...
 
 ---
 
-**Soft &amp; Wet Bridger Western 2026 - Moveset &amp; Obtainment**
+**Soft & Wet Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/soft-and-wet/
 Last Updated: 2026-12-22
 
@@ -1080,15 +1431,7 @@ Soft &amp; Wet Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands
 
 ---
 
-**Bridger Western Stand Arrows – 4 Arrow Shard Recipe &amp; Odds 2026**
-URL: https://bridgerwestern.cc/stands/stand-arrows/
-Last Updated: 2026-12-23
-
-Direct Answer: Stand Arrows are “the full arrow”, not to be confused with Arrow Shards. They are obtained via the Crafting Station from 4x Arrow Shard. The Stand Arrows card says the arrow has equal odds and can grant any common or rare Stand regardless of rarity — with the exception of those that are unobtainable or have specific obtainment methods — and it is guaranteed to do so. Last verified 2026-12-23 against official Trello.
-
----
-
-**Bridger Western Stand Keybinds - Complete Abilities Guide**
+**Bridger Western Stand Keybinds – Complete Abilities Guide**
 URL: https://bridgerwestern.cc/stands/stand-abilities/
 Last Updated: 2026-12-25
 
@@ -1096,11 +1439,19 @@ Bridger Western Stand Keybinds – Complete Abilities Guide Home → Stands → 
 
 ---
 
-**Bridger Western Stand Tier List 2026 - Rarities & Best Stands**
+**Bridger Western Stand Arrows – 4 Arrow Shard Recipe & Odds 2026**
+URL: https://bridgerwestern.cc/stands/stand-arrows/
+Last Updated: 2026-12-23
+
+Bridger Western Stand Arrows – 4 Arrow Shard Recipe &amp; Odds 2026 Home → Stands → Stand Arrows Bridger Western Stand Item 🏹 Stand Arrows 4 Arrow Shard Recipe &amp; Odds Stand Arrows are the full arrow, not an Arrow Shard. Craft one at a Crafting Station from 4 Arrow Shards; it guarantees a Stand with equal odds for any common or rare Stand except those that are unobtainable or have specific obtainment methods. On This Page ▾ On This Page Direct Answer Stand Arrows are “the full arrow”, not to...
+
+---
+
+**Bridger Western Stand Tier List 2026 – Rarities & Best Stands**
 URL: https://bridgerwestern.cc/stands/stand-tier-list/
 Last Updated: 2026-12-25
 
-Direct Answer: official Trello labels 10 Stands Rare (The World, Star Platinum, King Crimson, TWAU, Mandom, Whitesnake, Gold Experience, Green Day, Weather Report, Soft & Wet) and 8 Unique Obtainment (D4C, Tusk, Star Platinum | The World, C-MOON, Emperor, White Album, Ball Breaker, Oh Lonesome Me); all others are Default. Rare is a drop label, not a power rank: around 3% rare from Arrow Shards, 5% from other rolls, 5% Shiny. Special odds: Tusk 6%, D4C 16%, Emperor ~8%, White Album ~8% (Winter), Ball Breaker 10%, Oh Lonesome Me 100%. Wiki editorial picks: The World for PvP, D4C solo, Killer Queen best Default. Last verified 2026-12-23 against official Trello.
+Bridger Western Stand Tier List 2026 – Rarities &amp; Best Stands Home → Stands → Stand Tier List Rare is a Trello label, not a power rank... Bridger Western Stand Tier List Stand Tier List 2026 Rarities &amp; Best Stands Official Trello rarity for every Stand, special obtainment odds, and this wiki's best-Stand picks. For Stand and skin trade values, use the Bridger Western Value List . 🌟 Rare Stands 🎯 Best Stand by Situation Direct Answer Official Trello labels 10 Stands as Rare (The World, ...
 
 ---
 
@@ -1108,19 +1459,19 @@ Direct Answer: official Trello labels 10 Stands Rare (The World, Star Platinum, 
 URL: https://bridgerwestern.cc/stands/star-platinum-the-world/
 Last Updated: 2026-12-25
 
-Direct Answer: Star Platinum | The World (SPTW) is a Unique Obtainment Humanoid Stand evolved from Star Platinum with Star's Essence; it is not obtained from Arrow Shards or Corpse Parts. Its official Trello card lists Heightened Senses (0.35 sec counter window on Stand block or guard), E Barrage (37 total, 15 sec), R Ora Punch (30, 11 sec), T Bearing Shot (7 base / 16 headshot x3, 12 sec), G Time Stop (1–3 sec, 30 sec), V Beatdown (36 total, 45 sec) and V2 Beatdown in timestop (24 total). Last verified 2026-12-23 against official Trello.
+Star Platinum | The World Bridger Western – Moves, Time Stop &amp; How to Get Home → Stands → Star Platinum | The World Bridger Western Stand Star Platinum | The World Moves, Time Stop &amp; Evolution Star Platinum | The World is the evolved Star Platinum in Bridger Western, obtained with Star's Essence. Official Trello lists Heightened Senses, Barrage, Ora Punch, Bearing Shot, Time Stop, Beatdown and the timestop Beatdown variant. On This Page ▾ On This Page Direct Answer Star Platinum | The Wo...
 
 ---
 
-**Star Platinum Bridger Western – Moves, Rarity & Star's Essence Evolution**
+**Star Platinum Bridger Western – Moves, Rarity & Star&#x27;s Essence Evolution**
 URL: https://bridgerwestern.cc/stands/star-platinum/
 Last Updated: 2026-12-25
 
-Direct Answer: Star Platinum is a RARE Humanoid Stand in Bridger Western. Its official Trello kit is E Barrage (54 total, 15 sec), R Ora Punch (30 total, 12 sec, with a Skull Breaker execution variant), T Star Finger (21 + 1, stun, cursor-aimable), G Stand Jump (10, 15 sec), G2 Time Stop Movement, and V Judgement Grab (32 total). Getting Star's Essence has a 1/50 chance when using Time Stop Movement with Star Platinum, and using it evolves Star Platinum into Star Platinum | The World. Last verified 2026-12-23 against official Trello.
+Star Platinum Bridger Western – Moves, Rarity &amp; Star&#x27;s Essence Evolution Home → Stands → Star Platinum Bridger Western Stand Star Platinum Moves, Rarity &amp; Star's Essence Evolution Star Platinum in Bridger Western: RARE Humanoid Stand with Barrage, Ora Punch, Star Finger, Stand Jump, Time Stop Movement and Judgement Grab. Evolves into Star Platinum | The World using Star's Essence. On This Page ▾ On This Page Direct Answer Star Platinum is a RARE Humanoid Stand in Bridger Western. It...
 
 ---
 
-**Sticky Fingers Bridger Western 2026 - Moveset &amp; Obtainment**
+**Sticky Fingers Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/sticky-fingers/
 Last Updated: 2026-12-22
 
@@ -1128,7 +1479,7 @@ Sticky Fingers Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands
 
 ---
 
-**Stone Free - Bridger Western Stand Guide 2026**
+**Stone Free – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/stone-free/
 Last Updated: 2026-12-23
 
@@ -1136,7 +1487,7 @@ Stone Free – Bridger Western Stand Guide 2026 Home → Stands → Stone Free S
 
 ---
 
-**The Fool Bridger Western 2026 - Moveset &amp; Obtainment**
+**The Fool Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/the-fool/
 Last Updated: 2026-12-22
 
@@ -1144,7 +1495,7 @@ The Fool Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → T
 
 ---
 
-**The Hand Bridger Western 2026 - Moveset &amp; Obtainment**
+**The Hand Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/the-hand/
 Last Updated: 2026-12-22
 
@@ -1152,15 +1503,15 @@ The Hand Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands → T
 
 ---
 
-**The World - Bridger Western Stand Guide 2026**
+**The World – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/the-world/
 Last Updated: 2026-12-23
 
-How to get The World: roll for a Stand with an Arrow Shard or Corpse Part while standless. The World is a RARE time-manipulating Stand. Official Trello publishes no rate for The World itself: the Arrow Shards card lists around 3% for a rare Stand from arrows, and Stand Info lists 5% rare / 95% common (different from arrow rates). Any Rare: about 33 rolls on average at 3%, 20 at 5%. A crafted Stand Arrow gives equal odds to every eligible Stand. Time Stop (V) lasts 1–5 seconds by hold, 55 s cooldown; Teleport, Strong Muda Kick, Donut, Knife Throw, Kick Barrage.
+The World – Bridger Western Stand Guide 2026 Home → Stands → The World Za Warudo... Bridger Western Stand The World – How to Get &amp; Stand Guide (2026) The World is a RARE time-manipulating Stand in Bridger Western, obtainable through Arrow Shard or Corpse Part rolls. Official Trello lists Legendary fishing at 0.2% without bait (0.4% with bait); an older Alpha v0.4 community sample listed the Legendary pool at 0.1%. All Stand rolls are random — you cannot target The World specifically. This gu...
 
 ---
 
-**Tubular Bells - Bridger Western Stand Guide 2026**
+**Tubular Bells – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/tubular-bells/
 Last Updated: 2026-12-23
 
@@ -1172,7 +1523,7 @@ Tubular Bells – Bridger Western Stand Guide 2026 Home → Stands → Tubular B
 URL: https://bridgerwestern.cc/stands/tusk-acts/
 Last Updated: 2026-12-25
 
-Tusk Bridger Western guide (December 25, 2026): Saint's Left Arm 6% obtainment, every Tusk Act 1–4 move, Crippled and Super Spin passives, and the Road to Spin → Super Spin quest chain. How to get Tusk: fuse with a Saint's Left Arm corpse part; official Trello lists a 6% chance per fusion (about 17 fusions on average; 50% by 12, 90% by 38). Arrow Shards cannot give Tusk. Tusk is a DEFAULT Non-Humanoid Stand (Stand Power MAX: “Tusk is not compatible”). Passives: Crippled (slowed, no sprint, dash or guns; gun cards 50%), Unique Obtainment (6%), Efficient (reduced stamina, can block; Acts 2 and 3 half durability) and Super Spin (unlocks certain moves and fully restores mobility). Hold V for Act Switch; Act 1–3 use Nail Glide and Spin Leap; Act 4 moves include Straight Shot, Spiraling Slam, Wormhole Combo and Infinite Rotation (needs 2 golden ratios + horse). Super Spin is needed to use Act 4: complete Road to Spin (Gyro, 25,000 Moola) and have max Spin mastery, kill six different Stand users without losing killstreak, pay Gyro 15,000 Moola and finish his race quest.
+Tusk Bridger Western 2026 – Acts 1–4 Moves, How to Get &amp; Super Spin Home → Stands → Tusk Acts 1-4 The power of the Golden Spin... Bridger Western Stand Tusk Bridger Western – Acts 1–4, How to Get &amp; Super Spin (2026) Tusk Bridger Western guide: fuse with a Saint's Left Arm for a 6% chance, then master every Tusk Act 1–4 moveset, the Crippled and Efficient passives, and the Road to Spin → Super Spin quest chain that restores your mobility and unlocks Act 4. Verified against the official Tr...
 
 ---
 
@@ -1180,19 +1531,19 @@ Tusk Bridger Western guide (December 25, 2026): Saint's Left Arm 6% obtainment, 
 URL: https://bridgerwestern.cc/stands/twau/
 Last Updated: 2026-12-23
 
-Direct Answer: TWAU (The World Alternate Universe) is a RARE Humanoid Stand in Bridger Western. Official Trello lists Checkmate (knife barrages alongside your own), Ol' Reliable (revolver shots during Me Time; 20 + 15, 100 sec), E Chop (16, 8 sec), R Gasoline and Match (~55 avg / 140 max, 15 sec), T Dual Knife Throw (requires Knives, 12 sec), G Barbed Wire (15, 20 sec, reflects bullets) and V Me Time (1–5 sec timestop, 11 sec; below 25% HP a near-instant 4 sec panic timestop, 30 sec). Last verified 2026-12-23 against official Trello.
+TWAU Bridger Western – Me Time, Moves &amp; How to Get Home → Stands → TWAU Bridger Western Stand TWAU Me Time, Moves &amp; How to Get TWAU in Bridger Western: RARE Humanoid time-manipulating Stand with Checkmate, Ol' Reliable, Chop, Gasoline and Match, Dual Knife Throw, Barbed Wire and Me Time. On This Page ▾ On This Page Direct Answer TWAU (The World Alternate Universe) is a RARE Humanoid Stand in Bridger Western. Official Trello lists Checkmate (knife barrages alongside your own), Ol' Reliabl...
 
 ---
 
-**Bridger Western Value List 2026 - Stand & Skin Trading Values**
+**Bridger Western Value List 2026 – Stand & Skin Trading Values**
 URL: https://bridgerwestern.cc/stands/value-tier-list/
 Last Updated: 2026-12-23
 
-Direct Answer: the Bridger Western value list is the community-maintained trading tier list mirrored from the official Bridger trading list (Update 2.5, last updated 11/8/2026). It ranks 176 entries — Stands, skins, trading adds and special items — from S+ (16 entries) down to B; (ULTIMATE) Dirty Deeds Done Dirt Cheap (UD4C) is first at 10/10. Value is position on the list, not the 0–10 score; stability tags are STABLE, HYPED, UNDERPAID, DROPPING, UNSTABLE and HEAVILY UNSTABLE. This is not the combat ranking — use the Stand Tier List for fights. Last verified 2026-12-23 against the official Bridger value list (Update 2.5, 11/8/2026); official Trello does not publish trade values.
+Bridger Western Value List 2026 – Stand & Skin Trading Values Home → Stands → Value List Value is not based on demand alone... Bridger Western Trading · Official list 11/8/2026 Bridger Western Value List Stand &amp; Skin Trading Values This is the current Bridger Western trading value list. It covers Stands, skins, and adds — 176 entries mirrored from the official Bridger trading list, last updated 11/8/2026 (Update 2.5). For combat ranking, use the Stand Tier List . 📊 Browse All Values Stand T...
 
 ---
 
-**Weather Report Bridger Western 2026 - Moveset &amp; Obtainment**
+**Weather Report Bridger Western 2026 – Moveset & Obtainment**
 URL: https://bridgerwestern.cc/stands/weather-report/
 Last Updated: 2026-12-22
 
@@ -1200,7 +1551,7 @@ Weather Report Bridger Western 2026 – Moveset &amp; Obtainment Home → Stands
 
 ---
 
-**White Album - Bridger Western Stand Guide 2026**
+**White Album – Bridger Western Stand Guide 2026**
 URL: https://bridgerwestern.cc/stands/white-album/
 Last Updated: 2026-12-22
 
@@ -1212,53 +1563,52 @@ White Album – Bridger Western Stand Guide 2026 Home → Stands → White Album
 URL: https://bridgerwestern.cc/stands/whitesnake/
 Last Updated: 2026-12-23
 
-Direct Answer: Whitesnake is a RARE Humanoid Stand in Bridger Western and the required base Stand for C-MOON. Official Trello lists Disc Removal (a full Stand M1 string or successful Head Grab removes the opponent's Stand disc for ~20 seconds or until picked up), E Barrage (17 total, 15 sec), R Head Grab (5 + 15, 13 sec), T Command Disc (13, 15 sec), G Melt Your Heart (15 + 1.5 per tick | 57 total, 14 sec; Sleep and Hallucination) and V Pilot (0 sec). Last verified 2026-12-23 against official Trello.
+Whitesnake Bridger Western – Disc Removal, Pilot &amp; How to Get Home → Stands → Whitesnake Bridger Western Stand Whitesnake Disc Removal, Pilot &amp; How to Get Whitesnake in Bridger Western: RARE Humanoid Stand required for C-MOON. Official Trello lists Disc Removal, Head Grab, Command Disc, Melt Your Heart and Piloting. On This Page ▾ On This Page Direct Answer Whitesnake is a RARE Humanoid Stand in Bridger Western and the required base Stand for C-MOON . Official Trello lists Disc Removal (...
 
----
 
 ### Weapons Section
 
-**Weapons FAQ - Bridger Western Common Questions 2026**
+**Weapons FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/weapons/faq/
 Last Updated: 2026-12-25
 
-Direct Answer: Trello lists 13 primary weapons and 14 secondary weapons; Akimbo 1857's is Tertiary and Shabōn Hamon, Spin, and Spin: Wrecking Ball are Specialty entries. Winchester Repeater and Malcolm .70 are secondary weapons, so they cannot be paired with a primary until Tier 3. Malcolm .70 is a scoped 4-round secondary with 40 headshot point-blank and 55 at max range on the Trello stat index. Last verified 2026-12-23 against official Trello.
+Weapons FAQ – Bridger Western Common Questions 2026 Home → Weapons → Weapons FAQ All your weapon questions answered... Bridger Western Weapons Help Center Weapons FAQ Questions & Guide Complete answers to common weapon questions. Get help with tier 3 dual wield, understand Stand penalty, choose the best weapons, and master reload mechanics. 🎯 Tier 3 FAQ 💡 Best Weapons Quick Navigation 🎯 Tier 3 FAQ Dual wield, progression, requirements 💡 Weapon Selection Best weapons, loadout optimization ⚙️ ...
 
 ---
 
-**Bridger Western Guns 2026 - Complete Gun List & Stats**
+**Bridger Western Guns 2026 – Complete Gun List & Stats**
 URL: https://bridgerwestern.cc/weapons/
 Last Updated: 2026-12-23
 
-Direct Answer: Bridger Western guns are split on official Trello into 13 -PRIMARY WEAPONS-, 14 -2NDARY WEAPONS-, 1 -TERTIARY WEAPONS- (Akimbo 1857's), and -SPECIALTY- entries (Shabōn Hamon, Spin, Spin: Wrecking Ball). Secondary weapons require Tier 3 to equip alongside a primary. Last verified 2026-12-23 against official Trello.
+Bridger Western Guns 2026 – Complete Gun List & Stats Home → Guns Guns, bows, and blades... Bridger Western Guns Bridger Western Guns Complete Gun List &amp; Stats Complete Bridger Western gun list: primary weapons, secondary weapons, stats, and combat mechanics. 🔫 Primary Weapons 🔪 Secondary Weapons On This Page ▾ On This Page Quick Answer Bridger Western Weapons — reference hub for all guns and melee weapons. Find full stat tables in Primary Weapons (13) and Secondary Weapons (14). Trello ad...
 
 ---
 
-**Mares Leg Guide - Bridger Western Fishing & Repair 2026**
+**Mares Leg Guide – Bridger Western Fishing & Repair 2026**
 URL: https://bridgerwestern.cc/weapons/mares-leg/
 Last Updated: 2026-12-23
 
-Direct Answer: Mares Leg is a secondary rifle with 7 rounds, 60 reserve (90 max), torso/arm 18, leg 22, headshot 26, 1.67 shots/sec, 2.88s reload, and 200 studs of range. It drops at 2% from fishing as rusted and is repaired at the Blacksmith (Flint) for 1,500 Moola. It requires Tier 3 to equip alongside a primary. Last verified 2026-12-23 against official Trello.
+Mares Leg Guide – Bridger Western Fishing & Repair 2026 A rare fishing treasure... Bridger Western Mares Leg How to Get Mares Leg in Bridger Western (2026) Mares Leg is an Epic fishing pull in Bridger Western. The official Fishing Rod Trello card lists the Epic pool at 4%, shared among six items including Mares Leg; an older Alpha v0.4 community sample listed Mares Leg alone at 2%. Once fished up it arrives rusty and must be repaired at the Blacksmith (Flint, Main Town) for 1,500 Moola. This gui...
 
 ---
 
-**Primary Weapons Guide - Bridger Western Complete List**
+**Primary Weapons Guide – Bridger Western Complete List (13 Guns)**
 URL: https://bridgerwestern.cc/weapons/primary-weapons/
 Last Updated: 2026-12-23
 
-Direct Answer: Official Trello lists 13 -PRIMARY WEAPONS-: Repeater, M1911, Nagant M1895, Colt Navy, Taurus .357, Schofield 6, Whitney Dragoon, Derringers, Mauser, Colt Ocelot, Bow, Coin Gun, and Snubnose. Winchester Repeater, Malcolm .70, and Bolt Action Rifle are secondary weapons on Trello. Last verified 2026-12-23 against official Trello.
+Primary Weapons Guide – Bridger Western Complete List (13 Guns) Home → Weapons → Primary Weapons Primary Weapons Guide Primary Weapons Complete Database All 13 primary weapons in Bridger Western with complete stats and mechanics, matching the official Trello -PRIMARY WEAPONS- list. All Primary Weapons (13) Official Trello separates the Weapons list into -PRIMARY WEAPONS- (13) , -2NDARY WEAPONS- (14) , -TERTIARY WEAPONS- (Akimbo 1857's) , and -SPECIALTY- entries (Shabōn Hamon, Spin, and Spin: Wre...
 
 ---
 
-**Secondary Weapons - Bridger Western Complete Guide 2026**
+**Secondary Weapons – Bridger Western Complete Guide 2026**
 URL: https://bridgerwestern.cc/weapons/secondary-weapons/
 Last Updated: 2026-12-23
 
-Direct Answer: Official Trello lists 14 -2NDARY WEAPONS-: Sharps Rifle, Winchester 1887, Leather Whip, Winchester Repeater, Mares Leg, Malcolm .70, Martini Henry, DB Shotgun, Maverick 88, Tommy Gun, Huot Automatic, Sabre, Crossbow, and Bolt Action Rifle (UNOB, currently unobtainable). Akimbo 1857's is listed separately as -TERTIARY WEAPONS-, and Shabōn Hamon, Spin, and Spin: Wrecking Ball are Specialty entries. Secondary weapons require Tier 3 to equip alongside a primary. Last verified 2026-12-23 against official Trello.
+Secondary Weapons – Bridger Western Complete Guide 2026 Home → Weapons → Secondary Weapons Secondary Weapons Guide Secondary Weapons Complete Database All 14 secondary weapons in Bridger Western, matching the official Trello -2NDARY WEAPONS- list. Requires Tier 3 to equip alongside a primary weapon; Akimbo 1857&#x27;s is listed separately as Tertiary. ⚠️ Tier 3 Requirement You cannot have both a primary and secondary weapon until your character reaches tier 3. All Secondary Weapons (14) Official...
 
 ---
 
-**Specialty Bridger Western 2026 - Spin &amp; Shabon**
+**Specialty Bridger Western 2026 – Spin & Shabon**
 URL: https://bridgerwestern.cc/weapons/specialty/
 Last Updated: 2026-12-22
 
@@ -1266,11 +1616,13 @@ Specialty Bridger Western 2026 – Spin &amp; Shabon Home → Weapons → Specia
 
 ---
 
-**Weapon Mechanics - Bridger Western Complete System Guide**
+**Weapon Mechanics – Bridger Western Complete System Guide**
 URL: https://bridgerwestern.cc/weapons/weapon-mechanics/
 Last Updated: 2026-12-23
 
-Direct Answer: Weapon mechanics cover the Tier 3 dual-wield requirement, the Stand gun-damage penalty, and revolver reload behavior that wastes leftover rounds. Primary has 13 weapons and secondary has 14 on official Trello; Akimbo 1857's is Tertiary and Shabōn Hamon, Spin, and Spin: Wrecking Ball are Specialty entries. Last verified 2026-12-23 against official Trello.
+Weapon Mechanics – Bridger Western Complete System Guide Home → Weapons → Weapon Mechanics Weapon Mechanics Guide Weapon Mechanics Complete System Guide Understanding tier requirements, Stand penalties, and reload mechanics in Bridger Western. Core Weapon Mechanics 🎯 Tier 3 Dual Wield System You cannot have both a primary and secondary weapon until your character reaches tier 3. This is a core progression mechanic in Bridger Western. Players must choose between equipping a primary weapon OR a s...
+
+
 ## Weapons Section
 
 ### Weapons Database

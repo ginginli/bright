@@ -478,6 +478,7 @@ def main() -> int:
 
     global index_cache
     index, tiers, per_list_linked = build_index(snapshot, extra_map)
+    index_cache = index
 
     if args.report:
         print("Tier coverage:", dict(tiers))
