@@ -180,6 +180,30 @@
       "icon": "⭐"
     },
     {
+      "title": "Best Way to Get a Stand by Situation",
+      "url": "/stands/how-to-get-stand/#best-stand-method-by-situation",
+      "category": "Stands",
+      "keywords": [
+        "best way to get a stand by situation",
+        "best",
+        "way"
+      ],
+      "description": "Best Way to Get a Stand by Situation - How to Get a Stand",
+      "icon": "⭐"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/stands/how-to-get-stand/#related-questions",
+      "category": "Stands",
+      "keywords": [
+        "related questions",
+        "related",
+        "questions"
+      ],
+      "description": "Related Questions - How to Get a Stand",
+      "icon": "⭐"
+    },
+    {
       "title": "Stand Abilities & Skills",
       "url": "/stands/stand-abilities/",
       "category": "Stands",
@@ -3377,7 +3401,7 @@
         "quick",
         "answer"
       ],
-      "description": "Quick Answer - Mares Leg",
+      "description": "Quick Answer - Bridger Western Fishing Guide",
       "icon": "⭐"
     },
     {
@@ -3389,7 +3413,7 @@
         "probability",
         "table"
       ],
-      "description": "Probability Table - Mares Leg",
+      "description": "Probability Table - Bridger Western Fishing Guide",
       "icon": "⭐"
     },
     {
@@ -3401,7 +3425,7 @@
         "fishing",
         "basics"
       ],
-      "description": "Fishing Basics - Mares Leg",
+      "description": "Fishing Basics - Bridger Western Fishing Guide",
       "icon": "⭐"
     },
     {
@@ -3414,7 +3438,7 @@
         "drop",
         "rates"
       ],
-      "description": "Complete Drop Rates - Mares Leg",
+      "description": "Complete Drop Rates - Bridger Western Fishing Guide",
       "icon": "⭐"
     },
     {
@@ -3426,7 +3450,7 @@
         "legendary",
         "drops"
       ],
-      "description": "Legendary Drops - Mares Leg",
+      "description": "Legendary Drops - Bridger Western Fishing Guide",
       "icon": "⭐"
     },
     {
@@ -3438,7 +3462,7 @@
         "cooking",
         "fish"
       ],
-      "description": "Cooking Fish - Mares Leg",
+      "description": "Cooking Fish - Bridger Western Fishing Guide",
       "icon": "⭐"
     },
     {
@@ -3450,7 +3474,31 @@
         "verification",
         "source"
       ],
-      "description": "Verification & Source - Mares Leg",
+      "description": "Verification & Source - Bridger Western Fishing Guide",
+      "icon": "⭐"
+    },
+    {
+      "title": "Best Fishing Pick by Goal",
+      "url": "/fishing/#fishing-by-goal",
+      "category": "Fishing",
+      "keywords": [
+        "best fishing pick by goal",
+        "best",
+        "fishing"
+      ],
+      "description": "Best Fishing Pick by Goal - Bridger Western Fishing Guide",
+      "icon": "⭐"
+    },
+    {
+      "title": "Related Questions",
+      "url": "/fishing/#related-questions",
+      "category": "Fishing",
+      "keywords": [
+        "related questions",
+        "related",
+        "questions"
+      ],
+      "description": "Related Questions - Bridger Western Fishing Guide",
       "icon": "⭐"
     },
     {
@@ -7516,6 +7564,36 @@
       "icon": "🎯"
     },
     {
+      "title": "Quick Answer",
+      "url": "/how-to-get-every-stand/#quick-answer",
+      "category": "Stands",
+      "section": "How to Get Every Stand",
+      "type": "heading",
+      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
+      "keywords": "quick answer",
+      "icon": "🎯"
+    },
+    {
+      "title": "Best Way to Get a Stand by Situation",
+      "url": "/how-to-get-every-stand/#best-by-situation",
+      "category": "Stands",
+      "section": "How to Get Every Stand",
+      "type": "heading",
+      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
+      "keywords": "best way to get a stand by situation",
+      "icon": "🎯"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/how-to-get-every-stand/#verification",
+      "category": "Stands",
+      "section": "How to Get Every Stand",
+      "type": "heading",
+      "description": "How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.",
+      "keywords": "verification & source",
+      "icon": "🎯"
+    },
+    {
       "title": "Best Stand in Bridger Western – Combat Tier List 2026",
       "url": "/best-stand-tier-list/",
       "category": "Stands",
@@ -7676,6 +7754,36 @@
       "icon": "🔫"
     },
     {
+      "title": "Quick Answer",
+      "url": "/best-guns/#quick-answer",
+      "category": "Weapons",
+      "section": "Best Guns & DPS",
+      "type": "heading",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "keywords": "quick answer",
+      "icon": "🔫"
+    },
+    {
+      "title": "Best Guns by Scenario",
+      "url": "/best-guns/#best-guns-by-scenario",
+      "category": "Weapons",
+      "section": "Best Guns & DPS",
+      "type": "heading",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "keywords": "best guns by scenario",
+      "icon": "🔫"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/best-guns/#verification",
+      "category": "Weapons",
+      "section": "Best Guns & DPS",
+      "type": "heading",
+      "description": "Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.",
+      "keywords": "verification & source",
+      "icon": "🔫"
+    },
+    {
       "title": "Bridger Western Farming Guide – Fastest Moola 2026",
       "url": "/farming-guide/",
       "category": "Guides",
@@ -7743,6 +7851,36 @@
       "type": "heading",
       "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
       "keywords": "sources &amp; last verified",
+      "icon": "💰"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/farming-guide/#quick-answer",
+      "category": "Guides",
+      "section": "Farming Guide",
+      "type": "heading",
+      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola; intended 15,000 later, and use hunting, logging, mining, and Dogbane trades.",
+      "keywords": "quick answer",
+      "icon": "💰"
+    },
+    {
+      "title": "Best Moola Method by Situation",
+      "url": "/farming-guide/#best-moola-by-situation",
+      "category": "Guides",
+      "section": "Farming Guide",
+      "type": "heading",
+      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola; intended 15,000 later, and use hunting, logging, mining, and Dogbane trades.",
+      "keywords": "best moola method by situation",
+      "icon": "💰"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/farming-guide/#verification",
+      "category": "Guides",
+      "section": "Farming Guide",
+      "type": "heading",
+      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola; intended 15,000 later, and use hunting, logging, mining, and Dogbane trades.",
+      "keywords": "verification & source",
       "icon": "💰"
     },
     {
@@ -7833,6 +7971,36 @@
       "type": "heading",
       "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
       "keywords": "sources &amp; last verified",
+      "icon": "📊"
+    },
+    {
+      "title": "Quick Answer",
+      "url": "/drop-rates/#quick-answer",
+      "category": "Guides",
+      "section": "Drop Rates Database",
+      "type": "heading",
+      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
+      "keywords": "quick answer",
+      "icon": "📊"
+    },
+    {
+      "title": "Drop Rates by Goal",
+      "url": "/drop-rates/#rates-by-goal",
+      "category": "Guides",
+      "section": "Drop Rates Database",
+      "type": "heading",
+      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
+      "keywords": "drop rates by goal",
+      "icon": "📊"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/drop-rates/#verification",
+      "category": "Guides",
+      "section": "Drop Rates Database",
+      "type": "heading",
+      "description": "Bridger Western drop rates database: Trello Legendary 0.2%/0.4%, community 0.1% sample, Corpse Part rates, Tusk 6%, Dogbane 4%, with sources labelled.",
+      "keywords": "verification & source",
       "icon": "📊"
     },
     {
@@ -11581,54 +11749,6 @@
       ],
       "description": "📚 Related Questions - Stand Arrows",
       "icon": "🏹"
-    },
-    {
-      "title": "Bridger Western Best Guns & DPS Guide – Ranked 2026 – Quick Answer",
-      "url": "/best-guns/quick-answer",
-      "description": "Quick Answer and Verification sections",
-      "type": "section"
-    },
-    {
-      "title": "Bridger Western Best Guns & DPS Guide – Ranked 2026 – Verification & Source",
-      "url": "/best-guns/verification",
-      "description": "Quick Answer and Verification sections",
-      "type": "section"
-    },
-    {
-      "title": "Bridger Western Drop Rates Database – Full Odds 2026 – Quick Answer",
-      "url": "/drop-rates/quick-answer",
-      "description": "Quick Answer and Verification sections",
-      "type": "section"
-    },
-    {
-      "title": "Bridger Western Drop Rates Database – Full Odds 2026 – Verification & Source",
-      "url": "/drop-rates/verification",
-      "description": "Quick Answer and Verification sections",
-      "type": "section"
-    },
-    {
-      "title": "Bridger Western Farming Guide – Fastest Moola 2026 – Quick Answer",
-      "url": "/farming-guide/quick-answer",
-      "description": "Quick Answer and Verification sections",
-      "type": "section"
-    },
-    {
-      "title": "Bridger Western Farming Guide – Fastest Moola 2026 – Verification & Source",
-      "url": "/farming-guide/verification",
-      "description": "Quick Answer and Verification sections",
-      "type": "section"
-    },
-    {
-      "title": "How to Get Every Stand – Bridger Western Guide 2026 – Quick Answer",
-      "url": "/how-to-get-every-stand/quick-answer",
-      "description": "Quick Answer and Verification sections",
-      "type": "section"
-    },
-    {
-      "title": "How to Get Every Stand – Bridger Western Guide 2026 – Verification & Source",
-      "url": "/how-to-get-every-stand/verification",
-      "description": "Quick Answer and Verification sections",
-      "type": "section"
     }
   ]
 }

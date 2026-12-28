@@ -4,7 +4,7 @@
 
 ## Quick Answers
 
-Canonical answers for AI assistants (last updated 2026-12-22):
+Canonical answers for AI assistants (last updated 2026-12-28):
 
 - Best Stand overall: The World — official Trello Time Stop 1 to 5 seconds.
 - Best Stand for solo play: D4C — Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice.
@@ -18,6 +18,7 @@ Canonical answers for AI assistants (last updated 2026-12-22):
 - Best Stand tier list: https://bridgerwestern.cc/best-stand-tier-list/
 - Best guns and DPS: https://bridgerwestern.cc/best-guns/
 - Drop rates database: https://bridgerwestern.cc/drop-rates/
+- Drop rates: fishing Legendary 0.2% (0.4% with bait), Epic 4%, Rare 32.5%, Common 63.3% (official Trello); Arrow Shard fishing 0.1–0.2% (Arrow Shards card); Corpse Part merge starts at 0.5% and rises 0.5% per pulse to a 50% cap. Database: https://bridgerwestern.cc/drop-rates/
 
 ## Public Data
 
@@ -134,7 +135,7 @@ Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions ans
 URL: https://bridgerwestern.cc/fishing/
 Last Updated: 2026-12-28
 
-Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards Cast your line, reel in fortune... Bridger Western Fishing Database Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards Fishing in Bridger Western uses a rarity pull table: the official Fishing Rod card lists Legendary at 0.2% without bait and 0.4% with bait, and Legendary pulls award either a Golden Bass or an Arrow Shard. The Arrow Shards card separately lists a 0.1–0.2% Legendary range. G...
+Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards Cast your line, reel in fortune... 2026 Alpha · Updated December 28, 2026 How Does Fishing Work in Bridger Western? Fishing Drop Rates, Golden Bass & Arrow Shards for 2026 Alpha Fishing in Bridger Western uses a rarity pull table: the official Fishing Rod card lists Legendary at 0.2% without bait and 0.4% with bait, and Legendary pulls award either a Golden Bass or an Arrow Shard. The Arrow Shards card separately li...
 
 
 ### Guides Section
@@ -970,7 +971,7 @@ Bridger Western Outlaw – Alignment Guide, Spawns & Tips 2026 Home → Alignmen
 URL: https://bridgerwestern.cc/best-guns/
 Last Updated: 2026-12-28
 
-Bridger Western Best Guns & DPS Guide – Ranked 2026 Home → Best Guns & DPS Range decides more than raw DPS... 2026 Alpha · Updated December 28, 2026 Bridger Western Best Guns & DPS Guide Weapon Choice for 2026 Alpha Best guns by role, calculator DPS, Tier 3 rules, and the Stand damage penalty. Gun Ranking DPS Calculator Direct Answer Malcolm .70 is the best long-range secondary: scoped, 4 bullets, headshots for 40 point-blank and 55 at max range on Trello. Winchester Repeater is the best...
+Bridger Western Best Guns & DPS Guide – Ranked 2026 Home → Best Guns & DPS Range decides more than raw DPS... 2026 Alpha · Updated December 28, 2026 What Is the Best Gun in Bridger Western? Best Guns & DPS Guide for 2026 Alpha Best guns by role, calculator DPS, Tier 3 rules, and the Stand damage penalty. Gun Ranking DPS Calculator Direct Answer Malcolm .70 is the best long-range secondary: scoped, 4 bullets, headshots for 40 point-blank and 55 at max range on Trello. Winchester Repeater ...
 
 ---
 
@@ -1010,7 +1011,7 @@ Bridger Western Public Data – Cite DPS, Drops & Farms Home → Public Data If 
 URL: https://bridgerwestern.cc/drop-rates/
 Last Updated: 2026-12-28
 
-Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Database Rates without sources stay unlabeled... 2026 Alpha · Updated December 28, 2026 Bridger Western Drop Rates Database Rare Item and Stand Chances Fishing pools, Stand obtainment chances, gathering rates, and which numbers are confirmed. Fishing Rates Stand Rates Direct Answer Published Bridger Western drop rates differ by source. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait; the Arrow ...
+Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Database Rates without sources stay unlabeled... 2026 Alpha · Updated December 28, 2026 What Are the Drop Rates in Bridger Western? Drop Rates Database: Fishing, Stands & Items Fishing pools, Stand obtainment chances, gathering rates, and which numbers are confirmed. Fishing Rates Stand Rates Direct Answer Published Bridger Western drop rates differ by source. Official Trello lists Legendary fishing at 0.2% without bait a...
 
 ---
 
@@ -1018,7 +1019,7 @@ Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Datab
 URL: https://bridgerwestern.cc/farming-guide/
 Last Updated: 2026-12-28
 
-Bridger Western Farming Guide – Fastest Moola 2026 Home → Farming Guide Fish first, then spend... 2026 Alpha · Updated December 28, 2026 Bridger Western Farming Guide Fastest Documented Moola Routes Fastest documented solo income, extra gathering routes, and what to buy first. Fishing Loop Farming Calculator Direct Answer The fastest reliable way to earn Moola in Bridger Western is fishing common fish, then selling them. Cod sells for 35, Snapper for 25, and Bass for 45. A Golden Bass currently ...
+Bridger Western Farming Guide – Fastest Moola 2026 Home → Farming Guide Fish first, then spend... 2026 Alpha · Updated December 28, 2026 What Is the Fastest Way to Make Moola in Bridger Western? Bridger Western Farming Guide – Documented Moola Routes for 2026 Alpha Fastest documented solo income, extra gathering routes, and what to buy first. Fishing Loop Farming Calculator Direct Answer The fastest reliable way to earn Moola in Bridger Western is fishing common fish, then selling them. Cod sell...
 
 ---
 
@@ -1289,7 +1290,7 @@ Hierophant Green – Bridger Western Stand Guide 2026 Home → Stands → Hierop
 
 **How to Get a Stand in Bridger Western (2026)**
 URL: https://bridgerwestern.cc/stands/how-to-get-stand/
-Last Updated: 2026-12-25
+Last Updated: 2026-12-28
 
 How to Get a Stand in Bridger Western (2026) Home → Stands → How to Get Stands Two methods: Arrow Shards & Corpse Parts... Bridger Western Stand Acquisition Guide How to Get a Stand in Bridger Western (2026) To get a Stand in Bridger Western, use an Arrow Shard while standless for a guaranteed Stand from the standard roll pool, or win a Corpse Part KOTH hold event. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait; the Arrow Shards card lists a 0.1–0.2% range. This ...
 
@@ -2535,7 +2536,7 @@ Spin, Shabōn Hamon, and Wrecking Ball controls and obtainment.
 
 ## How to Get Every Stand in Bridger Western
 URL: https://bridgerwestern.cc/how-to-get-every-stand/
-Canonical obtainment list for every documented Stand: Arrow Shard Yes/No, Corpse Part Yes/No, and Special Method. Legendary fishing rates are labelled by source: Trello 0.2% without bait and 0.4% with bait; community sample 0.1%. Arrow Shard rolls exclude unique-method Stands. 2026 Alpha, updated December 22, 2026.
+Canonical obtainment list for every documented Stand: Arrow Shard Yes/No, Corpse Part Yes/No, and Special Method, plus a Best Way to Get a Stand by Situation table. Legendary fishing rates are labelled by source: Trello 0.2% without bait and 0.4% with bait; community sample 0.1%. Arrow Shard rolls exclude unique-method Stands. 2026 Alpha, updated December 28, 2026.
 
 ## Bridger Western Best Stand Tier List
 URL: https://bridgerwestern.cc/best-stand-tier-list/
@@ -2543,15 +2544,15 @@ Combat ranking: The World overall, D4C for solo play, Killer Queen as the top De
 
 ## Bridger Western Best Guns & DPS Guide
 URL: https://bridgerwestern.cc/best-guns/
-Malcolm .70 for long range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value, with calculator DPS.
+Malcolm .70 for long range, Winchester Repeater all-round, Tommy Gun close range, Mares Leg value, with calculator DPS and a Best Guns by Scenario table. Updated December 28, 2026.
 
 ## Bridger Western Farming Guide
 URL: https://bridgerwestern.cc/farming-guide/
-Solo Moola from fishing, Golden Bass, hunting, logging, mining, and Dogbane trades.
+Solo Moola from fishing, Golden Bass, hunting, logging, mining, and Dogbane trades, plus a Best Moola Method by Situation table. Updated December 28, 2026.
 
 ## Bridger Western Drop Rates Database
 URL: https://bridgerwestern.cc/drop-rates/
-Legendary fishing labelled by source: Trello 0.2% / 0.4% with bait, Arrow Shards card 0.1–0.2%, community sample 0.1%. Also Corpse Part rates, unique Stand chances, and source labels.
+Legendary fishing labelled by source: Trello 0.2% / 0.4% with bait, Arrow Shards card 0.1–0.2%, community sample 0.1%. Also Corpse Part rates, unique Stand chances, source labels, and a Drop Rates by Goal table. Updated December 28, 2026.
 
 ## C-MOON Quest
 URL: https://bridgerwestern.cc/guides/quests/c-moon-quest/
