@@ -601,7 +601,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Bridger Western Stand Tier List 2026 – Rarities & Best Stands",
+      "title": "Bridger Western Stand Tier List 2026 – Stand Rarities & Odds",
       "url": "/stands/stand-tier-list/",
       "category": "Stands",
       "keywords": [
@@ -641,7 +641,7 @@
         "gold experience rare",
         "stand odds"
       ],
-      "description": "Every Stand's official Trello rarity: 10 Rare, 8 Unique Obtainment, the rest Default. Special obtainment odds (Tusk 6%, D4C 16%, Emperor ~8%, Ball Breaker 10%) and this wiki's best-Stand picks.",
+      "description": "Bridger Western Stand tier list 2026: every Stand's official Trello rarity (10 Rare, 8 Unique Obtainment) and special obtainment odds. Combat picks and trade values have their own pages.",
       "icon": "🏆"
     },
     {
@@ -3278,7 +3278,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Fishing FAQ",
+      "title": "Fishing FAQ – Bridger Western Common Questions 2026",
       "url": "/fishing/faq/",
       "category": "Fishing",
       "keywords": [
@@ -3313,7 +3313,7 @@
         "answers",
         "good"
       ],
-      "description": "Fishing FAQ: Arrow Shard drop rates (0.1–0.2%), Golden Bass value, best fishing spots, and troubleshooting. Get answers to all fishing questions 2026.",
+      "description": "Fishing FAQ: Arrow Shard drop rates (0.1–0.2%), Golden Bass current and intended sale, best fishing spots, and troubleshooting. Get answers to all fishing questions 2026.",
       "icon": "❓"
     },
     {
@@ -3330,7 +3330,7 @@
       "icon": "⭐"
     },
     {
-      "title": "Mares Leg",
+      "title": "Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards",
       "url": "/fishing/",
       "category": "Fishing",
       "keywords": [
@@ -3365,7 +3365,7 @@
         "restrictions",
         "complete drop rates"
       ],
-      "description": "Fishing guide: Arrow Shard, Golden Bass currently 1,500 Moola, Epic pool, drop rates, and Moola farming. Updated 2026.",
+      "description": "Bridger Western fishing drop rates, verified December 2026: Legendary 0.2% without bait and 0.4% with bait (Fishing Rod card), Arrow Shards card 0.1–0.2%, Epic 4%. Legendary pulls award a Golden Bass or an Arrow Shard. Golden Bass currently sells for 1,500 Moola; the Fishing Rod card lists an intended 15,000 as bugged.",
       "icon": "🔫"
     },
     {
@@ -3469,7 +3469,7 @@
         "bridger western cleric",
         "bridger western tusk"
       ],
-      "description": "Bridger Western is a Roblox game set in Ridge B Valley. Community-verified Roblox wiki covering Stands, gun stats, value list, world map, cards, the official Trello board, Cleric, and Tusk Acts 1–4.",
+      "description": "Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1–0.2%). Updated Dec 2026.",
       "icon": "📄"
     },
     {
@@ -7516,12 +7516,12 @@
       "icon": "🎯"
     },
     {
-      "title": "Bridger Western Best Stand Tier List – Combat 2026",
+      "title": "Best Stand in Bridger Western – Combat Tier List 2026",
       "url": "/best-stand-tier-list/",
       "category": "Stands",
       "section": "Best Stand Tier List",
       "type": "guide",
-      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.",
+      "description": "Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking with evidence, not trade values.",
       "keywords": "bridger western best stand tier list – combat 2026",
       "icon": "🌟"
     },
@@ -7681,7 +7681,7 @@
       "category": "Guides",
       "section": "Farming Guide",
       "type": "guide",
-      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola, and use hunting, logging, mining, and Dogbane trades.",
+      "description": "Bridger Western farming guide: fish common fish for Moola, sell Golden Bass currently for 1,500 Moola; intended 15,000 later, and use hunting, logging, mining, and Dogbane trades.",
       "keywords": "bridger western farming guide – fastest moola 2026",
       "icon": "💰"
     },
@@ -11581,6 +11581,54 @@
       ],
       "description": "📚 Related Questions - Stand Arrows",
       "icon": "🏹"
+    },
+    {
+      "title": "Bridger Western Best Guns & DPS Guide – Ranked 2026 – Quick Answer",
+      "url": "/best-guns/quick-answer",
+      "description": "Quick Answer and Verification sections",
+      "type": "section"
+    },
+    {
+      "title": "Bridger Western Best Guns & DPS Guide – Ranked 2026 – Verification & Source",
+      "url": "/best-guns/verification",
+      "description": "Quick Answer and Verification sections",
+      "type": "section"
+    },
+    {
+      "title": "Bridger Western Drop Rates Database – Full Odds 2026 – Quick Answer",
+      "url": "/drop-rates/quick-answer",
+      "description": "Quick Answer and Verification sections",
+      "type": "section"
+    },
+    {
+      "title": "Bridger Western Drop Rates Database – Full Odds 2026 – Verification & Source",
+      "url": "/drop-rates/verification",
+      "description": "Quick Answer and Verification sections",
+      "type": "section"
+    },
+    {
+      "title": "Bridger Western Farming Guide – Fastest Moola 2026 – Quick Answer",
+      "url": "/farming-guide/quick-answer",
+      "description": "Quick Answer and Verification sections",
+      "type": "section"
+    },
+    {
+      "title": "Bridger Western Farming Guide – Fastest Moola 2026 – Verification & Source",
+      "url": "/farming-guide/verification",
+      "description": "Quick Answer and Verification sections",
+      "type": "section"
+    },
+    {
+      "title": "How to Get Every Stand – Bridger Western Guide 2026 – Quick Answer",
+      "url": "/how-to-get-every-stand/quick-answer",
+      "description": "Quick Answer and Verification sections",
+      "type": "section"
+    },
+    {
+      "title": "How to Get Every Stand – Bridger Western Guide 2026 – Verification & Source",
+      "url": "/how-to-get-every-stand/verification",
+      "description": "Quick Answer and Verification sections",
+      "type": "section"
     }
   ]
 }

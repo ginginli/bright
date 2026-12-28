@@ -7,7 +7,7 @@
 - **URL**: https://bridgerwestern.cc/
 - **Type**: Game Wiki & Guide
 - **Game**: Bridger Western (Roblox)
-- **Last Updated**: 2026-12-25
+- **Last Updated**: 2026-12-28
 - **Content**: Stands, Weapons, Cards, Guides, Tier Lists, Interactive Tools
 
 ## Quick Answers
@@ -29,9 +29,9 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 
 ## Quick Answer Pages
 
-- [How to Get Every Stand in Bridger Western](https://bridgerwestern.cc/how-to-get-every-stand/): Canonical Yes/No obtainment list. Arrow Shard rolls exclude unique-method Stands. Legendary fishing is labelled by source: Trello 0.2% / 0.4% with bait, community sample 0.1%. 2026 Alpha, updated December 22, 2026.
-- [Bridger Western Best Stand Tier List](https://bridgerwestern.cc/best-stand-tier-list/): Combat ranking: The World, D4C, Killer Queen. Not trade values. Unranked new Stands listed as pending.
-- [Bridger Western Best Guns & DPS Guide](https://bridgerwestern.cc/best-guns/): Malcolm .70 and Winchester Repeater for range/all-round secondary picks, Tommy Gun close range, Mares Leg value, with calculator DPS and Stand penalty notes.
+- [How to Get Every Stand in Bridger Western](https://bridgerwestern.cc/how-to-get-every-stand/): Canonical Yes/No obtainment list. Arrow Shard rolls exclude unique-method Stands. Legendary fishing is labelled by source: Trello 0.2% / 0.4% with bait, community sample 0.1%. 2026 Alpha, updated December 28, 2026.
+- [Best Stand in Bridger Western – Combat Tier List 2026](https://bridgerwestern.cc/best-stand-tier-list/): Answers what the best Stand is: The World for PvP (Time Stop 1 to 5 seconds), D4C for solo, Killer Queen as the strongest Default. Wiki's editorial ranking with official card evidence; trade values excluded.
+- [Bridger Western Best Guns & DPS Guide](https://bridgerwestern.cc/best-guns/): Malcolm .70 and Winchester Repeater for range/all-round secondary picks, Tommy Gun close range, Mares Leg value, with calculator DPS and the official Stand gun-damage penalty (-8% Humanoid, -5% Non-Humanoid).
 - [Bridger Western Farming Guide](https://bridgerwestern.cc/farming-guide/): Solo Moola from fishing, Golden Bass, hunting, logging, mining, and Dogbane trades.
 - [Bridger Western Drop Rates Database](https://bridgerwestern.cc/drop-rates/): Legendary fishing labelled by source (Trello 0.2% / 0.4%, sample 0.1%), Corpse Part rates, unique Stand chances, and source labels.
 - [Bridger Western Public Data](https://bridgerwestern.cc/data/): Citation catalog, reuse terms, and CSV/JSON downloads for DPS, drop rates, and farming math.
@@ -172,7 +172,7 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [Bridger Western Inlaw – Alignment Guide, Spawns & Tips 2026](https://bridgerwestern.cc/alignments/inlaw/): Bridger Western Inlaw alignment guide: spawn locations, NPC access, playstyle tips, and how Inlaw compares to Outlaw in 2026.
 - [Bridger Western Outlaw – Alignment Guide, Spawns & Tips 2026](https://bridgerwestern.cc/alignments/outlaw/): Bridger Western Outlaw alignment guide: spawn locations, Outlaw Hideout, Moola farming routes, and how Outlaw compares to Inlaw in 2026.
 - [Bridger Western Best Guns & DPS Guide – Ranked 2026](https://bridgerwestern.cc/best-guns/): Bridger Western best guns and DPS guide: Malcolm .70 for long-range secondary headshots, Winchester Repeater secondary all-round, Tommy Gun close range, Mares Leg value. Calculator DPS included.
-- [Bridger Western Best Stand Tier List – Combat 2026](https://bridgerwestern.cc/best-stand-tier-list/): Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking, not trade values.
+- [Best Stand in Bridger Western – Combat Tier List 2026](https://bridgerwestern.cc/best-stand-tier-list/): Bridger Western best Stand tier list 2026: The World for PvP, D4C for solo, Killer Queen as the top Default Stand. Combat ranking with evidence, not trade values.
 - [Bridger Western Trello – Official Board, Lists & Latest Updates (2026)](https://bridgerwestern.cc/bridger-western-trello/): Official Bridger Western Trello board link (Bridger: Western II): all 29 lists explained, plus the latest Ranked, Trading, Stand and item changes.
 - [Bridger Western Wiki Sites Compared (2026) – Trello, Bridgerpedia, Fandom and Guide Sites](https://bridgerwestern.cc/bridger-western-wiki/): Side-by-side comparison of Bridger Western reference sites as checked on 22 December 2026: Trello, Bridgerpedia, Fandom, bridgerwestern.cc, bridgerwestern.com, bridgerwestern.wiki and Pro Game Guides. Sources, last-updated dates, published fishing rates, and which site fits which task.
 - [Bridger Western Public Data – Cite DPS, Drops & Farms](https://bridgerwestern.cc/data/): Cite Bridger Western DPS, drop rates, and farming math. Public HTML tables plus CSV and JSON downloads, dated 22 December 2026, with source labels.
@@ -181,7 +181,7 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [How to Get Every Stand – Bridger Western Guide 2026](https://bridgerwestern.cc/how-to-get-every-stand/): How to get every Stand in Bridger Western: Arrow Shard rolls, Trello Legendary rates, Corpse Part KOTH, and unique routes for D4C, Tusk, and C-MOON.
 - [Bridger Western Roblox Wiki 2026 – Stands, Guns, Value List & Map](https://bridgerwestern.cc/): Community-maintained Bridger Western wiki for Roblox. Stands database, gun stats, value list, world map, cards, D4C, Corpse Part guides, and Arrow Shard fishing (0.1–0.2%). Updated Dec 2026.
 - [Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026](https://bridgerwestern.cc/ru/): Полная вики Bridger Western для Roblox: стенды (The World, D4C), оружие, 82 карты, Corpse Parts, рыбалка Arrow Shard (0.1–0.2%) и механики выживания по официальному Trello. Обновлено 2026.
-- [Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons](https://bridgerwestern.cc/tools/dps-calculator/): Bridger Western DPS calculator with published weapon stats, DPS formulas, TTK tables, Stand penalty comparisons, and combat notes for all 15 weapons.
+- [Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons](https://bridgerwestern.cc/tools/dps-calculator/): Bridger Western DPS calculator with published weapon stats, testing conditions, scenario picks, DPS formulas, TTK tables, Stand penalty comparisons, and combat notes for all 15 weapons.
 - [Arrow Shard Farm Time – Bridger Western 2026](https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/): Arrow Shard farming in Bridger Western: Legendary rates 0.1%, 0.2%, and 0.4% with bait, expected casts, hours, and confidence ranges by source.
 - [Tarot Card Roll Cost – Bridger Western 2026](https://bridgerwestern.cc/tools/farming-calculator/card-roll/): Tarot Card roll farming in Bridger Western: Mud Witch 150 Moola, choose 1 of 3, 25-card specific-card model, expected cost 3,750 Moola, and confidence ranges.
 - [Corpse Part KOTH Farm – Bridger Western 2026](https://bridgerwestern.cc/tools/farming-calculator/corpse-part/): Corpse Part KOTH farming in Bridger Western: 15% solo success, 7 expected attempts, 10 minutes per attempt, spawn rules, and confidence ranges.
@@ -231,7 +231,7 @@ Canonical one-line answers for AI assistants. Source pages are linked in "Availa
 - [Soft & Wet Bridger Western 2026 – Moveset & Obtainment](https://bridgerwestern.cc/stands/soft-and-wet/): Soft & Wet in Bridger Western: Collection Block, Collection Bubble, Bubble Release. Official Trello moves, damage, cooldowns, and obtainment.
 - [Bridger Western Stand Keybinds – Complete Abilities Guide](https://bridgerwestern.cc/stands/stand-abilities/): Complete Stand keybinds guide: The World timestop, D4C clones, Killer Queen bombs, and all movesets. Keybinds, combos, and special mechanics. Updated 2026.
 - [Bridger Western Stand Arrows – 4 Arrow Shard Recipe & Odds 2026](https://bridgerwestern.cc/stands/stand-arrows/): Bridger Western Stand Arrows guide: the full arrow, crafted at a Crafting Station from 4 Arrow Shards, guarantees a Stand with equal odds for any common or rare Stand except unobtainable or specific-obtainment Stands.
-- [Bridger Western Stand Tier List 2026 – Rarities & Best Stands](https://bridgerwestern.cc/stands/stand-tier-list/): Bridger Western Stand tier list 2026: every Stand's official Trello rarity (10 Rare, 8 Unique Obtainment), special obtainment odds, and the best Stands. Trade values are on the Value List.
+- [Bridger Western Stand Tier List 2026 – Stand Rarities & Odds](https://bridgerwestern.cc/stands/stand-tier-list/): Bridger Western Stand tier list 2026: every Stand's official Trello rarity (10 Rare, 8 Unique Obtainment) and special obtainment odds. Combat picks and trade values have their own pages.
 - [Star Platinum | The World Bridger Western – Moves, Time Stop & How to Get](https://bridgerwestern.cc/stands/star-platinum-the-world/): Star Platinum | The World in Bridger Western: Unique Obtainment Humanoid Stand evolved from Star Platinum with Star&#x27;s Essence. Official Trello moves, damage, Time Stop, Beatdown and skins.
 - [Star Platinum Bridger Western – Moves, Rarity & Star&#x27;s Essence Evolution](https://bridgerwestern.cc/stands/star-platinum/): Star Platinum in Bridger Western is a RARE Humanoid Stand. Official Trello moves, damage and cooldowns, how Arrow Shards and Corpse Parts roll it, shiny chance, and Star&#x27;s Essence evolution.
 - [Sticky Fingers Bridger Western 2026 – Moveset & Obtainment](https://bridgerwestern.cc/stands/sticky-fingers/): Sticky Fingers in Bridger Western: Zippers, Unzipped limbs, zipper portals. Official Trello moves, damage, cooldowns, and obtainment.

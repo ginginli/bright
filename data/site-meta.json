@@ -1,7 +1,7 @@
 {
-  "wikiVersion": "2026.12.25",
+  "wikiVersion": "2026.12.28",
   "gameVersion": "2026 Alpha",
-  "siteUpdated": "2026-12-25",
+  "siteUpdated": "2026-12-28",
   "pageCount": 132,
   "priorityPages": [
     "/",
@@ -18,10 +18,10 @@
       "updated": "2026-12-25"
     },
     "/best-guns/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     "/best-stand-tier-list/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     "/bridger-western-wiki/": {
       "updated": "2026-12-22"
@@ -51,16 +51,16 @@
       "updated": "2026-12-22"
     },
     "/drop-rates/": {
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     "/farming-guide/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-28"
     },
     "/fishing/faq/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     "/fishing/": {
-      "updated": "2026-12-22"
+      "updated": "2026-12-28"
     },
     "/guides/appearance/": {
       "updated": "2026-12-22"
@@ -129,10 +129,10 @@
       "updated": "2026-12-22"
     },
     "/how-to-get-every-stand/": {
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     "/": {
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     "/items/clockwork-arm/": {
       "updated": "2026-12-23"
@@ -318,7 +318,7 @@
       "updated": "2026-12-25"
     },
     "/stands/stand-tier-list/": {
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     "/stands/star-platinum-the-world/": {
       "updated": "2026-12-25"

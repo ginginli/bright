@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bridger Western DPS Calculator – Weapon DPS, TTK &amp; Comparisons</title>
-    <meta name="description" content="Bridger Western DPS calculator with published weapon stats, DPS formulas, TTK tables, Stand penalty comparisons, and combat notes for all 15 weapons.">
-    <meta name="keywords" content="Bridger Western DPS calculator, Bridger Western weapon DPS, Bridger Western gun damage, Bridger Western time to kill, Bridger Western weapon comparison, Bridger Western Stand penalty">
+    <meta name="description" content="Bridger Western DPS calculator with published weapon stats, testing conditions, scenario picks, DPS formulas, TTK tables, Stand penalty comparisons, and combat notes for all 15 weapons.">
+    <meta name="keywords" content="Bridger Western DPS calculator, Bridger Western weapon DPS, Bridger Western gun damage, Bridger Western time to kill, Bridger Western weapon comparison, Bridger Western Stand penalty, Bridger Western best gun by range">
     <link rel="canonical" href="https://bridgerwestern.cc/tools/dps-calculator/">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow">
@@ -174,6 +174,12 @@
         }
         .weapon-note { margin-bottom: 18px; }
         .table-scroll { overflow-x: auto; }
+        .data-table caption {
+            caption-side: top; text-align: left; padding: 0 0 8px;
+            font-family: 'Rye', cursive; font-size: 0.85rem; letter-spacing: 1px; color: #2b1c11;
+        }
+        .data-table td, .data-table th { vertical-align: top; }
+        .status-note { display: block; font-size: 0.8rem; color: #8a7360; margin-top: 4px; }
     </style>
 </head>
 <body>
@@ -287,6 +293,87 @@
                 </table>
             </div>
             <p class="footnote">Data collected from community gameplay tests and checked against in-game item descriptions. Last published 22 December 2026 (Alpha v0.4). Download: <a href="/data/bridger-western-weapon-dps.csv">CSV</a> · <a href="/data/bridger-western-weapon-dps.json">JSON</a>.</p>
+        </div>
+
+        <div class="calc-card" id="test-conditions">
+            <h2 class="section-title" id="conditions" style="margin-top:0;">Testing Conditions and Model Assumptions</h2>
+            <p>Every DPS and TTK figure on this page is a model output. Official Trello cards publish damage, fire rate, magazine size and obtainment; they do not publish DPS. The card numbers are the inputs — 100 HP, the flat headshot multiplier, the reload rules and the Stand multiplier are this wiki's assumptions. Quote a figure with its conditions attached, not as an official game stat.</p>
+            <div class="table-scroll">
+                <table class="data-table" aria-label="Testing conditions and model assumptions used by the Bridger Western DPS calculator">
+                    <caption>Testing conditions behind every DPS and TTK number on this page</caption>
+                    <thead>
+                        <tr><th scope="col">Parameter</th><th scope="col">Value used</th><th scope="col">Status</th><th scope="col">What it changes</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Target HP</th><td>100 HP</td><td>Model assumption — not an official health value</td><td>Shots-to-kill and both TTK columns. A different target pool changes every TTK figure with it.</td></tr>
+                        <tr><th scope="row">Hit multiplier</th><td>Body ×1.0 · Head ×1.5</td><td>Model assumption</td><td>Headshot DPS and head TTK. Trello prints per-weapon headshot values (Malcolm .70 lists 40 point-blank and 55 at max range) that are not a flat ×1.5, so use the card value for one weapon and this table only for cross-weapon comparison.</td></tr>
+                        <tr><th scope="row">Hit rate</th><td>100% of shots land</td><td>Model assumption</td><td>Every DPS number is an upper bound. Spread, recoil and movement are not modelled.</td></tr>
+                        <tr><th scope="row">Reload rules</th><td>Reload only after the magazine is empty</td><td>Model assumption</td><td>Realistic DPS and TTK. Partial reloads and reload cancels would raise both.</td></tr>
+                        <tr><th scope="row">Revolver penalty</th><td>+30% reload time for Taurus .357, Schofield 6, Whitney Dragoon and Colt Ocelot</td><td>Model assumption</td><td>Realistic DPS of those four only. Every other weapon uses the published reload time unchanged.</td></tr>
+                        <tr><th scope="row">Stand penalty</th><td>Damage ×0.80</td><td>Community-average model — official Trello lists −8% with a Humanoid Stand, −5% with a Non-Humanoid one, −15% if you are also a Vampire, and some guns are exempt</td><td>The Stand toggle and the Stand vs No-Stand table. 20% is kept so rows stay comparable; it overstates the official penalty for most guns.</td></tr>
+                        <tr><th scope="row">Shotgun pellets</th><td>Not modelled — one trigger pull uses one damage figure</td><td>Model limitation</td><td>Maverick 88 uses Trello torso 36, DB Shotgun uses 18. Pellet counts and spread cones are not simulated.</td></tr>
+                        <tr><th scope="row">Range damage falloff</th><td>Not modelled</td><td>Model limitation — no published per-distance damage values</td><td>Theoretical DPS is identical at every distance. Real hit rate still falls with range; see <a href="#dps-by-range">DPS by Range</a>.</td></tr>
+                        <tr><th scope="row">Cards, ammo and buffs</th><td>Not included</td><td>Model limitation</td><td>Archer's Child (bow draw), Boy With Fists (melee), arrow types and Stand abilities are excluded, so carded builds can beat these rows.</td></tr>
+                        <tr><th scope="row">Target type and armor</th><td>No armor or damage-type mitigation</td><td>Model limitation</td><td>Boss and NPC damage reduction is not applied.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="footnote">Conditions last reviewed December 28, 2026 (2026 Alpha). Every value above is a model assumption or a stated limitation, not an official game setting. Citation example: “Winchester Repeater, 25.1 realistic body DPS — model assumes 100 HP, all shots hitting, no Stand, magazine emptied before reloading.”</p>
+        </div>
+
+        <div class="calc-card" id="scenario-picks">
+            <h2 class="section-title" id="scenarios" style="margin-top:0;">Recommended Weapons by Scenario</h2>
+            <p>These picks come out of the 15-weapon table above, not out of preference: each row names the model number that decides it. Figures are realistic body DPS with reloads included, no Stand, all shots hitting. Role ranking without the model numbers is on the <a href="/best-guns/">Best Guns &amp; DPS Guide</a>.</p>
+            <div class="table-scroll">
+                <table class="data-table" aria-label="Recommended Bridger Western weapon by combat scenario, based on calculator realistic DPS">
+                    <caption>Recommended weapon by scenario — realistic body DPS, no Stand, perfect hit rate</caption>
+                    <thead>
+                        <tr><th scope="col">Scenario</th><th scope="col">Recommended weapon</th><th scope="col">Why this one</th><th scope="col">Limitation</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Close range (indoors, roughly under 10 studs)</th><td><a href="/weapons/secondary-weapons/">Tommy Gun</a></td><td>Highest realistic body DPS here at 33.8, plus 50.6 headshot DPS and 1.63s body TTK from a 25-round magazine.</td><td>Heavy spread — landed DPS falls below the table past close range, and the 2.8s reload punishes an empty magazine.</td></tr>
+                        <tr><th scope="row">Mid range (open street, roughly 10–30 studs)</th><td><a href="/weapons/secondary-weapons/">Winchester Repeater</a></td><td>25.1 realistic body DPS and 2.00s body TTK with 8 rounds, so one missed shot does not force a reload.</td><td>2.5s reload; with a Stand the body TTK stretches to 5.07s because 9 hits are needed instead of 7.</td></tr>
+                        <tr><th scope="row">Long range (scoped, 30+ studs)</th><td><a href="/weapons/secondary-weapons/">Malcolm .70</a></td><td>The only scoped weapon in the table. Trello lists 40 headshot point-blank and 55 at max range; modelled headshot DPS 28.0 with 2.00s head TTK.</td><td>Body DPS is only 18.7, and the 1.0 fire rate with a 4-round magazine makes the first two shots decide the fight.</td></tr>
+                        <tr><th scope="row">PvP duels</th><td><a href="/weapons/secondary-weapons/">Winchester Repeater</a></td><td>Fastest repeatable headshot TTK among the secondaries at 1.43s, and the 8-round magazine keeps that repeatable after a miss.</td><td>Body TTK with a Stand is 5.07s, and an opponent holding a Stand shifts every breakpoint.</td></tr>
+                        <tr><th scope="row">Boss / KOTH sustained damage</th><td>Tommy Gun inside close range, Winchester Repeater otherwise</td><td>Tommy Gun's 33.8 is the highest sustained figure; Winchester's 25.1 holds at mid range where Tommy Gun's spread eats hits.</td><td>Fight shape decides it: Tommy Gun wins on a stationary close target, Winchester on a moving mid-range one.</td></tr>
+                        <tr><th scope="row">Melee and duels against Stand users</th><td><a href="/weapons/secondary-weapons/">Sabre</a></td><td>24.0 realistic DPS with 4.67s body TTK, and it parries sabres and vampire attacks.</td><td>0.5s recovery between swings and no ranged option — you have to close the gap first.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="footnote">A Stand build lowers every row by the modelled 20%; Tommy Gun still leads at 27.0 realistic DPS. Official Trello prints smaller per-Stand penalties (−8% Humanoid, −5% Non-Humanoid, −15% with Vampire) and exempts some guns. Scenario picks are this wiki's editorial recommendation based on the model, not an official tier list.</p>
+        </div>
+
+        <div class="calc-card" id="dps-by-range">
+            <h2 class="section-title" id="range" style="margin-top:0;">DPS by Range — Theoretical vs Effective Output</h2>
+            <p>This page publishes no per-distance DPS table, because no measured per-distance damage sample exists and no range damage falloff is documented for these weapons. Inventing a distance curve would be fabrication, so the two numbers stay separate:</p>
+            <div class="formula-box">theoretical_DPS = the value in the tables above (does not change with distance)
+effective_DPS = realistic_DPS × hit_rate(distance)
+
+hit_rate(distance) = not measured — no number is published here</div>
+            <ul style="line-height:1.9;">
+                <li><strong>Theoretical DPS is flat.</strong> With no documented falloff, the DPS and TTK columns are the same at 5 studs and at 50 studs.</li>
+                <li><strong>Effective DPS is not flat.</strong> Spread, recoil and target movement cut the share of shots that land, so real output falls with distance even when the table does not.</li>
+                <li><strong>These are two different claims.</strong> “Tommy Gun has 33.8 realistic DPS” is a model statement. “Tommy Gun out-damages the Winchester at 40 studs” is a claim this page cannot support.</li>
+            </ul>
+            <p>What does change with distance is documented qualitatively on the weapon cards and in the combat notes below.</p>
+            <div class="table-scroll">
+                <table class="data-table" aria-label="Published range notes compared with modelled DPS, qualitatively">
+                    <caption>Published range notes vs modelled DPS — qualitative, no measured per-distance DPS</caption>
+                    <thead>
+                        <tr><th scope="col">Weapon / type</th><th scope="col">Published range note</th><th scope="col">Modelled DPS (unchanged by distance)</th><th scope="col">What actually changes with distance</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Tommy Gun (SMG)</th><td>260 studs on the card; heavy spread</td><td>33.8 body · 50.6 head</td><td>Landed shots, steeply. Treat 33.8 as a close-range ceiling, not an all-range figure.</td></tr>
+                        <tr><th scope="row">DB Shotgun</th><td>Wide spread, two shells</td><td>12.9 body</td><td>Nearly everything: both barrels at point-blank, most pellets missing a few studs out.</td></tr>
+                        <tr><th scope="row">Maverick 88 (pump)</th><td>9 pellets, low spread</td><td>18.1 body</td><td>Pellets on target. Stronger in a hallway than in open desert.</td></tr>
+                        <tr><th scope="row">Winchester Repeater</th><td>Extended range, 450 studs on the card</td><td>25.1 body · 37.6 head</td><td>Moderate hit-rate loss; the 8-round magazine absorbs the misses.</td></tr>
+                        <tr><th scope="row">Malcolm .70 (scoped)</th><td>Scope; 55 headshot at max range</td><td>18.7 body · 28.0 head</td><td>Little damage loss; the real cost is time between shots, not distance.</td></tr>
+                        <tr><th scope="row">Mauser and revolvers</th><td>Low recoil (Mauser); mid-range sidearms</td><td>23.5 Mauser · 13.2–18.8 revolvers</td><td>Gradual hit-rate loss; the revolver reload tax dominates past mid range.</td></tr>
+                        <tr><th scope="row">Sabre (melee)</th><td>No ranged option</td><td>24.0 body</td><td>Reaching the target, not accuracy. 24.0 applies only once you are in swing range.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="footnote">If a community sample later measures hit rate by range band with a stated sample size, this table will be replaced by measured effective DPS and the sample date. Until then, quote the theoretical figures as model outputs and describe range effects qualitatively.</p>
         </div>
 
         <div class="calc-card">

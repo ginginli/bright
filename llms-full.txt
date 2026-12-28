@@ -124,7 +124,7 @@ Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects Home → Cards �
 
 **Fishing FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/fishing/faq/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
 Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions answered... Bridger Western Fishing FAQ Fishing FAQ Common Questions & Answers Everything you need to know about fishing, Arrow Shards, Golden Bass, and Moola farming in Ridge B Valley. Frequently Asked Questions 📊 Drop Rates & Probabilities What is the Arrow Shard drop rate? Official Trello labels the Legendary fishing result at 0.1–0.2% on the Arrow Shards card. At 0.1% that is roughly 1 in 1,000 casts; at 0.2%, 1 in 5...
 
@@ -132,7 +132,7 @@ Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions ans
 
 **Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards**
 URL: https://bridgerwestern.cc/fishing/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-28
 
 Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards Cast your line, reel in fortune... Bridger Western Fishing Database Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards Fishing in Bridger Western uses a rarity pull table: the official Fishing Rod card lists Legendary at 0.2% without bait and 0.4% with bait, and Legendary pulls award either a Golden Bass or an Arrow Shard. The Arrow Shards card separately lists a 0.1–0.2% Legendary range. G...
 
@@ -968,17 +968,17 @@ Bridger Western Outlaw – Alignment Guide, Spawns & Tips 2026 Home → Alignmen
 
 **Bridger Western Best Guns & DPS Guide – Ranked 2026**
 URL: https://bridgerwestern.cc/best-guns/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
-Bridger Western Best Guns & DPS Guide – Ranked 2026 Home → Best Guns & DPS Range decides more than raw DPS... 2026 Alpha · Updated December 23, 2026 Bridger Western Best Guns & DPS Guide Weapon Choice for 2026 Alpha Best guns by role, calculator DPS, Tier 3 rules, and the Stand damage penalty. Gun Ranking DPS Calculator Direct Answer Malcolm .70 is the best long-range secondary: scoped, 4 bullets, headshots for 40 point-blank and 55 at max range on Trello. Winchester Repeater is the best...
+Bridger Western Best Guns & DPS Guide – Ranked 2026 Home → Best Guns & DPS Range decides more than raw DPS... 2026 Alpha · Updated December 28, 2026 Bridger Western Best Guns & DPS Guide Weapon Choice for 2026 Alpha Best guns by role, calculator DPS, Tier 3 rules, and the Stand damage penalty. Gun Ranking DPS Calculator Direct Answer Malcolm .70 is the best long-range secondary: scoped, 4 bullets, headshots for 40 point-blank and 55 at max range on Trello. Winchester Repeater is the best...
 
 ---
 
-**Bridger Western Best Stand Tier List – Combat 2026**
+**Best Stand in Bridger Western – Combat Tier List 2026**
 URL: https://bridgerwestern.cc/best-stand-tier-list/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
-Bridger Western Best Stand Tier List – Combat 2026 Home → Best Stand Tier List Combat rank is not trade value... 2026 Alpha · Updated December 22, 2026 Bridger Western Best Stand Tier List Combat Ranking for 2026 Alpha Best Stands ranked for fights, with situation picks, pending ranks, and links to obtainment. Best by Situation Value List Direct Answer The World is the best Stand for PvP: official Trello lists Time Stop at 1 to 5 seconds, which creates free damage windows no other Stand matches....
+Best Stand in Bridger Western – Combat Tier List 2026 Home → Best Stand Tier List Combat rank is not trade value... 2026 Alpha · Updated December 28, 2026 What Is the Best Stand in Bridger Western? Best Stand Tier List for 2026 Alpha – Combat Strength, Not Trade Value The World for PvP, D4C for solo play, Killer Queen as the top Default Stand. Ranked by combat strength with the evidence behind each pick, a breakdown by situation, and the obtainment route for every Stand on the list. Best by Situ...
 
 ---
 
@@ -1008,31 +1008,31 @@ Bridger Western Public Data – Cite DPS, Drops & Farms Home → Public Data If 
 
 **Bridger Western Drop Rates Database – Full Odds 2026**
 URL: https://bridgerwestern.cc/drop-rates/
-Last Updated: 2026-12-25
+Last Updated: 2026-12-28
 
-Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Database Rates without sources stay unlabeled... 2026 Alpha · Updated December 25, 2026 Bridger Western Drop Rates Database Rare Item and Stand Chances Fishing pools, Stand obtainment chances, gathering rates, and which numbers are confirmed. Fishing Rates Stand Rates Direct Answer Published Bridger Western drop rates differ by source. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait; the Arrow ...
+Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Database Rates without sources stay unlabeled... 2026 Alpha · Updated December 28, 2026 Bridger Western Drop Rates Database Rare Item and Stand Chances Fishing pools, Stand obtainment chances, gathering rates, and which numbers are confirmed. Fishing Rates Stand Rates Direct Answer Published Bridger Western drop rates differ by source. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait; the Arrow ...
 
 ---
 
 **Bridger Western Farming Guide – Fastest Moola 2026**
 URL: https://bridgerwestern.cc/farming-guide/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-28
 
-Bridger Western Farming Guide – Fastest Moola 2026 Home → Farming Guide Fish first, then spend... 2026 Alpha · Updated December 22, 2026 Bridger Western Farming Guide Fastest Documented Moola Routes Fastest documented solo income, extra gathering routes, and what to buy first. Fishing Loop Farming Calculator Direct Answer The fastest reliable way to earn Moola in Bridger Western is fishing common fish, then selling them. Cod sells for 35, Snapper for 25, and Bass for 45. A Golden Bass currently ...
+Bridger Western Farming Guide – Fastest Moola 2026 Home → Farming Guide Fish first, then spend... 2026 Alpha · Updated December 28, 2026 Bridger Western Farming Guide Fastest Documented Moola Routes Fastest documented solo income, extra gathering routes, and what to buy first. Fishing Loop Farming Calculator Direct Answer The fastest reliable way to earn Moola in Bridger Western is fishing common fish, then selling them. Cod sells for 35, Snapper for 25, and Bass for 45. A Golden Bass currently ...
 
 ---
 
 **How to Get Every Stand – Bridger Western Guide 2026**
 URL: https://bridgerwestern.cc/how-to-get-every-stand/
-Last Updated: 2026-12-25
+Last Updated: 2026-12-28
 
-How to Get Every Stand – Bridger Western Guide 2026 Home → How to Get Every Stand You cannot pick most Stands... 2026 Alpha · Updated December 25, 2026 How to Get Every Stand in Bridger Western Complete Obtainment List Random Stand rolls, unique obtainment routes, and the evidence behind each method. General Methods Every Stand Table Direct Answer Most Stands in Bridger Western come from a random roll after you use an Arrow Shard or hold a Corpse Part. Official Trello lists Legendary fishing at ...
+How to Get Every Stand – Bridger Western Guide 2026 Home → How to Get Every Stand You cannot pick most Stands... 2026 Alpha · Updated December 28, 2026 How to Get Every Stand in Bridger Western Complete Obtainment List Random Stand rolls, unique obtainment routes, and the evidence behind each method. General Methods Every Stand Table Direct Answer Most Stands in Bridger Western come from a random roll after you use an Arrow Shard or hold a Corpse Part. Official Trello lists Legendary fishing at ...
 
 ---
 
 **Bridger Western Roblox Wiki 2026 – Stands, Guns, Value List & Map**
 URL: https://bridgerwestern.cc/
-Last Updated: 2026-12-25
+Last Updated: 2026-12-28
 
 Bridger Western Roblox Wiki 2026 – Stands, Guns, Value List & Map Mankind in their expansion west... Bridger Western Wiki · 2026 Alpha Bridger Western Roblox Wiki & Guide Bridger Western is a Roblox survival game set in Ridge B Valley. This community-verified Roblox wiki covers Stands, gun stats, the value list, world map, cards, D4C, and Corpse Part guides — plus the official Trello board, Cleric, and Tusk Acts 1–4. Built by players, for players. 📜 Beginner Guide 💰 Value List 🗺️ Worl...
 
@@ -1447,11 +1447,11 @@ Bridger Western Stand Arrows – 4 Arrow Shard Recipe & Odds 2026 Home → Stand
 
 ---
 
-**Bridger Western Stand Tier List 2026 – Rarities & Best Stands**
+**Bridger Western Stand Tier List 2026 – Stand Rarities & Odds**
 URL: https://bridgerwestern.cc/stands/stand-tier-list/
-Last Updated: 2026-12-25
+Last Updated: 2026-12-28
 
-Bridger Western Stand Tier List 2026 – Rarities & Best Stands Home → Stands → Stand Tier List Rare is a Trello label, not a power rank... Bridger Western Stand Tier List Stand Tier List 2026 Rarities & Best Stands Official Trello rarity for every Stand, special obtainment odds, and this wiki's best-Stand picks. For Stand and skin trade values, use the Bridger Western Value List . 🌟 Rare Stands 🎯 Best Stand by Situation Direct Answer Official Trello labels 10 Stands as Rare (The World, ...
+Bridger Western Stand Tier List 2026 – Stand Rarities & Odds Home → Stands → Stand Tier List Rare is a Trello label, not a power rank... Bridger Western Stand Tier List Stand Tier List 2026 Stand Rarities & Obtainment Odds Official Trello rarity for every Stand: 10 Rare, 8 Unique Obtainment, and the odds behind each. Combat strength is ranked on the Best Stand Tier List ; for Stand and skin trade values, use the Bridger Western Value List . 🌟 Rare Stands 🎯 Best Stand by Situation Direc...
 
 ---
 
