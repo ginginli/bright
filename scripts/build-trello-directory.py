@@ -407,14 +407,18 @@ def static_cards_html(index: list[dict]) -> str:
     for list_name in sorted(by_list, key=lambda l: (-len(by_list[l]), l)):
         cards = by_list[list_name]
         lid = re.sub(r"[^a-z0-9]+", "-", list_name.lower()).strip("-")
-        parts.append(f'<h3 class="dir-list-title" id="dir-{esc(lid)}">{esc(list_name)} '
+        parts.append(f'<h3 class="dir-list-title" id="dir-{esc(lid)}">{esc(list_name)} — Bridger Western Trello '
                      f'<span class="dir-count">{len(cards)}</span></h3>')
+        parts.append(
+            f'<p class="dir-note">Bridger Western Trello {esc(list_name)} list: every card below '
+            f'opens an internal wiki page based on the Bridger Western Trello board snapshot.</p>'
+        )
         parts.append('<ul class="dir-cards">')
         for c in cards:
             url = c["wiki"]["url"]
             tier = c["wiki"]["tier"]
             tier_cls = "dir-tier-page" if tier == "page" else "dir-tier-hub"
-            tier_label = "Guide" if tier == "page" else "Section"
+            tier_label = "Bridger Western Trello guide" if tier == "page" else "Section"
             date = c["date"]
             sl = esc(c["shortLink"] or "")
             parts.append(
