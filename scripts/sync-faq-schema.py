@@ -38,7 +38,7 @@ def visible_qa(body):
             pairs.append((text(q), text(a)))
     for m in re.finditer(r'<div class="faq-item">', body):
         item = balanced_div(body, m.start())
-        q = re.search(r'<h3[^>]*>(.*?)</h3>', item, re.S)
+        q = re.search(r'<h[3-4][^>]*>(.*?)</h[3-4]>', item, re.S)
         a = re.search(r'<div class="faq-answer"[^>]*>', item)
         if q and a:
             pairs.append((text(q.group(1)), text(balanced_div(item, a.start()))))
@@ -63,7 +63,7 @@ def sync(page):
     if not pairs:
         print(f'{page}: no visible Q&A, skipped')
         return
-    blocks = re.findall(r'\n\s*<script type="application/ld\+json">.*?</script>', head, re.S)
+    blocks = re.findall(r'\n\s*(?:<!--\s*FAQPage Schema\s*-->\s*)?<script type="application/ld\+json">.*?</script>', head, re.S)
     for b in blocks:
         if '"FAQPage"' in b:
             head = head.replace(b, '', 1)
@@ -78,7 +78,7 @@ def sync(page):
         ],
     }
     dump = json.dumps(schema, ensure_ascii=False, indent=4).replace('\n', '\n    ')
-    block = f'\n    <script type="application/ld+json">\n    {dump}\n    </script>'
+    block = f'\n\n    <!-- FAQPage Schema -->\n    <script type="application/ld+json">\n    {dump}\n    </script>'
     bc = re.search(r'\n\s*<script type="application/ld\+json">(?:(?!</script>).)*?"@type": "BreadcrumbList".*?</script>', head, re.S)
     if bc:
         head = head[:bc.end()] + block + head[bc.end():]

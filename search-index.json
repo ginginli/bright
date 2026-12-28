@@ -1677,67 +1677,67 @@
       "icon": "⭐"
     },
     {
-      "title": "Stands Database",
+      "title": "Bridger Western Stands – Complete Database & Guide 2026",
       "url": "/stands/",
       "category": "Stands",
       "keywords": [
-        "🤝 clan monopoly reality",
-        "monopoly",
-        "alpha",
-        "discord",
-        "Bridger Western Killer Queen",
-        "database",
-        "bridger",
-        "quick",
-        "wiki",
-        "Bridger Western stand tier list",
-        "success",
-        "required",
-        "stand",
-        "stands",
-        "list",
-        "discord clan coordination",
+        "bridger western stands",
+        "stand list",
         "all stands",
-        "complete",
-        "partners",
-        "part",
-        "how",
-        "abilities",
-        "get",
-        "clan",
-        "survival",
-        "troubleshooting",
-        "corpse",
-        "Bridger Western KOTH",
-        "trello",
-        "🏆 authority & verification"
+        "stand rarity",
+        "how to get a stand",
+        "corpse part",
+        "arrow shard",
+        "unique obtainment",
+        "stand removal",
+        "rokakaka",
+        "trello"
       ],
-      "description": "Complete Stands database: The World, D4C, Killer Queen. Arrow Shard fishing (0.1–0.2%), Corpse Part KOTH, tier rankings, and acquisition guides. Updated 2026.",
+      "description": "All 42 Stands on the official Bridger Western Trello plus unobtainable Gold Experience Requiem: Trello rarity, Arrow Shard and Corpse Part odds, and how to get, remove or trade a Stand.",
       "icon": "🌟"
     },
     {
-      "title": "🏆 Authority & Verification",
-      "url": "/stands/#authority-notice",
+      "title": "Quick Answer: Stands, Odds & Removal",
+      "url": "/stands/#quick-answer",
       "category": "Stands",
       "keywords": [
-        "🏆 authority & verification",
-        "authority",
-        "verification"
+        "quick",
+        "answer",
+        "stands",
+        "odds",
+        "&",
+        "removal"
       ],
-      "description": "🏆 Authority & Verification - Stands Database",
+      "description": "42 Trello Stands (10 Rare, 8 Unique Obtainment), two ways to get a Stand, special methods and how to remove or trade a Stand.",
       "icon": "⭐"
     },
     {
-      "title": "🤝 Clan Monopoly Reality",
-      "url": "/stands/#clan-monopoly",
+      "title": "Stand Obtainment Probability Table",
+      "url": "/stands/#probability",
       "category": "Stands",
       "keywords": [
-        "🤝 clan monopoly reality",
-        "clan",
-        "monopoly",
-        "reality"
+        "stand",
+        "obtainment",
+        "probability",
+        "table"
       ],
-      "description": "🤝 Clan Monopoly Reality - Stands Database",
+      "description": "Arrow Shard 0.1–0.2%, rare Stand ~3% / 5%, Shiny 5%, Corpse Part 1/150 to 1/40, Tusk 6%, D4C 16%, Emperor ~8%, White Album ~8%, Ball Breaker 10%, Oh Lonesome Me 100%.",
+      "icon": "⭐"
+    },
+    {
+      "title": "Stand Rules: Gun Damage, Time Stop, Removal",
+      "url": "/stands/#stand-rules",
+      "category": "Stands",
+      "keywords": [
+        "stand",
+        "rules",
+        "gun",
+        "damage",
+        "time",
+        "stop",
+        "removal"
+      ],
+      "description": "Humanoid −8% and Non-Humanoid −5% gun damage, Vampire −15% with a Stand, time-stop rules, Arrow Shard limits, Dogbane removal and Rokakaka trading.",
       "icon": "⭐"
     },
     {
@@ -1745,14 +1745,13 @@
       "url": "/stands/#quick-start",
       "category": "Stands",
       "keywords": [
-        "bridger western stands quick start",
         "bridger",
         "western",
         "stands",
         "quick",
         "start"
       ],
-      "description": "Bridger Western Stands Quick Start - Stands Database",
+      "description": "How to get Stands, Stand abilities, clan coordination, Corpse Part survival, FAQ, skins and value list.",
       "icon": "⭐"
     },
     {
@@ -1760,12 +1759,11 @@
       "url": "/stands/#stand-database",
       "category": "Stands",
       "keywords": [
-        "browse all stands",
         "browse",
         "all",
         "stands"
       ],
-      "description": "Browse All Stands - Stands Database",
+      "description": "All 43 database rows with rarity badge and link to each Stand page.",
       "icon": "⭐"
     },
     {
@@ -1773,25 +1771,39 @@
       "url": "/stands/#stand-obtainment",
       "category": "Stands",
       "keywords": [
-        "stand obtainment methods",
         "stand",
         "obtainment",
         "methods"
       ],
-      "description": "Stand Obtainment Methods - Stands Database",
+      "description": "Canonical Arrow Shard / Corpse Part / Special Method table for every Stand.",
       "icon": "⭐"
     },
     {
-      "title": "📌 Sources & Last Verified",
-      "url": "/stands/#sources",
+      "title": "Stands FAQ: Arrow Shards, Gun Penalty, Shiny",
+      "url": "/stands/#faq",
       "category": "Stands",
       "keywords": [
-        "📌 sources & last verified",
-        "sources",
-        "last",
-        "verified"
+        "stands",
+        "faq",
+        "arrow",
+        "shards",
+        "gun",
+        "penalty",
+        "shiny"
       ],
-      "description": "📌 Sources & Last Verified - Stands Database",
+      "description": "Arrow Shard with an existing Stand, the gun damage penalty and what Shiny means.",
+      "icon": "⭐"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/stands/#verification",
+      "category": "Stands",
+      "keywords": [
+        "verification",
+        "&",
+        "source"
+      ],
+      "description": "Official Trello cards used, sample size and last verified date December 28, 2026.",
       "icon": "⭐"
     },
     {
@@ -8859,8 +8871,8 @@
       "category": "Alignments",
       "section": "Alignments",
       "type": "guide",
-      "description": "All four Bridger Western alignments explained: Inlaw, Outlaw, Vampire, and Cleric. Spawn locations, differences, how to switch, and faction obtainment in 2026.",
-      "keywords": "Bridger Western alignments, Bridger Western factions, Bridger Western Inlaw, Bridger Western Outlaw, Bridger Western Vampire alignment, Bridger Western Cleric alignment, how to switch alignments Bridger Western",
+      "description": "All four Bridger Western alignments explained: Inlaw, Outlaw, Vampire, and Cleric. Spawn locations, gun and NPC rules, and how to switch alignments in 2026.",
+      "keywords": "Bridger Western alignments, Bridger Western factions, Bridger Western Inlaw, Bridger Western Outlaw, how to switch alignments Bridger Western, Bridger Western alignment comparison",
       "icon": "⚖️"
     },
     {
@@ -8869,8 +8881,8 @@
       "category": "Alignments",
       "section": "Alignments",
       "type": "guide",
-      "description": "Answers to common Bridger Western alignment questions: Inlaw vs Outlaw, Alignment Swapper cost and reset, Vampire and Cleric obtainment, spawn points, and NPC access.",
-      "keywords": "Bridger Western alignments FAQ, Bridger Western Inlaw Outlaw difference, how to switch alignment Bridger Western, Bridger Western Vampire how to get, Bridger Western Cleric how to get, Bridger Western alignment switcher NPC",
+      "description": "Answers to common Bridger Western alignment questions: Inlaw vs Outlaw, Alignment Swapper cost and reset, Vampire and Cleric rules, spawn points, and NPC access.",
+      "keywords": "Bridger Western alignments FAQ, Bridger Western Inlaw Outlaw difference, how to switch alignment Bridger Western, Bridger Western Cleric alignment, Bridger Western alignment switcher NPC, Bridger Western alignment reset",
       "icon": "❓"
     },
     {
