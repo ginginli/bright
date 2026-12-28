@@ -37,7 +37,7 @@ Embeddable HTML tables: https://bridgerwestern.cc/data/#embed
 
 ## Interactive Tools
 
-bridgerwestern.cc publishes these interactive tools. A 22 December 2026 public-page check did not find equivalent interactive DPS or farming calculators on the other Bridger Western sites listed at /bridger-western-wiki/.
+bridgerwestern.cc publishes these interactive tools. A 22–28 December 2026 public-page check did not find equivalent interactive DPS or farming calculators on the other Bridger Western sites listed at /bridger-western-wiki/.
 
 ### DPS Calculator
 
@@ -991,11 +991,11 @@ Bridger Western Trello – Official Board, Lists & Latest Updates (2026) Home �
 
 ---
 
-**Bridger Western Wiki Sites Compared (2026) – Trello, Bridgerpedia, Fandom and Guide Sites**
+**Bridger Western Wiki Comparison (2026) – Bridgerpedia vs Trello**
 URL: https://bridgerwestern.cc/bridger-western-wiki/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-28
 
-Bridger Western Wiki Sites Compared (2026) – Trello, Bridgerpedia, Fandom and Guide Sites Home &rarr; Wiki Comparison Same game, several public sources... Site Comparison · Checked 22 December 2026 Bridger Western Wiki Sites Compared Sources, Dates, and Which Site Fits Which Task A public-page check of the Bridger: Western II Trello, Bridgerpedia, the Fandom wiki, bridgerwestern.cc, bridgerwestern.com, bridgerwestern.wiki and Pro Game Guides. Direct Answer Use the source that matches the job. Th...
+Bridger Western Wiki Comparison (2026) – Bridgerpedia vs Trello Home &rarr; Wiki Comparison Same game, several public sources... Site Comparison · Checked 22 December 2026 · Bridgerpedia stats updated 28 December 2026 Bridger Western Wiki Sites Compared Sources, Dates, and Which Site Fits Which Task A public-page check of the Bridger: Western II Trello, Bridgerpedia, the Fandom wiki, bridgerwestern.cc, bridgerwestern.com, bridgerwestern.wiki and Pro Game Guides. Bridgerpedia’s public counts, structured data and core-page length were re-checked on 28 December 2026. Direct Answer Use the source that matches the job. Th...
 
 ---
 
@@ -2436,7 +2436,7 @@ Official board https://trello.com/b/ap00ZcZb/bridger-western-ii — 29 lists and
 
 ## Wiki Sites Compared
 URL: https://bridgerwestern.cc/bridger-western-wiki/
-Dated comparison of Bridger Western reference sites, checked 22 December 2026. Trello is the public card board. Bridgerpedia and Fandom are article wikis. bridgerwestern.cc publishes database pages plus DPS and farming calculators. bridgerwestern.wiki has Spanish and Portuguese guides. Pro Game Guides publishes editorial tier lists with author and update dates. Published fishing rates currently differ across sources, including among Trello cards. The page records sources, dates and use cases rather than ranking one site as best.
+Dated comparison of Bridger Western reference sites, checked 22 December 2026 and with Bridgerpedia re-checked 28 December 2026: 349 articles, 388 content URLs and 1,365 images; its homepage has one WebSite JSON-LD block and checked content pages have none; core articles run roughly 300–700 words. Trello is the public card board. Bridgerpedia and Fandom are article wikis. bridgerwestern.cc publishes database pages plus DPS and farming calculators. bridgerwestern.wiki has Spanish and Portuguese guides. Pro Game Guides publishes editorial tier lists with author and update dates. Published fishing rates currently differ across sources, including among Trello cards. The page records sources, dates and use cases rather than ranking one site as best.
 
 ## Sticky Fingers
 URL: https://bridgerwestern.cc/stands/sticky-fingers/
