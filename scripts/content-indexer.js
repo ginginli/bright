@@ -237,7 +237,8 @@ class ContentIndexer {
             .trim();
         
         // Take first 500 characters for summary
-        return text.length > 500 ? text.substring(0, 500) + '...' : text;
+        const summary = text.length > 500 ? text.substring(0, 500) + '...' : text;
+        return this.decodeHtmlEntities(summary);
     }
     
     /**
