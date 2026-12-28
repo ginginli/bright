@@ -1003,6 +1003,64 @@ header .search-trigger {
     letter-spacing: 1px;
 }
 
+/* Homepage uses an explicit <time> line instead of the pseudo-element date */
+.hero-home .hero-label[data-updated]::after {
+    content: none;
+}
+
+.hero-updated {
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    color: var(--accent-fade);
+    margin: -12px 0 8px;
+}
+
+.hub-section {
+    padding: 36px 0 28px;
+}
+
+.hub-section .section-title {
+    margin-bottom: 12px;
+}
+
+.hub-intro {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 8px;
+    font-size: 1.05rem;
+}
+
+.hub-updated {
+    text-align: center;
+    margin: 0 0 28px;
+    font-size: 0.88rem;
+    color: var(--accent-fade);
+    letter-spacing: 0.5px;
+}
+
+.hub-more-title {
+    text-align: center;
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    margin: 36px 0 18px;
+}
+
+.grid-4.hub-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .grid-4.hub-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-4.hub-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 .hero-sub {
     font-size: 2.5rem;
     display: block;
