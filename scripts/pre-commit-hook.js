@@ -76,11 +76,15 @@ class PreCommitHook {
         console.log('   2. Or using the page creator for new pages:');
         console.log('      node scripts/create-page.js --title "Page Title" --category "category"\n');
         
+        console.log('   3. Then rebuilding the site search index:');
+        console.log('      python3 scripts/build-search-index.py\n');
+
         console.log('This will update:');
         console.log('  - llms.txt           (AI training data)');
         console.log('  - llms-full.txt      (detailed content index)');
         console.log('  - robots.txt         (search engine access)');
         console.log('  - sitemap.xml        (sitemap for SEO)');
+        console.log('  - search-index.json  (site search)');
         console.log('  - CONTENT_ROADMAP.md (content planning)\n');
         
         console.log('💡 You can continue with the commit, but remember to sync content later.');
