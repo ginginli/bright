@@ -678,11 +678,11 @@ Bridger Western Loot Locations 2026 – Chests, Safes & Ore Home → Locations �
 
 ---
 
-**Bridger Western Map 2026 – World Map & Locations**
+**Bridger Western Map 2026 – World Map, Locations & NPC Index**
 URL: https://bridgerwestern.cc/locations/map/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
-Bridger Western Map 2026 – World Map & Locations Navigate Ridge B Valley... Bridger Western World Map Bridger Western Map World Map & Locations World map of Ridge B Valley: towns, NPCs, shops, spawn points, and key landmarks. 🗺️ World Map 🎯 What are you looking for? Help us improve this map by telling us what you need: 🧙 NPC Locations View NPC Guide → 🏪 Shop Locations 📍 Spawn Points View Spawn Locations Guide → 🐴 Horse Stables View Horse Guide → 🥊 Red Corner Fight Club View Fight Club...
+Direct Answer: The Bridger Western map covers Ridge B Valley and is split into named regions including Main Town (Ridge B. County), the Swamp, Outlaw Camp, Digsite, Outlaw Hideout, Outlaw Hills, Red Corner, Sandtown, Greenlands and the Oasis. Official Trello's Map card shows "Labeled Map 5" and plots spawn dots; the site adds an HTML location index plus area maps updated November 4, 2026. Spawn Locations lists 7 spawns, 150 Moola to change and a 30% chance to move on death. Last verified 2026-12-28 against official Trello.
 
 ---
 
@@ -2039,22 +2039,17 @@ Content: Complete guide to all NPCs, shops, and services in Ridge B Valley
 
 ### Bridger Western Map
 URL: https://bridgerwestern.cc/locations/map/
-Content: Interactive world map showing all locations, NPCs, shops, and points of interest
+Content: HTML location index for the Bridger Western map, matching the region names on official Trello cards without inventing coordinates.
 
-**Map Features:**
-- Visual display of all key locations in Ridge B Valley
-- Main Town: Gun Store, General Store, Banker, Tailor, Barbershop, Red Corner Fight Club
-- Customization Services: Tailor | Seamster (shirt/pants 15 Moola, matching outfit 30 Moola, accessory 30 Moola with current limit 2; outfits can be saved and loaded), Barbershop (hairstyle 25 Moola, hair color 15 Moola)
-- Special Locations: Mud Witch's Hut (Swamp), Outlaw Camp Dealer, Horse Stables, Blacksmith (Flint)
-- Utility NPCs: Spawn Point NPCs (150 Moola to change spawn)
-
-**Key Locations:**
-- Main Town: Central hub with most essential services
-- Swamp: Mud Witch's Hut location (Cards fortune; 150 Moola roll price is earlier wiki copy and not printed on current Trello cards; Dogbane trades)
-- Outlaw Camp: Dealer for extra guns and throwables
-- Horse Stables: Replace horse, press M for stats (Speed, Stamina, Jump, Damage, Scale, Turn)
-- Blacksmith: Can Questline, Mares Leg repair (1500 Moola)
-- Spawn Points: Various locations (150 Moola to set respawn)
+**Bridger Western Map Index:**
+- Main Town / Ridge B. County: Gun Store (Chia, 14 weapons $129-$4999, Series 1 Blueprint), General Store (Coyote General Store), Bank (15 items, 30 with gamepass), Tailor | Seamster, Barbershop, Sheriff's Department, Bounty Board, Red Corner Fight Club, Horse Stables
+- NPCs: Flint | Blacksmith, Alignment Swapper (behind Grand Hotel), Doctor (L.P. Haris Medical Help), Bridger Post Girl, Pucci (next to Moe's Guns), Arms Dealer and Vance (Outlaw Hideout), Astronomer (Outlaw Hills cliff, night), Salt Sensei (top-left waterfall), The Professional (Greenlands), Priest (Greenlands Stronghold), Priest 2 (Old Church), Will Zeppeli (Oasis), Gyro, Wekapipo (Winter), The Vampire Insider (Autumn), Conspicuous Vampire (Nether Realm)
+- Swamp: Mud Witch's Hut (Cards and Dogbane Herb trades)
+- Outlaw Camp: Outlaw Camp Dealer and Horse Stables
+- Digsite: Pickaxe Girl (250 Moola Pickaxe), Crafting Station, Inlaw spawn
+- Spawn points: 7 total (Inlaw: Ridge B. County, Digsite; Outlaw: Campsite, Outlaw Hideout, Outlaw Hills, Red Corner, Sandtown); 150 Moola to change, 30% chance to move on death
+- The Crucible: reached by Divine Ascension; Crafting Stations beside Ridge B. County train station and at Digsite
+- Loot regions: Ridge B. County, Forest, Swamp, Digsite, Outlaw Hills, Abandoned Town, Desert, Death Valley
 
 ---
 
