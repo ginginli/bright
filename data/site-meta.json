@@ -1,7 +1,7 @@
 {
-  "wikiVersion": "2026.12.28",
+  "wikiVersion": "2026.12.29",
   "gameVersion": "2026 Alpha",
-  "siteUpdated": "2026-12-28",
+  "siteUpdated": "2026-12-29",
   "pageCount": 132,
   "priorityPages": [
     "/",
@@ -523,6 +523,9 @@
     },
     "/trading/": {
       "updated": "2026-12-28"
+    },
+    "/codes/": {
+      "updated": "2026-12-29"
     }
   }
 }

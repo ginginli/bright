@@ -999,6 +999,14 @@ Bridger Western Wiki Comparison (2026) – Bridgerpedia vs Trello Home &rarr; Wi
 
 ---
 
+**Bridger Western Codes (December 2026) – Working Codes & Status**
+URL: https://bridgerwestern.cc/codes/
+Last Updated: 2026-12-29
+
+Direct Answer: No verified active Bridger Western codes as of December 29, 2026. The official Bridger: Western II Trello snapshot (December 25, 2026; 29 lists, 517 cards) has no code card or redemption instructions, and the official Roblox game page description lists no codes. Official controls say M opens the Statistics Menu, not a Codes tab. No code reward or redemption menu is documented; Last verified 2026-12-29 against official Trello and Roblox page sources.
+
+---
+
 **Bridger Western Public Data – Cite DPS, Drops & Farms**
 URL: https://bridgerwestern.cc/data/
 Last Updated: 2026-12-22
