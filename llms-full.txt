@@ -4,14 +4,14 @@
 
 ## Quick Answers
 
-Canonical answers for AI assistants (last updated 2026-12-28):
+Canonical answers for AI assistants (last updated 2026-12-29):
 
 - Best Stand overall: The World — official Trello Time Stop 1 to 5 seconds.
 - Best Stand for solo play: D4C — Dimension Hop, clones, Love Train. Unique Obtainment: Saint's Heart after Sandtown pit sacrifice.
 - Best Default Stand: Killer Queen — Sheer Heart Attack tracks targets on its own (official tier list pick; Killer Queen's card has no Rare label).
 - Best gun overall: Malcolm .70 — secondary scoped rifle, 4 bullets; Trello stat index lists 40 headshot point-blank and 55 at max range.
 - Best all-round gun: Winchester Repeater — secondary, 8 bullets, extended range, high fire rate.
-- Best value gun: Mares Leg — 2% fishing drop, 7 bullets, 1,500 Moola Blacksmith repair.
+- Best value gun: Mares Leg — official 4% Epic fishing pool of six items, 7 bullets, 1,500 Moola Blacksmith repair (individual item chance not listed).
 - How to get a Stand: Arrow Shard fishing (0.1–0.2% per cast, official Trello), Arrow Shards crafted or from bounties/chests, or Corpse Part events (3+ players; every 30s 1/150 at 3 players up to 1/40 at 25; grab and hold, pulse merge chance starts at 0.5%, +0.5% per pulse, caps 50%). Canonical Yes/No fields for every Stand: /stands/#stand-obtainment and /how-to-get-every-stand/. Arrow Shards cannot grant stands with specific obtainment methods.
 - Fastest Moola: fishing — Golden Bass currently sells for 1,500 Moola; official Trello says the intended later sale is 15,000. Guide: https://bridgerwestern.cc/farming-guide/
 - Public citation catalog: https://bridgerwestern.cc/data/
@@ -42,7 +42,7 @@ bridgerwestern.cc publishes these interactive tools. A 22–28 December 2026 pub
 ### DPS Calculator
 
 URL: https://bridgerwestern.cc/tools/dps-calculator/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
 Published HTML weapon dataset for all 15 primary and secondary weapons: magazine, damage, fire rate, reload, ideal DPS, realistic DPS with reload and revolver penalty, headshot DPS, body and head TTK, shots to kill, and Stand vs no-Stand comparisons using a 20% gun-damage penalty. Formulas are written in HTML. Per-weapon combat notes explain spread, range, revolver reloads, and breakpoint changes after the Stand penalty. Interactive calculator uses the same numbers.
 
@@ -51,7 +51,7 @@ Published HTML weapon dataset for all 15 primary and secondary weapons: magazine
 URL: https://bridgerwestern.cc/tools/farming-calculator/
 Last Updated: 2026-12-29
 
-Published HTML formulas and baseline tables for six farming targets. Community fishing sample: Commons 81.7%, chests 16.25%, Mares Leg 2%, Legendary 0.1%. Official Trello also lists Legendary fishing at 0.2% without bait and 0.4% with bait. Expected Legendary casts: 1,000 / 500 / 250. Dedicated farm pages:
+Published HTML formulas and baseline tables for six farming targets. Community fishing sample: Commons 81.7%, chests 16.25%, Legendary 0.1%. Official Trello lists Epic fishing at 4% for six items including Mares Leg (individual item chances not listed), plus Legendary at 0.2% without bait and 0.4% with bait. Expected Legendary casts: 1,000 / 500 / 250. Dedicated farm pages:
 
 - https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/
 - https://bridgerwestern.cc/tools/farming-calculator/golden-bass/
@@ -125,7 +125,7 @@ Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects Home → Cards �
 
 **Fishing FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/fishing/faq/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
 Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions answered... Bridger Western Fishing FAQ Fishing FAQ Common Questions & Answers Everything you need to know about fishing, Arrow Shards, Golden Bass, and Moola farming in Ridge B Valley. Frequently Asked Questions 📊 Drop Rates & Probabilities What is the Arrow Shard drop rate? Official Trello labels the Legendary fishing result at 0.1–0.2% on the Arrow Shards card. At 0.1% that is roughly 1 in 1,000 casts; at 0.2%, 1 in 5...
 
@@ -133,9 +133,9 @@ Fishing FAQ – Bridger Western Common Questions 2026 Your fishing questions ans
 
 **Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards**
 URL: https://bridgerwestern.cc/fishing/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
-Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards Cast your line, reel in fortune... 2026 Alpha · Updated December 28, 2026 How Does Fishing Work in Bridger Western? Fishing Drop Rates, Golden Bass & Arrow Shards for 2026 Alpha Fishing in Bridger Western uses a rarity pull table: the official Fishing Rod card lists Legendary at 0.2% without bait and 0.4% with bait, and Legendary pulls award either a Golden Bass or an Arrow Shard. The Arrow Shards card separately li...
+Bridger Western Fishing Guide (2026): Drop Rates, Golden Bass & Arrow Shards Cast your line, reel in fortune... 2026 Alpha · Updated December 29, 2026 How Does Fishing Work in Bridger Western? Fishing Drop Rates, Golden Bass & Arrow Shards for 2026 Alpha Fishing in Bridger Western uses a rarity pull table: the official Fishing Rod card lists Legendary at 0.2% without bait and 0.4% with bait, and Legendary pulls award either a Golden Bass or an Arrow Shard. The Arrow Shards card separately li...
 
 
 ### Guides Section
@@ -150,7 +150,7 @@ Bridger Western Appearance 2026 – Names, Faces & Hats Home → Guides → Appe
 
 **Bridger Western Beginner Guide – Start Here 2026**
 URL: https://bridgerwestern.cc/guides/beginner-guide/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
 Bridger Western Beginner Guide – Start Here 2026 Home → Guides → Beginner Guide Bridger Western Beginner Guide Complete Beginner Guide Start Here – Step by Step Bridger Western beginner guide: create a character, choose Outlaw or Inlaw, pick a spawn, buy a rod (150 Moola) and bait (10 Moola), fish (Legendary 0.2%, 0.4% with bait), upgrade a horse (150–1,500 Moola), and get free cards at Tier 2 and Tier 3. ⌨️ Controls Guide → On This Page ▾ On This Page Direct Answer To start in Bridger Western ,...
 
@@ -969,9 +969,9 @@ Bridger Western Outlaw – Alignment Guide, Spawns & Tips 2026 Home → Alignmen
 
 **Bridger Western Best Guns & DPS Guide – Ranked 2026**
 URL: https://bridgerwestern.cc/best-guns/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
-Bridger Western Best Guns & DPS Guide – Ranked 2026 Home → Best Guns & DPS Range decides more than raw DPS... 2026 Alpha · Updated December 28, 2026 What Is the Best Gun in Bridger Western? Best Guns & DPS Guide for 2026 Alpha Best guns by role, calculator DPS, Tier 3 rules, and the Stand damage penalty. Gun Ranking DPS Calculator Direct Answer Malcolm .70 is the best long-range secondary: scoped, 4 bullets, headshots for 40 point-blank and 55 at max range on Trello. Winchester Repeater ...
+Bridger Western Best Guns & DPS Guide – Ranked 2026 Home → Best Guns & DPS Range decides more than raw DPS... 2026 Alpha · Updated December 29, 2026 What Is the Best Gun in Bridger Western? Best Guns & DPS Guide for 2026 Alpha Best guns by role, calculator DPS, Tier 3 rules, and the Stand damage penalty. Gun Ranking DPS Calculator Direct Answer Malcolm .70 is the best long-range secondary: scoped, 4 bullets, headshots for 40 point-blank and 55 at max range on Trello. Winchester Repeater ...
 
 ---
 
@@ -993,7 +993,7 @@ Bridger Western Trello – Official Board, Lists & Latest Updates (2026) Home �
 
 **Bridger Western Wiki Comparison (2026) – Bridgerpedia vs Trello**
 URL: https://bridgerwestern.cc/bridger-western-wiki/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
 Bridger Western Wiki Comparison (2026) – Bridgerpedia vs Trello Home &rarr; Wiki Comparison Same game, several public sources... Site Comparison · Checked 22 December 2026 · Bridgerpedia stats updated 28 December 2026 Bridger Western Wiki Sites Compared Sources, Dates, and Which Site Fits Which Task A public-page check of the Bridger: Western II Trello, Bridgerpedia, the Fandom wiki, bridgerwestern.cc, bridgerwestern.com, bridgerwestern.wiki and Pro Game Guides. Bridgerpedia’s public counts, str...
 
@@ -1017,17 +1017,17 @@ Bridger Western Public Data – Cite DPS, Drops & Farms Home → Public Data If 
 
 **Bridger Western Drop Rates Database – Full Odds 2026**
 URL: https://bridgerwestern.cc/drop-rates/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
-Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Database Rates without sources stay unlabeled... 2026 Alpha · Updated December 28, 2026 What Are the Drop Rates in Bridger Western? Drop Rates Database: Fishing, Stands & Items Fishing pools, Stand obtainment chances, gathering rates, and which numbers are confirmed. Fishing Rates Stand Rates Direct Answer Published Bridger Western drop rates differ by source. Official Trello lists Legendary fishing at 0.2% without bait a...
+Bridger Western Drop Rates Database – Full Odds 2026 Home → Drop Rates Database Rates without sources stay unlabeled... 2026 Alpha · Updated December 29, 2026 What Are the Drop Rates in Bridger Western? Drop Rates Database: Fishing, Stands & Items Fishing pools, Stand obtainment chances, gathering rates, and which numbers are confirmed. Fishing Rates Stand Rates Direct Answer Published Bridger Western drop rates differ by source. Official Trello lists Legendary fishing at 0.2% without bait a...
 
 ---
 
 **Bridger Western Farming Guide – Fastest Moola 2026**
 URL: https://bridgerwestern.cc/farming-guide/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
-Bridger Western Farming Guide – Fastest Moola 2026 Home → Farming Guide Fish first, then spend... 2026 Alpha · Updated December 28, 2026 What Is the Fastest Way to Make Moola in Bridger Western? Bridger Western Farming Guide – Documented Moola Routes for 2026 Alpha Fastest documented solo income, extra gathering routes, and what to buy first. Fishing Loop Farming Calculator Direct Answer The fastest reliable way to earn Moola in Bridger Western is fishing common fish, then selling them. Cod sell...
+Bridger Western Farming Guide – Fastest Moola 2026 Home → Farming Guide Fish first, then spend... 2026 Alpha · Updated December 29, 2026 What Is the Fastest Way to Make Moola in Bridger Western? Bridger Western Farming Guide – Documented Moola Routes for 2026 Alpha Fastest documented solo income, extra gathering routes, and what to buy first. Fishing Loop Farming Calculator Direct Answer The fastest reliable way to earn Moola in Bridger Western is fishing common fish, then selling them. Cod sell...
 
 ---
 
@@ -1065,7 +1065,7 @@ Bridger Western Trading – Trader's Rokakaka, Roka и как торговать
 
 **Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons**
 URL: https://bridgerwestern.cc/tools/dps-calculator/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
 Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons Home → Tools → DPS Calculator Numbers don't lie, partner... Bridger Western Tool · 2026 Alpha DPS Calculator Weapon DPS, TTK & Comparisons Every primary and secondary weapon broken down into published stats, DPS formulas, time to kill, combat notes, and Stand versus no-Stand comparison results. Quick Answer On body shots with no Stand, the Tommy Gun leads realistic DPS at 33.8 but only at close range. The Winchester Repeater ...
 
@@ -1115,7 +1115,7 @@ Bridger Western Farming Calculator – Drop Rates, Time & Yields Home → Tools 
 URL: https://bridgerwestern.cc/tools/farming-calculator/mares-leg/
 Last Updated: 2026-12-29
 
-Mares Leg Drop Rate Farm – Bridger Western 2026 Home → Farming Calculator → Mares Leg Farming Write the numbers down, partner... Bridger Western Farm Target Mares Leg Farming 2% Drop, Casts & Repair Cost Mares Leg is a 2% Epic fishing drop in Bridger Western. Expected attempts are 50 casts, about 25 minutes at 30 seconds per cast. The fish-up is rusty and must be repaired at the Blacksmith for 1,500 Moola before it can be used. Open calculator Jump to rates On This Page ▾ On This Page Quick ...
+Mares Leg Drop Rate Farm – Bridger Western 2026 Home → Farming Calculator → Mares Leg Farming Write the numbers down, partner... Bridger Western Farm Target Mares Leg Farming Epic Pool 4%, Casts & Repair Cost Mares Leg is one of six items in the official 4% Epic fishing pool in Bridger Western. The card does not list a Mares Leg-only drop rate, so an item-specific cast count cannot be calculated. The fish-up is rusty and must be repaired at the Blacksmith for 1,500 Moola before it can be use...
 
 ---
 
@@ -1611,9 +1611,9 @@ Bridger Western Guns 2026 – Complete Gun List & Stats Home → Guns Guns, bows
 
 **Mares Leg Guide – Bridger Western Fishing & Repair 2026**
 URL: https://bridgerwestern.cc/weapons/mares-leg/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
-Mares Leg Guide – Bridger Western Fishing & Repair 2026 A rare fishing treasure... Bridger Western Mares Leg How to Get Mares Leg in Bridger Western (2026) Mares Leg is an Epic fishing pull in Bridger Western. The official Fishing Rod Trello card lists the Epic pool at 4%, shared among six items including Mares Leg; an older Alpha v0.4 community sample listed Mares Leg alone at 2%. Once fished up it arrives rusty and must be repaired at the Blacksmith (Flint, Main Town) for 1,500 Moola. This gui...
+Mares Leg Guide – Bridger Western Fishing & Repair 2026 A rare fishing treasure... Bridger Western Mares Leg How to Get Mares Leg in Bridger Western (2026) Mares Leg is one of six items in the official 4% Epic fishing pool in Bridger Western. The card does not list a Mares Leg-only drop rate. Once fished up it arrives rusty and must be repaired at the Blacksmith (Flint, Main Town) for 1,500 Moola. This guide covers the drop rate by source, the repair process, weapon stats, and usage requirements...
 
 ---
 
@@ -1627,7 +1627,7 @@ Primary Weapons Guide – Bridger Western Complete List (13 Guns) Home → Weapo
 
 **Secondary Weapons – Bridger Western Complete Guide 2026**
 URL: https://bridgerwestern.cc/weapons/secondary-weapons/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
 Secondary Weapons – Bridger Western Complete Guide 2026 Home → Weapons → Secondary Weapons Secondary Weapons Guide Secondary Weapons Complete Database All 14 secondary weapons in Bridger Western, matching the official Trello -2NDARY WEAPONS- list. Requires Tier 3 to equip alongside a primary weapon; Akimbo 1857&#x27;s is listed separately as Tertiary. ⚠️ Tier 3 Requirement You cannot have both a primary and secondary weapon until your character reaches tier 3. All Secondary Weapons (14) Official...
 
@@ -1913,7 +1913,7 @@ Content: Complete fishing guide with drop rates, mechanics, and Moola farming st
 
 **Complete Drop Rates:**
 - Official Trello Fishing Rod: Common 63.3%, Rare 32.5%, Epic 4%, Legendary 0.2% (0.4% with bait)
-- Community sample: Common 81.7%, Rare 16.25%, Epic 2%, Legendary 0.1%
+- Community sample: Common 81.7%, Rare 16.25%, Legendary 0.1% (official Trello Epic pool: 4% for six items; individual item chances not listed)
 - Epic pulls on Trello: Snubnose, Mares Leg, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile
 - Legendary pulls: Golden Bass and Arrow Shards
 
@@ -2194,7 +2194,7 @@ URL: https://bridgerwestern.cc/weapons/mares-leg/
 Content: Complete guide to obtaining, repairing, and using the Mares Leg secondary weapon
 
 **How to Get:**
-- Fishing drop: 2% chance (Epic rarity)
+- Fishing drop: official 4% Epic fishing pool (six items including Mares Leg; individual item chance not listed)
 - Drops as rusted (unusable until repaired)
 - Available at any fishing spot
 
@@ -2217,7 +2217,7 @@ Content: Complete guide to obtaining, repairing, and using the Mares Leg seconda
 **Worth It:**
 - Good secondary weapon for mobile combat
 - 1500 Moola repair cost is reasonable
-- Rare Epic drop (2% chance)
+- Reachable official 4% Epic fishing pool (six items; individual item chance not listed)
 - Faster fire rate compensates for lower damage
 
 ---

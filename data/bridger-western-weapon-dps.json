@@ -2,9 +2,9 @@
   "publisher": "Bridger Western Wiki & Trello",
   "url": "https://bridgerwestern.cc/data/",
   "license": "https://bridgerwestern.cc/data/#reuse",
-  "published": "2026-12-22",
+  "published": "2026-12-29",
   "version": "2026 Alpha",
-  "citation": "Bridger Western Wiki & Trello. Bridger Western public datasets. 2026-12-22. https://bridgerwestern.cc/data/",
+  "citation": "Bridger Western Wiki & Trello. Bridger Western public datasets. 2026-12-29. https://bridgerwestern.cc/data/",
   "name": "Bridger Western Weapon DPS, TTK and Stand Comparison Dataset",
   "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
   "formulas": {
@@ -35,7 +35,7 @@
       "stand_body_ttk_s": "6.89",
       "stand_head_ttk_s": "5.53",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -58,7 +58,7 @@
       "stand_body_ttk_s": "6.44",
       "stand_head_ttk_s": "5.53",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -81,7 +81,7 @@
       "stand_body_ttk_s": "6.33",
       "stand_head_ttk_s": "2.22",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -104,7 +104,7 @@
       "stand_body_ttk_s": "5.07",
       "stand_head_ttk_s": "1.71",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -127,7 +127,7 @@
       "stand_body_ttk_s": "5.53",
       "stand_head_ttk_s": "2.33",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -150,7 +150,7 @@
       "stand_body_ttk_s": "4.25",
       "stand_head_ttk_s": "3.75",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -173,7 +173,7 @@
       "stand_body_ttk_s": "7.50",
       "stand_head_ttk_s": "3.00",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": "Item text lists 50 headshot damage; calculator uses 1.5 multiplier (52.5)."
     },
@@ -196,7 +196,7 @@
       "stand_body_ttk_s": "7.37",
       "stand_head_ttk_s": "2.50",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": "Currently unobtainable. Row kept for comparison."
     },
@@ -219,7 +219,7 @@
       "stand_body_ttk_s": "9.00",
       "stand_head_ttk_s": "7.20",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -242,7 +242,7 @@
       "stand_body_ttk_s": "4.75",
       "stand_head_ttk_s": "3.75",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -265,7 +265,7 @@
       "stand_body_ttk_s": "5.98",
       "stand_head_ttk_s": "2.27",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     },
@@ -288,7 +288,7 @@
       "stand_body_ttk_s": "8.90",
       "stand_head_ttk_s": "6.10",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": "Shotgun rows assume most pellets land."
     },
@@ -311,7 +311,7 @@
       "stand_body_ttk_s": "3.85",
       "stand_head_ttk_s": "2.88",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": "Official Trello lists torso 36, head 42, fire rate 1.04, reload 4.1s. Calculator uses torso 36 and 1.5 headshot multiplier."
     },
@@ -334,7 +334,7 @@
       "stand_body_ttk_s": "2.00",
       "stand_head_ttk_s": "1.38",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": "Highest realistic DPS on paper; heavy spread lowers landed DPS past close range."
     },
@@ -357,7 +357,7 @@
       "stand_body_ttk_s": "5.83",
       "stand_head_ttk_s": "3.50",
       "source_page": "https://bridgerwestern.cc/tools/dps-calculator/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "version": "2026 Alpha",
       "notes": ""
     }

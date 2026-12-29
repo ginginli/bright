@@ -2,9 +2,9 @@
   "publisher": "Bridger Western Wiki & Trello",
   "url": "https://bridgerwestern.cc/data/",
   "license": "https://bridgerwestern.cc/data/#reuse",
-  "published": "2026-12-22",
+  "published": "2026-12-29",
   "version": "2026 Alpha",
-  "citation": "Bridger Western Wiki & Trello. Bridger Western public datasets. 2026-12-22. https://bridgerwestern.cc/data/",
+  "citation": "Bridger Western Wiki & Trello. Bridger Western public datasets. 2026-12-29. https://bridgerwestern.cc/data/",
   "name": "Bridger Western Farming Drop Rates, Time and Yield Dataset",
   "source_page": "https://bridgerwestern.cc/tools/farming-calculator/",
   "formulas": {
@@ -32,7 +32,7 @@
       "p90": "2,300 casts",
       "p99": "4,610 casts",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Calculator default. A Legendary pull can also be a Golden Bass"
     },
     {
@@ -47,7 +47,7 @@
       "p90": "1,150 casts",
       "p99": "2,305 casts",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -62,7 +62,7 @@
       "p90": "575 casts",
       "p99": "1,153 casts",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Bait currently listed at 10 Moola; calculator models 1.50 Moola per cast"
     },
     {
@@ -77,23 +77,23 @@
       "p90": "Same as Legendary",
       "p99": "Same as Legendary",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/golden-bass/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Store until the sale is fixed"
     },
     {
-      "target": "Mares Leg",
-      "rate": "2%",
-      "rate_source": "Community sample",
-      "expected_attempts": "50 casts",
-      "expected_time_at_30s": "25 minutes",
-      "cost": "75 Moola modeled bait + 1,500 repair",
-      "yield": "Secondary weapon",
-      "p50": "35 casts",
-      "p90": "115 casts",
-      "p99": "231 casts",
+      "target": "Mares Leg / Epic fishing pool (any of 6 items)",
+      "rate": "4%",
+      "rate_source": "Official Trello, Fishing Rod card",
+      "expected_attempts": "25 casts (any Epic item)",
+      "expected_time_at_30s": "12.5 minutes",
+      "cost": "37.5 Moola modeled bait + 1,500 repair",
+      "yield": "One of six Epic items; Mares Leg repair 1,500 Moola",
+      "p50": "18 casts",
+      "p90": "58 casts",
+      "p99": "116 casts",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/mares-leg/",
-      "published": "2026-12-22",
-      "notes": "Trello currently lists Epic fishing at 4% with a wider item pool"
+      "published": "2026-12-29",
+      "notes": "Pool math covers any of six Epic items; individual Mares Leg chance not listed"
     },
     {
       "target": "Corpse Part KOTH solo",
@@ -107,7 +107,7 @@
       "p90": "17 attempts",
       "p99": "33 attempts",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/corpse-part/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Community-reported success"
     },
     {
@@ -122,7 +122,7 @@
       "p90": "—",
       "p99": "—",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/moola-per-hour/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Formula uses 35 average fish value"
     },
     {
@@ -137,7 +137,7 @@
       "p90": "58 rolls",
       "p99": "116 rolls",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/card-roll/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Official Trello: free 1-of-3 choices at Tier 2, Tier 3 and completing Tier 3 at 350 EXP, max 6 cards (2 legendary + 1 common at Tier 3 or 3 common at Tier 6), no printed roll price. 150 Moola and the 25-card equal model are earlier wiki copy and calculator assumptions."
     }
   ]

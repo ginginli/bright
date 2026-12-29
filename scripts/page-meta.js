@@ -118,6 +118,16 @@ function pageCount() {
     return countPublishedPages();
 }
 
+function isArchivedPath(urlPath) {
+    return urlPath === '/ru/' || urlPath.startsWith('/ru/');
+}
+
+function registeredTargets(meta) {
+    return Object.keys(meta.pages).filter((urlPath) => (
+        !isArchivedPath(urlPath) && fs.existsSync(urlToFile(urlPath))
+    ));
+}
+
 function metaTargets(meta) {
     const targets = new Set(['/', ...meta.priorityPages]);
     for (const filePath of findHtmlFiles()) {
@@ -237,7 +247,32 @@ function syncHtml(html, meta, urlPath) {
     html = syncPageCount(html);
     html = upsertSources(html, meta, urlPath);
     html = upsertFooterVersion(html, meta);
+    html = syncPageUpdatedLabels(html, updated);
+    html = syncSiteLabels(html, meta);
     return html;
+}
+
+function syncPageUpdatedLabels(html, updated) {
+    const longDate = formatLong(updated);
+    return html.replace(
+        /<time\b[^>]*\bdata-page-updated\b[^>]*>[\s\S]*?<\/time>/g,
+        `<time datetime="${updated}" data-page-updated>${longDate}</time>`
+    );
+}
+
+function syncSiteLabels(html, meta) {
+    const siteLong = formatLong(meta.siteUpdated);
+    html = html.replace(
+        /<span\b([^>]*\bdata-site-version\b[^>]*)>[\s\S]*?<\/span>/g,
+        `<span$1>${meta.wikiVersion}</span>`
+    );
+    return html.replace(
+        /<time\b([^>]*\bdata-site-updated\b[^>]*)>[\s\S]*?<\/time>/g,
+        (match, attrs) => {
+            const cleaned = attrs.replace(/\s*\bdatetime="[^"]*"/, '').replace(/\s+$/, '');
+            return `<time datetime="${meta.siteUpdated}"${cleaned}>${siteLong}</time>`;
+        }
+    );
 }
 
 function syncPageCount(html) {
@@ -314,8 +349,16 @@ function initMeta() {
 
 function syncPages(scope) {
     const meta = loadMeta();
+    if (scope === 'all') {
+        for (const filePath of findHtmlFiles()) {
+            const urlPath = fileToUrl(filePath);
+            if (isArchivedPath(urlPath) || meta.pages[urlPath]) continue;
+            const html = fs.readFileSync(filePath, 'utf8');
+            meta.pages[urlPath] = { updated: extractDateModified(html) || meta.siteUpdated };
+        }
+    }
     const targets = scope === 'all'
-        ? Object.keys(meta.pages)
+        ? registeredTargets(meta)
         : metaTargets(meta);
 
     for (const urlPath of targets) {
@@ -328,7 +371,8 @@ function syncPages(scope) {
             meta.pages[urlPath] = { updated: extractDateModified(fs.readFileSync(filePath, 'utf8')) || meta.siteUpdated };
         }
         const html = fs.readFileSync(filePath, 'utf8');
-        fs.writeFileSync(filePath, syncHtml(html, meta, urlPath));
+        const synced = syncHtml(html, meta, urlPath);
+        if (synced !== html) fs.writeFileSync(filePath, synced);
         updateSitemap(urlPath, pageUpdated(meta, urlPath));
         updateLlmsFull(urlPath, pageUpdated(meta, urlPath));
         console.log(`Synced ${urlPath} → ${pageUpdated(meta, urlPath)}`);
@@ -378,6 +422,7 @@ function llmsLastUpdated(urlPath) {
 function checkSiteWideClaims(meta, problems) {
     const count = pageCount();
     for (const urlPath of Object.keys(meta.pages)) {
+        if (isArchivedPath(urlPath)) continue;
         const filePath = urlToFile(urlPath);
         if (!fs.existsSync(filePath)) continue;
         const html = fs.readFileSync(filePath, 'utf8');
@@ -405,7 +450,7 @@ function checkMeta() {
         problems.push('Shared footer is missing the current wiki version or site last-updated date');
     }
 
-    const targets = metaTargets(meta);
+    const targets = registeredTargets(meta);
 
     for (const urlPath of targets) {
         const filePath = urlToFile(urlPath);
@@ -414,7 +459,7 @@ function checkMeta() {
         const longDate = formatLong(updated);
         const modified = [...html.matchAll(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"/g)].map((match) => match[1]);
 
-        if (!html.includes(`data-updated="${longDate}"`)) {
+        if (html.includes('data-updated=') && !html.includes(`data-updated="${longDate}"`)) {
             problems.push(`${urlPath} hero date is not ${longDate}`);
         }
         if (!modified.length) {
@@ -425,8 +470,20 @@ function checkMeta() {
         if (!html.includes(`data-page-updated>${longDate}<`) && !html.includes(`data-page-updated">${longDate}<`)) {
             problems.push(`${urlPath} visible page last-updated date is not ${longDate}`);
         }
-        if (!html.includes(meta.wikiVersion)) {
-            problems.push(`${urlPath} does not show wiki version ${meta.wikiVersion}`);
+        const siteVersions = [...html.matchAll(/data-site-version>([^<]*)</g)].map((match) => match[1].trim());
+        if (!siteVersions.length) {
+            problems.push(`${urlPath} is missing wiki version ${meta.wikiVersion}`);
+        } else if (siteVersions.some((version) => version !== meta.wikiVersion)) {
+            problems.push(`${urlPath} shows stale wiki version ${[...new Set(siteVersions)].filter((v) => v !== meta.wikiVersion).join(', ')}`);
+        }
+        const siteUpdated = [...html.matchAll(/<time\b[^>]*\bdata-site-updated\b[^>]*>([\s\S]*?)<\/time>/g)];
+        if (!siteUpdated.length) {
+            problems.push(`${urlPath} is missing site last-updated date`);
+        } else if (siteUpdated.some((match) => (
+            match[1].trim() !== formatLong(meta.siteUpdated) ||
+            !match[0].includes(`datetime="${meta.siteUpdated}"`)
+        ))) {
+            problems.push(`${urlPath} site last-updated date is not ${meta.siteUpdated} / ${formatLong(meta.siteUpdated)}`);
         }
         if (!html.includes('id="footer-container"')) {
             const footerLine = html.match(/<p data-footer-meta>([\s\S]*?)<\/p>/);

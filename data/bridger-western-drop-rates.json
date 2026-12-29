@@ -2,9 +2,9 @@
   "publisher": "Bridger Western Wiki & Trello",
   "url": "https://bridgerwestern.cc/data/",
   "license": "https://bridgerwestern.cc/data/#reuse",
-  "published": "2026-12-22",
+  "published": "2026-12-29",
   "version": "2026 Alpha",
-  "citation": "Bridger Western Wiki & Trello. Bridger Western public datasets. 2026-12-22. https://bridgerwestern.cc/data/",
+  "citation": "Bridger Western Wiki & Trello. Bridger Western public datasets. 2026-12-29. https://bridgerwestern.cc/data/",
   "name": "Bridger Western Drop Rates Dataset",
   "source_page": "https://bridgerwestern.cc/drop-rates/",
   "rows": [
@@ -16,7 +16,7 @@
       "what_it_measures": "Legendary pull",
       "expected_attempts": "About 500",
       "source_page": "https://bridgerwestern.cc/drop-rates/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Legendary pull can be Arrow Shard or Golden Bass"
     },
     {
@@ -27,7 +27,7 @@
       "what_it_measures": "Legendary pull",
       "expected_attempts": "About 250",
       "source_page": "https://bridgerwestern.cc/drop-rates/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Bait listed at 10 Moola"
     },
     {
@@ -38,7 +38,7 @@
       "what_it_measures": "Legendary fishing",
       "expected_attempts": "About 1,000–500",
       "source_page": "https://bridgerwestern.cc/stands/arrow-shard/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Range, not a single exact rate"
     },
     {
@@ -49,7 +49,7 @@
       "what_it_measures": "Legendary pool",
       "expected_attempts": "About 1,000",
       "source_page": "https://bridgerwestern.cc/fishing/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Older sample still published; Trello rates currently differ"
     },
     {
@@ -60,7 +60,7 @@
       "what_it_measures": "Fishing pull",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/fishing/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Cod 35, Snapper 25, Bass 45 Moola"
     },
     {
@@ -71,30 +71,19 @@
       "what_it_measures": "Fishing pull",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/fishing/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Random loot; Dogbane can appear from chests at 4%"
     },
     {
       "item_or_event": "Epic fishing pool",
-      "rate": "Sample 2%; Trello 4%",
-      "label": "Sources labelled",
-      "source": "Community sample and Fishing Rod Trello",
-      "what_it_measures": "Fishing pull",
-      "expected_attempts": "Sample Mares Leg about 50",
+      "rate": "4%",
+      "label": "Official Trello",
+      "source": "Fishing Rod card",
+      "what_it_measures": "Epic fishing pull (six-item pool)",
+      "expected_attempts": "About 25 (any Epic item)",
       "source_page": "https://bridgerwestern.cc/fishing/",
-      "published": "2026-12-22",
-      "notes": "Trello Epic items: Snubnose, Mares Leg, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile"
-    },
-    {
-      "item_or_event": "Mares Leg",
-      "rate": "2%",
-      "label": "Community sample",
-      "source": "Alpha v0.4 sample",
-      "what_it_measures": "Epic fishing drop previously listed as Mares Leg only",
-      "expected_attempts": "50 pulls",
-      "source_page": "https://bridgerwestern.cc/tools/farming-calculator/mares-leg/",
-      "published": "2026-12-22",
-      "notes": "Repair 1,500 Moola. Current Trello Epic pool is 4% and includes more items"
+      "published": "2026-12-29",
+      "notes": "Shared by Snubnose, Mares Leg, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile. Card does not list individual item chances."
     },
     {
       "item_or_event": "Golden Bass sale",
@@ -104,7 +93,7 @@
       "what_it_measures": "Current sale value",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/golden-bass/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Intended later sale 15,000. Fishing Rod card says currently bugged"
     },
     {
@@ -115,7 +104,7 @@
       "what_it_measures": "Stand obtainment",
       "expected_attempts": "About 7 solo attempts at modeled 15%",
       "source_page": "https://bridgerwestern.cc/stands/how-to-get-stand/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -126,7 +115,7 @@
       "what_it_measures": "Stand roll after Corpse Part",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/stands/weather-report/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -137,7 +126,7 @@
       "what_it_measures": "Any obtainment",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/stands/skins/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -148,7 +137,7 @@
       "what_it_measures": "Unique obtainment",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/stands/tusk-acts/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Older wiki copy said 2%"
     },
     {
@@ -159,7 +148,7 @@
       "what_it_measures": "Unique obtainment",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/stands/d4c/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "Also kill and standless requirements"
     },
     {
@@ -170,7 +159,7 @@
       "what_it_measures": "Unique obtainment",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/stands/white-album/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -181,7 +170,7 @@
       "what_it_measures": "Unique obtainment",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/stands/emperor/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -192,7 +181,7 @@
       "what_it_measures": "Unique obtainment",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/stands/ball-breaker/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -203,7 +192,7 @@
       "what_it_measures": "Unique obtainment",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/stands/oh-lonesome-me/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -214,7 +203,7 @@
       "what_it_measures": "Chest loot",
       "expected_attempts": "25 chests expected, before chest drop rate",
       "source_page": "https://bridgerwestern.cc/items/dogbane-herb/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -225,7 +214,7 @@
       "what_it_measures": "Tree harvest",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/guides/wildlife/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -236,7 +225,7 @@
       "what_it_measures": "Tree harvest",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/guides/wildlife/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -247,7 +236,7 @@
       "what_it_measures": "Tree harvest",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/guides/wildlife/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": ""
     },
     {
@@ -258,7 +247,7 @@
       "what_it_measures": "NPC spawn",
       "expected_attempts": "—",
       "source_page": "https://bridgerwestern.cc/locations/gyro/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "One Gyro per server"
     },
     {
@@ -269,7 +258,7 @@
       "what_it_measures": "Hunter trade",
       "expected_attempts": "Not calculated",
       "source_page": "https://bridgerwestern.cc/guides/wildlife/",
-      "published": "2026-12-22",
+      "published": "2026-12-29",
       "notes": "This dataset does not invent a percentage"
     }
   ]

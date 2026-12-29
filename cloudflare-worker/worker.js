@@ -94,7 +94,7 @@ Secondary weapons (14, official Trello -2NDARY WEAPONS-, requires Tier 3 to pair
 
 Malcolm .70: secondary scoped 4-round rifle, 5000 studs; Trello stat index lists 40 headshot point-blank and 55 at max range. Winchester Repeater: secondary 8-round rifle with extended range. Colt Ocelot: primary revolver whose bullets ricochet 3 times.
 
-Mares Leg: Fish it (2% Epic drop), drops rusted. Repair at Flint the Blacksmith for 1,500 Moola. Tier 3 required to equip with primary.
+Mares Leg: Fish the official 4% Epic fishing pool (six items including Mares Leg; individual chance not listed), drops rusted. Repair at Flint the Blacksmith for 1,500 Moola. Tier 3 required to equip with primary.
 
 Revolvers have wasteful reloads: Taurus .357, Schofield 6, Whitney Dragoon, Colt Ocelot.
 Tier 3 unlocks dual wield (primary + secondary together).
@@ -145,7 +145,7 @@ Rokakaka Fruit: Two Tier 3 Stand users split it together. Equalizes ages, swaps 
 ## Fishing
 
 Fishing rod: 150 Moola. Bait: 10 Moola (2x faster). Location: Tackle Bait shop (follow train tracks).
-Drop rates: Common 81.7% (Cod $35, Snapper $25, Bass $45), Rare 16.25% (Chests), Epic sample 2% / Trello 4% (Snubnose, Mares Leg, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile), Legendary sample 0.1% / Trello 0.2% (Golden Bass currently 1,500 Moola, intended 15,000 later; Arrow Shard).
+Drop rates: Common 81.7% (Cod $35, Snapper $25, Bass $45), Rare 16.25% (Chests), Epic pool 4% on Fishing Rod Trello (Snubnose, Mares Leg, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile; individual item chances not listed), Legendary sample 0.1% / Trello 0.2% (Golden Bass currently 1,500 Moola, intended 15,000 later; Arrow Shard).
 All water sources have same drop rates. Fishing is safest Moola farming method.
 
 ## Locations

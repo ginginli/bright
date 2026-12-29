@@ -3058,7 +3058,7 @@
         "details",
         "where"
       ],
-      "description": "Complete Mares Leg guide: 2% fishing drop (Epic), repair at Blacksmith (1500 Moola), stats (7 bullets, fast fire rate). Tier 3 secondary weapon 2026.",
+      "description": "Complete Mares Leg guide: official 4% Epic fishing pool (six items, individual chance not listed), repair at Blacksmith (1500 Moola), stats (7 bullets, fast fire rate). Tier 3 secondary weapon 2026.",
       "icon": "🔫"
     },
     {
@@ -3161,7 +3161,7 @@
         "wiki",
         "trello"
       ],
-      "description": "Bridger Western Mares Leg is a secondary weapon obtained through fishing with a 2% drop rate (Epic rarity). When fished up, the Bridger Western rusty Mares Leg is unusable and must be taken to Flint (Blacksmith) in Main…",
+      "description": "Bridger Western Mares Leg is a secondary weapon from the official 4% Epic fishing pool (six items; individual chance not listed). The rusty gun must be taken to Flint (Blacksmith) in Main Town for 1,500 Moola repair.",
       "icon": "🔖"
     },
     {
@@ -12003,7 +12003,7 @@
         "calculator",
         "farming calculator"
       ],
-      "description": "Target Arrow Shard (0.1% sample) Golden Bass — currently 1,500 Moola (0.1% sample) Mares Leg (2%) Corpse Part KOTH success (15%) Moola per hour (solo fishing) Tarot Card roll success rate…",
+      "description": "Interactive farming calculator for Arrow Shard (0.1% sample), Golden Bass, Mares Leg / Epic fishing pool (any of 6 items), Corpse Part KOTH (15%), Moola per hour, and Tarot Card rolls.",
       "icon": "🔖"
     },
     {
@@ -12087,7 +12087,7 @@
         "rates",
         "farming calculator"
       ],
-      "description": "Verified community data from Alpha v0.4, collected from over 20,000 fishing attempts across 35+ players. Common 81.7% + chests 16.25% + Mares Leg 2% + Legendary 0.1% ≈ 100%. RarityPull chanceItemsValue / function Common8…",
+      "description": "Official Trello fishing rates: Common 63.3%, Rare 32.5%, Epic 4% (six-item pool including Mares Leg; individual chances not listed), Legendary 0.2% (0.4% with bait).",
       "icon": "🔖"
     },
     {
@@ -12258,7 +12258,7 @@
       "category": "Wiki",
       "section": "Wiki",
       "type": "guide",
-      "description": "2% drop, 50 expected casts, 25 minutes, 1,500 Moola repair.",
+      "description": "Mares Leg farming in Bridger Western: official Fishing Rod card lists the Epic pool at 4% shared by six items; individual Mares Leg chance not listed. Repair costs 1,500 Moola.",
       "keywords": "mares leg drop rate farm – bridger western 2026",
       "icon": "🎣"
     },
@@ -12273,7 +12273,7 @@
         "rate",
         "mares leg drop rate farm"
       ],
-      "description": "Mares Leg is the Epic fishing drop at 2%, from the same 20,000+ pull sample used for the other fishing rates. FigureValue Drop rate2% (0.02) Expected casts50 Expected time at 30s25 minutes…",
+      "description": "The official Fishing Rod Trello card lists the Epic fishing pool at 4%, shared by six items including Mares Leg. The card does not publish a Mares Leg-only percentage; pool average is 25 casts (12.5 minutes).",
       "icon": "🔖"
     },
     {
@@ -12286,7 +12286,7 @@
         "ranges",
         "mares leg drop rate farm"
       ],
-      "description": "Chance of one Mares LegCastsTime at 30s 50%3518 minutes 75%7035 minutes 90%11558 minutes 99%2311.9 hours…",
+      "description": "Chance of at least one Epic pull in 18 / 35 / 58 / 116 casts at 50 / 75 / 90 / 99%, at 30s per cast. Ranges cover any of the six Epic items, not Mares Leg specifically.",
       "icon": "🔖"
     },
     {
@@ -12300,7 +12300,7 @@
         "mares",
         "mares leg drop rate farm"
       ],
-      "description": "Fish until the rusty Mares Leg drops. You cannot buy a fresh one from the Gun Store. Take the rusty gun to Flint the Blacksmith in Main Town. Pay 1,500 Moola to repair it. Equip it as a secondary. Dual wield with a prima…",
+      "description": "Fish until the Epic pool rolls; one of six results is the rusty Mares Leg. Take it to Flint the Blacksmith in Main Town and pay 1,500 Moola to repair it. Dual wield requires Tier 3.",
       "icon": "🔖"
     },
     {
@@ -12311,7 +12311,7 @@
         "yield",
         "mares leg drop rate farm"
       ],
-      "description": "The yield is a fast secondary rifle, not a cash drop. The calculator stores 1,500 as a modeled item value matching the repair price. After repair, Mares Leg is the best value gun on this wiki because the 2% drop is far m…",
+      "description": "The yield is a fast secondary rifle, not a cash drop. Modeled at 1,500 Moola matching the repair price, Mares Leg is the best value gun because the official 4% Epic pool is more reachable than a 0.1% Legendary.",
       "icon": "🔖"
     },
     {
@@ -12418,7 +12418,7 @@
         "sale",
         "values"
       ],
-      "description": "CatchPull chanceSale value Codpart of 81.7% Common35 Moola Snapperpart of 81.7% Common25 Moola Basspart of 81.7% Common45 Moola Chest16.25%Random loot Mares Leg2%Weapon, then 1,500 repair…",
+      "description": "Community sample: Cod, Snapper, Bass each part of 81.7%; Chest 16.25%. Official Epic pool: 4% for six items including Mares Leg (individual chance not listed), then 1,500 repair.",
       "icon": "🔖"
     },
     {
@@ -13204,7 +13204,7 @@
       "category": "Wiki",
       "section": "Public Data",
       "type": "database",
-      "description": "Cite Bridger Western DPS, drop rates, and farming math. Public HTML tables plus CSV and JSON downloads, dated 22 December 2026, with source labels.",
+      "description": "Cite Bridger Western DPS, drop rates, and farming math. Public HTML tables plus CSV and JSON downloads, dated 29 December 2026, with source labels.",
       "keywords": "bridger western public data cite dps drop rates csv json",
       "icon": "📊"
     },
@@ -13530,7 +13530,7 @@
         "attempts",
         "drop rates database"
       ],
-      "description": "2% Mares Leg: 50 pulls expected on average. Legendary pull: about 1,000 attempts at the 0.1% sample, 500 at Trello 0.2%, and 250 at Trello 0.4% with bait. 4% Dogbane from chests: 25 chests expected on average, before cou…",
+      "description": "4% Epic pool: about 25 pulls expected for any Epic item; individual Mares Leg chance not listed. Legendary: about 1,000 attempts at 0.1% sample, 500 at Trello 0.2%, 250 at Trello 0.4% with bait.",
       "icon": "🔖"
     },
     {

@@ -8,8 +8,8 @@ help:
 	@echo ""
 	@echo "  make new-page         Create a new page interactively"
 	@echo "  make index-content    Index all content and update documentation"
-	@echo "  make sync-meta        Sync wiki version and last-updated dates"
-	@echo "  make check-meta       Check homepage/FAQ version and date consistency"
+	@echo "  make sync-meta        Sync wiki version, page dates and dataset dates"
+	@echo "  make check-meta       Check site-wide version and date consistency"
 	@echo "  make sync-all         Sync page dates, then index all content"
 	@echo "  make trello-snapshot  Snapshot the official Trello board and list changed cards"
 	@echo "  make enable-dynamic-ads Enable dynamic ads for existing pages"
@@ -29,12 +29,14 @@ index-content:
 
 # Sync version/dates, then index everything
 sync-meta:
-	@echo "🗓️  Syncing wiki version and page dates..."
-	@node scripts/page-meta.js sync
+	@echo "🗓️  Syncing wiki version, page dates and dataset dates..."
+	@node scripts/page-meta.js sync --all
+	@python3 scripts/sync-dataset-dates.py
 
 check-meta:
 	@echo "🔎 Checking version and update-date consistency..."
 	@node scripts/page-meta.js check
+	@python3 scripts/sync-dataset-dates.py --check
 
 trello-snapshot:
 	@echo "📋 Snapshotting official Trello board..."

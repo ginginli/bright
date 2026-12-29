@@ -17,13 +17,13 @@
       "updated": "2026-12-29"
     },
     "/best-guns/": {
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "/best-stand-tier-list/": {
       "updated": "2026-12-28"
     },
     "/bridger-western-wiki/": {
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "/cards/all-cards/": {
       "updated": "2026-12-23"
@@ -50,22 +50,22 @@
       "updated": "2026-12-29"
     },
     "/drop-rates/": {
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "/farming-guide/": {
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "/fishing/faq/": {
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "/fishing/": {
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     "/guides/appearance/": {
       "updated": "2026-12-22"
     },
     "/guides/beginner-guide/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-29"
     },
     "/guides/bosses/": {
       "updated": "2026-12-23"
@@ -365,7 +365,7 @@
       "updated": "2026-12-23"
     },
     "/tools/dps-calculator/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-29"
     },
     "/tools/farming-calculator/arrow-shard/": {
       "updated": "2026-12-29"
@@ -395,13 +395,13 @@
       "updated": "2026-12-23"
     },
     "/weapons/mares-leg/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-29"
     },
     "/weapons/primary-weapons/": {
       "updated": "2026-12-23"
     },
     "/weapons/secondary-weapons/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-29"
     },
     "/weapons/specialty/": {
       "updated": "2026-12-28"
@@ -528,6 +528,81 @@
     },
     "/codes/": {
       "updated": "2026-12-29"
+    },
+    "/alignments/inlaw/": {
+      "updated": "2026-12-22"
+    },
+    "/alignments/outlaw/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/brewing/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/mining/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/quests/c-moon-quest/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/quests/deliver-10-letters/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/sniper-quest/": {
+      "updated": "2026-12-23"
+    },
+    "/guides/quests/super-spin/": {
+      "updated": "2026-12-22"
+    },
+    "/guides/tips/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/alignment-swapper/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/npcs/arms-dealer/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/astronomer/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/bridger-post-girl/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/doctor/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/flint/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/hat-vendor/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/npcs/jailer/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/jim-bridga/": {
+      "updated": "2026-12-23"
+    },
+    "/locations/npcs/mystic/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/salt-sensei/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/seamstress/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/the-professional/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/vance/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/wesley/": {
+      "updated": "2026-12-22"
+    },
+    "/locations/npcs/will-zeppeli/": {
+      "updated": "2026-12-23"
     }
   }
 }

@@ -11,12 +11,12 @@
   },
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "Creative Commons Attribution 4.0 International",
-  "version": "2026.12.22",
+  "version": "2026.12.29",
   "gameVersion": "2026 Alpha",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-29",
   "inLanguage": "en-US",
   "isAccessibleForFree": true,
-  "citation": "Bridger Western Wiki & Trello. Bridger Western Public Data Catalog. 22 December 2026. https://bridgerwestern.cc/data/",
+  "citation": "Bridger Western Wiki & Trello. Bridger Western Public Data Catalog. 29 December 2026. https://bridgerwestern.cc/data/",
   "datasets": [
     {
       "id": "weapon-dps",
@@ -40,10 +40,10 @@
         { "format": "text/csv", "url": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv" },
         { "format": "application/json", "url": "https://bridgerwestern.cc/data/bridger-western-weapon-dps.json" }
       ],
-      "dateModified": "2026-12-22",
-      "version": "2026 Alpha",
+      "dateModified": "2026-12-29",
+      "version": "2026.12.29",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "citation": "Bridger Western Wiki & Trello. Bridger Western Weapon DPS, TTK and Stand Comparison Dataset. 22 December 2026. https://bridgerwestern.cc/data/#weapon-dps",
+      "citation": "Bridger Western Wiki & Trello. Bridger Western Weapon DPS, TTK and Stand Comparison Dataset. 29 December 2026. https://bridgerwestern.cc/data/#weapon-dps",
       "bibtexKey": "bridgerwestern2026dps"
     },
     {
@@ -52,7 +52,7 @@
       "description": "Source-labelled drop rates for fishing, Stand obtainment, gathering, and unique routes, keeping Official Trello text separate from the Alpha v0.4 community fishing sample.",
       "page": "https://bridgerwestern.cc/data/#drop-rates",
       "sourcePage": "https://bridgerwestern.cc/drop-rates/",
-      "rows": 24,
+      "rows": 23,
       "variables": [
         "item or event",
         "rate",
@@ -64,10 +64,10 @@
         { "format": "text/csv", "url": "https://bridgerwestern.cc/data/bridger-western-drop-rates.csv" },
         { "format": "application/json", "url": "https://bridgerwestern.cc/data/bridger-western-drop-rates.json" }
       ],
-      "dateModified": "2026-12-22",
-      "version": "2026 Alpha",
+      "dateModified": "2026-12-29",
+      "version": "2026.12.29",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "citation": "Bridger Western Wiki & Trello. Bridger Western Drop Rates Dataset. 22 December 2026. https://bridgerwestern.cc/data/#drop-rates",
+      "citation": "Bridger Western Wiki & Trello. Bridger Western Drop Rates Dataset. 29 December 2026. https://bridgerwestern.cc/data/#drop-rates",
       "bibtexKey": "bridgerwestern2026drops",
       "notes": "Official Trello figures and community-sample figures are different measurements. Do not merge them into one Legendary number."
     },
@@ -91,10 +91,10 @@
         { "format": "application/json", "url": "https://bridgerwestern.cc/data/trello-index.json" },
         { "format": "application/json", "url": "https://bridgerwestern.cc/data/trello-changelog.json" }
       ],
-      "dateModified": "2026-12-25",
-      "version": "2026 Alpha",
+      "dateModified": "2026-12-29",
+      "version": "2026.12.29",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "citation": "Bridger Western Wiki & Trello. Bridger Western Trello Board Card Directory Dataset. 25 December 2026. https://bridgerwestern.cc/data/trello-index.json",
+      "citation": "Bridger Western Wiki & Trello. Bridger Western Trello Board Card Directory Dataset. 29 December 2026. https://bridgerwestern.cc/data/trello-index.json",
       "bibtexKey": "bridgerwestern2026trello",
       "notes": "Placeholder and separator cards (-, placeholders) are excluded. 425 of 461 cards link to an internal wiki page; the rest expand their card text in place. Card shortLinks are plain-text source references, not outbound links."
     },
@@ -119,10 +119,10 @@
         { "format": "text/csv", "url": "https://bridgerwestern.cc/data/bridger-western-farming.csv" },
         { "format": "application/json", "url": "https://bridgerwestern.cc/data/bridger-western-farming.json" }
       ],
-      "dateModified": "2026-12-22",
-      "version": "2026 Alpha",
+      "dateModified": "2026-12-29",
+      "version": "2026.12.29",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "citation": "Bridger Western Wiki & Trello. Bridger Western Farming Drop Rates, Time and Yield Dataset. 22 December 2026. https://bridgerwestern.cc/data/#farming",
+      "citation": "Bridger Western Wiki & Trello. Bridger Western Farming Drop Rates, Time and Yield Dataset. 29 December 2026. https://bridgerwestern.cc/data/#farming",
       "bibtexKey": "bridgerwestern2026farming"
     }
   ]

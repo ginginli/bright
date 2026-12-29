@@ -53,7 +53,7 @@
             {
                 "@type": "Question",
                 "name": "What is the Mares Leg drop rate and expected farm time?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Mares Leg is a 2% fishing drop. Expected attempts are 50 casts, about 25 minutes at 30 seconds per cast. After the rusty drop, Blacksmith repair costs 1,500 Moola." }
+                "acceptedAnswer": { "@type": "Answer", "text": "Mares Leg is one of six items in the official 4% Epic fishing pool on the Fishing Rod card; the card does not list a Mares Leg-only rate. The pool averages 25 casts per Epic pull (any of six items), about 12.5 minutes at 30 seconds per cast. After the rusty drop, Blacksmith repair costs 1,500 Moola." }
             },
             {
                 "@type": "Question",
@@ -143,7 +143,7 @@
         <div class="fc-card">
             <div class="answer-box">
                 <span class="answer-label">Quick Answer</span>
-                <p>Legendary fishing is labeled by source: community sample <strong>0.1%</strong> (1,000 expected casts, 8.3 hours), Fishing Rod Trello <strong>0.2%</strong> without bait (500 casts, 4.2 hours) and <strong>0.4%</strong> with bait (250 casts, 2.1 hours). A Legendary pull can be an Arrow Shard or a Golden Bass. Mares Leg at <strong>2%</strong> takes <strong>50</strong> expected casts. Solo Corpse Part KOTH at <strong>15%</strong> takes <strong>7</strong> expected attempts. Common-fish fishing is modeled at about <strong>3,284 Moola per hour</strong>. Source tables: <a href="/drop-rates/">Drop Rates Database</a>. Solo Moola steps: <a href="/farming-guide/">Farming Guide</a>.</p>
+                <p>Legendary fishing is labeled by source: community sample <strong>0.1%</strong> (1,000 expected casts, 8.3 hours), Fishing Rod Trello <strong>0.2%</strong> without bait (500 casts, 4.2 hours) and <strong>0.4%</strong> with bait (250 casts, 2.1 hours). A Legendary pull can be an Arrow Shard or a Golden Bass. The official Epic fishing pool is <strong>4%</strong> for any of six items, including Mares Leg (individual item chances not listed); the pool averages <strong>25</strong> casts per Epic pull. Solo Corpse Part KOTH at <strong>15%</strong> takes <strong>7</strong> expected attempts. Common-fish fishing is modeled at about <strong>3,284 Moola per hour</strong>. Source tables: <a href="/drop-rates/">Drop Rates Database</a>. Solo Moola steps: <a href="/farming-guide/">Farming Guide</a>.</p>
             </div>
         </div>
 
@@ -153,7 +153,7 @@
             <div class="target-links">
                 <a href="/tools/farming-calculator/arrow-shard/"><strong>Arrow Shard farming</strong><br>0.1% / 0.2% / 0.4% Legendary · Stand</a>
                 <a href="/tools/farming-calculator/golden-bass/"><strong>Golden Bass farming</strong><br>Legendary pool · currently 1,500 Moola</a>
-                <a href="/tools/farming-calculator/mares-leg/"><strong>Mares Leg farming</strong><br>2% · 50 casts · 1,500 repair</a>
+                <a href="/tools/farming-calculator/mares-leg/"><strong>Mares Leg farming</strong><br>Epic pool 4% · 1,500 repair</a>
                 <a href="/tools/farming-calculator/corpse-part/"><strong>Corpse Part KOTH</strong><br>15% solo · ~7 attempts</a>
                 <a href="/tools/farming-calculator/moola-per-hour/"><strong>Moola per hour</strong><br>Common fish · ~3,284/hr</a>
                 <a href="/tools/farming-calculator/card-roll/"><strong>Tarot Card rules</strong><br>Official rules · 150 Moola model caveat</a>
@@ -168,7 +168,7 @@
                     <select id="target" class="fc-select">
                         <option value="arrow-shard">Arrow Shard (0.1% sample)</option>
                         <option value="golden-bass">Golden Bass — currently 1,500 Moola (0.1% sample)</option>
-                        <option value="mares-leg">Mares Leg (2%)</option>
+                        <option value="mares-leg">Mares Leg — Epic pool (4%, 6 items)</option>
                         <option value="corpse-part">Corpse Part KOTH success (15%)</option>
                         <option value="moola-hour">Moola per hour (solo fishing)</option>
                         <option value="card-roll">Tarot Card roll success rate (model assumption)</option>
@@ -235,7 +235,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                     <tbody>
                         <tr><td>Arrow Shard</td><td>0.1% sample</td><td>1,000 casts</td><td>8.3 hours</td><td>1,500 Moola modeled bait</td><td>Guaranteed Stand · modeled 20,000</td><td><a href="/tools/farming-calculator/arrow-shard/">Arrow Shard farm</a></td></tr>
                         <tr><td>Golden Bass</td><td>0.1% sample</td><td>1,000 casts</td><td>8.3 hours</td><td>1,500 Moola modeled bait</td><td>currently 1,500 Moola sale</td><td><a href="/tools/farming-calculator/golden-bass/">Golden Bass farm</a></td></tr>
-                        <tr><td>Mares Leg</td><td>2%</td><td>50 casts</td><td>25 minutes</td><td>75 Moola modeled bait + 1,500 repair</td><td>Secondary weapon</td><td><a href="/tools/farming-calculator/mares-leg/">Mares Leg farm</a></td></tr>
+                        <tr><td>Mares Leg (Epic pool, any of 6)</td><td>4%</td><td>25 casts (any Epic)</td><td>12.5 minutes</td><td>37.5 Moola modeled bait + 1,500 repair</td><td>One of six Epic items · secondary weapon</td><td><a href="/tools/farming-calculator/mares-leg/">Mares Leg farm</a></td></tr>
                         <tr><td>Corpse Part KOTH</td><td>15% solo</td><td>7 attempts</td><td>1.2 hours</td><td>0 Moola entry</td><td>Stand chance after hold</td><td><a href="/tools/farming-calculator/corpse-part/">KOTH farm</a></td></tr>
                         <tr><td>Common-fish Moola</td><td>81.7%</td><td>120 casts/hour</td><td>1 hour</td><td>180 Moola modeled bait</td><td>~3,284 Moola/hour</td><td><a href="/tools/farming-calculator/moola-per-hour/">Moola/hour</a></td></tr>
                         <tr><td>Specific Tarot Card (model)</td><td>4% model assumption</td><td>25 rolls</td><td>2.1 minutes</td><td>3,750 Moola (legacy 150 Moola price)</td><td>1 of 25 cards assumption · Mud Witch</td><td><a href="/tools/farming-calculator/card-roll/">Card roll farm</a></td></tr>
@@ -288,7 +288,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                     </thead>
                     <tbody>
                         <tr><td>Arrow Shard / Golden Bass</td><td>690 casts · 5.8 h</td><td>1,390 casts · 11.6 h</td><td>2,300 casts · 19.2 h</td><td>4,610 casts · 38.4 h</td><td>19.2 hours</td></tr>
-                        <tr><td>Mares Leg</td><td>35 casts · 18 min</td><td>70 casts · 35 min</td><td>115 casts · 58 min</td><td>231 casts · 1.9 h</td><td>58 minutes</td></tr>
+                        <tr><td>Mares Leg / Epic pool (any of 6)</td><td>18 casts · 9 min</td><td>35 casts · 18 min</td><td>58 casts · 29 min</td><td>116 casts · 58 min</td><td>29 minutes</td></tr>
                         <tr><td>Corpse Part KOTH solo</td><td>5 attempts · 50 min</td><td>10 attempts · 1.7 h</td><td>17 attempts · 2.8 h</td><td>33 attempts · 5.5 h</td><td>2.8 hours</td></tr>
                         <tr><td>Specific Tarot Card (model)</td><td>18 rolls · 2,700 Moola</td><td>35 rolls · 5,250 Moola</td><td>58 rolls · 8,700 Moola</td><td>116 rolls · 17,400 Moola</td><td>8,700 Moola</td></tr>
                     </tbody>
@@ -298,7 +298,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
 
         <div class="fc-card">
             <h2 class="section-title" id="drop-rates" style="margin-top:0;">All Fishing Drop Rates</h2>
-            <p class="note">Verified community data from Alpha v0.4, collected from over 20,000 fishing attempts across 35+ players. Common 81.7% + chests 16.25% + Mares Leg 2% + Legendary 0.1% ≈ 100%.</p>
+            <p class="note">Verified community data from Alpha v0.4, collected from over 20,000 fishing attempts across 35+ players: Common 81.7%, chests 16.25%, Legendary 0.1%. For Epic pulls, use the official Fishing Rod card's 4% pool (six items, individual item chances not listed).</p>
             <div class="table-scroll">
                 <table class="data-table">
                     <thead>
@@ -307,7 +307,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                     <tbody>
                         <tr><td>Common</td><td>81.7%</td><td>Cod, Snapper, Bass</td><td>35 / 25 / 45 Moola</td></tr>
                         <tr><td>Rare</td><td>16.25%</td><td>Chests</td><td>Random loot</td></tr>
-                        <tr><td>Epic</td><td>Sample 2%; Trello 4%</td><td>Sample previously listed Mares Leg. Trello Epic pool also lists Snubnose, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile</td><td>Rusty Mares Leg repair 1,500 Moola. Farm math still uses the community 2% sample</td></tr>
+                        <tr><td>Epic</td><td>Official Trello: 4% (six-item pool)</td><td>Snubnose, Mares Leg, Poncho Blueprint, Tackle Bait Can, Urn of Undead Ashes, Crocodile</td><td>Individual item chances are not listed on the card. Rusty Mares Leg repair 1,500 Moola</td></tr>
                         <tr><td>Legendary</td><td>0.1% sample</td><td>Golden Bass, Arrow Shard</td><td>currently 1,500 Moola sale or guaranteed Stand</td></tr>
                     </tbody>
                 </table>
@@ -315,7 +315,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
             <div class="drop-bars">
                 <div class="drop-bar-row"><div class="drop-bar-label">Common Fish (Cod/Snapper/Bass)</div><div class="drop-bar-track"><div class="drop-bar-fill" style="background:#6c757d;width:81.7%;"></div></div><div class="drop-bar-pct">81.7%</div></div>
                 <div class="drop-bar-row"><div class="drop-bar-label">Chests (Rare)</div><div class="drop-bar-track"><div class="drop-bar-fill" style="background:#17a2b8;width:16.25%;"></div></div><div class="drop-bar-pct">16.25%</div></div>
-                <div class="drop-bar-row"><div class="drop-bar-label">Mares Leg (Epic)</div><div class="drop-bar-track"><div class="drop-bar-fill" style="background:#28a745;width:2%;"></div></div><div class="drop-bar-pct">2%</div></div>
+                <div class="drop-bar-row"><div class="drop-bar-label">Epic pool (Trello)</div><div class="drop-bar-track"><div class="drop-bar-fill" style="background:#28a745;width:4%;"></div></div><div class="drop-bar-pct">4%</div></div>
                 <div class="drop-bar-row"><div class="drop-bar-label">Legendary pool</div><div class="drop-bar-track"><div class="drop-bar-fill" style="background:#ffd700;width:0.1%;"></div></div><div class="drop-bar-pct">0.1%</div></div>
             </div>
             <p class="note" style="margin-top:16px;">The community fishing sample lists Legendary at 0.1%. Official Trello currently lists 0.1–0.2% on the Arrow Shards card and 0.2% / 0.4% with bait on the Fishing Rod card. Cite the labeled source, not a single collapsed number. Both Arrow Shard and Golden Bass come from Legendary fishing. See the <a href="/fishing/">Fishing Guide</a>, <a href="/stands/arrow-shard/">Arrow Shard page</a>, and <a href="/drop-rates/">Drop Rates Database</a>.</p>
@@ -338,7 +338,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                         <tr><td>Common Fish (solo)</td><td>~3,284</td><td>—</td><td>None</td><td>Safest steady income. Formula uses 35 average fish value.</td></tr>
                         <tr><td>Golden Bass target</td><td>~180 modeled</td><td>—</td><td>None</td><td>Long-run 0.1% sample × current 1,500 sale. Intended later sale is 15,000. Most hours yield no bass.</td></tr>
                         <tr><td>Arrow Shard target</td><td>~2,400 modeled at 0.1%</td><td>Depends on Legendary rate</td><td>None</td><td>Shard guarantees a Stand. 1,000 / 500 / 250 expected Legendary casts at 0.1% / 0.2% / 0.4%.</td></tr>
-                        <tr><td>Mares Leg target</td><td>Weapon, not cash</td><td>—</td><td>None</td><td>2% drop, then 1,500 Moola repair.</td></tr>
+                        <tr><td>Mares Leg target</td><td>Weapon, not cash</td><td>—</td><td>None</td><td>Official 4% Epic pool (six items; individual not listed), then 1,500 Moola repair.</td></tr>
                         <tr><td>Corpse Part KOTH (solo)</td><td>Not a Moola farm</td><td>~0.15 per success</td><td>Very High</td><td>~15% solo success after the hold. Clans do better.</td></tr>
                         <tr><td>Card Rolling (legacy 150 Moola, model)</td><td>−150 per roll (legacy wiki copy)</td><td>—</td><td>Medium</td><td>Official Trello prints no roll price; free 1-of-3 choices at Tier 2, Tier 3 and 350 EXP completion; max 6 cards. Model uses the earlier wiki 150 Moola price and a 1/25 assumption.</td></tr>
                     </tbody>
@@ -419,12 +419,12 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
             note: 'Currently sells for 1,500 Moola. Official Trello says this will be increased to 15,000 later. Shares the Legendary pool with Arrow Shard.'
         },
         'mares-leg': {
-            name: 'Mares Leg',
-            dropRate: 0.02,
+            name: 'Mares Leg / Epic fishing pool (any of 6 items)',
+            dropRate: 0.04,
             itemValue: 1500,
             costPerAttempt: 1.50,
             timePerAttempt: 30,
-            note: '2% drop. Repair at the Blacksmith for 1,500 Moola after the rusty pull.'
+            note: 'Official Fishing Rod card: 4% Epic pool shared by six items including Mares Leg; individual Mares Leg chance not listed. Repair at the Blacksmith for 1,500 Moola after the rusty pull.'
         },
         'corpse-part': {
             name: 'Corpse Part KOTH Success',
