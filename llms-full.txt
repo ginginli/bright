@@ -511,7 +511,7 @@ Bridger Western Flame Arrow Pack – 10 Flame Arrows, Crafting & Sources 2026 Ho
 
 **Items & Utilities – Bridger Western Complete Guide 2026**
 URL: https://bridgerwestern.cc/items/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
 Items & Utilities – Bridger Western Complete Guide 2026 Home → Items & Utilities Consumables, throwables, and utilities... Bridger Western Items Database Items & Utilities Complete Guide Master all items and utilities in Ridge B Valley. Consumables, throwables, special equipment, and vampire-hunting tools. Quick Answer Bridger Western Items — a complete index of consumables, utilities, crafting materials, and gathering drops. Every item page lists drop location, usage, and trade value. Browse th...
 
@@ -929,7 +929,7 @@ Last Updated: 2026-12-23
 
 **About Bridger Western Wiki – Sources, Verification & Update Policy**
 URL: https://bridgerwestern.cc/about/
-Last Updated: 2026-12-25
+Last Updated: 2026-12-29
 
 About Bridger Western Wiki – Sources, Verification & Update Policy Home &rarr; About Community-run. Data first... About This Site About Bridger Western Wiki Sources, Verification & Update Policy An independent, community-run database for Bridger Western — built around verified drop rates, an interactive map and video walkthroughs. In One Sentence bridgerwestern.cc is an independent community wiki for the Roblox game Bridger Western , covering Stands, weapons, cards, items, fishing, horse...
 
@@ -1011,7 +1011,7 @@ Bridger Western Codes (December 2026) – Working Codes & Status Home → Codes 
 URL: https://bridgerwestern.cc/data/
 Last Updated: 2026-12-29
 
-Bridger Western Public Data – Cite DPS, Drops & Farms Home → Public Data If it can be cited, it can travel... 2026 Alpha · Updated December 22, 2026 Bridger Western Public Data Cite DPS, Drop Rates & Farming Math Canonical tables, copy-paste citations, and downloadable CSV/JSON for the unique numbers published on this wiki. Copy a citation Download files Embed a table Direct Answer Cite Bridger Western DPS, drop rates, and farming math from this catalog. Weapon numbers come from the DPS ...
+Bridger Western Public Data – Cite DPS, Drops & Farms Home → Public Data If it can be cited, it can travel... 2026 Alpha · Updated December 29, 2026 Bridger Western Public Data Cite DPS, Drop Rates & Farming Math Canonical tables, copy-paste citations, and downloadable CSV/JSON for the unique numbers published on this wiki. Copy a citation Download files Embed a table Direct Answer Cite Bridger Western DPS, drop rates, and farming math from this catalog. Weapon numbers come from the DPS ...
 
 ---
 
@@ -1258,7 +1258,7 @@ Emperor Bridger Western 2026 – Moveset & Obtainment Home → Stands → Empero
 
 **Bridger Western Stands FAQ – Common Questions 2026**
 URL: https://bridgerwestern.cc/stands/faq/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
 Bridger Western Stands FAQ – Common Questions 2026 Home → Stands → Stands FAQ All your Stand questions answered... Bridger Western Stands Help Center Stands FAQ Questions & Troubleshooting Complete answers to common Stand questions. Get help with acquisition problems, troubleshoot issues, avoid beginner mistakes, and find solutions to Stand-related challenges. 🎯 Acquisition FAQ 🔧 Troubleshooting Direct Answer In Bridger Western you get a Stand from an Arrow Shard (a Legendary fishing pull at 0...
 
@@ -1595,7 +1595,7 @@ Whitesnake Bridger Western – Disc Removal, Pilot & How to Get Home → Stands 
 
 **Weapons FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/weapons/faq/
-Last Updated: 2026-12-25
+Last Updated: 2026-12-29
 
 Weapons FAQ – Bridger Western Common Questions 2026 Home → Weapons → Weapons FAQ All your weapon questions answered... Bridger Western Weapons Help Center Weapons FAQ Questions & Guide Complete answers to common weapon questions. Get help with tier 3 dual wield, understand Stand penalty, choose the best weapons, and master reload mechanics. 🎯 Tier 3 FAQ 💡 Best Weapons Quick Navigation 🎯 Tier 3 FAQ Dual wield, progression, requirements 💡 Weapon Selection Best weapons, loadout optimization ⚙️ ...
 

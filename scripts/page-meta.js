@@ -108,15 +108,14 @@ function pageUpdated(meta, urlPath) {
 }
 
 function countPublishedPages() {
-    const sitemapPath = path.join(ROOT, 'sitemap.xml');
-    if (fs.existsSync(sitemapPath)) {
-        return (fs.readFileSync(sitemapPath, 'utf8').match(/<loc>/g) || []).length;
-    }
-    return findHtmlFiles().length;
+    return findHtmlFiles().filter((filePath) => {
+        const relative = path.relative(ROOT, filePath).replace(/\\/g, '/');
+        return !relative.startsWith('ru/');
+    }).length;
 }
 
-function pageCount(meta) {
-    return meta.pageCount || countPublishedPages();
+function pageCount() {
+    return countPublishedPages();
 }
 
 function metaTargets(meta) {
@@ -235,14 +234,18 @@ function syncHtml(html, meta, urlPath) {
 
     html = html.replace(/Last Updated:\s*[^<]+/g, `Last Updated: ${longDate}`);
     html = html.replace(/Game Version:\s*Alpha/g, `Game Version: ${meta.gameVersion}`);
-    html = syncPageCount(html, meta);
+    html = syncPageCount(html);
     html = upsertSources(html, meta, urlPath);
     html = upsertFooterVersion(html, meta);
     return html;
 }
 
-function syncPageCount(html, meta) {
-    return html.replace(/(Pages:\s*)\d+\+?/g, `$1${pageCount(meta)}`);
+function syncPageCount(html) {
+    const count = pageCount();
+    return html
+        .replace(/(Pages:\s*)\d+\+?/g, `$1${count}`)
+        .replace(/(across\s+)\d+(\s+pages\b)/g, `$1${count}$2`)
+        .replace(/(:\s*)\d+(\s+pages published)/g, `$1${count}$2`);
 }
 
 function updateSitemap(urlPath, updated) {
@@ -373,12 +376,17 @@ function llmsLastUpdated(urlPath) {
 }
 
 function checkSiteWideClaims(meta, problems) {
-    const count = pageCount(meta);
+    const count = pageCount();
     for (const urlPath of Object.keys(meta.pages)) {
         const filePath = urlToFile(urlPath);
         if (!fs.existsSync(filePath)) continue;
         const html = fs.readFileSync(filePath, 'utf8');
-        for (const claim of [...html.matchAll(/Pages:\s*(\d+)\+?/g)].map((match) => Number(match[1]))) {
+        const claims = [
+            ...html.matchAll(/Pages:\s*(\d+)\+?/g),
+            ...html.matchAll(/across\s+(\d+)\s+pages\b/g),
+            ...html.matchAll(/(?<!Pages:\s)(\d+)\s+pages published/g)
+        ].map((match) => Number(match[1]));
+        for (const claim of claims) {
             if (claim !== count) {
                 problems.push(`${urlPath} page count ${claim} != ${count}`);
             }
