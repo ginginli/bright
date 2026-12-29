@@ -1,42 +1,18 @@
 {
   "pages": [
     {
-      "title": "How to Get a Stand",
+      "title": "How to Get a Stand in Bridger Western (2026)",
       "url": "/stands/how-to-get-stand/",
       "category": "Stands",
       "keywords": [
-        "alpha",
-        "parts",
-        "⚠️ special stand warnings",
-        "seconds",
-        "correct",
-        "requirements",
-        "selection",
-        "arrow shard",
-        "acquisition",
-        "strategy",
-        "meta",
-        "rate",
-        "high population (15+ players):",
-        "common",
-        "corpse part koth mistakes:",
-        "stand",
-        "left",
-        "stands",
-        "corpse part",
-        "item",
-        "this",
-        "psychological",
-        "information",
-        "getting",
-        "purchase",
-        "response",
-        "shop",
-        "distribution",
-        "trello",
-        "method"
+        "how to get a stand in bridger western",
+        "how to get a stand bridger western",
+        "how to get stands in bridger western",
+        "bridger western arrow shard",
+        "bridger western corpse part",
+        "bridger western stand obtainment"
       ],
-      "description": "Master Stand acquisition: Arrow Shard fishing (0.1–0.2% drop), Corpse Part KOTH events, water escape tactics, and Discord coordination. Complete 2026 guide.",
+      "description": "How to get a Stand in Bridger Western: use an Arrow Shard while standless for a guaranteed roll (Legendary fishing 0.2% / 0.4% with bait) or hold a Corpse Part through merge pulses (0.5% rising +0.5% to a 50% cap). Full route table, failure fixes, unique Stand methods and verified Trello sources.",
       "icon": "🎯"
     },
     {
@@ -45,163 +21,217 @@
       "category": "Stands",
       "keywords": [
         "quick answer",
-        "quick",
-        "answer"
+        "how to get a stand",
+        "bridger western stand"
       ],
-      "description": "Quick Answer - How to Get a Stand",
+      "description": "Quick Answer - How to Get a Stand in Bridger Western",
       "icon": "⭐"
     },
     {
-      "title": "Bridger Western Stand Acquisition Methods",
+      "title": "How to Get a Stand Route Table",
+      "url": "/stands/how-to-get-stand/#route-table",
+      "category": "Stands",
+      "keywords": [
+        "route table",
+        "arrow shard route",
+        "corpse part route",
+        "stand acquisition steps"
+      ],
+      "description": "Route table for how to get a Stand in Bridger Western, with prerequisites, costs, failure points and resets.",
+      "icon": "📋"
+    },
+    {
+      "title": "How to Get a Stand Prerequisites",
+      "url": "/stands/how-to-get-stand/#prerequisites",
+      "category": "Stands",
+      "keywords": [
+        "prerequisites",
+        "standless",
+        "fishing rod",
+        "corpse part"
+      ],
+      "description": "What you need before farming an Arrow Shard or Corpse Part in Bridger Western, including standless rules and gear costs.",
+      "icon": "✅"
+    },
+    {
+      "title": "How to Get a Stand Probability Table",
+      "url": "/stands/how-to-get-stand/#probability",
+      "category": "Stands",
+      "keywords": [
+        "probability table",
+        "stand odds",
+        "fishing odds",
+        "corpse part odds"
+      ],
+      "description": "Official Trello odds for Arrow Shard fishing, Corpse Part spawns and merge pulses, rare Stand rates and derived expected tries.",
+      "icon": "📊"
+    },
+    {
+      "title": "All Stand Acquisition Routes",
       "url": "/stands/how-to-get-stand/#methods-overview",
       "category": "Stands",
       "keywords": [
-        "bridger western stand acquisition methods",
-        "bridger",
-        "western",
-        "stand",
-        "acquisition",
-        "methods"
+        "stand acquisition routes",
+        "arrow shard fishing",
+        "corpse part koth",
+        "unique stands"
       ],
-      "description": "Bridger Western Stand Acquisition Methods - How to Get a Stand",
-      "icon": "⭐"
+      "description": "Compare the Arrow Shard, Corpse Part and unique obtainment routes for how to get a Stand in Bridger Western.",
+      "icon": "🧭"
     },
     {
-      "title": "🎣 Arrow Shard Fishing Complete Guide",
+      "title": "Arrow Shard Fishing Route",
       "url": "/stands/how-to-get-stand/#arrow-shard-fishing",
       "category": "Stands",
       "keywords": [
-        "🎣 arrow shard fishing complete guide",
-        "arrow",
-        "shard",
-        "fishing",
-        "complete",
-        "guide"
+        "arrow shard fishing",
+        "legendary fishing",
+        "fishing qte",
+        "stand arrow crafting"
       ],
-      "description": "🎣 Arrow Shard Fishing Complete Guide - How to Get a Stand",
-      "icon": "⭐"
+      "description": "How to get a Stand with an Arrow Shard in Bridger Western: Tackle Bait gear, fishing QTE, 0.2% / 0.4% Legendary odds, crafting and usage rules.",
+      "icon": "🎣"
     },
     {
-      "title": "💎 Corpse Part KOTH Events Guide",
+      "title": "Corpse Part KOTH Route",
       "url": "/stands/how-to-get-stand/#corpse-part-koth",
       "category": "Stands",
       "keywords": [
-        "💎 corpse part koth events guide",
-        "corpse",
-        "part",
-        "koth",
-        "events",
-        "guide"
+        "corpse part koth",
+        "corpse part spawn odds",
+        "merge pulses"
       ],
-      "description": "💎 Corpse Part KOTH Events Guide - How to Get a Stand",
-      "icon": "⭐"
+      "description": "How to get a Stand with a Corpse Part in Bridger Western: 1/150 to 1/40 spawns, holding pulses from 0.5% to a 50% cap and survival rules.",
+      "icon": "💎"
     },
     {
-      "title": "🌊 Water Escape Tactics - \"The Water Method\"",
-      "url": "/stands/how-to-get-stand/#water-escape-tactics",
+      "title": "Unique Obtainment Stands",
+      "url": "/stands/how-to-get-stand/#special-methods",
       "category": "Stands",
       "keywords": [
-        "🌊 water escape tactics - \"the water method\"",
-        "water",
-        "escape",
-        "tactics",
-        "the",
-        "method"
+        "unique obtainment stands",
+        "tusk",
+        "d4c",
+        "emperor",
+        "white album",
+        "ball breaker",
+        "oh lonesome me",
+        "c-moon"
       ],
-      "description": "🌊 Water Escape Tactics - \"The Water Method\" - How to Get a Stand",
+      "description": "Unique Stand methods in Bridger Western: Tusk 6%, D4C 16%, Emperor ~8%, White Album ~8%, Ball Breaker 10%, Oh Lonesome Me 100%, C-MOON and Star Platinum | The World.",
       "icon": "⭐"
     },
     {
-      "title": "🎯 Server Selection Strategy",
-      "url": "/stands/how-to-get-stand/#server-selection",
-      "category": "Stands",
-      "keywords": [
-        "🎯 server selection strategy",
-        "server",
-        "selection",
-        "strategy"
-      ],
-      "description": "🎯 Server Selection Strategy - How to Get a Stand",
-      "icon": "⭐"
-    },
-    {
-      "title": "⚠️ Special Stand Warnings",
-      "url": "/stands/how-to-get-stand/#special-stand-warnings",
-      "category": "Stands",
-      "keywords": [
-        "⚠️ special stand warnings",
-        "special",
-        "stand",
-        "warnings"
-      ],
-      "description": "⚠️ Special Stand Warnings - How to Get a Stand",
-      "icon": "⭐"
-    },
-    {
-      "title": "🚫 Common Mistakes & How to Avoid Them",
-      "url": "/stands/how-to-get-stand/#common-mistakes",
-      "category": "Stands",
-      "keywords": [
-        "🚫 common mistakes & how to avoid them",
-        "common",
-        "mistakes",
-        "how",
-        "to",
-        "avoid",
-        "them"
-      ],
-      "description": "🚫 Common Mistakes & How to Avoid Them - How to Get a Stand",
-      "icon": "⭐"
-    },
-    {
-      "title": "🔄 Stand Reset with Root",
+      "title": "Stand Reset with Dogbane and Rokakaka",
       "url": "/stands/how-to-get-stand/#stand-reset",
       "category": "Stands",
       "keywords": [
-        "🔄 stand reset with root",
-        "stand",
-        "reset",
-        "with",
-        "root"
+        "stand reset",
+        "dogbane herb",
+        "mud witch",
+        "rokakaka split"
       ],
-      "description": "🔄 Stand Reset with Root - How to Get a Stand",
-      "icon": "⭐"
+      "description": "How to remove a Stand at the Mud Witch with Dogbane Herb or trade it using a Rokakaka Fruit split in Bridger Western.",
+      "icon": "🔄"
+    },
+    {
+      "title": "Stand Acquisition Failure Points",
+      "url": "/stands/how-to-get-stand/#failure-points",
+      "category": "Stands",
+      "keywords": [
+        "failure points",
+        "stand troubleshooting",
+        "arrow shard fixes"
+      ],
+      "description": "Common failures when learning how to get a Stand in Bridger Western, including existing Stands, Legendary Golden Bass pulls and knocked-out Corpse Parts.",
+      "icon": "❌"
+    },
+    {
+      "title": "Stand Acquisition Alternatives",
+      "url": "/stands/how-to-get-stand/#alternatives",
+      "category": "Stands",
+      "keywords": [
+        "stand alternatives",
+        "crafting",
+        "stand arrow",
+        "loot pools"
+      ],
+      "description": "Alternatives for how to get a Stand in Bridger Western: crafting, loot pools, Stand Arrow equal odds and unique routes compared.",
+      "icon": "🔀"
+    },
+    {
+      "title": "Stand Expected Totals",
+      "url": "/stands/how-to-get-stand/#expected-totals",
+      "category": "Stands",
+      "keywords": [
+        "expected totals",
+        "fishing casts",
+        "corpse part wait",
+        "merge pulses"
+      ],
+      "description": "Derived averages for Arrow Shard fishing casts, Corpse Part spawn waits and merge pulses using official Bridger Western rates.",
+      "icon": "🧮"
+    },
+    {
+      "title": "Stand Obtainment Table",
+      "url": "/stands/how-to-get-stand/#stand-obtainment",
+      "category": "Stands",
+      "keywords": [
+        "stand obtainment table",
+        "all stands",
+        "arrow shard",
+        "corpse part"
+      ],
+      "description": "Arrow Shard, Corpse Part and special-method eligibility for every Stand in Bridger Western.",
+      "icon": "📚"
+    },
+    {
+      "title": "How to Get a Stand FAQ",
+      "url": "/stands/how-to-get-stand/#faq",
+      "category": "Stands",
+      "keywords": [
+        "stand faq",
+        "reroll stand",
+        "fastest stand route"
+      ],
+      "description": "Answers to common questions about how to get a Stand in Bridger Western, including rerolls, fishing casts, fastest routes and rare odds.",
+      "icon": "❓"
     },
     {
       "title": "Verification & Source",
       "url": "/stands/how-to-get-stand/#verification",
       "category": "Stands",
       "keywords": [
-        "verification & source",
         "verification",
-        "source"
+        "source",
+        "stand verification"
       ],
-      "description": "Verification & Source - How to Get a Stand",
-      "icon": "⭐"
+      "description": "Verification & Source - How to Get a Stand in Bridger Western",
+      "icon": "📌"
     },
     {
-      "title": "Best Way to Get a Stand by Situation",
-      "url": "/stands/how-to-get-stand/#best-stand-method-by-situation",
+      "title": "Sources & Last Verified",
+      "url": "/stands/how-to-get-stand/#sources",
       "category": "Stands",
       "keywords": [
-        "best way to get a stand by situation",
-        "best",
-        "way"
+        "sources",
+        "last verified",
+        "official trello"
       ],
-      "description": "Best Way to Get a Stand by Situation - How to Get a Stand",
-      "icon": "⭐"
+      "description": "Sources & Last Verified - How to Get a Stand in Bridger Western",
+      "icon": "📌"
     },
     {
       "title": "Related Questions",
-      "url": "/stands/how-to-get-stand/#related-questions",
+      "url": "/stands/how-to-get-stand/#related",
       "category": "Stands",
       "keywords": [
         "related questions",
         "related",
-        "questions"
+        "stand guides"
       ],
-      "description": "Related Questions - How to Get a Stand",
-      "icon": "⭐"
+      "description": "Related Questions - How to Get a Stand in Bridger Western",
+      "icon": "📖"
     },
     {
       "title": "Stand Abilities & Skills",

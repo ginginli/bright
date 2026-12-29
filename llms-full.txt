@@ -1301,7 +1301,7 @@ Hierophant Green – Bridger Western Stand Guide 2026 Home → Stands → Hierop
 URL: https://bridgerwestern.cc/stands/how-to-get-stand/
 Last Updated: 2026-12-28
 
-How to Get a Stand in Bridger Western (2026) Home → Stands → How to Get Stands Two methods: Arrow Shards & Corpse Parts... 2026 Alpha · Updated December 28, 2026 How to Get a Stand in Bridger Western (2026) To get a Stand in Bridger Western, use an Arrow Shard while standless for a guaranteed Stand from the standard roll pool, or win a Corpse Part KOTH hold event. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait; the Arrow Shards card lists a 0.1–0.2% range. This g...
+Direct Answer: How to get a Stand in Bridger Western: use an Arrow Shard while standless for a guaranteed Stand from the standard roll pool (Arrow Shards card: around 3% rare; Legendary fishing 0.2% without bait, 0.4% with bait) or grab a Corpse Part and hold it through merge pulses — 0.5% on the first pulse, +0.5% per pulse, capped at 50%, then a 5% rare / 95% common Stand roll. Corpse Parts spawn every 30 seconds with 3+ players at 1/150 (3 players) up to 1/40 (25 players). Unique Stands need their own methods: Tusk 6%, D4C 16%, Emperor ~8%, White Album ~8%, Ball Breaker 10%, Oh Lonesome Me 100%, C-MOON quest and Star Platinum | The World via Star's Essence 1/50. Any roll has a 5% Shiny chance; Dogbane Herb at the Mud Witch removes a Stand and a Rokakaka split trades one. Last verified 2026-12-28 against official Trello.
 
 ---
 
