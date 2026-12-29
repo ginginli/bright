@@ -12304,6 +12304,178 @@
       ],
       "description": "Related Bridger Western pages: controls, how to get a Stand, fishing, beginner guide, Bridgmas 2026 and the Trello board guide.",
       "icon": "📚"
+    },
+    {
+      "title": "Bridger Western Trading – Trader's Rokakaka, Roka и как торговать 2026",
+      "url": "/ru/trading/",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading",
+        "bridger western торговля",
+        "как торговать bridger western",
+        "bridger western trader's rokakaka",
+        "bridger western rokakaka split",
+        "bridger western roka seeds",
+        "bridger western trading menu",
+        "bridger western гайд 2026"
+      ],
+      "description": "Bridger Western Trading в 2026 Alpha: как скрафтить Trader's Rokakaka из Roka + Gold Leaf, новое меню торговли, правила Rokakaka Split для Tier 3, шанс Shiny 3% и фарм семян Roka с шансом 2%.",
+      "icon": "🔄"
+    },
+    {
+      "title": "Bridger Western Trading — быстрые ответы",
+      "url": "/ru/trading/#quick-answer",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading",
+        "что такое bridger western trading",
+        "как торговать bridger western",
+        "rokakaka split"
+      ],
+      "description": "Короткие ответы: что такое Bridger Western Trading, как работает новое меню Trader's Rokakaka, эффекты Rokakaka Split, фарм Roka и шанс Shiny 3%.",
+      "icon": "⚡"
+    },
+    {
+      "title": "Сравнение способов Bridger Western Trading",
+      "url": "/ru/trading/#trading-methods",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading способы",
+        "trader's rokakaka vs rokakaka split",
+        "обмен у hunter"
+      ],
+      "description": "Сравнение нового меню Trader's Rokakaka, классического Rokakaka Split, фарма Roka и обмена у Hunter по официальным карточкам.",
+      "icon": "⚖️"
+    },
+    {
+      "title": "Как работает Bridger Western Trading",
+      "url": "/ru/trading/#how-it-works",
+      "category": "Guides",
+      "keywords": [
+        "как работает bridger western trading",
+        "меню торговли",
+        "rokakaka split"
+      ],
+      "description": "Что официальные карточки Trader's Rokakaka и Rokakaka Fruit говорят и чего не говорят о Bridger Western Trading.",
+      "icon": "🔎"
+    },
+    {
+      "title": "Рецепт Trader's Rokakaka для Bridger Western Trading",
+      "url": "/ru/trading/#trader-rokakaka",
+      "category": "Guides",
+      "keywords": [
+        "рецепт trader's rokakaka",
+        "gold leaf rokakaka",
+        "bridger western trading рецепт"
+      ],
+      "description": "Крафт Trader's Rokakaka: 1x Gold Leaf + 1x Rokakaka на Crafting Station, включая цепочку Gold Ingot → Gold Leaf.",
+      "icon": "🧪"
+    },
+    {
+      "title": "Как получить Roka для Bridger Western Trading",
+      "url": "/ru/trading/#get-roka",
+      "category": "Guides",
+      "keywords": [
+        "как получить rokakaka fruit",
+        "rokakaka seeds 2%",
+        "фарм roka bridger western"
+      ],
+      "description": "Купите Axe за 250 Moola, рубите деревья ради 2% шанса Rokakaka Seeds, выращивайте 1–3 плода на Grasslands и опциональный обмен у Hunter.",
+      "icon": "🌱"
+    },
+    {
+      "title": "Правила Rokakaka Split в Bridger Western Trading",
+      "url": "/ru/trading/#split-rules",
+      "category": "Guides",
+      "keywords": [
+        "правила rokakaka split",
+        "tier 3 stand trade",
+        "требования bridger western trading"
+      ],
+      "description": "Требования и результаты Rokakaka Split: оба игрока Tier 3 со Stand, выравнивание возраста, обмен 1–2 карт, обмен Stand и шанс Shiny 3%.",
+      "icon": "✂️"
+    },
+    {
+      "title": "Официальные числа Bridger Western Trading",
+      "url": "/ru/trading/#published-numbers",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading числа",
+        "шанс rokakaka",
+        "шанс shiny"
+      ],
+      "description": "Таблица официальных значений Bridger Western Trading: рецепт, шанс семян, урожай, время роста, шанс Shiny, лимиты и цена Axe.",
+      "icon": "📊"
+    },
+    {
+      "title": "Цены и ценность в Bridger Western Trading",
+      "url": "/ru/trading/#values",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading цены",
+        "value list",
+        "trading tier list"
+      ],
+      "description": "Ценности Bridger Western Trading находятся на отдельной странице Value List: 176 записей из списка сообщества, обновление 11/8/2026.",
+      "icon": "💰"
+    },
+    {
+      "title": "Безопасность Bridger Western Trading и неподтверждённые детали",
+      "url": "/ru/trading/#safety",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading безопасность",
+        "комиссия торговли",
+        "worthiness"
+      ],
+      "description": "Что официальные карточки не описывают для Bridger Western Trading (комиссии, гаранты, RMT) и предупреждение Worthiness о Rokakaka-обменах.",
+      "icon": "🛡️"
+    },
+    {
+      "title": "FAQ по Bridger Western Trading",
+      "url": "/ru/trading/#faq",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading faq",
+        "trader's rokakaka faq"
+      ],
+      "description": "Частые вопросы о Bridger Western Trading: крафт Trader's Rokakaka, семена Roka, шанс Shiny, лимиты и старый Rokakaka Split.",
+      "icon": "❓"
+    },
+    {
+      "title": "Verification & Source",
+      "url": "/ru/trading/#verification",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading источник",
+        "проверка данных"
+      ],
+      "description": "Версия игры, шансы, размер выборки, метод сбора, дата проверки и официальные карточки Trello для Bridger Western Trading.",
+      "icon": "❓"
+    },
+    {
+      "title": "📌 Sources & Last Verified",
+      "url": "/ru/trading/#sources",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading источники",
+        "last verified"
+      ],
+      "description": "Источники и дата последней проверки гайда по Bridger Western Trading.",
+      "icon": "📌"
+    },
+    {
+      "title": "📚 Связанные вопросы о Bridger Western Trading",
+      "url": "/ru/trading/#related",
+      "category": "Guides",
+      "keywords": [
+        "bridger western trading related",
+        "rokakaka fruit",
+        "value list",
+        "tree chopping"
+      ],
+      "description": "Связанные гайды по Bridger Western Trading: Rokakaka Fruit, список цен, рубка деревьев, крафт и официальная доска Trello.",
+      "icon": "📚"
     }
   ]
 }

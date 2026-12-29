@@ -102,6 +102,7 @@ Allow: /bridger-western-wiki/
 Allow: /bridger-western-trello/
 Allow: /ru/
 Allow: /ru/stands/stand-abilities/
+Allow: /ru/trading/
 Allow: /stands/20th-century-boy/
 Allow: /stands/arrow-shard/
 Allow: /stands/corpse-part-guide/

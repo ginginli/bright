@@ -1049,7 +1049,7 @@ Bridger Western Wiki (Roblox 2026) – Stands, Value List & Map Mankind in their
 
 **Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026**
 URL: https://bridgerwestern.cc/ru/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-28
 
 Bridger Western Вики – Стенды, Оружие и Полный Гайд 2026 English Русский Человечество движется на запад... Bridger Western Вики · Обновлено 2026 Alpha Bridger Western Вики & Trello Главный ресурс по Bridger Western для Roblox. Стенды, оружие, фарм Moola, старение персонажа и выживание в Ridge B. County. 📜 Гайд для новичков 🌟 База стендов Изучить Вики 📜 Гайды Советы для новичков, управление, система старения, выбор фракции 39 гайдов 🌟 Стенды Как получить стенд, тир-лист, Corpse Parts, D4C, Th...
 
@@ -1125,6 +1125,13 @@ Last Updated: 2026-12-28
 
 Bridger Western Trading Guide 2026 – Trader's Rokakaka & Roka Home → Trading Craft the fruit, check the odds, make the swap... 2026 Alpha · Updated December 28, 2026 Bridger Western Trading Trader's Rokakaka, Roka & How to Trade This Bridger Western Trading guide covers both documented routes: craft a Trader's Rokakaka from Roka + Gold Leaf for the new trading menu, or use the classic Rokakaka Split as a Tier 3 player with a Stand. Every Bridger Western Trading number below is checked ag...
 
+---
+
+**Bridger Western Trading – Trader's Rokakaka, Roka и как торговать 2026**
+URL: https://bridgerwestern.cc/ru/trading/
+Last Updated: 2026-12-28
+
+Direct Answer: Bridger Western Trading использует два задокументированных пути по официальному Trello. Скрафти Trader's Rokakaka из 1x Gold Leaf + 1x Rokakaka на Crafting Station, чтобы торговать через новое меню. Классический Rokakaka Split требует, чтобы оба игрока были Tier 3 и имели Stand: возраст выравнивается, меняются 1–2 карты, Stand обмениваются, а базовые Stand получают 3% шанс стать случайным Shiny-вариантом. Семена Roka выпадают при рубке деревьев с шансом 2%, дают 1–3 плода за семя примерно за 60 секунд на Grasslands. Проверено 28 декабря 2026 по снимку Trello от 25 декабря 2026.
 
 
 ### Stands Section
@@ -1225,11 +1232,11 @@ Cream Bridger Western 2026 – Stand Moveset Guide Home → Stands → Cream One
 
 ---
 
-**D4C Bridger Western 2026 – Abilities, Moves & How to Get**
+**D4C Bridger Western 2026 – How to Get, Abilities & Skins**
 URL: https://bridgerwestern.cc/stands/d4c/
 Last Updated: 2026-12-28
 
-D4C Bridger Western 2026 – Abilities, Moves & How to Get Home → Stands → D4C My heart and actions are utterly unclouded. Bridger Western Stand What Are D4C's Abilities in Bridger Western? D4C Abilities, How to Get & Love Train D4C is a Humanoid Stand in Bridger Western with Unique Obtainment : sacrifice items to the pit in Sandtown, win the resulting Saint's Heart KOTH event while standless with 125+ career kills, and you have a 16% chance to receive D4C with a 15 current killstreak. Thi...
+D4C Bridger Western 2026 – How to Get, Abilities & Skins Home → Stands → D4C My heart and actions are utterly unclouded. D4C Bridger Western Stand D4C Bridger Western: Abilities, How to Get & Love Train D4C Bridger Western Requirements, Stats & Skins D4C Bridger Western is a Humanoid Stand with Unique Obtainment : sacrifice items to the pit in Sandtown, win the resulting Saint's Heart KOTH event while standless with 125+ career kills, and you have a 16% chance to receive D4C with a 15 cu...
 
 ---
 
@@ -1461,7 +1468,7 @@ Bridger Western Stand Keybinds – Complete Abilities Guide Home → Stands → 
 URL: https://bridgerwestern.cc/stands/stand-arrows/
 Last Updated: 2026-12-23
 
-Bridger Western Stand Arrows – 4 Arrow Shard Recipe & Odds 2026 Home → Stands → Stand Arrows Bridger Western Stand Item 🏹 Stand Arrows 4 Arrow Shard Recipe & Odds Stand Arrows are the full arrow, not an Arrow Shard. Craft one at a Crafting Station from 4 Arrow Shards; it guarantees a Stand with equal odds for any common or rare Stand except those that are unobtainable or have specific obtainment methods. On This Page ▾ On This Page Direct Answer Stand Arrows are “the full arrow”, not to...
+Bridger Western Stand Arrows – 4 Arrow Shard Recipe & Odds 2026 Home → Stands → Stand Arrows Stand Arrow Bridger Western Item 🏹 Stand Arrow Bridger Western 4 Arrow Shard Recipe & Odds The Stand Arrow Bridger Western item is the full arrow, not an Arrow Shard. Craft a Stand Arrow Bridger Western at a Crafting Station from 4 Arrow Shards; it guarantees a Stand with equal odds for any common or rare Stand except those that are unobtainable or have specific obtainment methods. On This Page ...
 
 ---
 
