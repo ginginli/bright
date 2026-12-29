@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "registryVersion": "1.0.0",
+    "status": "skeleton",
+    "note": "Phase 0 skeleton (2026-12-29). Claims are added in Phase 1; see docs/answer-contract-spec.md and docs/answer-conflict-register.md.",
+    "site": "https://bridgerwestern.cc",
+    "gameVersionFrom": "data/site-meta.json",
+    "updated": "2026-12-29"
+  },
+  "labels": {
+    "official_trello": "Official Trello",
+    "calculated": "Calculated",
+    "editorial": "Editorial pick",
+    "community_estimate": "Community estimate"
+  },
+  "tierA": [
+    "/best-guns/",
+    "/tools/dps-calculator/",
+    "/tools/farming-calculator/",
+    "/best-stand-tier-list/",
+    "/locations/map/",
+    "/how-to-get-every-stand/",
+    "/stands/how-to-get-stand/",
+    "/stands/tusk-acts/",
+    "/stands/d4c/",
+    "/guides/cleric/obtainment/",
+    "/cards/how-to-get-cards/",
+    "/locations/gyro/",
+    "/farming-guide/",
+    "/data/",
+    "/about/",
+    "/drop-rates/",
+    "/bridger-western-wiki/",
+    "/",
+    "/guides/",
+    "/cards/card-builds/",
+    "/guides/beginner-guide/",
+    "/guides/trivia/",
+    "/locations/npcs/",
+    "/locations/loot/",
+    "/stands/arrow-shard/",
+    "/tools/farming-calculator/arrow-shard/",
+    "/tools/farming-calculator/moola-per-hour/",
+    "/tools/farming-calculator/golden-bass/",
+    "/tools/farming-calculator/mares-leg/",
+    "/tools/farming-calculator/corpse-part/",
+    "/tools/farming-calculator/card-roll/"
+  ],
+  "claims": []
+}

@@ -1,7 +1,8 @@
 # ChatGPT 竞争力改造方案（bridgerwestern.cc）
 
-> 状态：review 中 · 2026-12-28 · 本文件只定方案，不改代码/页面  
-> 决策进度：1–5 已定（Stand 枪伤惩罚官方口径；Stand 双页拆分意图；3A 不做实测；4A 路线页保持 Article；5C 答案库只发事实类），仅 6（Tier A 范围）待拍板
+> 状态：Phase 0 完成 · 决策 1–6 已定 · 2026-12-29 · 本文件只定方案，不改代码/页面
+> 决策进度：1–6 已定（Stand 枪伤惩罚官方口径；Stand 双页拆分意图；3A 不做实测；4A 路线页保持 Article；5C 答案库只发事实类；6B Tier A = 27 页）
+> Phase 0 产出：规范 `docs/answer-contract-spec.md`、冲突清单与盘点 `docs/answer-conflict-register.md`、注册表空壳 `data/answer-registry.json`
 > 依据：用户提供的 ChatGPT 引用偏好分析 + 仓库现有资产（`docs/answer-page-spec.md`、`GEO_AI_VISIBILITY_PLAN.md`、`docs/day0-cannibalization-audit.md`、`data/`、`scripts/`、`tools/`）
 
 ---
@@ -54,7 +55,7 @@
 | P2 | **生成器内硬编码事实** | `scripts/content-indexer.js:329-330` 写死 "Arrow Shard fishing (0.1%) or Corpse Part KOTH events (15-20% with holding)"，与现行 0.1–0.2% 官方口径不一致 | 每次跑索引都会重新写入旧口径 |
 | P3 | **注册表缺位，结论靠人写** | 全站 grep `Data confidence`/`confidence level` 为 0；85 页的 Verification 表均为手写；`/tools/dps-calculator/`、`/tools/farming-calculator/` 与 `/locations/map/` 完全没有 answer/quick/verification | 新页面每加一次都要手抄 6 处，是"打补丁"的根源 |
 | P4 | **口径冲突未决** | DPS 工具与 dataset 用 20% Stand 惩罚模型（`dataset description: "20% Stand penalty"`），官方 Trello 为 Humanoid −8% / Non-Humanoid −5% / 嗜血 −15%；`datasets.json` 日期 2026-12-22 早于站点 2026-12-28；`about/index.html:122` 写 "132 pages"，`site-meta.json` 实际 `pages` 168（`pageCount` 字段仍为 132） | 互相矛盾会直接降低"可引用"评分 |
-| P5 | **派生文件无唯一生成者** | `search-index.json` 在 `scripts/` 里找不到生成脚本（仅在 `js/search.js` 被读取）；llms Quick Answers 手写；页面日期靠 `page-meta.js touch` 逐页维护 | 无法保证 6 个出口同步，CI 也无法发现 |
+| P5 | **派生文件无唯一生成者** | `search-index.json` 已由 `scripts/build-search-index.py`（commit `16ab6be`，`--check` 可校验）生成，P5 该项已收口；llms Quick Answers / Key Game Mechanics 仍手写并含硬编码事实；`datasets.json` 日期手填；`data/*.json|csv` 无单一生成者 | 多数出口仍无法保证同步，CI 只能发现 search-index 漂移 |
 | P6 | **页面职责重叠** | `/best-stand-tier-list/`（战斗决策）与 `/stands/stand-tier-list/`（标题仍含 "Stand Tier List"、H1 为 "Stand Tier List 2026"）同时抢 "best stand / tier list"；`day0` 审计另标出 corpse part 4 页、Cleric 2 页、Vampire 3 页 | ChatGPT 检索到多个候选页时降低置信，可能选竞品或拼接 |
 | P7 | **地图不可抽取** | `/locations/map/` 只有图片（`Updated Nov 4, 2026`）+ 卡片，无 HTML 地点表，无 answer box | "All NPC locations" 类问题无法从 HTML 直接摘取 |
 
@@ -125,7 +126,7 @@
 | 页面答案块（answer-box / quick-answer / verification / probability / conflicts） | 手写 HTML | 新增 `scripts/answers.js`（一次实现，标记区幂等注入） | 注册表 |
 | FAQPage JSON-LD | `scripts/sync-faq-schema.py` | 保持（从已生成的可见内容抓） | 页面（已源出注册表） |
 | `llms.txt` Quick Answers / Key Mechanics、`llms-full.txt` 页摘要 | 手写 + `content-indexer.js` 硬编码 | `content-indexer.js` 改为读注册表，删除硬编码 | 注册表 + 数据层 |
-| `search-index.json` | 无生成者（P5） | 并入 `content-indexer.js` | 注册表 + 页面 |
+| `search-index.json` | `scripts/build-search-index.py`（2026-12-29 已补，`--check` 可校验） | 保持，并把 `--check` 纳入 `make check` | 注册表 + 页面 |
 | 工具页静态表 + 内联 JS 数据 | 手抄（P1） | `scripts/answers.js` 按 data 区块渲染 | 数据层 JSON |
 | `data/*.csv` + `data/*.json` + `datasets.json` | 手写、日期手填 | 同一生成器从 data 层 JSON 派生；`version/dateModified` 读 `site-meta.json` | 数据层 + `site-meta.json` |
 | `data/bridger-western-answers.json`（公开答案库，已决 5C） | 无 | `scripts/answers.js` 从注册表派生，仅事实类 claim | 注册表（过滤 `source_type ∈ {official_trello, calculated, community_estimate}`） |
@@ -199,7 +200,7 @@
 
 | 层级 | 范围 | 要求 |
 |---|---|---|
-| Tier A（17 页，范围待决策 6：17 或 27 页） | 5 个入口 + 8 个路线页 + `/data/`、`/about/`、`/drop-rates/`、`/bridger-western-wiki/` | 全部进注册表，通过 A1–A6 与校验器 |
+| Tier A（**已决 6B：27 页**，另含 farming calculator 4 个非 30 题子页随入口统一验收，共 31 URL） | 5 个入口 + 8 个路线页 + 4 个支撑页 + 10 个 30 题目标页 | 全部进注册表，通过 A1–A6 与校验器；清单见 `docs/answer-contract-spec.md` 第 6 节 |
 | Tier B（约 65 页） | 其余已有 quick-answer/verification 的页面 | 保留内容；生成器接管块；只用注册表修漂移，不扩写 |
 | Tier C（其余） | 长尾百科页 | 不动；仅共享 `site-meta` 日期与 schema 检查 |
 
@@ -298,8 +299,8 @@
 
 | 阶段 | 内容 | 产出 | 退出标准 |
 |---|---|---|---|
-| **Phase 0 契约与基线**（不改页面） | 冻结注册表 schema、四类标签、A1–A6；盘点 5 入口 + 8 路线页的每一条数字/结论；列冲突清单（Stand 惩罚、Arrow Shard、Golden Bass、页数）；确定 canonical 收口决定 | `docs/` 下最终规范 + 冲突清单 + 注册表空壳骨架 | 第 8 节决策 1–5 已定、6 拍板后冻结 Tier A 列表；冲突清单每条有 `preferred` |
-| **Phase 1 单一管线** | 实现 `scripts/answers.js`（页面块注入 + 工具页数据渲染 + 派生数据/answers JSON）；改造 `content-indexer.js` 读注册表并删除硬编码；`search-index.json` 纳入生成；`make check` 接入校验器；首次幂等运行 | 生成器 + 校验器；所有派生文件由同一来源产生；快照变更 → stale 标记 | 重跑生成 `git diff` 为空；校验器在故意改坏注册表时能报错；无残留手写重复数据 |
+| **Phase 0 契约与基线**（不改页面）✅ 2026-12-29 完成 | 冻结注册表 schema、四类标签、A1–A6；盘点 Tier A 每一条数字/结论；列冲突清单；确定 canonical 收口决定 | `docs/answer-contract-spec.md` + `docs/answer-conflict-register.md` + `data/answer-registry.json`（空壳） | 已完成：决策 1–6 全定，Tier A 冻结为 27+4 URL；冲突清单 14 条均有 `preferred` |
+| **Phase 1 单一管线** | 实现 `scripts/answers.js`（页面块注入 + 工具页数据渲染 + 派生数据/answers JSON）；改造 `content-indexer.js` 读注册表并删除硬编码；`build-search-index.py --check` 纳入 `make check`；`make check` 接入校验器；首次幂等运行 | 生成器 + 校验器；所有派生文件由同一来源产生；快照变更 → stale 标记 | 重跑生成 `git diff` 为空；校验器在故意改坏注册表时能报错；无残留手写重复数据 |
 | **Phase 2 五入口改造** | `/best-guns/`、`/tools/dps-calculator/`、`/tools/farming-calculator/`（含 6 子页）、Stand 双页收口、`/locations/map/` 地点表 | 5 个入口页的答案块/表/verification/FAQ 全部由注册表生成；地图有 HTML 索引表；conflict 显式化 | 30 题中五入口相关题（#5–14、#18、#20–21、#25–26、#28–30）对应页面通过 A1–A6；390/1280 无溢出；链接校验通过 |
 | **Phase 3 路线页与支撑页** | 8 个路线页 Route 结构（保持 Article，4A）；`/data/`、`/about/`、`/drop-rates/`、`/bridger-western-wiki/` 收口；`bridger-western-answers.json` 发布（仅事实类，5C）+ `/data/` 下载与引用条目 | Tier A 页全部达标（范围以决策 6 为准） | 其余题（#1–4、#15–17、#19、#22–24、#27）对应页面通过 A1–A6；注册表对 Tier A 覆盖率 100%；answers JSON 校验器通过 |
 | **Phase 4 度量与迭代** | 每周执行 30 题 Excel 周测；每月复核 40 题并汇总采用层；按未命中/被引错页迭代对应 claim；把新页纳入 registry-only 流程 | 周报（Excel 周汇总）+ 月度总表 + 改进清单 | 连续 4 周周测填完并汇入月度总表；无手工同步漂移（CI 幂等通过） |
@@ -362,12 +363,13 @@
    - `/data/` 增加下载与说明、`datasets.json` 条目、BibTeX/RIS 与 Cite 行同步；日期随 `site-meta.json` 派生。
    - 实施时点：Phase 1 生成器先支持派生，Phase 3 随 `/data/` 收口正式发布。
 
+6. **Tier A 范围（2026-12-29，选 B）**：Tier A = 27 页（原 17 页 + 10 个 30 题目标页），30 题每条都有归属页与 A1–A6 验收。
+   - 原 17 页：5 入口 + 8 路线 + 4 支撑；新增 10 页：`/`、`/guides/`、`/cards/card-builds/`、`/guides/beginner-guide/`、`/guides/trivia/`、`/locations/npcs/`、`/locations/loot/`、`/stands/arrow-shard/`、`/tools/farming-calculator/arrow-shard/`、`/tools/farming-calculator/moola-per-hour/`（覆盖 12 条题：#1、#3、#9、#15、#16、#18、#21、#24、#25、#26、#27、#28）。
+   - 补充约定：farming calculator 的其余 4 个子页（`golden-bass`、`mares-leg`、`corpse-part`、`card-roll`）随 `/tools/farming-calculator/` 入口一并验收，合计 31 个 URL；`/stands/stand-tier-list/` 仅按决策 2 改标题/H1/meta 与锚文本，不进 Tier A 验收；Tier B（约 65 页）与 Tier C 维持不变。
+
 ### 待拍板
 
-6. **Tier A 范围（唯一未决）**：按原 4.4 的 17 页（5 入口 + 8 路线 + 4 支撑），还是扩为 27 页？
-   - 事实：30 题去重后指向 21 个 URL，与原 17 页重合 11 个；有 10 页不在原 Tier A、涉及 12 条题（#1、#3、#9、#15、#16、#18、#21、#24、#25、#26、#27、#28）：`/`、`/guides/`、`/cards/card-builds/`、`/guides/beginner-guide/`、`/guides/trivia/`、`/locations/npcs/`、`/locations/loot/`、`/stands/arrow-shard/`、`/tools/farming-calculator/arrow-shard/`、`/tools/farming-calculator/moola-per-hour/`。
-   - 选项：**A** 保持 17 页先行（10 页留待 Tier B 批量接管，12 题暂不在首批验收内）；**B（推荐）** Tier A = 27 页（17 + 10），30 题每个目标页均有归属与 A1–A6 验收；**C** 84 个带块页面一次进注册表（成本高、强度摊薄，不推荐）。
-   - 说明：`/stands/stand-tier-list/` 仅按决策 2 改标题/H1/meta 与锚文本，不进 Tier A 验收；Tier B（约 65 页）与 Tier C 维持不变。
+无。后续实施按 `docs/answer-contract-spec.md` 执行；Phase 1 代码改动前如发现新决策点，在会话中单独确认。
 
 ---
 
