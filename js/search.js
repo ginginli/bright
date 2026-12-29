@@ -31,25 +31,28 @@ class WikiSearch {
         // Don't load search index immediately - wait for user interaction
     }
 
-    async loadFuseJS() {
-        if (this.fuseLoaded) return;
-        
+    loadScript(src) {
         return new Promise((resolve, reject) => {
-            if (typeof Fuse !== 'undefined') {
-                this.fuseLoaded = true;
-                resolve();
-                return;
-            }
-            
             const script = document.createElement('script');
-            script.src = 'https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js';
-            script.onload = () => {
-                this.fuseLoaded = true;
-                resolve();
-            };
+            script.src = src;
+            script.onload = () => resolve();
             script.onerror = reject;
             document.head.appendChild(script);
         });
+    }
+
+    async loadFuseJS() {
+        if (this.fuseLoaded) return;
+
+        if (typeof Fuse === 'undefined') {
+            // Self-hosted copy first so search still works when the CDN is unreachable
+            try {
+                await this.loadScript('/js/vendor/fuse.min.js');
+            } catch (error) {
+                await this.loadScript('https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js');
+            }
+        }
+        this.fuseLoaded = true;
     }
 
     async loadSearchIndex() {
