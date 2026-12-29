@@ -108,7 +108,7 @@
       "updated": "2026-12-22"
     },
     "/guides/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     "/guides/mechanics/": {
       "updated": "2026-12-22"
@@ -144,13 +144,13 @@
       "updated": "2026-12-23"
     },
     "/items/": {
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     "/items/pickaxe/": {
       "updated": "2026-12-23"
     },
     "/items/rokakaka-fruit/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     "/items/silver-dagger/": {
       "updated": "2026-12-23"
@@ -240,7 +240,7 @@
       "updated": "2026-12-22"
     },
     "/stands/faq/": {
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     "/stands/gold-experience-requiem/": {
       "updated": "2026-12-23"
@@ -351,7 +351,7 @@
       "updated": "2026-12-23"
     },
     "/stands/value-tier-list/": {
-      "updated": "2026-12-23"
+      "updated": "2026-12-28"
     },
     "/stands/weather-report/": {
       "updated": "2026-12-22"
@@ -516,7 +516,13 @@
       "updated": "2026-12-23"
     },
     "/bridger-western-trello/": {
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    "/guides/tree-chopping/": {
+      "updated": "2026-12-28"
+    },
+    "/trading/": {
+      "updated": "2026-12-28"
     }
   }
 }

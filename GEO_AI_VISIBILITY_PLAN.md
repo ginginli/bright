@@ -228,7 +228,7 @@ AI 判断一个站能不能被引用，会看"谁在做、数据哪来的、多�
 | Q37 | Bridger Western spawn locations | `/locations/spawn-locations/` |
 | Q38 | Wekapipo Bridger Western | `/locations/wekapipo/` |
 | Q39 | Bridger Western crafting guide | `/guides/crafting/` |
-| Q40 | how to get Spin in Bridger Western | `/weapons/specialty/` 或 `/locations/gyro/` |
+| Q40 | how to get Spin in Bridger Western | `/guides/quests/road-to-spin/` |
 
 ### 7.6 每月总表
 

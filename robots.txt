@@ -252,3 +252,4 @@ Allow: /alignments/
 Allow: /alignments/inlaw/
 Allow: /alignments/outlaw/
 Allow: /stands/stand-arrows/
+Allow: /trading/
