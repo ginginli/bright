@@ -126,19 +126,19 @@
       "notes": "Formula uses 35 average fish value"
     },
     {
-      "target": "Specific Tarot Card",
-      "rate": "4% model",
-      "rate_source": "25-card equal model",
+      "target": "Specific Tarot Card (model)",
+      "rate": "4% model assumption",
+      "rate_source": "Calculator assumption: 25-card equal model (not official)",
       "expected_attempts": "25 rolls",
       "expected_time_at_30s": "2.1 minutes",
-      "cost": "3,750 Moola",
-      "yield": "1 of 25 cards",
+      "cost": "3,750 Moola (legacy 150 Moola price)",
+      "yield": "1 of 25 cards (assumption)",
       "p50": "18 rolls",
       "p90": "58 rolls",
       "p99": "116 rolls",
       "source_page": "https://bridgerwestern.cc/tools/farming-calculator/card-roll/",
       "published": "2026-12-22",
-      "notes": "Mud Witch 150 Moola; choose 1 of 3 offered cards"
+      "notes": "Official Trello: free 1-of-3 choices at Tier 2, Tier 3 and completing Tier 3 at 350 EXP, max 6 cards (2 legendary + 1 common at Tier 3 or 3 common at Tier 6), no printed roll price. 150 Moola and the 25-card equal model are earlier wiki copy and calculator assumptions."
     }
   ]
 }

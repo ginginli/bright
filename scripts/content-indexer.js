@@ -326,7 +326,7 @@ class ContentIndexer {
             content += `${startMark}\n\n${list}\n`;
             content += `\n## Key Game Mechanics\n\n`;
             content += `- **Stand Acquisition**: Arrow Shard fishing (0.1%) or Corpse Part KOTH events (15-20% with holding)\n`;
-            content += `- **Card Acquisition**: Mud Witch in Swamp, 150 Moola per roll, choose 1 from 3 random cards, 3-card maximum per character\n`;
+            content += `- **Card Acquisition**: Mud Witch in Swamp reads your fortune; official Trello lists free 1-of-3 choices at Tier 2, Tier 3 and completing Tier 3 at 350 EXP, current max 6 cards (2 legendary + 1 common at Tier 3 or 3 common at Tier 6), no printed roll price, specialty-card restrictions\n`;
         }
 
         fs.writeFileSync(targetPath, content);

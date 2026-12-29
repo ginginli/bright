@@ -102,7 +102,7 @@ Stand penalty: having a Stand reduces gun damage.
 
 ## Cards
 
-Get cards from Mud Witch in Swamp. 150 Moola per roll, choose 1 of 3 random cards. Official Trello lists current max Cards as 6, with 2 legendary cards plus 1 common at Tier 3 or 3 common cards at Tier 6.
+Get cards from Mud Witch in Swamp by having her read your fortune. Official Trello lists free 1-of-3 choices at Tier 2, Tier 3 and completing Tier 3 at 350 EXP, current max 6 cards (2 legendary + 1 common at Tier 3 or 3 common at Tier 6), and no printed roll price; the earlier wiki 150 Moola roll price is unverified. Specialty cards cannot be rolled without the required specialty.
 
 All cards:
 - Archer's Child: 1.5x bow drawspeed, 2x bow firerate
@@ -152,7 +152,7 @@ All water sources have same drop rates. Fishing is safest Moola farming method.
 
 Main Town: Gun Store (Chia; 14 listed guns $129–$4999 plus the Series 1 Blueprint), General Store (Knives, Cowboy Hat, Poncho, Lasso, Coin, Lantern), Banker (item storage: max 15 stored items, 30 with a certain gamepass; slots universal across slots; carry 2 guns and 4 utilities), Tailor | Seamster (shirt 15 Moola, pants 15 Moola, matching outfit 30 Moola, accessory 30 Moola with current limit 2; outfits can be saved and loaded), Barbershop (hairstyle 25 Moola, hair color 15 Moola), Red Corner Fight Club (PvP fist fights, lose = 300 Moola).
 
-Mud Witch's Hut (Swamp): Card rolls 150 Moola, Dogbane Herb trades (2500 Moola / -20 years / Stand removal).
+Mud Witch's Hut (Swamp): Card fortune (official free 1-of-3 choices at Tier 2/3/350 EXP, max 6 cards, no printed roll price; earlier 150 Moola wiki copy is unverified), Dogbane Herb trades (2500 Moola / -20 years / Stand removal).
 
 Horse Stables (various locations): Replace horse, press M for stats. Pricing 150-1500 Moola, reroll 20 Moola. 800+ Moola = good horse. Rarities: Common, Rare, Epic, LEGENDARY (1 stat boost), MYTHICAL (2 stat boosts). Legendary/Mythical identified by brackets + FULL CAPS. Confirmation prompt appears.
 

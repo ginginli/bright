@@ -101,7 +101,7 @@
     {
       "id": "farming",
       "name": "Bridger Western Farming Drop Rates, Time and Yield Dataset",
-      "description": "Published farming math for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, Moola per hour, and Tarot Card rolls, including expected attempts, time, cost, yield, and 50/75/90/99% confidence ranges.",
+      "description": "Published farming math for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, Moola per hour, and a clearly labelled Tarot Card calculator model (legacy 150 Moola price and 25-card equal assumption), including expected attempts and confidence ranges.",
       "page": "https://bridgerwestern.cc/data/#farming",
       "sourcePage": "https://bridgerwestern.cc/tools/farming-calculator/",
       "rows": 8,

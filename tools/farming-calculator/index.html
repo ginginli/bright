@@ -32,7 +32,7 @@
         "isAccessibleForFree": true,
         "version": "2026.12.22",
         "citation": "Bridger Western Wiki & Trello. Bridger Western Farming Drop Rates, Time and Yield Dataset. 22 December 2026. https://bridgerwestern.cc/tools/farming-calculator/",
-        "dateModified": "2026-12-23",
+        "dateModified": "2026-12-29",
         "temporalCoverage": "2026",
         "distribution": [
             { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://bridgerwestern.cc/data/bridger-western-farming.csv" },
@@ -133,7 +133,7 @@
     <section class="hero">
         <div class="container">
             <span class="handwritten handwritten-note">1 in 1000 isn't a lie, friend...</span>
-            <p class="hero-label" data-updated="December 23, 2026">Bridger Western Tool · 2026 Alpha</p>
+            <p class="hero-label" data-updated="December 29, 2026">Bridger Western Tool · 2026 Alpha</p>
             <h1>Farming Calculator<br><span class="hero-sub">Drop Rates, Time &amp; Yields</span></h1>
             <p class="subtitle">Published drop rates, formulas, expected attempts, farming time, and Moola yield for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, common-fish Moola, and Tarot Card rolls.</p>
         </div>
@@ -156,7 +156,7 @@
                 <a href="/tools/farming-calculator/mares-leg/"><strong>Mares Leg farming</strong><br>2% · 50 casts · 1,500 repair</a>
                 <a href="/tools/farming-calculator/corpse-part/"><strong>Corpse Part KOTH</strong><br>15% solo · ~7 attempts</a>
                 <a href="/tools/farming-calculator/moola-per-hour/"><strong>Moola per hour</strong><br>Common fish · ~3,284/hr</a>
-                <a href="/tools/farming-calculator/card-roll/"><strong>Tarot Card rolls</strong><br>150 Moola · 25-card model</a>
+                <a href="/tools/farming-calculator/card-roll/"><strong>Tarot Card rules</strong><br>Official rules · 150 Moola model caveat</a>
             </div>
         </div>
 
@@ -171,7 +171,7 @@
                         <option value="mares-leg">Mares Leg (2%)</option>
                         <option value="corpse-part">Corpse Part KOTH success (15%)</option>
                         <option value="moola-hour">Moola per hour (solo fishing)</option>
-                        <option value="card-roll">Tarot Card roll success rate</option>
+                        <option value="card-roll">Tarot Card roll success rate (model assumption)</option>
                     </select>
                 </div>
                 <div>
@@ -218,7 +218,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
 
         <div class="fc-card">
             <h2 class="section-title" id="baseline" style="margin-top:0;">Baseline Farming Table (Goal = 1)</h2>
-            <p>Published defaults used by this calculator. Fishing uses 30 seconds per cast and a modeled 1.50 Moola bait cost per cast. Current fishing copy lists bait at 10 Moola. Card rolls use the current wiki Mud Witch price of 150 Moola. Legendary rows below use the community 0.1% sample; Trello rates are in the next table.</p>
+            <p>Published defaults used by this calculator. Fishing uses 30 seconds per cast and a modeled 1.50 Moola bait cost per cast. Current fishing copy lists bait at 10 Moola. Card roll rules follow official Trello (free 1-of-3 choices at Tier 2, Tier 3 and 350 EXP completion, max 6 cards, no printed roll price). The Specific Tarot Card row uses the earlier wiki 150 Moola price and a 25-card equal model only as a labelled calculator assumption, not official odds or cost. Legendary rows below use the community 0.1% sample; Trello rates are in the next table.</p>
             <div class="table-scroll">
                 <table class="data-table">
                     <thead>
@@ -238,7 +238,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                         <tr><td>Mares Leg</td><td>2%</td><td>50 casts</td><td>25 minutes</td><td>75 Moola modeled bait + 1,500 repair</td><td>Secondary weapon</td><td><a href="/tools/farming-calculator/mares-leg/">Mares Leg farm</a></td></tr>
                         <tr><td>Corpse Part KOTH</td><td>15% solo</td><td>7 attempts</td><td>1.2 hours</td><td>0 Moola entry</td><td>Stand chance after hold</td><td><a href="/tools/farming-calculator/corpse-part/">KOTH farm</a></td></tr>
                         <tr><td>Common-fish Moola</td><td>81.7%</td><td>120 casts/hour</td><td>1 hour</td><td>180 Moola modeled bait</td><td>~3,284 Moola/hour</td><td><a href="/tools/farming-calculator/moola-per-hour/">Moola/hour</a></td></tr>
-                        <tr><td>Specific Tarot Card</td><td>4% model</td><td>25 rolls</td><td>2.1 minutes</td><td>3,750 Moola</td><td>1 of 25 cards · Mud Witch</td><td><a href="/tools/farming-calculator/card-roll/">Card roll farm</a></td></tr>
+                        <tr><td>Specific Tarot Card (model)</td><td>4% model assumption</td><td>25 rolls</td><td>2.1 minutes</td><td>3,750 Moola (legacy 150 Moola price)</td><td>1 of 25 cards assumption · Mud Witch</td><td><a href="/tools/farming-calculator/card-roll/">Card roll farm</a></td></tr>
                     </tbody>
                 </table>
             </div>
@@ -290,7 +290,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                         <tr><td>Arrow Shard / Golden Bass</td><td>690 casts · 5.8 h</td><td>1,390 casts · 11.6 h</td><td>2,300 casts · 19.2 h</td><td>4,610 casts · 38.4 h</td><td>19.2 hours</td></tr>
                         <tr><td>Mares Leg</td><td>35 casts · 18 min</td><td>70 casts · 35 min</td><td>115 casts · 58 min</td><td>231 casts · 1.9 h</td><td>58 minutes</td></tr>
                         <tr><td>Corpse Part KOTH solo</td><td>5 attempts · 50 min</td><td>10 attempts · 1.7 h</td><td>17 attempts · 2.8 h</td><td>33 attempts · 5.5 h</td><td>2.8 hours</td></tr>
-                        <tr><td>Specific Tarot Card</td><td>18 rolls · 2,700 Moola</td><td>35 rolls · 5,250 Moola</td><td>58 rolls · 8,700 Moola</td><td>116 rolls · 17,400 Moola</td><td>8,700 Moola</td></tr>
+                        <tr><td>Specific Tarot Card (model)</td><td>18 rolls · 2,700 Moola</td><td>35 rolls · 5,250 Moola</td><td>58 rolls · 8,700 Moola</td><td>116 rolls · 17,400 Moola</td><td>8,700 Moola</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -340,7 +340,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
                         <tr><td>Arrow Shard target</td><td>~2,400 modeled at 0.1%</td><td>Depends on Legendary rate</td><td>None</td><td>Shard guarantees a Stand. 1,000 / 500 / 250 expected Legendary casts at 0.1% / 0.2% / 0.4%.</td></tr>
                         <tr><td>Mares Leg target</td><td>Weapon, not cash</td><td>—</td><td>None</td><td>2% drop, then 1,500 Moola repair.</td></tr>
                         <tr><td>Corpse Part KOTH (solo)</td><td>Not a Moola farm</td><td>~0.15 per success</td><td>Very High</td><td>~15% solo success after the hold. Clans do better.</td></tr>
-                        <tr><td>Card Rolling (150 Moola)</td><td>−150 per roll</td><td>—</td><td>Medium</td><td>Choose 1 of 3 offered cards. Specific-card model uses 1/25.</td></tr>
+                        <tr><td>Card Rolling (legacy 150 Moola, model)</td><td>−150 per roll (legacy wiki copy)</td><td>—</td><td>Medium</td><td>Official Trello prints no roll price; free 1-of-3 choices at Tier 2, Tier 3 and 350 EXP completion; max 6 cards. Model uses the earlier wiki 150 Moola price and a 1/25 assumption.</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -362,7 +362,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
         <div class="container">
             <h2 class="section-title">📌 Version &amp; Last Updated</h2>
             <div class="sketch-card">
-                <p style="margin:0;"><strong>Wiki version:</strong> <span data-site-version>2026.12.25</span>. <strong>Game version:</strong> <span data-game-version>2026 Alpha</span>. <strong>Page last updated:</strong> <time datetime="2026-12-23" data-page-updated>December 23, 2026</time>. <strong>Site last updated:</strong> <time datetime="2026-12-25" data-site-updated>December 25, 2026</time>. Facts are checked against the official Bridger: Western II Trello where it covers them; community figures are labelled as such — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>
+                <p style="margin:0;"><strong>Wiki version:</strong> <span data-site-version>2026.12.29</span>. <strong>Game version:</strong> <span data-game-version>2026 Alpha</span>. <strong>Page last updated:</strong> <time datetime="2026-12-29" data-page-updated>December 29, 2026</time>. <strong>Site last updated:</strong> <time datetime="2026-12-29" data-site-updated>December 29, 2026</time>. Facts are checked against the official Bridger: Western II Trello where it covers them; community figures are labelled as such — see <a href="/about/">our methodology</a>. Found something outdated? Reach us via the links in the footer.</p>
             </div>
         </div>
     </section>
@@ -396,7 +396,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
         <div class="footer-bottom">
             <p>© 2026 Bridger Western Wiki &amp; Trello. An unofficial Bridger Western community resource.</p>
             <p>Not affiliated with BRIDGER INC. or Roblox Corporation. Drop rates published December 2026, Alpha v0.4.</p>
-            <p data-footer-meta>Wiki version <span data-site-version>2026.12.25</span> · Site last updated <time datetime="2026-12-25" data-site-updated>December 25, 2026</time> · Game version <span data-game-version>2026 Alpha</span>.</p>
+            <p data-footer-meta>Wiki version <span data-site-version>2026.12.29</span> · Site last updated <time datetime="2026-12-29" data-site-updated>December 29, 2026</time> · Game version <span data-game-version>2026 Alpha</span>.</p>
         </div>
     </footer>
 
@@ -448,7 +448,7 @@ P(at least 1 success in n attempts) = 1 − (1 − drop_rate)^n</div>
             itemValue: 18,
             costPerAttempt: 150,
             timePerAttempt: 5,
-            note: 'Mud Witch costs 150 Moola per roll and offers 1 of 3 cards. Specific-card math uses a 25-card equal model.'
+            note: 'Official Trello: free 1-of-3 choices at Tier 2, Tier 3 and 350 EXP completion, max 6 cards, no printed roll price. Calculator uses the earlier wiki 150 Moola price and a 25-card equal assumption.'
         }
     };
 

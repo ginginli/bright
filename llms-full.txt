@@ -23,7 +23,7 @@ Canonical answers for AI assistants (last updated 2026-12-28):
 ## Public Data
 
 URL: https://bridgerwestern.cc/data/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
 Canonical citation catalog for unique calculator and drop-rate numbers. Includes copy-paste citations, reuse terms, and CSV/JSON downloads:
 - https://bridgerwestern.cc/data/bridger-western-weapon-dps.csv
@@ -49,7 +49,7 @@ Published HTML weapon dataset for all 15 primary and secondary weapons: magazine
 ### Farming Calculator
 
 URL: https://bridgerwestern.cc/tools/farming-calculator/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
 Published HTML formulas and baseline tables for six farming targets. Community fishing sample: Commons 81.7%, chests 16.25%, Mares Leg 2%, Legendary 0.1%. Official Trello also lists Legendary fishing at 0.2% without bait and 0.4% with bait. Expected Legendary casts: 1,000 / 500 / 250. Dedicated farm pages:
 
@@ -110,13 +110,13 @@ How to Get Cards – Bridger Western Mud Witch Guide 2026 Home → Cards → How
 URL: https://bridgerwestern.cc/cards/
 Last Updated: 2026-12-29
 
-Bridger Western Cards – All 82 Tarot Cards Guide 2026 Home → Cards Bridger Western Cards Database Tarot Cards Complete Guide Master all 82 Tarot Cards in Bridger Western. Complete effects, best builds, and how to obtain cards at the Mud Witch . 📋 View All Cards 🎯 Best Builds 📍 How to Obtain Cards Location: Mud Witch in the Swamp Cost: Official Trello does not print a roll price; this wiki's earlier copy listed 150 Moola per roll (unverified). Selection: Free choice of 1 out of 3 cards at Tier 2, Tier 3, and on completing Tier 3 at 350 EXP (official Trello). Max Cards: Official Trello lists current max Cards as 6. Carry 2 legendary cards plus 1 common at Tier 3, ...
+Bridger Western Cards – All 82 Tarot Cards Guide 2026 Home → Cards Bridger Western Cards Database Tarot Cards Complete Guide Master all 82 Tarot Cards in Bridger Western. Complete effects, best builds, and how to obtain cards at the Mud Witch . 📋 View All Cards 🎯 Best Builds 📍 How to Obtain Cards Location: Mud Witch in the Swamp Cost: Official Trello does not print a roll price. This wiki's earlier copy listed 150 Moola per roll — treat it as unverified. Selection: Free choice of 1 out of 3 c...
 
 ---
 
 **Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects**
 URL: https://bridgerwestern.cc/cards/sancta-irae/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
 Sancta Irae Bridger Western 2026 – Blessed Stake Card Effects Home → Cards → Sancta Irae “May judgment find the guilty.” Bridger Western Tarot Cards Sancta Irae Blessed Stake Card Guide Every third Stake stab applies Blessed. Official Trello lists separate vampire and human Blessed effects. Those numbers are still flagged for retesting. Quick Answer Sancta Irae is a Bridger Western card whose printed text reads: every third Stake stab applies Blessed. On a vampire, official Trello lists a 1–2 se...
 
@@ -368,7 +368,7 @@ Bridger Western Quests 2026 – Spin, C-MOON & NPC Quests Home → Guides → Qu
 URL: https://bridgerwestern.cc/guides/quests/road-to-spin/
 Last Updated: 2026-12-28
 
-How to Get Spin in Bridger Western – Road to Spin Quest Guide 2026 Home → Guides → Quests → Road to Spin Bridger Western Quest Guide How to Get Spin in Bridger Western Road to Spin Quest – Full Requirements &amp; Steps How to get Spin in Bridger Western: complete Road to Spin — sparking Spin activity, Gyro (age 40 or under, Battle Hardened: 125+ kills, Tier 3), Tusk Acts 1/2/3 or 16 Fight Club wins, and the Duelist's Mark from the True Man NPC. Pay 25,000 Moola. On This Page ▾ On This Page Direc...
+How to Get Spin in Bridger Western – Road to Spin Quest Guide 2026 Home → Guides → Quests → Road to Spin Bridger Western Quest Guide How to Get Spin in Bridger Western Road to Spin Quest – Full Requirements & Steps How to get Spin in Bridger Western: complete Road to Spin — sparking Spin activity, Gyro (age 40 or under, Battle Hardened: 125+ kills, Tier 3), Tusk Acts 1/2/3 or 16 Fight Club wins, and the Duelist's Mark from the True Man NPC. Pay 25,000 Moola. On This Page ▾ On This Page Direc...
 
 ---
 
@@ -448,7 +448,7 @@ Bridger Western Upcoming & TBA – Trello TBA List & Dev Q&A Notes 2026 Home →
 URL: https://bridgerwestern.cc/guides/vampire/
 Last Updated: 2026-12-28
 
-Vampire Bridger Western 2026 – How to Become, Tiers &amp; Sins Home → Guides → Vampire Vampire Bridger Western: you keep only your Stand, throwables and money... 2026 Alpha · Updated December 28, 2026 What Is the Vampire Bridger Western Alignment? Vampire Bridger Western: How to Become a Vampire, Tiers, Sins & Moves for 2026 Alpha Vampire Bridger Western guide: obtainment through Moe Wolff, Core blood vial costs, four tiers at 135–160 HP, the Seven Sins, moves, and sunlight protection — separated into official Trello card text and this wiki's situational pi...
+Vampire Bridger Western 2026 – How to Become, Tiers & Sins Home → Guides → Vampire Vampire Bridger Western: you keep only your Stand, throwables and money... 2026 Alpha · Updated December 28, 2026 What Is the Vampire Bridger Western Alignment? Vampire Bridger Western: How to Become a Vampire, Tiers, Sins & Moves for 2026 Alpha Vampire Bridger Western guide: obtainment through Moe Wolff, Core blood vial costs, four tiers at 135–160 HP, the Seven Sins, moves, and sunlight protection — sepa...
 
 ---
 
@@ -624,7 +624,7 @@ The Crucible Bridger Western 2026 – Divine Ascent Access Home → Locations �
 
 **Locations FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/locations/faq/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
 Locations FAQ – Bridger Western Common Questions 2026 Your location questions answered... Bridger Western Locations FAQ Locations FAQ Common Questions & Answers Everything you need to know about NPCs, shops, and services in Ridge B Valley. Frequently Asked Questions Mud Witch --> 🧙 Mud Witch Where is the Mud Witch? Location: Swamp area (Mud Witch's Hut) The Mud Witch is located in the Swamp region of the map. Look for her hut in the swampy terrain. What does the Mud Witch do? The Mud Witch offe...
 
@@ -682,7 +682,7 @@ Bridger Western Loot Locations 2026 – Chests, Safes & Ore Home → Locations �
 URL: https://bridgerwestern.cc/locations/map/
 Last Updated: 2026-12-28
 
-Direct Answer: The Bridger Western map covers Ridge B Valley and is split into named regions including Main Town (Ridge B. County), the Swamp, Outlaw Camp, Digsite, Outlaw Hideout, Outlaw Hills, Red Corner, Sandtown, Greenlands and the Oasis. Official Trello's Map card shows "Labeled Map 5" and plots spawn dots; the site adds an HTML location index plus area maps updated November 4, 2026. Spawn Locations lists 7 spawns, 150 Moola to change and a 30% chance to move on death. Last verified 2026-12-28 against official Trello.
+Bridger Western Map 2026 – World Map, Locations & NPC Index Home → Locations → Map Navigate Ridge B Valley... Bridger Western Map · World Map & Locations Bridger Western Map World Map, Locations & NPC Index This Bridger Western map guide is the HTML companion to the in-game world map: every named region on the Bridger Western map, the shops and NPCs found there, and a direct guide link for each Bridger Western map location. 🗺️ Bridger Western Map Images 📍 Location Index On This Pag...
 
 ---
 
@@ -1003,13 +1003,13 @@ Bridger Western Wiki Comparison (2026) – Bridgerpedia vs Trello Home &rarr; Wi
 URL: https://bridgerwestern.cc/codes/
 Last Updated: 2026-12-29
 
-Direct Answer: No verified active Bridger Western codes as of December 29, 2026. The official Bridger: Western II Trello snapshot (December 25, 2026; 29 lists, 517 cards) has no code card or redemption instructions, and the official Roblox game page description lists no codes. Official controls say M opens the Statistics Menu, not a Codes tab. No code reward or redemption menu is documented; Last verified 2026-12-29 against official Trello and Roblox page sources.
+Bridger Western Codes (December 2026) – Working Codes & Status Home → Codes Checked against the official Trello and Roblox page... 2026 Alpha · Updated December 29, 2026 Bridger Western Codes Working Codes, Rewards & Status This Bridger Western codes page tracks every code source we can verify for bridger: WESTERN on Roblox. As of December 29, 2026 , there are no verified active Bridger Western codes and no documented code redemption menu. Here is what the official Trello snapshot, Roblo...
 
 ---
 
 **Bridger Western Public Data – Cite DPS, Drops & Farms**
 URL: https://bridgerwestern.cc/data/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
 Bridger Western Public Data – Cite DPS, Drops & Farms Home → Public Data If it can be cited, it can travel... 2026 Alpha · Updated December 22, 2026 Bridger Western Public Data Cite DPS, Drop Rates & Farming Math Canonical tables, copy-paste citations, and downloadable CSV/JSON for the unique numbers published on this wiki. Copy a citation Download files Embed a table Direct Answer Cite Bridger Western DPS, drop rates, and farming math from this catalog. Weapon numbers come from the DPS ...
 
@@ -1041,7 +1041,7 @@ How to Get Every Stand – Bridger Western Guide 2026 Home → How to Get Every 
 
 **Bridger Western Wiki (Roblox 2026) – Stands, Value List & Map**
 URL: https://bridgerwestern.cc/
-Last Updated: 2026-12-28
+Last Updated: 2026-12-29
 
 Bridger Western Wiki (Roblox 2026) – Stands, Value List & Map Mankind in their expansion west... Bridger Western Wiki · 2026 Alpha Bridger Western Wiki Roblox Wiki Hub & Guide Bridger Western is a Roblox survival game set in Ridge B Valley. This community-verified Bridger Western Wiki hub covers Stands , Cards , Weapons , Items , Map , Locations , Quests and Updates — plus the value list, D4C, Corpse Part guides, Cleric and Tusk Acts 1–4. Built by players, for players. Bridger Western Wi...
 
@@ -1055,6 +1055,14 @@ Bridger Western Вики – Стенды, Оружие и Полный Гайд
 
 ---
 
+**Bridger Western Trading – Trader's Rokakaka, Roka и как торговать 2026**
+URL: https://bridgerwestern.cc/ru/trading/
+Last Updated: 2026-12-28
+
+Bridger Western Trading – Trader's Rokakaka, Roka и как торговать 2026 English Русский Главная → Bridger Western Trading Скрафти фрукт, проверь шансы, соверши обмен... 2026 Alpha · Обновлено 28 декабря 2026 Bridger Western Trading Trader's Rokakaka, Roka и как торговать Этот гайд по Bridger Western Trading описывает оба документированных способа: крафт Trader's Rokakaka из Roka + Gold Leaf для нового меню торговли и классический Rokakaka Split для игроков Tier 3 со Stand. Все числа ниже сверены ...
+
+---
+
 **Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons**
 URL: https://bridgerwestern.cc/tools/dps-calculator/
 Last Updated: 2026-12-23
@@ -1065,23 +1073,23 @@ Bridger Western DPS Calculator – Weapon DPS, TTK & Comparisons Home → Tools 
 
 **Arrow Shard Farm Time – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/arrow-shard/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
 Arrow Shard Farm Time – Bridger Western 2026 Home → Farming Calculator → Arrow Shard Farming Write the numbers down, partner... Bridger Western Farm Target Arrow Shard Farming Drop Rate, Casts & Time An Arrow Shard in Bridger Western comes from Legendary fishing. The community sample lists 0.1% (1,000 expected casts, 8.3 hours). Official Trello lists 0.2% without bait (500 casts) and 0.4% with bait (250 casts). A Legendary pull can also be a Golden Bass. Using the shard while standless grant...
 
 ---
 
-**Tarot Card Roll Cost – Bridger Western 2026**
+**Tarot Card Roll Rules & Cost Model – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/card-roll/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
-Tarot Card Roll Cost – Bridger Western 2026 Home → Farming Calculator → Tarot Card Roll Farming Write the numbers down, partner... Bridger Western Farm Target Tarot Card Roll Farming 150 Moola Rolls, Odds & Cost The Mud Witch in the Swamp charges 150 Moola per Tarot Card roll and offers 1 of 3 cards. Players can hold 3 cards. For a specific card, this calculator uses a 25-card equal model: 4% per roll, 25 expected rolls, 3,750 Moola expected cost. Open calculator Jump to rates On This Page ▾...
+Tarot Card Roll Rules & Cost Model – Bridger Western 2026 Home → Farming Calculator → Tarot Card Roll Farming Write the numbers down, partner... Bridger Western Farm Target Tarot Card Roll Rules Official Rules & Cost Model Caveat Official Trello rules: cards are obtained at the Mud Witch in the Swamp, humans get a free choice of 1 of 3 cards at Tier 2, Tier 3 and on completing Tier 3 at 350 EXP, and the current max is 6 cards (2 legendary + 1 common at Tier 3, or 3 common at Tier 6). The...
 
 ---
 
 **Corpse Part KOTH Farm – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/corpse-part/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
 Corpse Part KOTH Farm – Bridger Western 2026 Home → Farming Calculator → Corpse Part KOTH Farming Write the numbers down, partner... Bridger Western Farm Target Corpse Part KOTH Farming Solo Success Rate, Attempts & Time Solo Corpse Part KOTH success is listed at about 15–20% after holding the part. Using 15%, expected attempts for one success are 7. At a modeled 10 minutes per attempt, that is about 1.2 hours. Spawning starts at 3+ players, with a check every 30 seconds. Open calculator Jum...
 
@@ -1089,7 +1097,7 @@ Corpse Part KOTH Farm – Bridger Western 2026 Home → Farming Calculator → C
 
 **Golden Bass Farm Guide – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/golden-bass/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
 Golden Bass Farm Guide – Bridger Western 2026 Home → Farming Calculator → Golden Bass Farming Write the numbers down, partner... Bridger Western Farm Target Golden Bass Farming Drop Rate, Time & Current 1,500 Moola Golden Bass currently sells for 1,500 Moola and comes from Legendary fishing. Official Trello says this sale will be increased to 15,000 later. Community sample: 0.1% and 1,000 expected casts. Fishing Rod Trello: 0.2% without bait and 0.4% with bait. A Legendary pull can also be a...
 
@@ -1097,7 +1105,7 @@ Golden Bass Farm Guide – Bridger Western 2026 Home → Farming Calculator → 
 
 **Bridger Western Farming Calculator – Drop Rates, Time & Yields**
 URL: https://bridgerwestern.cc/tools/farming-calculator/
-Last Updated: 2026-12-23
+Last Updated: 2026-12-29
 
 Bridger Western Farming Calculator – Drop Rates, Time & Yields Home → Tools → Farming Calculator 1 in 1000 isn't a lie, friend... Bridger Western Tool · 2026 Alpha Farming Calculator Drop Rates, Time & Yields Published drop rates, formulas, expected attempts, farming time, and Moola yield for Arrow Shard, Golden Bass, Mares Leg, Corpse Part KOTH, common-fish Moola, and Tarot Card rolls. Quick Answer Legendary fishing is labeled by source: community sample 0.1% (1,000 expected casts, 8.3 ...
 
@@ -1105,7 +1113,7 @@ Bridger Western Farming Calculator – Drop Rates, Time & Yields Home → Tools 
 
 **Mares Leg Drop Rate Farm – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/mares-leg/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
 Mares Leg Drop Rate Farm – Bridger Western 2026 Home → Farming Calculator → Mares Leg Farming Write the numbers down, partner... Bridger Western Farm Target Mares Leg Farming 2% Drop, Casts & Repair Cost Mares Leg is a 2% Epic fishing drop in Bridger Western. Expected attempts are 50 casts, about 25 minutes at 30 seconds per cast. The fish-up is rusty and must be repaired at the Blacksmith for 1,500 Moola before it can be used. Open calculator Jump to rates On This Page ▾ On This Page Quick ...
 
@@ -1113,7 +1121,7 @@ Mares Leg Drop Rate Farm – Bridger Western 2026 Home → Farming Calculator �
 
 **Moola Per Hour Fishing – Bridger Western 2026**
 URL: https://bridgerwestern.cc/tools/farming-calculator/moola-per-hour/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
 Moola Per Hour Fishing – Bridger Western 2026 Home → Farming Calculator → Moola Per Hour Write the numbers down, partner... Bridger Western Farm Target Moola Per Hour Common Fish Yields & Costs Common fish drop at 81.7% of fishing casts. Cod sells for 35, Snapper 25, and Bass 45 Moola. The farming calculator models 35 Moola average fish value, 1.50 Moola bait per cast, and 30 seconds per cast, which produces about 3,284 Moola per hour. Open calculator Jump to rates On This Page ▾ On This Pag...
 
@@ -1123,15 +1131,7 @@ Moola Per Hour Fishing – Bridger Western 2026 Home → Farming Calculator → 
 URL: https://bridgerwestern.cc/trading/
 Last Updated: 2026-12-28
 
-Bridger Western Trading Guide 2026 – Trader's Rokakaka & Roka Home → Trading Craft the fruit, check the odds, make the swap... 2026 Alpha · Updated December 28, 2026 Bridger Western Trading Trader's Rokakaka, Roka & How to Trade This Bridger Western Trading guide covers both documented routes: craft a Trader's Rokakaka from Roka + Gold Leaf for the new trading menu, or use the classic Rokakaka Split as a Tier 3 player with a Stand. Every Bridger Western Trading number below is checked ag...
-
----
-
-**Bridger Western Trading – Trader's Rokakaka, Roka и как торговать 2026**
-URL: https://bridgerwestern.cc/ru/trading/
-Last Updated: 2026-12-28
-
-Direct Answer: Bridger Western Trading использует два задокументированных пути по официальному Trello. Скрафти Trader's Rokakaka из 1x Gold Leaf + 1x Rokakaka на Crafting Station, чтобы торговать через новое меню. Классический Rokakaka Split требует, чтобы оба игрока были Tier 3 и имели Stand: возраст выравнивается, меняются 1–2 карты, Stand обмениваются, а базовые Stand получают 3% шанс стать случайным Shiny-вариантом. Семена Roka выпадают при рубке деревьев с шансом 2%, дают 1–3 плода за семя примерно за 60 секунд на Grasslands. Проверено 28 декабря 2026 по снимку Trello от 25 декабря 2026.
+Bridger Western Trading Guide 2026 – Trader's Rokakaka & Roka English · Русский Home → Trading Craft the fruit, check the odds, make the swap... 2026 Alpha Bridger Western Trading Trader's Rokakaka, Roka & How to Trade This Bridger Western Trading guide covers both documented routes: craft a Trader's Rokakaka from Roka + Gold Leaf for the new trading menu, or use the classic Rokakaka Split as a Tier 3 player with a Stand. Every Bridger Western Trading number below is checked against the ...
 
 
 ### Stands Section
@@ -1316,7 +1316,7 @@ Hierophant Green – Bridger Western Stand Guide 2026 Home → Stands → Hierop
 URL: https://bridgerwestern.cc/stands/how-to-get-stand/
 Last Updated: 2026-12-28
 
-Direct Answer: How to get a Stand in Bridger Western: use an Arrow Shard while standless for a guaranteed Stand from the standard roll pool (Arrow Shards card: around 3% rare; Legendary fishing 0.2% without bait, 0.4% with bait) or grab a Corpse Part and hold it through merge pulses — 0.5% on the first pulse, +0.5% per pulse, capped at 50%, then a 5% rare / 95% common Stand roll. Corpse Parts spawn every 30 seconds with 3+ players at 1/150 (3 players) up to 1/40 (25 players). Unique Stands need their own methods: Tusk 6%, D4C 16%, Emperor ~8%, White Album ~8%, Ball Breaker 10%, Oh Lonesome Me 100%, C-MOON quest and Star Platinum | The World via Star's Essence 1/50. Any roll has a 5% Shiny chance; Dogbane Herb at the Mud Witch removes a Stand and a Rokakaka split trades one. Last verified 2026-12-28 against official Trello.
+How to Get a Stand in Bridger Western (2026) Home → Stands → How to Get a Stand Arrow Shard or Corpse Part — check the odds first. 2026 Alpha · Updated December 28, 2026 How to Get a Stand in Bridger Western (2026) How to get a Stand in Bridger Western: use an Arrow Shard while standless for a guaranteed Stand from the standard roll pool, or hold a Corpse Part through merge pulses. Official Trello lists Legendary fishing at 0.2% without bait and 0.4% with bait, while the Arrow Shards card lists ...
 
 ---
 
@@ -1324,7 +1324,7 @@ Direct Answer: How to get a Stand in Bridger Western: use an Arrow Shard while s
 URL: https://bridgerwestern.cc/stands/
 Last Updated: 2026-12-28
 
-Direct Answer: Bridger Western has 42 Stands on the official Trello board; this wiki's database lists 43 rows, adding unobtainable Gold Experience Requiem. Get one by using an Arrow Shard while standless (0.1–0.2% Legendary fishing pull; around 3% of Arrow Shard Stands are rare) or by holding a Corpse Part through a KOTH merge (first pulse 0.5%, +0.5% per pulse, 50% cap; 5% rare / 95% common). Of the 42, 10 are labelled Rare and 8 use Unique Obtainment: Tusk 6%, D4C 16%, Emperor ~8%, White Album ~8% (Winter), Ball Breaker 10%, Oh Lonesome Me 100%, C-MOON (quest) and Star Platinum | The World (Star's Essence). Any roll has a 5% Shiny chance; Dogbane at the Mud Witch removes a Stand and a Rokakaka split trades one. Last verified 2026-12-28 against official Trello.
+Bridger Western Stands – Complete Database & Guide 2026 Home → Stands 42 Stands on official Trello · 10 Rare · 8 Unique Obtainment Bridger Western Stands Database Bridger Western Stands Complete Guide & Database This Bridger Western Stands database covers every Stand in Bridger Western: official Trello rarity for all 42 Bridger Western Stands (plus unobtainable Gold Experience Requiem), Arrow Shard fishing and Corpse Part merge odds, and one obtainment table for the whole Bridger Western...
 
 ---
 
