@@ -84,9 +84,9 @@ Bridger Western Card Builds – Best Combinations & Verified Effects 2026 Home �
 
 **Cards FAQ – Bridger Western Common Questions 2026**
 URL: https://bridgerwestern.cc/cards/faq/
-Last Updated: 2026-12-25
+Last Updated: 2026-12-29
 
-Cards FAQ – Bridger Western Common Questions 2026 Home → Cards → Cards FAQ All your card questions answered... Bridger Western Cards Help Center Cards FAQ Questions & Guide Complete answers to common card questions. Get help with acquisition, understand the card carry limits, optimize your builds, and master the Mud Witch reroll strategy. 🎯 Acquisition FAQ 🔧 Builds FAQ Quick Navigation 📍 Acquisition FAQ Mud Witch, 150 Moola, reroll strategy 🎯 Builds FAQ Best combinations, playstyle optimizat...
+Cards FAQ – Bridger Western Common Questions 2026 Home → Cards → Cards FAQ All your card questions answered... Bridger Western Cards Help Center Cards FAQ Questions & Guide Complete answers to common card questions. Get help with acquisition, understand the card carry limits, optimize your builds, and master the Mud Witch reroll strategy. 🎯 Acquisition FAQ 🔧 Builds FAQ Quick Navigation 📍 Acquisition FAQ Mud Witch, card choices, reroll strategy 🎯 Builds FAQ Best combinations, playstyle optimi...
 
 ---
 
@@ -108,9 +108,9 @@ How to Get Cards – Bridger Western Mud Witch Guide 2026 Home → Cards → How
 
 **Bridger Western Cards – All 82 Tarot Cards Guide 2026**
 URL: https://bridgerwestern.cc/cards/
-Last Updated: 2026-12-22
+Last Updated: 2026-12-29
 
-Bridger Western Cards – All 82 Tarot Cards Guide 2026 Home → Cards Bridger Western Cards Database Tarot Cards Complete Guide Master all 82 Tarot Cards in Bridger Western. Complete effects, best builds, and how to obtain cards at the Mud Witch . 📋 View All Cards 🎯 Best Builds 📍 How to Obtain Cards Location: Mud Witch in the Swamp Cost: 150 Moola per roll Selection: Choose 1 out of 3 cards Max Cards: Official Trello lists current max Cards as 6. Carry 2 legendary cards plus 1 common at Tier 3, ...
+Bridger Western Cards – All 82 Tarot Cards Guide 2026 Home → Cards Bridger Western Cards Database Tarot Cards Complete Guide Master all 82 Tarot Cards in Bridger Western. Complete effects, best builds, and how to obtain cards at the Mud Witch . 📋 View All Cards 🎯 Best Builds 📍 How to Obtain Cards Location: Mud Witch in the Swamp Cost: Official Trello does not print a roll price; this wiki's earlier copy listed 150 Moola per roll (unverified). Selection: Free choice of 1 out of 3 cards at Tier 2, Tier 3, and on completing Tier 3 at 350 EXP (official Trello). Max Cards: Official Trello lists current max Cards as 6. Carry 2 legendary cards plus 1 common at Tier 3, ...
 
 ---
 
@@ -1744,10 +1744,9 @@ Content: Complete Tarot Cards database with all 82 cards, effects, builds, and a
 
 **Card Acquisition:**
 - Location: Mud Witch in Swamp
-- Cost: 150 Moola per roll
-- Selection: Choose 1 from 3 random cards
+- Cost: Official Trello prints no roll price; the older 150 Moola figure is this wiki's unverified earlier copy
+- Selection: Free choice of 1 from 3 cards at Tier 2, Tier 3, and completing Tier 3 at 350 EXP (official Trello)
 - Maximum: max 6 cards on official Trello
-- Budget: 450-600 Moola total for ideal 3-card setup
 
 ---
 
