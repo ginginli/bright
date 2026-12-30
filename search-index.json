@@ -13919,7 +13919,7 @@
       "section": "Guides",
       "type": "guide",
       "description": "Bridger Western mining guide: Pickaxe from the Digsite (250 Moola), all ore types, ore vein locations, and Foundry for smelting ingots. Official Trello data 2026.",
-      "keywords": "gold leaf, gold ingot, gold wire, foundry recipes, mining bridger western, bridger western mining, mining guide 2026, mining & metallurgy",
+      "keywords": "mine location, digging place, where to mine, ore vein locations, gold leaf, gold ingot, gold wire, foundry recipes, mining bridger western, bridger western mining, mining guide 2026, mining & metallurgy",
       "icon": "⛏️"
     },
     {
@@ -13949,7 +13949,16 @@
       "section": "Guides",
       "type": "guide",
       "description": "Location for smelting and metallurgy. A great deal of these foundry components can also be obtained from destroying safes.",
-      "keywords": "ore vein locations, mining ore vein locations, bridger western mining",
+      "keywords": [
+        "ore vein locations",
+        "mine location",
+        "digging place",
+        "where to mine",
+        "death valley",
+        "bottom of digsite",
+        "digsite ore veins",
+        "bridger western mining"
+      ],
       "icon": "⛏️"
     },
     {
