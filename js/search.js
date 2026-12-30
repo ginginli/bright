@@ -235,13 +235,51 @@ class WikiSearch {
         this.renderResults([]);
     }
 
+    searchQuery(query) {
+        const tokens = query.trim().split(/\s+/).filter(Boolean);
+        if (tokens.length <= 1) {
+            return this.fuse.search(query);
+        }
+
+        // Fuse matches the whole string as one phrase, so multi-word queries
+        // miss pages where the words live in different fields; match each token and require all of them.
+        const phraseResults = this.fuse.search(query);
+        const seen = new Set(phraseResults.map((result) => result.item.url));
+
+        const merged = new Map();
+        for (const token of tokens) {
+            for (const result of this.fuse.search(token)) {
+                const key = result.item.url;
+                if (seen.has(key)) continue;
+                const existing = merged.get(key);
+                if (existing) {
+                    existing.count += 1;
+                    existing.score += result.score;
+                } else {
+                    merged.set(key, {
+                        item: result.item,
+                        score: result.score,
+                        count: 1,
+                        matches: result.matches || []
+                    });
+                }
+            }
+        }
+
+        const tokenResults = [...merged.values()]
+            .filter((result) => result.count === tokens.length)
+            .sort((a, b) => a.score - b.score);
+
+        return [...phraseResults, ...tokenResults];
+    }
+
     handleSearch(query) {
         if (!this.fuse || query.length < 2) {
             this.renderResults([]);
             return;
         }
 
-        const results = this.fuse.search(query);
+        const results = this.searchQuery(query);
         this.searchResults = results.slice(0, 20);
         this.selectedIndex = 0;
         this.renderResults(this.searchResults);

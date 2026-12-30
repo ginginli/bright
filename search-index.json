@@ -1052,7 +1052,9 @@
         "ysp",
         "yspova",
         "ztw",
-        "zwr"
+        "zwr",
+        "vanilla ice",
+        "vanilla"
       ],
       "description": "Bridger Western trading value list: 176 entries from S+ to B mirrored from the official Bridger trading list (updated 11/8/2026), with abbreviations, stability tags and trading adds. A trade-value list, not a combat ranking.",
       "icon": "💰"
@@ -8773,7 +8775,7 @@
       "section": "Guides",
       "type": "guide",
       "description": "Bridger Western Cleric guide: what the Cleric alignment is, its one-weapon rules, four alchemy schools (Terra, Ignis, Nihil, Cantus), casting, ore imbuing, Alchemy Shield, Clockwork Arm and Ranked ranks.",
-      "keywords": "bridger western cleric, cleric bridger western, cleric alchemy, bridger western cleric rules, bridger western cleric schools, terra ignis nihil hymnal, clockwork arm, the crucible, cleric ranked ranks",
+      "keywords": "клерик, клерик bridger western, bridger western cleric, cleric bridger western, cleric alchemy, bridger western cleric rules, bridger western cleric schools, terra ignis nihil hymnal, clockwork arm, the crucible, cleric ranked ranks",
       "icon": "⚗️"
     },
     {
@@ -9791,7 +9793,7 @@
       "section": "Stands",
       "type": "stand",
       "description": "Cream: Void form and Half-Eaten toggle. Official Trello moveset.",
-      "keywords": "cream bridger western, cream stand",
+      "keywords": "vanilla ice, vanilla ice cream stand, cream bridger western, cream stand",
       "icon": "⭐"
     },
     {
@@ -9850,7 +9852,9 @@
         "trading value",
         "trading",
         "value",
-        "cream"
+        "cream",
+        "vanilla ice",
+        "vanilla"
       ],
       "description": "This wiki’s Value List currently lists CREAM as:Tier: S+Abbreviation: CRScore: 6.9/10Status: STABLEThe stand of Vanilla Ice, capable of dipping itself and the user into a void dimension, absorbing anything in its path in…",
       "icon": "🔖"
@@ -13915,7 +13919,7 @@
       "section": "Guides",
       "type": "guide",
       "description": "Bridger Western mining guide: Pickaxe from the Digsite (250 Moola), all ore types, ore vein locations, and Foundry for smelting ingots. Official Trello data 2026.",
-      "keywords": "mining bridger western, bridger western mining, mining guide 2026, mining & metallurgy",
+      "keywords": "gold leaf, gold ingot, gold wire, foundry recipes, mining bridger western, bridger western mining, mining guide 2026, mining & metallurgy",
       "icon": "⛏️"
     },
     {
